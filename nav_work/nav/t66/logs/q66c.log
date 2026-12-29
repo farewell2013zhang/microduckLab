@@ -1,0 +1,10 @@
+start Tue Dec 29 12:23:59 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    28Gi    28%    426k  290M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    28Gi    28%    426k  290M    0%   /
+final T66c done Tue Dec 29 12:27:50 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    28Gi    28%    426k  297M    0%   /
+final T66bc done Tue Dec 29 12:33:17 PST 2026
+carry check T66c vs T66ns: events 1063 1063 identical True differ 0
+probes done Tue Dec 29 12:33:22 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    28Gi    28%    426k  293M    0%   /
+DONE Tue Dec 29 12:33:22 PST 2026

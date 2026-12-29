@@ -1,0 +1,5 @@
+start r2b HP=DROPC=1,SHC=1 Tue Dec 29 11:52:23 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  303M    0%   /
+hold done Tue Dec 29 11:53:18 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  302M    0%   /
+DONE Tue Dec 29 11:53:30 PST 2026

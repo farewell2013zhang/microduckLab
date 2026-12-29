@@ -1,0 +1,5 @@
+start s HP=LT2=0,LANC=0,SAT=0,VSP=0,SHZ=0,SHP=0 Tue Dec 29 11:47:35 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  307M    0%   /
+hold done Tue Dec 29 11:47:53 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  306M    0%   /
+DONE Tue Dec 29 11:48:04 PST 2026

@@ -1,0 +1,7 @@
+queue start Tue Dec 29 11:53:30 PST 2026 HP=LT2=0,LANC=0,SAT=0,VSP=0,SHZ=0,SHP=0
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  302M    0%   /
+A hold done Tue Dec 29 11:56:06 PST 2026
+B scoring done Tue Dec 29 11:56:44 PST 2026
+s233 2280-2380 lines (T65s_C12_S3+S4):        5, false/spill: 0
+/dev/disk3s1s1   460Gi    10Gi    28Gi    28%    426k  297M    0%   /
+DONE Tue Dec 29 11:56:45 PST 2026

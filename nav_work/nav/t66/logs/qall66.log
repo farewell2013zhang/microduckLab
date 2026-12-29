@@ -1,0 +1,18 @@
+start Tue Dec 29 11:52:23 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  303M    0%   /
+dev r2b done Tue Dec 29 11:53:30 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  302M    0%   /
+final T65s done Tue Dec 29 11:56:45 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    28Gi    28%    426k  297M    0%   /
+final T66 done Tue Dec 29 12:00:43 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    28Gi    28%    426k  294M    0%   /
+final T66b done Tue Dec 29 12:06:16 PST 2026
+probes done Tue Dec 29 12:06:25 PST 2026
+('draw/videos/sim_s301_tile_approach_reflection_70_130_T65_vs_T66.mp4', 'h264,avc1,61', 'decode ok')
+video draw/videos/sim_s301_tile_approach_reflection_70_130_T65_vs_T66.mp4 decode errors:        0
+('draw/videos/sim_s300_pulsing_light_circle_80_125_T65_vs_T66.mp4', 'h264,avc1,46', 'decode ok')
+video draw/videos/sim_s300_pulsing_light_circle_80_125_T65_vs_T66.mp4 decode errors:        0
+('draw/videos/sim_s321_red_ball_shadow_35_130_T65_vs_T66.mp4', 'h264,avc1,96', 'decode ok')
+video draw/videos/sim_s321_red_ball_shadow_35_130_T65_vs_T66.mp4 decode errors:        0
+/dev/disk3s1s1   460Gi    10Gi    28Gi    28%    426k  290M    0%   /
+DONE Tue Dec 29 12:06:34 PST 2026

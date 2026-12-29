@@ -3405,3 +3405,27 @@ T61e 5/261/122/12/3526/7.6 %, T64 93/629/131/12/4972/13.0 %, T65 6/313/128/12/47
 regions) 4/314/127/12/4649/6.9 % (-36 lost). s233 passes. T65 meets all four acceptance items; T65c not better (does not cut the detector's
 own floor spill overall). Runtime T65 5.6 ms/frame (Python). Open: held floor reflections / pulsing light (180 wrong held regions in sim,
 mostly unscored frames), own contact shadow inside the snapped ball mask, unknown frames where the mover zone continues into same-colour floor.
+
+## §116 T66 light / reflection / own-shadow tests on the T65 hold (2026-12-29) - acceptance mostly met (spill rate +0.2 pt)
+See nav_work/nav/t66/res/t66.md (hold66.py + bg66.py on the T61e C12_S3+S4 outputs, flag-style). Probes: the T65 wrong held regions are
+mostly the mover's OWN reflection / shadow as separate regions (floating / bouncing balls, box on tile). Added: (1) gain see-through on
+held frames and anchors: changed px vs the far-lag static floor prediction (rotation + epipolar parallax), +-1 px tolerance, per Lab
+channel with texture an affine gain fit (light = floor pattern kept in every textured channel, object = pattern gone), noise unit =
+same-surface tau, untestable without a rho fit / off-surface prediction / texture; slow regions at lags 8 / 15 (pulsing light);
+satellite support (straight below a confirmed object, moving with it column for column, colour a floor-object blend or darkened floor
+chroma), used only with a gain verdict that is not 'object'; hold ends at 2 of 4 light with no object, held frames since the last object
+verdict removed; light anchors refused; virtual-depth parallax (static behind the ring surface) vetoes own motion. (2) own-shadow
+zones / px band (lower half, bottom outline, darker with floor chroma, gain < 1 vs the predicted floor) removed from snap and held masks.
+k-means seeded: T65 results depended on the RNG state (s321 floor band 0 vs 640 px). Dev 2 rounds (r1 L-only fit called a real dP box
+light -> per-channel). Final untuned false / major / osh / hits / spill rate / wrong held sim: T65 6/313/30/4717/6.8 %/180, T66
+6/320/13/4683/7.0 %/40 (hits -0.7 %), T66b (+ drop confirmed light runs + shadow on confirmed) 5/317/10/4683/7.0 %/40, ablation without
+the shadow step 5/297/13/4639/6.6 %/39. s233 passes. The light tests are spill-neutral. The shadow step cuts the floor-side band by 60 %
+but changes the carried template (+26 real spill incl. s310 static-box false). Next: shadow removal on the output mask only.
+T66c (same day): HP SHO=1 = the own-shadow removal is applied only to the OUTPUT mask of each held frame (largest piece; < half left ->
+output unchanged); carry, matching, verification and every T66 light test see the mask without the shadow step (hold events identical
+to the no-shadow ablation, 1063 of 1063). Dev 1 round: tw/dP/dY same, simdev major 33 -> 38 (= T65s; s310 room_wood_ball 98-123: the
+T66 shadow-free carry had also kept the table's cast-shadow band out), s233 passes. Final untuned (false / major / osh / hits / rate /
+wrong held sim): T65s 6/298/32/4642/6.6 %/167, T66 6/320/13/4683/7.0 %/40, T66c 5/294/13/4639/6.5 %/39, T66bc (+DROPC,SHC)
+4/291/10/4639/6.4 %/39. T66c vs T66: 27 wrong frames gone (s310 walker 85-106, s310 boxes 66-69 incl. the static-box false), 1 new
+(photo_gen s9106 115 major). Floor-side spill under the s321 ball (exact edge): T65s 1744, T66 972, T66c 1038. ACCEPTANCE vs T65s MET on
+every item -> T66c = new working baseline (7.18 ms/frame, +1.27 vs T65s; T66bc 10.71 ms/frame, optional). See t66/res/t66.md "T66c".

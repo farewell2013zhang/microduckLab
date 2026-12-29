@@ -1,0 +1,43 @@
+saved draw/final_probe/s301_tile_approach_reflection_T65_vs_T66.jpg 5 frames
+saved draw/final_probe/s301_tile_fast_reflection_T65_vs_T66.jpg 6 frames
+saved draw/final_probe/s300_pulsing_shadow_T65_vs_T66.jpg 5 frames
+saved draw/final_probe/s300_plain_crossing_reflection_T65_vs_T66.jpg 5 frames
+saved draw/final_probe/s321_35_130_shadow_T65_vs_T66.jpg 21 tiles
+saved draw/final_probe/s321_35_130_shadow_T65s_vs_T66.jpg 21 tiles
+saved draw/final_probe/s300_35_100_T65_vs_T66.jpg 24 tiles
+vs59rea_hall_wood_window_s321 35-130 ../t65/out/final_T65/sim: frames 96, spill px below truth (floor side) 520, elsewhere 1573
+vs59seq_carpet_rolling_s300 35-100 ../t65/out/final_T65/sim: frames 66, spill px below truth (floor side) 0, elsewhere 383
+vs59seq_pulsing_light_circle_s300 0-170 ../t65/out/final_T65/sim: frames 166, spill px below truth (floor side) 737, elsewhere 5623
+vs59rea_room_wood_ball_s321 0-170 ../t65/out/final_T65/sim: frames 167, spill px below truth (floor side) 2242, elsewhere 620
+vs59rea_hall_wood_window_s321 35-130 ../t65/out/final_T65/sim: frames 96, spill px below truth (floor side) 366, elsewhere 202
+vs59seq_carpet_rolling_s300 35-100 ../t65/out/final_T65/sim: frames 66, spill px below truth (floor side) 0, elsewhere 0
+vs59seq_pulsing_light_circle_s300 0-170 ../t65/out/final_T65/sim: frames 166, spill px below truth (floor side) 250, elsewhere 2022
+vs59rea_room_wood_ball_s321 0-170 ../t65/out/final_T65/sim: frames 167, spill px below truth (floor side) 695, elsewhere 64
+vs59rea_hall_wood_window_s321 35-130 out/final_T65s/sim: frames 96, spill px below truth (floor side) 1744, elsewhere 1530
+vs59seq_carpet_rolling_s300 35-100 out/final_T65s/sim: frames 66, spill px below truth (floor side) 0, elsewhere 377
+vs59seq_pulsing_light_circle_s300 0-170 out/final_T65s/sim: frames 166, spill px below truth (floor side) 723, elsewhere 5550
+vs59rea_room_wood_ball_s321 0-170 out/final_T65s/sim: frames 85, spill px below truth (floor side) 351, elsewhere 92
+vs59rea_hall_wood_window_s321 35-130 out/final_T65s/sim: frames 96, spill px below truth (floor side) 1013, elsewhere 168
+vs59seq_carpet_rolling_s300 35-100 out/final_T65s/sim: frames 66, spill px below truth (floor side) 0, elsewhere 0
+vs59seq_pulsing_light_circle_s300 0-170 out/final_T65s/sim: frames 166, spill px below truth (floor side) 250, elsewhere 2026
+vs59rea_room_wood_ball_s321 0-170 out/final_T65s/sim: frames 85, spill px below truth (floor side) 24, elsewhere 0
+vs59rea_hall_wood_window_s321 35-130 out/final_T66/sim: frames 96, spill px below truth (floor side) 972, elsewhere 1483
+vs59seq_carpet_rolling_s300 35-100 out/final_T66/sim: frames 66, spill px below truth (floor side) 0, elsewhere 377
+vs59seq_pulsing_light_circle_s300 0-170 out/final_T66/sim: frames 166, spill px below truth (floor side) 719, elsewhere 5500
+vs59rea_room_wood_ball_s321 0-170 out/final_T66/sim: frames 85, spill px below truth (floor side) 335, elsewhere 89
+vs59rea_hall_wood_window_s321 35-130 out/final_T66/sim: frames 96, spill px below truth (floor side) 405, elsewhere 168
+vs59seq_carpet_rolling_s300 35-100 out/final_T66/sim: frames 66, spill px below truth (floor side) 0, elsewhere 0
+vs59seq_pulsing_light_circle_s300 0-170 out/final_T66/sim: frames 166, spill px below truth (floor side) 250, elsewhere 2026
+vs59rea_room_wood_ball_s321 0-170 out/final_T66/sim: frames 85, spill px below truth (floor side) 18, elsewhere 0
+vs59rea_hall_wood_window_s321 35-130 out/final_T66b/sim: frames 96, spill px below truth (floor side) 822, elsewhere 1483
+vs59seq_carpet_rolling_s300 35-100 out/final_T66b/sim: frames 66, spill px below truth (floor side) 0, elsewhere 377
+vs59seq_pulsing_light_circle_s300 0-170 out/final_T66b/sim: frames 166, spill px below truth (floor side) 713, elsewhere 5500
+vs59rea_room_wood_ball_s321 0-170 out/final_T66b/sim: frames 85, spill px below truth (floor side) 335, elsewhere 89
+vs59rea_hall_wood_window_s321 35-130 out/final_T66b/sim: frames 96, spill px below truth (floor side) 311, elsewhere 168
+vs59seq_carpet_rolling_s300 35-100 out/final_T66b/sim: frames 66, spill px below truth (floor side) 0, elsewhere 0
+vs59seq_pulsing_light_circle_s300 0-170 out/final_T66b/sim: frames 166, spill px below truth (floor side) 246, elsewhere 2026
+vs59rea_room_wood_ball_s321 0-170 out/final_T66b/sim: frames 85, spill px below truth (floor side) 18, elsewhere 0
+bgstat {"held": {"calls": 3502, "rem": 89947, "add": 89842, "unkf": 575, "untest": 889, "lead": 13364, "trail": 11795, "shz": 6471}, "conf": {"calls": 0, "rem": 0, "add": 0, "unkf": 0, "untest": 0, "lead": 0, "trail": 0, "dropped": 0}}
+unknown frames s300/s321 (held unk/calls, confirmed unk/calls): total [118, 1229, 0, 0] {'vs59seq_wood_fast_s300': (1, 151, 0, 0), 'vs59seq_stop_and_go_s300': (13, 102, 0, 0), 'vs59rea_office_grey_clutter_s321': (5, 54, 0, 0), 'vs59seq_wood_circle_s300': (18, 123, 0, 0), 'vs59rea_bedroom_carpet_walker_s321': (26, 31, 0, 0), 'vs59seq_pulsing_light_circle_s300': (21, 90, 0, 0), 'vs59rea_room_wood_ball_s321': (6, 25, 0, 0), 'vs59rea_boxes_tile_cardboard_s321': (21, 35, 0, 0), 'vs59seq_walker_on_wood_s300': (7, 233, 0, 0)}
+bgstat {"held": {"calls": 3502, "rem": 89947, "add": 89842, "unkf": 575, "untest": 889, "lead": 13364, "trail": 11795, "shz": 6471}, "conf": {"calls": 0, "rem": 24786, "add": 0, "unkf": 0, "untest": 0, "lead": 0, "trail": 0, "dropped": 120}}
+unknown frames s300/s321 (held unk/calls, confirmed unk/calls): total [118, 1229, 0, 0] {'vs59seq_wood_fast_s300': (1, 151, 0, 0), 'vs59seq_stop_and_go_s300': (13, 102, 0, 0), 'vs59rea_office_grey_clutter_s321': (5, 54, 0, 0), 'vs59seq_wood_circle_s300': (18, 123, 0, 0), 'vs59rea_bedroom_carpet_walker_s321': (26, 31, 0, 0), 'vs59seq_pulsing_light_circle_s300': (21, 90, 0, 0), 'vs59rea_room_wood_ball_s321': (6, 25, 0, 0), 'vs59rea_boxes_tile_cardboard_s321': (21, 35, 0, 0), 'vs59seq_walker_on_wood_s300': (7, 233, 0, 0)}

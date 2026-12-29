@@ -1,0 +1,46 @@
+fresh59_cd: new in T66c 0 []
+fresh59_cd: gone in T66c 0 []
+sim_seq: new in T66c 0 []
+sim_seq: gone in T66c 0 []
+sim_held: new in T66c 0 []
+sim_held: gone in T66c 0 []
+sim_realnodev: new in T66c 0 []
+sim_realnodev: gone in T66c 26 [('a_bedroom_carpet_walker_s310', 85, 'major'), ('a_bedroom_carpet_walker_s310', 86, 'major'), ('a_bedroom_carpet_walker_s310', 87, 'major'), ('a_bedroom_carpet_walker_s310', 88, 'major'), ('a_bedroom_carpet_walker_s310', 89, 'major'), ('a_bedroom_carpet_walker_s310', 90, 'major'), ('a_bedroom_carpet_walker_s310', 91, 'major'), ('a_bedroom_carpet_walker_s310', 92, 'major'), ('a_bedroom_carpet_walker_s310', 93, 'major'), ('a_bedroom_carpet_walker_s310', 94, 'major'), ('a_bedroom_carpet_walker_s310', 95, 'major'), ('a_bedroom_carpet_walker_s310', 96, 'major'), ('a_bedroom_carpet_walker_s310', 97, 'major'), ('a_bedroom_carpet_walker_s310', 98, 'major'), ('a_bedroom_carpet_walker_s310', 99, 'major'), ('a_bedroom_carpet_walker_s310', 100, 'major'), ('a_bedroom_carpet_walker_s310', 101, 'major'), ('a_bedroom_carpet_walker_s310', 102, 'major'), ('a_bedroom_carpet_walker_s310', 103, 'major'), ('a_bedroom_carpet_walker_s310', 104, 'major'), ('a_bedroom_carpet_walker_s310', 105, 'major'), ('a_bedroom_carpet_walker_s310', 106, 'major'), ('ea_boxes_tile_cardboard_s310', 66, 'major'), ('ea_boxes_tile_cardboard_s310', 67, 'major'), ('ea_boxes_tile_cardboard_s310', 68, 'major'), ('ea_boxes_tile_cardboard_s310', 69, 'false')]
+sim_photo_old: new in T66c 0 []
+sim_photo_old: gone in T66c 0 []
+sim_photo_gen: new in T66c 1 [('vs59phg_s9106', 115, 'major')]
+sim_photo_gen: gone in T66c 1 [('vs59phg_s9100', 32, 'major')]
+TOTAL {'new': 1, 'gone': 27, 'newfalse': 0, 'gonefalse': 1}
+fresh59_cd: new in T66bc 0 []
+fresh59_cd: gone in T66bc 0 []
+sim_seq: new in T66bc 0 []
+sim_seq: gone in T66bc 1 [('vs59seq_tile_fast_s301', 103, 'false')]
+sim_held: new in T66bc 0 []
+sim_held: gone in T66bc 0 []
+sim_realnodev: new in T66bc 0 []
+sim_realnodev: gone in T66bc 2 [('a_bedroom_carpet_walker_s321', 63, 'major'), ('a_bedroom_carpet_walker_s321', 64, 'major')]
+sim_photo_old: new in T66bc 0 []
+sim_photo_old: gone in T66bc 0 []
+sim_photo_gen: new in T66bc 0 []
+sim_photo_gen: gone in T66bc 0 []
+TOTAL {'new': 0, 'gone': 3, 'newfalse': 0, 'gonefalse': 1}
+saved draw/c_probe/s310_boxes_64_70_T66_vs_T66c.jpg 7 frames
+saved draw/c_probe/s310_boxes_64_71_zoom_T66_vs_T66c.jpg 9 tiles
+saved draw/c_probe/s310_walker_100_107_T66_vs_T66c.jpg 8 frames
+saved draw/c_probe/s321_35_130_shadow_T66_vs_T66c.jpg 21 tiles
+vs59rea_hall_wood_window_s321 35-130 out/final_T66/sim: frames 96, spill px below truth (floor side) 972, elsewhere 1483
+vs59seq_carpet_rolling_s300 35-100 out/final_T66/sim: frames 66, spill px below truth (floor side) 0, elsewhere 377
+vs59rea_hall_wood_window_s321 35-130 out/final_T66/sim: frames 96, spill px below truth (floor side) 405, elsewhere 168
+vs59seq_carpet_rolling_s300 35-100 out/final_T66/sim: frames 66, spill px below truth (floor side) 0, elsewhere 0
+vs59rea_hall_wood_window_s321 35-130 out/final_T66c/sim: frames 96, spill px below truth (floor side) 1038, elsewhere 1528
+vs59seq_carpet_rolling_s300 35-100 out/final_T66c/sim: frames 66, spill px below truth (floor side) 0, elsewhere 377
+vs59rea_hall_wood_window_s321 35-130 out/final_T66c/sim: frames 96, spill px below truth (floor side) 485, elsewhere 168
+vs59seq_carpet_rolling_s300 35-100 out/final_T66c/sim: frames 66, spill px below truth (floor side) 0, elsewhere 0
+vs59rea_hall_wood_window_s321 35-130 out/final_T66bc/sim: frames 96, spill px below truth (floor side) 888, elsewhere 1528
+vs59seq_carpet_rolling_s300 35-100 out/final_T66bc/sim: frames 66, spill px below truth (floor side) 0, elsewhere 377
+vs59rea_hall_wood_window_s321 35-130 out/final_T66bc/sim: frames 96, spill px below truth (floor side) 391, elsewhere 168
+vs59seq_carpet_rolling_s300 35-100 out/final_T66bc/sim: frames 66, spill px below truth (floor side) 0, elsewhere 0
+bgstat {"held": {"calls": 3339, "rem": 85954, "add": 89338, "unkf": 420, "untest": 827, "lead": 13877, "trail": 11260, "shz": 19257}, "conf": {"calls": 0, "rem": 0, "add": 0, "unkf": 0, "untest": 0, "lead": 0, "trail": 0, "dropped": 0}}
+unknown frames s300/s321 (held unk/calls, confirmed unk/calls): total [114, 1227, 0, 0] {'vs59seq_wood_fast_s300': (1, 151, 0, 0), 'vs59seq_stop_and_go_s300': (13, 102, 0, 0), 'vs59rea_office_grey_clutter_s321': (5, 48, 0, 0), 'vs59seq_wood_circle_s300': (18, 123, 0, 0), 'vs59rea_bedroom_carpet_walker_s321': (26, 31, 0, 0), 'vs59seq_pulsing_light_circle_s300': (21, 90, 0, 0), 'vs59rea_room_wood_ball_s321': (6, 25, 0, 0), 'vs59rea_boxes_tile_cardboard_s321': (17, 31, 0, 0), 'vs59seq_walker_on_wood_s300': (7, 233, 0, 0)}
+bgstat {"held": {"calls": 3339, "rem": 85954, "add": 89338, "unkf": 420, "untest": 827, "lead": 13877, "trail": 11260, "shz": 19257}, "conf": {"calls": 0, "rem": 24786, "add": 0, "unkf": 0, "untest": 0, "lead": 0, "trail": 0, "dropped": 120}}
+unknown frames s300/s321 (held unk/calls, confirmed unk/calls): total [114, 1227, 0, 0] {'vs59seq_wood_fast_s300': (1, 151, 0, 0), 'vs59seq_stop_and_go_s300': (13, 102, 0, 0), 'vs59rea_office_grey_clutter_s321': (5, 48, 0, 0), 'vs59seq_wood_circle_s300': (18, 123, 0, 0), 'vs59rea_bedroom_carpet_walker_s321': (26, 31, 0, 0), 'vs59seq_pulsing_light_circle_s300': (21, 90, 0, 0), 'vs59rea_room_wood_ball_s321': (6, 25, 0, 0), 'vs59rea_boxes_tile_cardboard_s321': (17, 31, 0, 0), 'vs59seq_walker_on_wood_s300': (7, 233, 0, 0)}
