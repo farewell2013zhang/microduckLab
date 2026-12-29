@@ -1,0 +1,6 @@
+off (c3m3) live replay vs offline t28 c3c:
+rows 10597 (live 10597 offline 10597) diffs 0
+tv5 live replay (live ToF rows) vs offline t34 rp_tv5:
+rows 10597 (live 10597 offline 10597) diffs 0
+tv5 SM log live replay vs offline:
+SM rows 592 592 diffs 0

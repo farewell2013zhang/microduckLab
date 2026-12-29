@@ -1,0 +1,1 @@
+{"seq": "t13c/datagen_t13c/s6052", "setting": "S", "suf": "f60nt4", "n": 160, "unk": 0, "trk": 118, "tv": 104, "vw": 2, "aw": 16, "vis": 139, "onvis": 102, "vis3": 139, "onvis3": 102, "visstill": 1, "onvisstill": 0, "births": {"net": {"n": 3, "wrong": 0, "W": 0}, "coast": {"n": 1, "wrong": 0, "W": 0}, "mem": {"n": 1, "wrong": 0, "W": 0}}, "ms_trk_per_frame": 5.188062499999999}

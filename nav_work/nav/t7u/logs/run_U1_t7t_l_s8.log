@@ -1,0 +1,12 @@
+0 acquire {}
+1000 track {'init': 16, 'drift': 15}
+2000 track {'init': 24, 'drift': 23}
+3000 track {'init': 37, 'drift': 36}
+4000 track {'init': 39, 'drift': 37, 'lowscore': 1}
+5000 track {'init': 65, 'drift': 62, 'lowscore': 2}
+6000 track {'init': 75, 'drift': 72, 'lowscore': 2}
+7000 track {'init': 89, 'drift': 85, 'lowscore': 3}
+8000 track {'init': 105, 'drift': 101, 'lowscore': 3}
+9000 acquire {'init': 106, 'drift': 102, 'lowscore': 4}
+10000 track {'init': 122, 'drift': 117, 'lowscore': 4}
+EVENTS t7t_l_s8 U1 {'init': 125, 'drift': 120, 'lowscore': 4}

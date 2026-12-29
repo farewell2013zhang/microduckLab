@@ -1,0 +1,8 @@
+f9502 area 1269 iou 0.86 vote 32,0 ring(with,against,n) (45, 299, 605) wide (74, 515, 1050)
+f343 area 1694 iou 0.88 vote 32,1 ring(with,against,n) (4, 297, 438) wide (4, 686, 909)
+f375 area 461 iou 0.70 vote 44,0 ring(with,against,n) (20, 243, 378) wide (133, 811, 1129)
+f3958 area 2440 iou 0.95 vote 23,2 ring(with,against,n) (0, 0, 55) wide (0, 0, 108)
+f7307 area 3717 iou 0.69 vote 75,4 ring(with,against,n) (0, 495, 509) wide (28, 1296, 1461)
+f7448 area 703 iou 0.86 vote 69,8 ring(with,against,n) (21, 312, 395) wide (32, 779, 902)
+f8157 area 18212 iou 0.99 vote 99,1 ring(with,against,n) (2, 439, 546) wide (3, 1909, 2194)
+f9474 area 784 iou 0.86 vote 23,1 ring(with,against,n) (6, 236, 474) wide (22, 554, 949)

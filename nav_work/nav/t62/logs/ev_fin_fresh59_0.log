@@ -1,0 +1,43 @@
+CFG NEW+S1+S2+S3+S4+OVX=0+CVR PS3 {'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'V1': 1, 'V1U': 0, 'V1A': 1, 'W1': 1, 'W1DBG': 0, 'S1': 1, 'S1BV': 1, 'S3': 1, 'S4': 1, 'CPOS': 0, 'CPF': 0.35, 'CPA': 20, 'CVR': 1, 'CVN': 40, 'CVF': 0.05} CP W2 2 SP {'SBMAX': 12.5, 'S2MIN': 20, 'S2CORE': 10, 'S1OV': 0.5, 'S3PRE': 10.0, 'S3MIN': 10, 'S3MAXA': 2500, 'S3FAR': (4, 8, 16, 30), 'S3NSEED': 3, 'S3SPAN': 6, 'S3LINK': 12, 'S3HOLD': 0, 'S4MIN': 13, 'S4PREV': (4, 8), 'S4TMAX': 0.03, 'S4EDGE': 0.5, 'S4MOV': 15, 'S4THICK': 0.3, 'S4BEFORE': (4, 8), 'S3THICK': 0.5, 'S4N': 8, 'S4HOLD': 3.0, 'S4HOLDM': 0.6, 'EB': 5, 'SEEC': 0.12, 'SEEK': 0.5, 'SEEN': 25, 'OVX': 0.0, 'BANS': 3.0, 'BANK': 0.3} CR {'RHOMAX': 12.5, 'JK': 2.5, 'JMIN': 1, 'JMAX': 3, 'JNOOM': 1, 'TOL': 12.0, 'BM': 3, 'SMEARDEG': 6.0, 'MAXS': 48}
+ROOT t59 /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/root tags ['t59c_l_s282', 't59d_l_s283']
+chunk t59d_l_s283 616-1393 frames 778 objects 13 ms/frame 1279
+chunk t59c_l_s282 4870-5435 frames 566 objects 6 ms/frame 1450
+chunk t59d_l_s283 4561-5017 frames 457 objects 13 ms/frame 1490
+chunk t59d_l_s283 1979-2300 frames 322 objects 12 ms/frame 1563
+chunk t59c_l_s282 3430-3733 frames 304 objects 21 ms/frame 2434
+chunk t59c_l_s282 2018-2313 frames 296 objects 11 ms/frame 1301
+chunk t59d_l_s283 336-591 frames 256 objects 0 ms/frame 845
+chunk t59d_l_s283 7651-7876 frames 226 objects 2 ms/frame 1407
+chunk t59c_l_s282 9786-10006 frames 221 objects 4 ms/frame 1328
+chunk t59c_l_s282 2514-2724 frames 211 objects 3 ms/frame 1196
+chunk t59c_l_s282 2766-2963 frames 198 objects 4 ms/frame 1688
+chunk t59d_l_s283 8099-8295 frames 197 objects 0 ms/frame 1280
+chunk t59c_l_s282 3228-3412 frames 185 objects 8 ms/frame 1471
+chunk t59d_l_s283 8561-8729 frames 169 objects 3 ms/frame 1493
+chunk t59c_l_s282 6343-6503 frames 161 objects 1 ms/frame 1018
+chunk t59d_l_s283 3035-3187 frames 153 objects 1 ms/frame 1299
+chunk t59c_l_s282 7639-7790 frames 152 objects 2 ms/frame 1243
+chunk t59c_l_s282 5800-5943 frames 144 objects 2 ms/frame 1394
+chunk t59c_l_s282 1773-1904 frames 132 objects 1 ms/frame 1194
+chunk t59d_l_s283 3943-4073 frames 131 objects 7 ms/frame 1359
+chunk t59d_l_s283 10533-10653 frames 121 objects 0 ms/frame 1470
+chunk t59d_l_s283 8781-8899 frames 119 objects 0 ms/frame 1054
+chunk t59d_l_s283 5045-5145 frames 101 objects 3 ms/frame 1508
+chunk t59d_l_s283 118-216 frames 99 objects 4 ms/frame 1229
+chunk t59c_l_s282 2388-2485 frames 98 objects 1 ms/frame 1347
+chunk t59c_l_s282 7360-7454 frames 95 objects 0 ms/frame 987
+chunk t59d_l_s283 6679-6770 frames 92 objects 0 ms/frame 1457
+chunk t59d_l_s283 3365-3454 frames 90 objects 1 ms/frame 1173
+chunk t59c_l_s282 4532-4618 frames 87 objects 0 ms/frame 2172
+chunk t59d_l_s283 2435-2520 frames 86 objects 0 ms/frame 1514
+chunk t59c_l_s282 804-888 frames 85 objects 0 ms/frame 1038
+chunk t59c_l_s282 3913-3997 frames 85 objects 0 ms/frame 1199
+chunk t59c_l_s282 4259-4343 frames 85 objects 0 ms/frame 1511
+chunk t59c_l_s282 6788-6872 frames 85 objects 1 ms/frame 1040
+chunk t59c_l_s282 7179-7263 frames 85 objects 1 ms/frame 1385
+chunk t59d_l_s283 2303-2387 frames 85 objects 0 ms/frame 1119
+chunk t59d_l_s283 3710-3794 frames 85 objects 4 ms/frame 1371
+chunk t59d_l_s283 6787-6871 frames 85 objects 1 ms/frame 1219
+chunk t59d_l_s283 7479-7563 frames 85 objects 0 ms/frame 971
+chunk t59d_l_s283 9472-9556 frames 85 objects 0 ms/frame 985
+WORKER DONE 0

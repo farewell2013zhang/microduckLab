@@ -1,0 +1,10 @@
+start -0.00,1.15,175
+/dev/disk3s1s1   460Gi    10Gi    48Gi    19%    426k  498M    0%   /
+truth trunk [-0.04, 1.147, 0.116] sim_time 13.1
+slam: 54 nodes, 32 loop edges of 35 matches, slam us median Some(3.25) max Some(27933.541999999998)
+== explore seed 8 level 1 v5
+start -0.17,-1.78,38
+/dev/disk3s1s1   460Gi    10Gi    47Gi    19%    426k  497M    0%   /
+truth trunk [-0.133, -1.749, 0.115] sim_time 13.1
+slam: 39 nodes, 22 loop edges of 27 matches, slam us median Some(3.4170000000000003) max Some(28515.958000000002)
+== explore seed 21 level 2 v5

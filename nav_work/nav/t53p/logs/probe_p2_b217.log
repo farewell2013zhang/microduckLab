@@ -1,0 +1,27 @@
+p2_b217 t42v_l_s217 7440-7500 1117 ms/frame T53p PS3={'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'OWNE': 1, 'ZPRUNE': 1} CP={'RHOMAX': 12.5, 'NG': 56, 'KAP': 0.3, 'ZC': 3.0, 'DMIN': 2.0, 'NCON': 3, 'LMINC': 4, 'NBR': 4, 'NBF': 1.5, 'MINV': 4, 'TRUNC': 3.0, 'BZ': 5.0, 'BCORR': 16.0, 'BCOS': 0.5, 'BFRAC': 0.15, 'SEEI': 3, 'SEEN': 25, 'SEEC': 0.12, 'SEEK': 0.5, 'OWNR': 5, 'NCMIN': 12, 'BVEL': 0, 'TZ': 3.0, 'TINF': 20, 'TST': 0.6, 'TWITH': 0.2, 'TCORE': 10, 'OWNV': 6, 'OWNF': 0.5, 'OWNT': 20, 'EB': 7, 'ONB': 7, 'OZB': 5, 'OINF': 1}
+contra veto 7453/0 area 2520: contradicting px 0.03 (16) < 0.15 fcon 0.03
+contra veto 7454/0 area 2668: see-through (static interior texture) fcon 0.16
+contra veto 7468/0 area 527: contradicting px 0.01 (2) < 0.15 fcon 0.01 (shared edges excluded)
+contra veto 7469/0 area 528: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 7470/0 area 597: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 7472/1 area 524: contradicting px 0.00 (0) < 0.15 fcon 0.00
+contra veto 7475/1 area 461: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 7485/0 area 12958: see-through (static interior texture) fcon 0.00
+contra veto 7486/0 area 12113: see-through (static interior texture) fcon 0.00
+contra veto 7489/0 area 1495: contradicting px 0.00 (0) < 0.15 fcon 0.00
+contra veto 7489/1 area 2527: contradicting px 0.07 (48) < 0.15 fcon 0.07
+contra veto 7491/0 area 660: see-through (static interior texture) fcon 0.00
+contra veto 7492/0 area 647: contradicting px 0.00 (0) < 0.15 fcon 0.00
+contra veto 7493/0 area 777: see-through (static interior texture) fcon 0.00
+contra veto 7494/0 area 17798: too few own px fcon 0.00 (shared edges excluded)
+contra veto 7494/1 area 16489: contradicting px 0.02 (20) < 0.15 fcon 0.02 (shared edges excluded)
+contra veto 7495/2 area 18080: too few own px fcon 0.00 (shared edges excluded)
+contra veto 7495/3 area 18077: too few own px fcon 0.00 (shared edges excluded)
+contra veto 7496/1 area 15800: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 7496/2 area 16048: too few own px fcon 0.00 (shared edges excluded)
+strict bodies 25, objects 1: [(7468, 7499, 23)]
+track lost at 7457: lost ar1.00 cd45.1 ci1.00 a247 (unknown tail 1 dropped)
+object 0: seeds 7468-7499 anchor 7486 track 7459-7500 onset 461.61 (6 estimates [461.58, 461.58, 461.58, 461.64, 461.64, 461.7]) stop None -> segment 7468-7500
+7475 prune zone 12 area 137 static {'nall': 241, 'nt': 241, 'ninf': 174, 'ncon': 12, 'fcon': 0.069}
+7494 prune zone 1 area 67 unknown {'nall': 0, 'nt': 0, 'ncon': 0}
+object 0: pruned 2 frames

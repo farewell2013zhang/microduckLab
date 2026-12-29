@@ -1,0 +1,25 @@
+t13c t13c__datagen_t13c__s6000 6
+t13c t13c__datagen_t13c__s6002 24
+t13c t13c__datagen_t13c__s6004 39
+t13c t13c__datagen_t13c__s6007 47
+t13c t13c__datagen_t13c__s6008 49
+t13c t13c__datagen_t13c__s6023 64
+t13c t13c__datagen_t13c__s6024 67
+t13c t13c__datagen_t13c__s6028 70
+t13c t13c__datagen_t13c__s6044 75
+t13c t13c__datagen_t13c__s6046 85
+t13c t13c__datagen_t13c__s6047 86
+t13c t13c__datagen_t13c__s6049 107
+t13c t13c__datagen_t13c__s6051 111
+t13c t13c__datagen_t13c__s6052 125
+t13c t13c__datagen_t13c__s6060 130
+t13c t13c__datagen_t13c__s6064 134
+t13c t13c__datagen_t13c__s6066 149
+t13c t13c__datagen_t13c__s6071 158
+t13c t13c__datagen_t13c__s6073 160
+t13c t13c__datagen_t13c__s6076 164
+t13c t13c__datagen_t13c__s6080 179
+t13c t13c__datagen_t13c__s6085 194
+t13c t13c__datagen_t13c__s6094 195
+t13c standing right n=172 move%: new G5 comb 40.1 G10 comb 67.4 (look 37.8 tile 58.7) E4 52.9 R4 56.4 T45b 34.9; still% new G5 15.7 E4 15.7
+t13c standing wrong n=23 move%: new G5 comb 47.8 G10 comb 73.9 (look 56.5 tile 56.5) E4 60.9 R4 52.2 T45b 0.0; still% new G5 4.3 E4 4.3

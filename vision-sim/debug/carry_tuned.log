@@ -1,0 +1,4 @@
+wood_circle            300 IoU 0.91 under0.5   0 false   0 ms 61
+carpet_rolling         300 IoU 0.81 under0.5  14 false   0 ms 61
+tile_approach          300 IoU 0.90 under0.5   3 false   0 ms 60
+walker_on_wood         301 IoU 0.93 under0.5   0 false   0 ms 62

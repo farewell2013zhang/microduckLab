@@ -1,0 +1,5 @@
+flag off rows 2500 2500 diffs 0 OK
+FIXATE only (T42 mode) rows 2500 2500 diffs 0 OK
+BAN42B on st Counter({'acquire': 2173, 'track': 224, 'fixate': 83, 'fxrej': 20})
+FIXATE only st Counter({'acquire': 2173, 'track': 224, 'fixate': 83, 'fxrej': 20})
+BAN42B n {'births': 30, 'cand': 9, 'ok': 0, 'rej': 1, 'unk': 3, 'timeout': 4, 'banned': 19, 'cont': 0, 'replaced': 0, 'force': 0, 'force_ok': 0, 'wasban': 0, 'spots': 1, 'spot_nomask': 0, 'bhit': 19, 'b_same': 19, 'b_chg': 0, 'b_unk': 0, 'lift': 0, 'chg_ok': 0, 'chg_rej': 0, 'chg_unk': 0, 'chg_timeout': 0, 'chg_replaced': 0, 'f_same': 29, 'f_chg': 3, 'f_unk': 17} bz_ms {'n': 49, 'p50': 1.311, 'p90': 1.535, 'max': 1.845}

@@ -1,0 +1,25 @@
+t54e_l_s276 0 (0/3438) 0s pts 0 conf 0
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/mem54.py:267: RuntimeWarning: overflow encountered in multiply
+  edge = known & (rmax > MP['EDGER'] * np.maximum(rmin, 0.05)) & (rmax - rmin > 0.1)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/mem54.py:267: RuntimeWarning: overflow encountered in subtract
+  edge = known & (rmax > MP['EDGER'] * np.maximum(rmin, 0.05)) & (rmax - rmin > 0.1)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/build54.py:40: RuntimeWarning: overflow encountered in cast
+  return dict(lo=P['lo'].astype(np.float16), hi=P['hi'].astype(np.float16), rc=P['rc'].astype(np.float16), edge=P['edge'],
+t54e_l_s276 600 (200/3438) 116s pts 1922 conf 896
+t54e_l_s276 1200 (400/3438) 231s pts 2184 conf 1074
+t54e_l_s276 1800 (600/3438) 346s pts 1990 conf 956
+t54e_l_s276 2400 (800/3438) 461s pts 2464 conf 1116
+t54e_l_s276 3000 (1000/3438) 574s pts 1588 conf 787
+t54e_l_s276 3600 (1200/3438) 687s pts 2156 conf 892
+t54e_l_s276 4200 (1400/3438) 800s pts 2238 conf 1227
+t54e_l_s276 4800 (1600/3438) 914s pts 2314 conf 1111
+t54e_l_s276 5400 (1800/3438) 1028s pts 2028 conf 1034
+t54e_l_s276 6000 (2000/3438) 1142s pts 1353 conf 710
+t54e_l_s276 6600 (2200/3438) 1256s pts 1984 conf 899
+t54e_l_s276 7200 (2400/3438) 1369s pts 2688 conf 1108
+t54e_l_s276 7800 (2600/3438) 1483s pts 2007 conf 881
+t54e_l_s276 8400 (2800/3438) 1597s pts 2345 conf 929
+t54e_l_s276 9000 (3000/3438) 1713s pts 1706 conf 665
+t54e_l_s276 9600 (3200/3438) 1830s pts 1913 conf 743
+t54e_l_s276 10200 (3400/3438) 1947s pts 2541 conf 1087
+DONE t54e_l_s276 0-10313 3438 frames 1969s (573 ms/frame)

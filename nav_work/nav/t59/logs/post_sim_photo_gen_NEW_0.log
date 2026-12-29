@@ -1,0 +1,115 @@
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+# t53 evaluation, set sim_photo_gen_NEW (vs59phg_s9100 + vs59phg_s9101 + vs59phg_s9102 + vs59phg_s9103 + vs59phg_s9104 + vs59phg_s9105 + vs59phg_s9106 + vs59phg_s9107 + vs59phg_s9108 + vs59phg_s9109 + vs59phg_s9110 + vs59phg_s9111); frozen detector seg53+con53 (T51 base) {'X': {'TRAJ2': 1, 'TNONE': 1, 'BIGZONE': 1}, 'X9': {'TRAJ3': 1, 'WINU': 2, 'BORDER': 1, 'SIZEK': 0.07, 'OWN': 2, 'JIT': 8.0, 'ZSH': 3, 'ZSHM': 6, 'CARRYZ': 1, 'INT': 1, 'LRING': 1, 'RRMAX': 10.5, 'PKT': 1}, 'CX': {'CHAIN': 3}, 'PS': {'OKN': 0, 'STOPF': 1, 'LINKGAP2': 8, 'BANC': 1, 'LDIR': 1, 'OWNSEG': 1, 'ANCH': 1}} on ref47/ref46 BM=5, one run; windows +-2 s context, segment logic
+
+ms per frame (half res, M1 Python, 1 thread, nice, 2 processes in parallel; incl. ~20 DIS flows ~600 ms + bodies/segment ~30 ms): mean 977, chunk range 714-1638 (n chunks 12, frames 1990)
+
+## window 0.5 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 46 | 10 (22 %) |
+| synT: case point covered by a mover region | 46 | 0 % |
+| synS still points 'move' (covered by a mover region) | 38 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 0 | 0 / 0 |
+| all wrong fixations (F): 'move' | 0 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 0 | 0 (0 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 0 | 0 (0 %) / nan |
+| full-frame: recall (windows with target visible+moving) | 49 | 11 (22 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 84 | 0.00 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 0/0 / 0/0 / 10/46 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 0/0 / 0/0 / 11/49 |
+| synT found, s233 only | 0 | 0 % |
+
+## window 1.0 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 46 | 12 (26 %) |
+| synT: case point covered by a mover region | 46 | 0 % |
+| synS still points 'move' (covered by a mover region) | 38 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 0 | 0 / 0 |
+| all wrong fixations (F): 'move' | 0 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 0 | 0 (0 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 0 | 0 (0 %) / nan |
+| full-frame: recall (windows with target visible+moving) | 44 | 13 (30 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 84 | 0.01 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 0/0 / 0/0 / 12/46 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 0/0 / 0/0 / 13/44 |
+| synT found, s233 only | 0 | 0 % |
+
+## outline and segment metrics (all evaluated frames counted once; truth = seg44 mask, half res)
+
+| metric | value |
+|---|---|
+| outline IoU vs seg44 mask, frames hit (visible mask >= 300 px, moving > 0.1 m/s), n=125: median / p10 / min | 0.332 / 0.154 / 0.075 |
+| same, misses counted as IoU 0 (n=665): median / p10 | 0.000 / 0.000 |
+| rule (a) spin-in-place frames (|yaw| > 15 deg/s, translation <= 0.1 m/s, mask >= 40 px): detected (right) / total (misses neutral) | 0/0 |
+| frames with a WRONG still-target flag (rule 5: before the start by > 3 frames or never moved; <= 3 s after a stop is OK) / still frames | 0/76 |
+| truth mover segments (>= 5 visible-moving frames, not cut by chunk border) / detected | 19 / 5 |
+| end error (truth last - detected last hit, frames; real stops, n=2): median / p90 | 12 / 14 |
+| middle-frame misses (visible >= 300 px frames between first and last hit) | 27/152 (17.8 %), segments with any miss 1/5 |
+| frames hit / all visible-moving frames (>= 300 px, > 0.1 m/s) | 125/665 (18.8 %) |
+| flags before the onset (still target, 4-15 frames before the segment) | 0 frames |
+
+## absolute bar (no comparison; any criterion below 100 % = FAIL, discard)
+
+| criterion | pass | rate |
+|---|---|---|
+| 1. 0 false movers while nothing moves (windows without a visible moving target, both window lengths) | 53/53 | 100.0 % |
+| 1b. no wrong still-target flag (rule 5 + rule a: spinning in place counts as moving) (frames) | 76/76 | 100.0 % |
+| 1c. 0 leak blobs (false-pixel blobs >= 30 half px outside truth dilated 3 px): frames with blobs 8/1270 evaluated frames, 2 events, 8 blob-frames (pass = frames without blobs) | 1262/1270 | 99.4 % |
+| 2. every visible moving segment found | 5/19 | 26.3 % |
+| 4. at most 2 frames missed at the stop/end | 2/5 | 40.0 % |
+| 5. 0 misses on middle frames (segments) | 4/5 | 80.0 % |
+| 6. outline IoU median >= 0.7 (all hit frames) | 0/1 | 0.0 % |
+
+OVERALL: FAIL
+
+## too near (user rule 2026-12-20)
+
+vs59phg_s9100: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9100: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9101: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9101: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9102: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9102: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9103: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9103: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9104: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9104: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9105: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9105: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9106: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9106: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9107: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9107: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9108: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9108: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9109: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9109: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9110: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9110: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9111: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9111: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+
+## worst 5 false movers (object with most false frames inside the evaluated windows; PNG = original | result, downscaled; video 1 s before .. 1 s after)
+
+1. vs59phg_s9103 object 1 (chunk 1-146): 1 false frames, t 5.83-5.83 s (frames 76-76), drawn t 5.83 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_NEW/sim_photo_gen_NEW_false1_vs59phg_s9103_f76_t5.8.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_NEW/vsim_photo_gen_NEW_false1_vs59phg_s9103_f76.mp4 (h264,avc1,28; decode ok)
+
+## worst 5 leak events (largest false-pixel blob; blobs >= 30 half px outside truth dilated 3 px, grouped gap <= 2 frames; video 1 s before .. 1 s after)
+
+1. vs59phg_s9100 t 2.89-3.32 s (frames 41-47, 7 frames with the blob), max blob 1620 half px at frame 41: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_NEW/sim_photo_gen_NEW_leak1_vs59phg_s9100_f41_t2.9.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_NEW/vsim_photo_gen_NEW_leak1_vs59phg_s9100_f41.mp4 (h264,avc1,36; decode ok)
+2. vs59phg_s9103 t 5.83-5.83 s (frames 76-76, 1 frames with the blob), max blob 302 half px at frame 76: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_NEW/sim_photo_gen_NEW_leak2_vs59phg_s9103_f76_t5.8.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_NEW/vsim_photo_gen_NEW_leak2_vs59phg_s9103_f76.mp4 (h264,avc1,28; decode ok)
+
+## worst 5 wrong still flags (rule 5; frames grouped gap <= 5, largest first; video 1 s before .. 1 s after)
+
+
+## worst 3 misses (longest runs of visible (>= 300 px) moving (> 0.1 m/s) frames without a hit; video 1 s before .. 1 s after)
+
+1. vs59phg_s9109 t 3.97-7.88 s (frames 62-123, 62 frames, mask 14315 px, speed 0.48 m/s), drawn t 5.89 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_NEW/sim_photo_gen_NEW_miss1_vs59phg_s9109_f92_t5.9.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_NEW/vsim_photo_gen_NEW_miss1_vs59phg_s9109_f92.mp4 (h264,avc1,93; decode ok)
+2. vs59phg_s9106 t 4.63-7.64 s (frames 74-122, 49 frames, mask 858 px, speed 0.64 m/s), drawn t 6.13 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_NEW/sim_photo_gen_NEW_miss2_vs59phg_s9106_f98_t6.1.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_NEW/vsim_photo_gen_NEW_miss2_vs59phg_s9106_f98.mp4 (h264,avc1,80; decode ok)
+3. vs59phg_s9110 t 5.28-7.88 s (frames 83-124, 42 frames, mask 56017 px, speed 0.18 m/s), drawn t 6.55 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_NEW/sim_photo_gen_NEW_miss3_vs59phg_s9110_f103_t6.5.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_NEW/vsim_photo_gen_NEW_miss3_vs59phg_s9110_f103.mp4 (h264,avc1,73; decode ok)
+NEW wrong frames {'false': 1, 'spill': 8, 'miss': 540, 'spill_major': 8, 'spill_minor': 0} /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/res/sets/wrong_sim_photo_gen_NEW.txt

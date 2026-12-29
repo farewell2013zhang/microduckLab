@@ -1,0 +1,2 @@
+V4 v1 v2 v3
+V4FLAGS  MSF_SPLIT=1 MSF_WT=/Users/samsung-pc/MicroduckLab/nav_work/nav/t26b/res/wt26b.json MSF_BOX=0.25 MSF_BIG=0.02 MSF_TEX=0.0586

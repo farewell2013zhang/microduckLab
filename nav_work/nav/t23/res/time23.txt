@@ -1,0 +1,4 @@
+Be7f    run 1 E-core (taskpolicy background, 1 thread) net+epi+prior ms per net frame: n 599 mean 97.0 p50 80.6 p95 140.0
+Be7f    run 2 E-core (taskpolicy background, 1 thread) net+epi+prior ms per net frame: n 599 mean 122.1 p50 126.6 p95 145.1
+Pt23e   run 1 E-core (taskpolicy background, 1 thread) net+epi+prior ms per net frame: n 599 mean 116.9 p50 121.9 p95 145.2
+Pt23e   run 2 E-core (taskpolicy background, 1 thread) net+epi+prior ms per net frame: n 599 mean 123.0 p50 127.0 p95 144.4

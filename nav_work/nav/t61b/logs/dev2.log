@@ -1,0 +1,4 @@
+t59b_l_s281 regions 1953 judged 604 kept 336 time 335 s frames 10189
+{'false': 21, 'false2': 19, 'spill_major': 33, 'spill_minor': 0, 'spill2': 35, 'refl': 0, 'hit': 167, 'mov': 362, 'seg_found': 17, 'seg': 27, 'iou': 0.208, 's4g': {'light_highlight': 6, 'beside_mover': 2, 'disocclusion_sliver': 5}}
+{'false': 112, 'false2': 111, 'spill_major': 113, 'spill_minor': 0, 'spill2': 113, 'refl': 1, 'hit': 55, 'mov': 362, 'seg_found': 6, 'seg': 27, 'iou': 0.27, 's4g': {'disocclusion_sliver': 95, 'light_highlight': 18, 'beside_mover': 9}}
+{'false': 22, 'false2': 20, 'spill_major': 34, 'spill_minor': 0, 'spill2': 36, 'refl': 6, 'hit': 170, 'mov': 362, 'seg_found': 17, 'seg': 27, 'iou': 0.206, 's4g': {'light_highlight': 7, 'beside_mover': 3, 'disocclusion_sliver': 5}}

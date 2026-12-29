@@ -1,0 +1,4 @@
+style/datagen_t7t/s5081 dkept3 -19.0 run 8 fr at 34-41  c3: track mem@216,350 tr [5, 0, 1] | c3m3: acquire mem@216,350 tr None  -> /Users/samsung-pc/MicroduckLab/nav_work/nav/t31/draw/loss_c3m3_E_s5081_f38.jpg
+style/datagen_t7t/s5008 dkept3 -4.2 run 4 fr at 96-99  c3: track mem@186,371 tr [2, 0, 0] | c3m3: acquire mem@133,318 tr None  -> /Users/samsung-pc/MicroduckLab/nav_work/nav/t31/draw/loss_c3m3_E_s5008_f98.jpg
+style/datagen_t7t/s5067 dkept3 -3.3 run 4 fr at 152-155  c3: track coast@147,323 tr [2, 0, 0] | c3m3: track coast@142,239 tr [4, 1, 1]  -> /Users/samsung-pc/MicroduckLab/nav_work/nav/t31/draw/loss_c3m3_E_s5067_f154.jpg
+style/datagen_t7t/s5069 dkept3 -2.7 run 4 fr at 166-169  c3: track mem@259,409 tr [4, 3, 1] | c3m3: acquire net@284,306 tr None  -> /Users/samsung-pc/MicroduckLab/nav_work/nav/t31/draw/loss_c3m3_E_s5069_f168.jpg

@@ -1,0 +1,7 @@
+== t7o_l_s8: follow rows 8839, locked 4.0%, truth in view 5.3%, obs used 226, on target 91 (40.3%), used while target in view 20.1% of in-view rows
+   latency render -> follow uses it: p5/50/95 [ 63.1 101.9 141.4] ms (all rows [114.6 162.4]); render -> sidecar output [ 47.5  65.9 111. ] ms; correct-obs bearing err p50/p90 deg [1.8 5. ]
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t7o/anal_o.py", line 42, in <module>
+    for i in k: acts[fo[i]['act']] = acts.get(fo[i]['act'], 0) + 1
+                                              ~~~~~^^^^^^^
+KeyError: 'act'

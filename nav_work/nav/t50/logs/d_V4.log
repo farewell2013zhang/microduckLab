@@ -1,0 +1,15 @@
+== V4 ZSH=3 ZSHM=6 CARRYZ=1 INT=1 LRING=1 RRMAX=10.5 BANC=1 LDIR=1 APER=1  (687 ms/frame)
+LEAK MISS: windows with leak blobs 0/38, blob-frames 0: []
+LEAK FOUND: windows with leak blobs 0/16, blob-frames 0: []
+LEAK NEG: windows with leak blobs 0/55, blob-frames 0: []
+LEAK CLIP: windows with leak blobs 0/2, blob-frames 0: []
+LEAK ERR: windows with leak blobs 0/3, blob-frames 0: []
+ERR s217 7435-7475: objs [(7442, 7458, [7442, 7444, 7445]), (7466, 7475, [7466, 7467, 7468])] hits 27 false [] still []
+ERR s217 6455-6500: objs [] hits 0 false [] still []
+ERR s218 8740-8768: objs [(8753, 8768, [8753, 8755, 8756])] hits 6 false [] still []
+MISS: detected 15/38; false-frame windows 0; still-target frames 0
+FOUND: detected 16/16; false-frame windows 0; still-target frames 0
+NEG: windows with false frames 0/55; still-target frames 0; bad: []
+CLIP 2612-2678: labelled [2635]..[2671] n37 hits 34 false [] still [] iou_med 0.823
+CLIP 7278-7353: labelled []..[] n0 hits 0 false [] still [] iou_med 0.000
+IoU median (MISS+FOUND hit frames) 0.801 n 369

@@ -1,0 +1,9 @@
+== gc_s11L3.jsonl: 1074 s, walked 152.0 m, goals 55; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 16, ('frontier', 'seen'): 14, ('frontier', 'loop_return'): 8, ('loop', 'loop'): 6, ('loop', 'noloop'): 4, ('frontier', 'timeout'): 3, ('frontier', 'noroute'): 1, ('retry_home', 'reached'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 93.9%  |  obstacle cells 6722: within 5 cm 66.0%, true wall edge covered 98.1%, clusters<=3 90 (63 false)
+  frontiers left unreachable at the end 0, goals on the tight route 1
+  stair hole marked 96%, false drop cells 40  |  nodes 77, loops 56
+  node error after fit mean 5.6 max 12.8 cm, heading mean 1.2 max 7.7 deg; tied at node 0 mean 20.8 max 45.6 cm
+  gc_s11L3.jsonl: frames 14967 (1114 s), walked 154.0 m, goals reached 1/55, collision events 0 (0 frames) at t=[], vnav time per frame median 108 us max 53672 us
+  static: min clearance 2.5 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  under overhang (bottom >= 0.32 m: ['off_desk']): events 0 (0 frames)
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)

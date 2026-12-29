@@ -1,0 +1,4 @@
+simrec__seq039bTF__pulsing_light_wood_s300 S1 [] S2 [] S3 [33, 152]
+{"kind": "S3", "seed": "h2", "s": 33, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 1.0, "h2_on": true} ms_med 225
+{"kind": "S3", "seed": "h2", "s": 152, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 1.0, "h2_on": true} ms_med 236
+{"kind": "S3", "seed": "h2", "s": 33, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 1.0, "h2_on": true} ms_med 203

@@ -1,0 +1,13 @@
+r2_b218 t42v_l_s218 5255-5320 911 ms/frame []
+contra veto 5302/0 area 4358: contradicting px 0.01 (2) < 0.15 fcon 0.01 (shared edges excluded)
+contra veto 5302/1 area 4343: contradicting px 0.11 (4) < 0.15 fcon 0.11 (shared edges excluded)
+contra veto 5303/0 area 9218: see-through (static interior texture) fcon 0.01 (shared edges excluded)
+contra veto 5305/0 area 4243: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 5307/0 area 10931: contradicting px 0.06 (26) < 0.15 fcon 0.06 (shared edges excluded)
+contra veto 5307/1 area 7318: contradicting px 0.04 (1) < 0.15 fcon 0.04 (shared edges excluded)
+contra veto 5308/0 area 8092: contradicting px 0.06 (9) < 0.15 fcon 0.06 (shared edges excluded)
+contra veto 5308/1 area 8184: contradicting px 0.03 (1) < 0.15 fcon 0.03 (shared edges excluded)
+contra veto 5311/0 area 11413: contradicting px 0.05 (11) < 0.15 fcon 0.05 (shared edges excluded)
+strict bodies 58, objects 1: [(5255, 5315, 58)]
+object 0: seeds 5255-5315 anchor 5273 track 5255-5320 onset 328.74 (1 estimates [328.74]) stop None -> segment 5255-5320
+ownseg object 0 seed 5296/0 area 1050 borders a mover: own-edge test PASS win30 z29.9 g21.1 grel20.0

@@ -1,0 +1,43 @@
+p2_w233 t42v_l_s233 6540-6600 1496 ms/frame []
+contra veto 6559/0 area 615: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 6560/0 area 658: too few own px fcon 0.00 (shared edges excluded)
+contra veto 6565/1 area 838: contradicting px 0.50 (10) < 0.15 fcon 0.50 (shared edges excluded)
+contra veto 6566/0 area 812: contradicting px 0.30 (3) < 0.15 fcon 0.30 (shared edges excluded)
+contra veto 6566/1 area 1358: contradicting px 0.04 (4) < 0.15 fcon 0.04 (shared edges excluded)
+contra veto 6566/2 area 533: too few own px fcon 0.00 (shared edges excluded)
+contra veto 6567/0 area 836: contradicting px 0.31 (9) < 0.15 fcon 0.31 (shared edges excluded)
+contra veto 6567/1 area 833: too few own px fcon 0.00 (shared edges excluded)
+contra veto 6568/1 area 919: contradicting px 0.21 (3) < 0.15 fcon 0.21 (shared edges excluded)
+contra veto 6569/0 area 939: contradicting px 0.67 (10) < 0.15 fcon 0.67 (shared edges excluded)
+contra veto 6569/1 area 994: too few own px fcon 0.00 (shared edges excluded)
+contra veto 6571/1 area 1936: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 6571/2 area 921: too few own px fcon 0.00 (shared edges excluded)
+contra veto 6572/1 area 2050: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 6572/2 area 1007: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 6573/1 area 1100: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 6574/1 area 286: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 6578/0 area 6809: contradicting px 0.10 (21) < 0.15 fcon 0.10 (shared edges excluded)
+strict bodies 36, objects 2: [(6549, 6594, 31), (6579, 6586, 5)]
+6570 grow zone 23 area 457: object-level contradiction fcon 0.47 n 110
+track lost at 6595: lost ar0.28 cd10.3 ci0.88 a694 (unknown tail 0 dropped)
+object 0: seeds 6549-6594 anchor 6561 track 6540-6594 onset 406.05 (10 estimates [405.96, 406.02, 406.02, 406.02, 406.02, 406.08, 406.14, 407.16, 407.4, 407.46]) stop None -> segment 6547-6594
+6586 grow zone 3 area 5883: object-level contradiction fcon 0.37 n 232
+track lost at 6599: lost ar1.06 cd22.9 ci0.93 a10332 (unknown tail 4 dropped)
+6584 grow zone 5 area 3057: object-level contradiction fcon 0.52 n 169
+track lost at 6559: lost ar0.03 cd26.2 ci1.00 a14 (unknown tail 1 dropped)
+object 1: seeds 6579-6586 anchor 6585 track 6561-6594 onset 407.94 (7 estimates [407.58, 407.76, 407.82, 407.94, 408.0, 408.06, 408.36]) stop None -> segment 6578-6594
+6588 trim zone 2 area 6680 own px 105 informative 946 static 0.99 with-object 0.00
+6589 trim zone 2 area 6097 own px 110 informative 1166 static 1.00 with-object 0.00
+6590 trim zone 2 area 6370 own px 36 informative 406 static 1.00 with-object 0.00
+6591 trim zone 2 area 6625 own px 52 informative 600 static 0.99 with-object 0.00
+object 1: trimmed 4 frames
+ownseg object 0 seed 6561/1 area 386 borders a mover: own-edge test PASS win8 z5.5 g8.4 grel8.6
+ownseg object 0 seed 6567/2 area 612 borders a mover: own-edge test PASS win8 z9.3 g19.8 grel20.4
+ownseg object 0 seed 6569/2 area 754 borders a mover: own-edge test PASS win16 z9.7 g38.9 grel40.7
+ownseg object 0 seed 6578/1 area 1581 borders a mover: own-edge test PASS win16 z15.5 g445.0 grel440.3
+ownseg object 1 seed 6579/0 area 7223 borders a mover: own-edge test FAIL win8 z2.5 g156.7 grel163.4
+ownseg object 1 seed 6580/0 area 7479 borders a mover: own-edge test FAIL win30 z1.9 g22.9 grel21.9
+ownseg object 1 seed 6584/0 area 8294 borders a mover: own-edge test FAIL win8 z1.8 g12.4 grel20.5
+ownseg object 1 seed 6585/0 area 8360 borders a mover: own-edge test FAIL no own textured px
+ownseg object 1 seed 6586/0 area 8329 borders a mover: own-edge test FAIL no own textured px
+ownseg: object 1 dropped (no own evidence left)

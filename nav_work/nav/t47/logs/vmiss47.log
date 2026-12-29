@@ -1,0 +1,5 @@
+draw/eval/vmiss1_t42v_l_s233_t132.30-134.40.mp4 | h264,avc1,15/1,68 | decode ok | in-miss: npx med 48989, speed 0.30, dist 0.51 m (min 0.46 max 0.77), ego |we| med 3.604 max 94.113, detector frames in miss 0/36, in context 0/32
+draw/eval/vmiss2_t42v_l_s233_t434.52-436.38.mp4 | h264,avc1,15/1,64 | decode ok | in-miss: npx med 6692, speed 0.48, dist 1.62 m (min 1.27 max 2.08), ego |we| med 4.388 max 40.408, detector frames in miss 0/32, in context 0/32
+draw/eval/vmiss3_t42v_l_s233_t517.38-519.24.mp4 | h264,avc1,15/1,64 | decode ok | in-miss: npx med 25510, speed 0.35, dist 0.97 m (min 0.79 max 1.24), ego |we| med 3.232 max 37.028, detector frames in miss 0/32, in context 12/32
+draw/eval/vmiss4_t42v_l_s233_t547.92-549.78.mp4 | h264,avc1,15/1,64 | decode ok | in-miss: npx med 5298, speed 0.55, dist 2.22 m (min 2.18 max 2.38), ego |we| med 9.629 max 41.408, detector frames in miss 0/32, in context 16/32
+draw/eval/vmiss5_t42v_l_s233_t151.80-153.12.mp4 | h264,avc1,15/1,55 | decode ok | in-miss: npx med 2999, speed 0.52, dist 2.15 m (min 1.46 max 2.35), ego |we| med 2.058 max 13.379, detector frames in miss 0/23, in context 0/32

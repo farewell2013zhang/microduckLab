@@ -1,0 +1,1 @@
+t9b_l_s42 cache_real frames 460 mover_blobs 80 strong 28 static_blobs 557 strong 136 unk 7 recall 35.0 static_strong 24.4

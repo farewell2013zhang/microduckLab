@@ -1,0 +1,15 @@
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  456M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  456M    0%   /
+start -0.42,1.54,-105
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  456M    0%   /
+restarted
+FALLEN at goal 59, truth [-0.19713948427238245, -0.8592614105561593, -1.743073030185517]
+== explore seed 10 level 3 v18
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/debug/design_054/eval_explore.py", line 22, in <module>
+    S = json.load(open(run + ".slam.json"))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'ex_s10_L3_v18.jsonl.slam.json'
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  456M    0%   /
+start -1.83,-2.13,-0
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  456M    0%   /
+restarted

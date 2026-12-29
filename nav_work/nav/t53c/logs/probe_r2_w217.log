@@ -1,0 +1,16 @@
+r2_w217 t42v_l_s217 8826-8880 1056 ms/frame []
+contra veto 8833/0 area 2116: contradicting px 0.02 (11) < 0.15 fcon 0.02
+contra veto 8841/0 area 2156: contradicting px 0.06 (37) < 0.15 fcon 0.06
+contra veto 8842/2 area 2155: see-through (static interior texture) fcon 0.02
+contra veto 8849/0 area 318: contradicting px 0.08 (22) < 0.15 fcon 0.08
+contra veto 8857/1 area 552: contradicting px 0.11 (45) < 0.15 fcon 0.11
+contra veto 8858/0 area 573: contradicting px 0.09 (32) < 0.15 fcon 0.09
+contra veto 8858/1 area 574: contradicting px 0.09 (32) < 0.15 fcon 0.09
+contra veto 8870/0 area 2340: contradicting px 0.07 (43) < 0.15 fcon 0.07
+contra veto 8872/0 area 2649: see-through (static interior texture) fcon 0.10
+contra veto 8873/0 area 2735: see-through (static interior texture) fcon 0.10
+contra veto 8874/0 area 2803: see-through (static interior texture) fcon 0.09
+contra veto 8875/0 area 2834: see-through (static interior texture) fcon 0.03
+contra veto 8879/0 area 2884: see-through (static interior texture) fcon 0.01
+contra veto 8880/0 area 2886: see-through (static interior texture) fcon 0.02
+strict bodies 1, objects 0: []

@@ -1,0 +1,6 @@
+fresh59 pf61e 212.8 s over 20868 frames = 10.20 ms/frame
+fresh59 pf61d (T61d, same tags) 216.8 s over 20868 frames = 10.39 ms/frame
+sim pf61e 1271.8 s over 11505 frames = 110.54 ms/frame
+sim pf61d (T61d, same tags) 1314.5 s over 11505 frames = 114.26 ms/frame
+yard61 pf61e 497.2 s over 12000 frames = 41.43 ms/frame
+yard61 pf61d (T61d, same tags) 512.2 s over 12000 frames = 42.68 ms/frame

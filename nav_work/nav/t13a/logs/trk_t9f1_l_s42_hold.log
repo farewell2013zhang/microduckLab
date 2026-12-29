@@ -1,0 +1,8 @@
+vpy /Users/samsung-pc/MicroduckLab/nav_work/nav/t13a/vpy_t13a/vpy.so cache True TRUST 0 SHOLD mem:150:0:1 ACQ 0
+0 acquire
+2000 acquire
+4000 acquire
+6000 track
+8000 acquire
+10000 acquire
+done

@@ -1,0 +1,41 @@
+queue start Sat Dec 26 23:30:24 PST 2026 MAINFR=1
+B post-filter done Sat Dec 26 23:42:51 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  385M    0%   /
+combo self S3 -> out/final/fresh59/main0/C12_S3 156 chunks
+combo self S4 -> out/final/fresh59/main0/C12_S4 156 chunks
+combo self S3+S4 -> out/final/fresh59/main0/C12_S3+S4 156 chunks
+combo self S3 -> out/final/fresh59/main1/C12_S3 156 chunks
+combo self S4 -> out/final/fresh59/main1/C12_S4 156 chunks
+combo self S3+S4 -> out/final/fresh59/main1/C12_S3+S4 156 chunks
+combo self S3 -> out/final/sim/main0/C12_S3 64 chunks
+combo self S4 -> out/final/sim/main0/C12_S4 64 chunks
+combo self S3+S4 -> out/final/sim/main0/C12_S3+S4 64 chunks
+combo self S3 -> out/final/sim/main1/C12_S3 64 chunks
+combo self S4 -> out/final/sim/main1/C12_S4 64 chunks
+combo self S3+S4 -> out/final/sim/main1/C12_S3+S4 64 chunks
+combo self S3 -> out/final/yard61/main0/C12_S3 8 chunks
+combo self S4 -> out/final/yard61/main0/C12_S4 8 chunks
+combo self S3+S4 -> out/final/yard61/main0/C12_S3+S4 8 chunks
+combo self S3 -> out/final/yard61/main1/C12_S3 8 chunks
+combo self S4 -> out/final/yard61/main1/C12_S4 8 chunks
+combo self S3+S4 -> out/final/yard61/main1/C12_S3+S4 8 chunks
+combo self S3 -> out/final/dP/main0/C12_S3 11 chunks
+combo self S4 -> out/final/dP/main0/C12_S4 11 chunks
+combo self S3+S4 -> out/final/dP/main0/C12_S3+S4 11 chunks
+combo self S3 -> out/final/dP/main1/C12_S3 11 chunks
+combo self S4 -> out/final/dP/main1/C12_S4 11 chunks
+combo self S3+S4 -> out/final/dP/main1/C12_S3+S4 11 chunks
+D C12_S3_m1 done Sat Dec 26 23:44:25 PST 2026
+D C12_S4_m1 done Sat Dec 26 23:45:28 PST 2026
+D C12_S3+S4_m1 done Sat Dec 26 23:46:27 PST 2026
+D C12_S3_m0 done Sat Dec 26 23:47:27 PST 2026
+D C12_S4_m0 done Sat Dec 26 23:48:30 PST 2026
+D C12_S3+S4_m0 done Sat Dec 26 23:49:29 PST 2026
+('draw/videos/twin_s283_2600_glued_box_corner_T61b_vs_T61c.mp4', 'h264,avc1,21', 'decode ok')
+('draw/videos/yard_y61c_1160_small_bird_T61b_vs_T61c.mp4', 'h264,avc1,21', 'decode ok')
+('draw/videos/yard_y61a_610_animal_T61b_vs_T61c.mp4', 'h264,avc1,31', 'decode ok')
+('draw/videos/yard_y61a_115_patio_light_S4_T61b_vs_T61c.mp4', 'h264,avc1,66', 'decode ok')
+('draw/videos/twin_s282_9960_shadowmap_main_filter_off_vs_on.mp4', 'h264,avc1,26', 'decode ok')
+('draw/videos/twin_s282_2810_carpet_edge_main_filter_off_vs_on.mp4', 'h264,avc1,21', 'decode ok')
+/dev/disk3s1s1   460Gi    10Gi    34Gi    24%    426k  361M    0%   /
+DONE Sat Dec 26 23:49:37 PST 2026

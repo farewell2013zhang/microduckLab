@@ -1,0 +1,12 @@
+start r3 NEW+S1+S2+S3+S4+OVX=0+CVR Sun Dec 27 18:53:20 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    31Gi    26%    426k  326M    0%   /
+combo self S3+S4 -> out/dev/r3/tw/main1/C12_S3+S4 28 chunks
+combo self S3+S4 -> out/dev/r3/simdev/main1/C12_S3+S4 2 chunks
+combo self S3+S4 -> out/dev/r3/dP/main1/C12_S3+S4 9 chunks
+combo self S3+S4 -> out/dev/r3/dY/main1/C12_S3+S4 2 chunks
+tw moving 897 hit 269 raw-hit 398 new 236
+simdev moving 213 hit 133 raw-hit 138 new 70
+dP moving 436 hit 305 raw-hit 321 new 272
+dY moving 335 hit 36 raw-hit 51 new 0
+/dev/disk3s1s1   460Gi    10Gi    32Gi    25%    426k  333M    0%   /
+DONE Sun Dec 27 18:58:25 PST 2026

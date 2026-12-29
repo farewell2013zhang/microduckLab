@@ -1,0 +1,10 @@
+c3r            n=12 vw  13.1%  kept  40.8  AW  10677 ( 53.1% of trk)  inv-wrong  10470  trk  16.3%
+dc3            n=12 vw  10.0%  kept  31.2  AW   3788 ( 34.1% of trk)  inv-wrong   3942  trk   9.0%
+trg5           n=12 vw  11.4%  kept  39.5  AW   7961 ( 46.5% of trk)  inv-wrong   7929  trk  13.9%
+dtrg5          n=12 vw   8.3%  kept  29.0  AW   2327 ( 25.4% of trk)  inv-wrong   2593  trk   7.4%
+  dc3 - c3r: vw -2.6 better 9/12, kept -9.6 better 0/12, awt -17.2 better 12/12
+  trg5 - c3r: vw -1.7 better 9/12, kept -1.4 better 2/12, awt -6.4 better 10/12
+  dtrg5 - c3r: vw -4.4 better 10/12, kept -11.8 better 0/12, awt -26.4 better 12/12
+trg5           n=12 vw  11.4%  kept  39.5  AW   7961 ( 46.5% of trk)  inv-wrong   7929  trk  13.9%
+dtrg5          n=12 vw   8.3%  kept  29.0  AW   2327 ( 25.4% of trk)  inv-wrong   2593  trk   7.4%
+  dtrg5 - trg5: vw -2.7 better 10/12, kept -10.5 better 0/12, awt -20.0 better 12/12

@@ -1,0 +1,17 @@
+/dev/disk3s1s1   460Gi    10Gi    36Gi    23%    426k  376M    0%   /
+done t6rc:l:8:FOLLOW_HALF=22.5,FOLLOW_RETREAT_MEM=1,FOLLOW_RETREAT_STAND=1.3,BIN=target_t6r2
+/dev/disk3s1s1   460Gi    10Gi    36Gi    23%    426k  377M    0%   /
+done t6rc:u:8:FOLLOW_HALF=22.5,FOLLOW_RETREAT_MEM=1,FOLLOW_RETREAT_STAND=1.3,BIN=target_t6r2
+/dev/disk3s1s1   460Gi    10Gi    36Gi    23%    426k  376M    0%   /
+done t6rc:l:9:FOLLOW_HALF=22.5,FOLLOW_RETREAT_MEM=1,FOLLOW_RETREAT_STAND=1.3,BIN=target_t6r2
+/dev/disk3s1s1   460Gi    10Gi    36Gi    23%    426k  376M    0%   /
+done t6rc:u:9:FOLLOW_HALF=22.5,FOLLOW_RETREAT_MEM=1,FOLLOW_RETREAT_STAND=1.3,BIN=target_t6r2
+/dev/disk3s1s1   460Gi    10Gi    36Gi    23%    426k  376M    0%   /
+done t6rc:l:10:FOLLOW_HALF=22.5,FOLLOW_RETREAT_MEM=1,FOLLOW_RETREAT_STAND=1.3,BIN=target_t6r2
+/dev/disk3s1s1   460Gi    10Gi    36Gi    23%    426k  376M    0%   /
+done t6rc:l:11:FOLLOW_HALF=22.5,FOLLOW_RETREAT_MEM=1,FOLLOW_RETREAT_STAND=1.3,BIN=target_t6r2
+/dev/disk3s1s1   460Gi    10Gi    36Gi    23%    426k  375M    0%   /
+done t6rc:l:12:FOLLOW_HALF=22.5,FOLLOW_RETREAT_MEM=1,FOLLOW_RETREAT_STAND=1.3,BIN=target_t6r2
+/dev/disk3s1s1   460Gi    10Gi    36Gi    23%    426k  375M    0%   /
+done t6rc:l:13:FOLLOW_HALF=22.5,FOLLOW_RETREAT_MEM=1,FOLLOW_RETREAT_STAND=1.3,BIN=target_t6r2
+BATCH DONE

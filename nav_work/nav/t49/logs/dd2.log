@@ -1,0 +1,21 @@
+strict bodies 4, objects 1: [(9750, 9754, 4)]
+object 0: seeds 9750-9754 anchor 9750 track 9745-9754 onset 597.99 (6 estimates [597.84, 597.9, 597.96, 598.02, 598.08, 598.14]) stop None -> segment 9747-9754
+obj 0 seg 9747 9754 seeds [9750, 9752, 9754] areas [5206, 5217, 5213, 5197, 5154, 5277, 5277, 5206, 5126, 5094]
+9745 sp 0.56 npx 528 bodies []
+9746 sp 0.56 npx 2625 bodies [(536, 83, 's')]
+9747 sp 0.56 npx 6632 bodies [(1509, 87, 'ts'), (2025, 0, 'ts')]
+9748 sp 0.56 npx 12954 bodies [(2978, 92, 'ts'), (33183, 0, 'ts')]
+9749 sp 0.56 npx 22176 bodies [(5807, 86, 'ts')]
+9750 sp 0.55 npx 34747 bodies [(8506, 89, 'v'), (5277, 0, 'S'), (127, 0, 'wats')]
+9751 sp 0.50 npx 45534 bodies [(38503, 29, 'ts')]
+9752 sp 0.40 npx 50442 bodies [(39018, 31, 'tv'), (1922, 0, 'S')]
+9753 sp 0.28 npx 52281 bodies [(39418, 32, 'tv'), (4760, 0, 'was')]
+9754 sp 0.15 npx 53090 bodies [(13986, 92, 'S'), (1837, 0, 'S')]
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t49/drawdev49.py", line 30, in <module>
+    cv2.imwrite(fn, np.vstack([np.hstack(row[:3]), np.hstack(row[3:6])]) if len(row) > 3 else np.hstack(row)); print('PNG', fn)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/shape_base.py", line 290, in vstack
+    return _nx.concatenate(arrs, 0, dtype=dtype, casting=casting)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 1086 and the array at index 1 has size 724

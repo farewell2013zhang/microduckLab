@@ -1,0 +1,6 @@
+tof_longest_wronglock /Users/samsung-pc/MicroduckLab/nav_work/nav/t29/draw/tof_longest_wronglock_t29v_l_s237_f4263_n1006.jpg
+tof_longest_lostkept /Users/samsung-pc/MicroduckLab/nav_work/nav/t29/draw/tof_longest_lostkept_t29v_l_s246_f3206_n97.jpg
+s228 dkept3~-24.6 dAW/trk +35.0
+s237 dkept3~+12.8 dAW/trk +1.6
+s246 dkept3~+12.5 dAW/trk -11.2
+tof_worse_kept3_by24.6 /Users/samsung-pc/MicroduckLab/nav_work/nav/t29/draw/tof_worse_kept3_by24.6_t29v_l_s228_f5287_n48.jpg

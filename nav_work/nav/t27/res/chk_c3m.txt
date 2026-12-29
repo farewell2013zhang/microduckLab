@@ -1,0 +1,13 @@
+t9b_l_s37 rows 10597 diffs 0 first None lens    10597    10597
+t9b_l_s39 rows 10226 diffs 0 first None lens    10226    10226
+t9b_l_s42 rows 10132 diffs 0 first None lens    10132    10132
+t9f1_l_s37 rows 10213 diffs 0 first None lens    10213    10213
+t9f1_l_s39 rows 10535 diffs 0 first None lens    10535    10535
+t9f1_l_s42 rows 10191 diffs 0 first None lens    10191    10191
+t9f2_l_s37 rows 10258 diffs 0 first None lens    10258    10258
+t9f2_l_s39 rows 10256 diffs 0 first None lens    10256    10256
+t9f2_l_s42 rows 10272 diffs 0 first None lens    10272    10272
+t9f12_l_s37 rows 10209 diffs 0 first None lens    10209    10209
+t9f12_l_s39 rows 10237 diffs 0 first None lens    10237    10237
+t9f12_l_s42 rows 10348 diffs 0 first None lens    10348    10348
+c3m (MEMLOG) vs t19 c3r total diffs 0

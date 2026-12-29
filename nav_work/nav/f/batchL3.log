@@ -1,0 +1,30 @@
+{"map": "8", "q": "8k1", "qspin": null, "spin_frames": [0, 67], "landmarks": 49, "tof_pts": 2949, "n_cands": 12, "t_map_s": 0.0, "t_match_s": 7.6, "truth_map": [-1.883, -3.11, -153.2], "nearest_stored_m": 0.76, "fsp_rejected": [], "result": "known", 
+robot said reached: 3
+  MCL            position error mean   7.3 cm  p95  14.5  max  16.7 cm;  heading mean  1.9 p95  4.7 max 12.9 deg
+{"map": "8", "q": "8k2", "qspin": null, "spin_frames": [0, 67], "landmarks": 64, "tof_pts": 3492, "n_cands": 15, "t_map_s": 0.0, "t_match_s": 8.3, "truth_map": [-1.38, -3.766, -101.0], "nearest_stored_m": 1.23, "result": "unknown", "best": [[0.63, 3,
+{"map": "8", "q": "8k3", "qspin": null, "spin_frames": [0, 67], "landmarks": 26, "tof_pts": 3458, "n_cands": 18, "t_map_s": 0.0, "t_match_s": 11.3, "truth_map": [2.737, -3.073, 72.7], "nearest_stored_m": 1.47, "result": "unknown", "best": [[0.66, 2, 
+{"map": "8", "q": "8k4", "qspin": null, "spin_frames": [0, 67], "landmarks": 41, "tof_pts": 2809, "n_cands": 15, "t_map_s": 0.0, "t_match_s": 8.5, "truth_map": [-1.614, -2.767, 158.9], "nearest_stored_m": 0.42, "fsp_rejected": [], "result": "known", 
+robot said reached: 2
+    goal 1: NOT reached, robot said not, true distance 101 cm, 90 s, spins 2, no-route frames 1196
+  MCL            position error mean  18.7 cm  p95  39.1  max  45.8 cm;  heading mean  2.6 p95  5.9 max 12.0 deg
+{"map": "8", "q": "8k5", "qspin": null, "spin_frames": [0, 67], "landmarks": 63, "tof_pts": 2720, "n_cands": 20, "t_map_s": 0.0, "t_match_s": 11.6, "truth_map": [-1.304, -2.769, -104.6], "nearest_stored_m": 0.23, "fsp_rejected": [[0.85, 10, 14, 0.622
+robot said reached: 1
+    goal 1: NOT reached, robot said not, true distance 36 cm, 90 s, spins 0, no-route frames 0
+    goal 2: NOT reached, robot said not, true distance 496 cm, 90 s, spins 0, no-route frames 1198
+  MCL            position error mean   9.1 cm  p95  19.0  max  23.1 cm;  heading mean  2.3 p95  5.8 max 12.5 deg
+{"map": "9", "q": "9k1", "qspin": null, "spin_frames": [0, 67], "landmarks": 30, "tof_pts": 3244, "n_cands": 12, "t_map_s": 22.1, "t_match_s": 7.3, "truth_map": [2.741, -0.241, -49.8], "nearest_stored_m": 0.36, "fsp_rejected": [], "result": "known", 
+robot said reached: 3
+  MCL            position error mean   7.5 cm  p95  12.3  max  16.1 cm;  heading mean  1.6 p95  5.0 max 12.8 deg
+{"map": "9", "q": "9k2", "qspin": null, "spin_frames": [0, 68], "landmarks": 52, "tof_pts": 3111, "n_cands": 12, "t_map_s": 0.0, "t_match_s": 7.3, "truth_map": [0.367, 1.111, 121.9], "nearest_stored_m": 0.36, "fsp_rejected": [], "result": "known", "m
+robot said reached: 1
+    goal 0: NOT reached, robot said not, true distance 103 cm, 90 s, spins 0, no-route frames 0
+    goal 1: NOT reached, robot said not, true distance 25 cm, 90 s, spins 0, no-route frames 0
+  MCL            position error mean   8.1 cm  p95  16.9  max  27.9 cm;  heading mean  2.6 p95  7.0 max 19.5 deg
+{"map": "9", "q": "9k3", "qspin": null, "spin_frames": [0, 67], "landmarks": 39, "tof_pts": 4970, "n_cands": 11, "t_map_s": 25.2, "t_match_s": 6.7, "truth_map": [2.112, 4.059, 131.9], "nearest_stored_m": 1.49, "result": "unknown", "best": [[0.72, 2, 
+{"map": "9", "q": "9k4", "qspin": null, "spin_frames": [0, 67], "landmarks": 45, "tof_pts": 4188, "n_cands": 11, "t_map_s": 0.0, "t_match_s": 6.6, "truth_map": [-2.528, 2.707, 41.8], "nearest_stored_m": 0.27, "fsp_rejected": [], "result": "known", "m
+robot said reached: 1
+  MCL            position error mean  17.4 cm  p95  34.0  max  38.9 cm;  heading mean  6.5 p95 16.9 max 25.6 deg
+{"map": "9", "q": "9k5", "qspin": null, "spin_frames": [0, 68], "landmarks": 66, "tof_pts": 3367, "n_cands": 14, "t_map_s": 0.0, "t_match_s": 8.2, "truth_map": [0.862, 1.796, -68.8], "nearest_stored_m": 0.48, "fsp_rejected": [], "result": "known", "m
+robot said reached: 3
+  MCL            position error mean   7.4 cm  p95  12.9  max  18.2 cm;  heading mean  2.2 p95  4.9 max 20.5 deg
+BATCH DONE

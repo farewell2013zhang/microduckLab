@@ -1,0 +1,53 @@
+t9b_l_s37 chw275 done 05:50:32 rc=0
+t9b_l_s39 chw275 done 05:51:17 rc=0
+t9b_l_s42 chw275 done 05:52:06 rc=0
+t9f1_l_s37 chw275 done 05:52:51 rc=0
+t9f1_l_s39 chw275 done 05:53:40 rc=0
+t9f1_l_s42 chw275 done 05:54:28 rc=0
+t9f2_l_s37 chw275 done 05:55:13 rc=0
+t9f2_l_s39 chw275 done 05:55:59 rc=0
+t9f2_l_s42 chw275 done 05:56:43 rc=0
+t9f12_l_s37 chw275 done 05:57:22 rc=0
+t9f12_l_s39 chw275 done 05:58:08 rc=0
+t9f12_l_s42 chw275 done 05:58:53 rc=0
+RP13 chw275 DONE
+t9b_l_s37 hse2 done 05:59:37 rc=0
+t9b_l_s39 hse2 done 06:00:24 rc=0
+t9b_l_s42 hse2 done 06:01:12 rc=0
+t9f1_l_s37 hse2 done 06:01:57 rc=0
+t9f1_l_s39 hse2 done 06:02:46 rc=0
+t9f1_l_s42 hse2 done 06:03:34 rc=0
+t9f2_l_s37 hse2 done 06:04:18 rc=0
+t9f2_l_s39 hse2 done 06:05:04 rc=0
+t9f2_l_s42 hse2 done 06:05:49 rc=0
+t9f12_l_s37 hse2 done 06:06:27 rc=0
+t9f12_l_s39 hse2 done 06:07:14 rc=0
+t9f12_l_s42 hse2 done 06:08:00 rc=0
+RP13 hse2 DONE
+t9b_l_s37 mpc40 done 06:08:44 rc=0
+t9b_l_s39 mpc40 done 06:09:30 rc=0
+t9b_l_s42 mpc40 done 06:10:19 rc=0
+t9f1_l_s37 mpc40 done 06:11:04 rc=0
+t9f1_l_s39 mpc40 done 06:11:53 rc=0
+t9f1_l_s42 mpc40 done 06:12:41 rc=0
+t9f2_l_s37 mpc40 done 06:13:26 rc=0
+t9f2_l_s39 mpc40 done 06:14:12 rc=0
+t9f2_l_s42 mpc40 done 06:14:57 rc=0
+t9f12_l_s37 mpc40 done 06:15:36 rc=0
+t9f12_l_s39 mpc40 done 06:16:23 rc=0
+t9f12_l_s42 mpc40 done 06:17:09 rc=0
+RP13 mpc40 DONE
+t9b_l_s37 cmb done 06:17:53 rc=0
+t9b_l_s39 cmb done 06:18:39 rc=0
+t9b_l_s42 cmb done 06:19:27 rc=0
+t9f1_l_s37 cmb done 06:20:12 rc=0
+t9f1_l_s39 cmb done 06:21:01 rc=0
+t9f1_l_s42 cmb done 06:21:49 rc=0
+t9f2_l_s37 cmb done 06:22:33 rc=0
+t9f2_l_s39 cmb done 06:23:19 rc=0
+t9f2_l_s42 cmb done 06:24:04 rc=0
+t9f12_l_s37 cmb done 06:24:43 rc=0
+t9f12_l_s39 cmb done 06:25:29 rc=0
+t9f12_l_s42 cmb done 06:26:15 rc=0
+RP13 cmb DONE
+S2 DONE

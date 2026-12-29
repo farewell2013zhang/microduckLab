@@ -1,0 +1,23 @@
+strict bodies 10, objects 1: [(8753, 8757, 4)]
+object 0: seeds 8753-8757 anchor 8753 track 8746-8758 onset 538.53 (4 estimates [538.2, 538.44, 538.62, 538.68]) stop None -> segment 8753-8758
+obj 0 seg 8753 8758 seeds [8753, 8755, 8756, 8757] areas [237, 295, 292, 207, 275, 230, 300, 383, 440, 461, 426, 369]
+8746 sp 0.00 npx 4601 bodies []
+8747 sp 0.00 npx 5181 bodies [(298, 22, 'wavs')]
+8748 sp 0.00 npx 5759 bodies [(303, 20, 'wavs')]
+8749 sp 0.00 npx 6276 bodies [(243, 15, 'wavs'), (911, 57, 'S')]
+8750 sp 0.00 npx 6746 bodies [(334, 19, 'was')]
+8751 sp 0.00 npx 7396 bodies [(227, 4, 'wavs')]
+8752 sp 0.00 npx 8006 bodies [(1368, 0, 'wavs')]
+8753 sp 0.00 npx 9003 bodies [(1399, 61, 'S'), (383, 16, 'S')]
+8754 sp 0.00 npx 9953 bodies []
+8755 sp 0.00 npx 10222 bodies [(461, 17, 'S')]
+8756 sp 0.00 npx 10023 bodies [(426, 17, 'S')]
+8757 sp 0.00 npx 9282 bodies [(369, 15, 'S')]
+8758 sp 0.00 npx 8563 bodies [(401, 14, 'vs')]
+8759 sp 0.00 npx 7974 bodies [(1397, 70, 'was')]
+8760 sp 0.00 npx 7431 bodies [(1096, 58, 'S'), (258, 11, 'vs'), (164, 8, 'was')]
+8761 sp 0.00 npx 7084 bodies [(1206, 62, 'vs'), (35, 0, 'watvs')]
+8762 sp 0.02 npx 7215 bodies [(1260, 62, 'S'), (1229, 68, 'S'), (607, 10, 'S'), (64, 0, 'watvs')]
+8763 sp 0.06 npx 7417 bodies [(52, 0, 'wavs')]
+PNG /Users/samsung-pc/MicroduckLab/nav_work/nav/t49/draw/dev/w_8746_0.png
+PNG /Users/samsung-pc/MicroduckLab/nav_work/nav/t49/draw/dev/w_8746_1.png

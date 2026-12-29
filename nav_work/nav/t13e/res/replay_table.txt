@@ -1,0 +1,15 @@
+T13e replay, h2 = F1 + A2 + c3 (TRUST=ev:4:1:3:30 ACQ=gap:2:22:4:2 SHOLD=mem:150:0:1:0.5), ORACLE none, TRUTH=v
+% of visible frames: on / wrong / untracked moving / untracked still<=3s / untracked still>3s; vis-wrong = wrong share of tracked-visible time (score h); kept = h kept_vis_pct; to_wrong = new wrong locks
+net      rec        visible     on  wrong unt_mv  st<=3   st>3 | vis-wrong   kept to_wrong
+Be7f     t9b_l_s37     1248   52.9    3.5   18.8   19.0    5.8 |      6.2%   52.9        5
+Be7f     t9b_l_s39     1075   39.3    9.5   26.0   15.0   10.1 |     19.4%   39.3        6
+Be7f     t9b_l_s42     1870   40.3    7.1   20.5    8.0   24.1 |     15.0%   40.3        6
+Be7f     pooled        4193   43.8    6.7   21.4   13.1   15.1 |     13.2%   43.8       17
+Et13e3   t9b_l_s37     1248   48.6    3.4   23.0   20.2    4.7 |      6.6%   48.6        5
+Et13e3   t9b_l_s39     1075   35.8    4.3   29.7   20.8    9.4 |     10.7%   35.8        5
+Et13e3   t9b_l_s42     1870   41.6    5.8   21.2    8.1   23.4 |     12.2%   41.6        7
+Et13e3   pooled        4193   42.2    4.7   23.9   15.0   14.3 |     10.0%   42.2       17
+pooled kept = visible-frame-weighted mean of per-recording kept_vis_pct (cmp_rp.py printed only per-recording kept)
+check Be7f rerun vs t13a rp_c3 t9b_l_s37: differing trk/on/vis entries = 0
+check Be7f rerun vs t13a rp_c3 t9b_l_s39: differing trk/on/vis entries = 0
+check Be7f rerun vs t13a rp_c3 t9b_l_s42: differing trk/on/vis entries = 0

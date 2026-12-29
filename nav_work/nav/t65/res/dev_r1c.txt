@@ -1,0 +1,10 @@
+HP=BGC=1
+tw base 3/7/0/285/30 of 69 r1c 1/7/0/310/30 of 69 held 100 on 100 wrong 0 heldfalse_scored 0
+simdev base 0/23/0/133/2 of 2 r1c 0/35/0/213/2 of 2 held 160 on 160 wrong 0 heldfalse_scored 0
+dP base 0/4/0/314/22 of 28 r1c 0/12/0/306/22 of 28 held 60 on 60 wrong 0 heldfalse_scored 0
+dY 'false_frames': 0 'spill_major': 0 'spill_minor': 0 'seg_found': 5 'visits_found': 5 'vm_hit': 44  held {"dir": "out/dev/r1c/dY", "held": 13, "on": 13, "wrong": 0, "hitmov": 13, "frames_wrong": 0}
+s233 2280-2380 lines       10 false/spill 1
+hold 64.3 s over 18455 frames = 3.48 ms/frame (715 steps, template 3.9 s, colour 0.2 s)
+hold ends {'ambiguous': 17, 'left': 5, 'border': 29, 'mismatch': 24, 'joined': 33, 'anchor': 44, 'static': 30, 'unstable': 45, 'background': 16, 'colour': 9, 'chunk': 5, 'reanchor': 22, 'light': 1, 'glued': 4} held frames by end {'ambiguous': 19, 'left': 13, 'border': 51, 'mismatch': 43, 'joined': 40, 'anchor': 0, 'static': 0, 'unstable': 0, 'background': 6, 'colour': 42, 'chunk': 96, 'reanchor': 54, 'light': 0, 'glued': 0}
+T65 steps ms/frame: move 0.30, light 0.36, bg(held) 0.20, anchor 0.91, bg(confirmed) 1.60
+bgstat {'held': {'calls': 381, 'rem': 39990, 'add': 15937, 'unkf': 98, 'untest': 94, 'lead': 8478, 'trail': 19392}, 'conf': {'calls': 1593, 'rem': 474480, 'add': 139917, 'unkf': 371, 'untest': 971, 'lead': 42866, 'trail': 349934, 'dropped': 113}}

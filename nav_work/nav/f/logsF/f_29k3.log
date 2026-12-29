@@ -1,0 +1,13 @@
+{"map": "29", "q": "29k3", "qspin": null, "spin_frames": [0, 67], "landmarks": 83, "tof_pts": 3086, "n_cands": 21, "t_map_s": 0.0, "t_match_s": 9.3, "truth_map": [0.634, -3.585, 3.5], "nearest_stored_m": 0.15, "fsp_rejected": [], "result": "known", "mcl_init": "0.662,-3.539,2.23", "stored": 17, "cam": 28, "second": 0, "f": 0.928, "err_m": 0.054, "err_deg": -1.3, "rivals": [[0.88, 8, 12]]}
+nav start (spin end truth) -1.339,-1.358,2.6
+restarted
+route grid: 56 obstacle cells in clusters of <= 3 cells -> kind 5 (small_k 20)
+route grid: 0 drop cells in clusters of < 4 cells -> SMALL
+robot said reached: 2
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+  MCL            position error mean   8.1 cm  p95  12.0  max  14.7 cm;  heading mean  1.6 p95  3.7 max 10.2 deg
+  MCL time over 10 cm 20.2%, over 20 cm 0.0%
+  honest spread: truth within 2x reported position spread 94% of frames, heading within 2x 100%; spread median 5.2 cm / 3.4 deg
+  lost episodes (> 30 cm for > 5 s): 0; longest stretch over 30 cm 0.0 s
+  stretches over 10 cm: 26
+== step F trial 29k3 done

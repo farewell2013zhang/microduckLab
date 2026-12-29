@@ -1,0 +1,16 @@
+trial 8k9 start -3.25,1.78,-149
+/dev/disk3s1s1   460Gi    10Gi    41Gi    21%    426k  429M    0%   /
+restarted
+slam: 1 nodes, 0 loop edges of 0 matches, slam us median Some(15.167) max Some(122.583)
+frames       67
+{"map": "8", "q": "8k9", "qspin": null, "spin_frames": [0, 66], "landmarks": 49, "tof_pts": 3529, "n_cands": 18, "t_map_s": 0.0, "t_match_s": 9.0, "truth_map": [-3.322, 0.614, 47.2], "nearest_stored_m": 0.5, "result": "known", "mcl_init": "-3.335,0.560,48.65", "stored": 12, "cam": 10, "second": 2, "f": 0.986, "err_m": 0.056, "err_deg": 1.5, "rivals": [[0.99, 6, 10], [0.96, 10, 13], [0.92, 9, 17]]}
+route grid: 40 obstacle cells in clusters of <= 3 cells -> kind 5 (small_k 20)
+route grid: 0 drop cells in clusters of < 4 cells -> SMALL
+robot said reached: 2
+  MCL            position error mean   6.4 cm  p95   9.6  max  11.7 cm;  heading mean  1.5 p95  3.4 max  9.1 deg
+  MCL time over 10 cm 3.2%, over 20 cm 0.0%
+  honest spread: truth within 2x reported position spread 99% of frames, heading within 2x 100%; spread median 5.1 cm / 3.5 deg
+  lost episodes (> 30 cm for > 5 s): 0; longest stretch over 30 cm 0.0 s
+  stretches over 10 cm: 6
+  /Users/samsung-pc/MicroduckLab/vision-sim/samples/design_054/f_8k9_g02.png
+== step F trial 8k9 done

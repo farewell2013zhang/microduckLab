@@ -1,0 +1,45 @@
+T19 phase 1A item 5: can the twin log the TRUTH camera pose of each rendered frame and feed it to trk_live? (read-only, no code changed)
+
+Where the twin renders the camera
+- repos/microduck_rl (branch dev/local; working tree already has uncommitted local edits in sim/body_server.py and sim/camera.py =
+  the CAM_STAMP_LOG stamp log), src/mjlab_microduck/sim/camera.py:
+  * Camera.__init__: turns model.cam_quat of '<prefix>head_camera' by 180 deg about camera x (fix of the backwards camera).
+  * Camera.render(world) (l.106): under world.lock: renderer.update_scene(world.data, camera=...) + stamp_sim = data.time,
+    stamp_wall = time.time(); then render -> UYVY; stores latest + latest_stamp (renders, sim, wall).
+  * FrameHandler.handle (l.139): TCP 7901 stream; with env CAM_STAMP_LOG writes per frame sent
+    "reader_port sent renders sim_t wall".
+- Called from sim/body_server.py step loop (l.778-782): every passes_per_eye physics steps, body.camera.render(world), i.e. on the
+  step thread right after mj_step. duck-sim (repos/microduck, scripts/duck-sim with DUCK_SIM_RL=repos/microduck_rl) runs this code;
+  vnav-twin only consumes the stream / robotd.
+
+How trk_live17 gets its camera step today (t18/trk_live17.py)
+- camera() thread reads frames from 7901 (own reader port); stamps_poll() parses STAMPS (= CAM_STAMP_LOG file) lines for its port
+  -> sent -> (sim_t, wall). Render time = wall -> CLOCK_MONOTONIC (OFF).
+- Pose: state_at(render_ns + HEAD_LAG) interpolates robotd robot.state (50 Hz: odom xy/yaw/z, gravity, frames.tof pos/quat) and
+  cam.py cam_pose(hd, odom, now=True) -> C, Rwc; Rc = Rwc @ P. Step rel = Rc.T @ R0, stp = Rc.T @ (C0 - C); floor normal/height
+  from Rc, C. This robot-side estimate is the "logged step" whose rotation tails (T15/T18: p90 1.4-2.3 deg on fast pairs vs
+  0.54-0.63 deg for the realistic sensor step) make epi fire on static objects.
+
+Proposed change (on dev/local only, never upstream branches)
+1. camera.py Camera.render: inside the existing `with world.lock:` block, after update_scene, copy
+   world.data.cam_xpos[self.camera] (3) and world.data.cam_xmat[self.camera] (9). These are exactly the pose update_scene used for
+   the image (both come from the last kinematics pass of mj_step, i.e. about one physics step before data.time - so the logged
+   pose matches the picture exactly even if sim_t is one dt late). Keep them in latest_stamp.
+2. FrameHandler.handle: append the 12 numbers to the CAM_STAMP_LOG line (%.6f). Backward compatible: trk_live17 stamps_poll and
+   t7/load.py only use the first 5 fields (len(a) >= 5).
+   Cost: 12 floats per frame, no extra MuJoCo call, nothing on the stream changes.
+3. t19 trk_live19.py (copy of trk_live17): env LIVE_STEP=logged|truth|real. truth: Rc = cam_xmat.reshape(3,3) @ M,
+   C = cam_xpos (M = MuJoCo-camera -> cv2 axes incl. the 90 deg image rotation; fit once by Procrustes against the current
+   cam_pose like t15/realstep.py does, expected a fixed signed permutation); real: truth pose at render time minus delay d plus
+   realstep.py sensor errors (encoder 0.088 deg rounding, play AR(1) 0.2 deg tau 1 s, gyro yaw bias 0.1 deg/s) generated online
+   (delay needs the previous logged poses: interpolate between the last two stamp poses). Floor normal/height from the same pose.
+   Wait for the stamp line as now (150 ms timeout); frames without a stamp -> fall back to the robotd pose and count them.
+4. Offline: the recorder already keeps stamps_TAG.txt; loaders could then read the pose directly instead of fk_real.py
+   (exact at every frame instead of cubic spline between 60-120 ms truth reads, which costs ~1 px between reads).
+
+Checks before use: one short twin run (no robot, no GPU): compare logged pose vs fk_real19 c0 FK at frames whose sim_t equals a truth
+read (should agree to <0.01 deg up to the one-step offset); trk_live19 LIVE_STEP=logged must be output-identical to trk_live17.
+
+Effort: camera.py ~10 lines + body untouched; trk_live19 ~40-60 lines (pose parse, M fit, online sensor-error model, fallback
+counters); one verification twin run (~15 min) + offline check script ~30 lines. About half a day including one online smoke run.
+Risk: duck-sim must be restarted to load the edited camera.py; the stamp file grows by ~120 bytes/frame (15 fps, ~6 MB/h).

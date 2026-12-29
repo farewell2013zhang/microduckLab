@@ -1,0 +1,8 @@
+t28b kind: locks / born-off / wrong frames / on frames
+  chain      885   547  19759  11721
+  net        837   652   9590   4592
+  mem        204   155   3732   1826
+t28v kind: locks / born-off / wrong frames / on frames
+  chain      638   367  17121   9151
+  net        902   711  11380   5488
+  mem        176   128   4427   1436

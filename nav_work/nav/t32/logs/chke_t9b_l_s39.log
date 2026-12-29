@@ -1,0 +1,17 @@
+t9b_l_s39 S1 [370, 950, 3482, 6633, 7216, 9839] S2 [651, 1185, 7108, 7596, 8250, 9592] S3 [446, 1565, 3812]
+{"kind": "S1", "seed": "truth", "s": 370, "states": "STTTTTAAAAAAAATT", "oc": "mov", "drop": "shadow", "ov_truth": 1.0, "h2_on": true} ms_med 31
+{"kind": "S1", "seed": "truth", "s": 950, "states": "STAAAAAAAAAAAAAA", "oc": "still", "drop": "never_moved", "ov_truth": 0.646, "h2_on": false} ms_med 27
+{"kind": "S1", "seed": "truth", "s": 3482, "states": "FAAAAAAAAAAAAAAA", "oc": "seg_fail", "drop": null, "ov_truth": null, "h2_on": false} ms_med 26
+{"kind": "S1", "seed": "truth", "s": 6633, "states": "FAAAAAAAAAAAAAAA", "oc": "seg_fail", "drop": null, "ov_truth": null, "h2_on": false} ms_med 25
+{"kind": "S1", "seed": "truth", "s": 7216, "states": "FAAAAAAAAAAAAAAA", "oc": "seg_fail", "drop": null, "ov_truth": null, "h2_on": false} ms_med 25
+{"kind": "S1", "seed": "truth", "s": 9839, "states": "STTTTTAATTAAAAAA", "oc": "lost", "drop": "shadow", "ov_truth": 0.0, "h2_on": false} ms_med 35
+{"kind": "S2", "seed": "h2", "s": 651, "states": "STTAAAAAAAAAAAAA", "oc": "still", "drop": "never_moved", "ov_truth": 0.0, "h2_on": false} ms_med 27
+{"kind": "S2", "seed": "h2", "s": 1185, "states": "FAAAAAAAAAAAAAAA", "oc": "seg_fail", "drop": null, "ov_truth": null, "h2_on": false} ms_med 28
+{"kind": "S2", "seed": "h2", "s": 7108, "states": "STAAAAAAAAAAAAAA", "oc": "still", "drop": "never_moved", "ov_truth": 0.0, "h2_on": false} ms_med 28
+{"kind": "S2", "seed": "h2", "s": 7596, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 0.0, "h2_on": false} ms_med 38
+{"kind": "S2", "seed": "h2", "s": 8250, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 0.0, "h2_on": false} ms_med 49
+{"kind": "S2", "seed": "h2", "s": 9592, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 0.0, "h2_on": false} ms_med 61
+{"kind": "S3", "seed": "h2", "s": 446, "states": "STTTTTTATTTTTTTT", "oc": "mov", "drop": "shadow", "ov_truth": 0.0, "h2_on": true} ms_med 41
+{"kind": "S3", "seed": "h2", "s": 1565, "states": "FAAATTTTTTTTTTTT", "oc": "seg_fail", "drop": null, "ov_truth": null, "h2_on": true} ms_med 43
+{"kind": "S3", "seed": "h2", "s": 3812, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 0.943, "h2_on": true} ms_med 60
+CHK32 DONE t9b_l_s39

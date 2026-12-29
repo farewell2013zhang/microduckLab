@@ -1,0 +1,6 @@
+Bb photo_old {'n': 1391, 'recall_mean': 0.7131, 'recall_p50': 0.8509, 'flagged_pct': 95.9, 'bg_fp_pct': 0.494, 'bg_fp_nolight_pct': 0.46, 'ap': 0.7631}
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t7n/sim_eval.py:69: RuntimeWarning: Mean of empty slice
+  fp.append(pred[bg].mean()); fpl.append(pred[bg & ~light].mean())
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Bb photo_gen {'n': 1209, 'recall_mean': 0.4274, 'recall_p50': 0.3708, 'flagged_pct': 70.2, 'bg_fp_pct': 0.501, 'bg_fp_nolight_pct': nan, 'ap': 0.347}

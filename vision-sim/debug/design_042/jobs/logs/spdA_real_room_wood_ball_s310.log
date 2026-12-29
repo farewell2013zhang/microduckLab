@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/realistic_worlds.py", line 384, in <module>
+    r = record(w, int(sd))
+        ^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/realistic_worlds.py", line 365, in record
+    result = T.run(REAL[world][0], float(__import__("os").environ.get("SIM_FPS", "15")), seed, False, model, v2=True, on_frame=on_frame, stem=f"{world}_s{seed}", recorder=rec)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/track_sim.py", line 350, in run
+    obs = tracker.update(noisy, rel, detect=True, H=Hp, up=(-sensor_normal)[:2], object_map=lite_net["map"], light_map=lite_net["light"], fovea=fovea,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/net_tracker.py", line 59, in update
+    bg_new, ok = self._lk(self.prev_gray, gray, self.bg_pts, self._carry(H, self.bg_pts).reshape(-1, 1, 2).astype(np.float32))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/lite_tracker.py", line 98, in _lk
+    nxt, st, _ = cv2.calcOpticalFlowPyrLK(a, b, pts, guess.copy(), winSize=(15, 15), maxLevel=2, flags=cv2.OPTFLOW_USE_INITIAL_FLOW)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cv2.error: OpenCV(4.10.0) :-1: error: (-5:Bad argument) in function 'calcOpticalFlowPyrLK'
+> Overload resolution failed:
+>  - prevImg is not a numerical tuple
+>  - Expected Ptr<cv::UMat> for argument 'prevImg'
+

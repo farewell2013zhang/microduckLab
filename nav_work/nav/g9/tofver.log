@@ -1,0 +1,5 @@
+s27: ToF points per spin [13451, 4578, 6525, 5524, 3266, 2246, 2835, 3089, 1888, 2042, 3025, 1730, 3079, 2603, 5370, 2156, 2020, 5020, 3600, 3245, 1905, 3669, 5614, 5892, 2806, 5811, 6648, 7409, 5418, 3026, 6384, 2640, 2265, 2699, 2895, 6658, 2665, 3133, 3740, 3110, 1828, 5720]
+s28: ToF points per spin [14363, 2312, 8079, 6093, 2733, 4898, 2874, 6545, 3252, 3225, 3955, 2701, 1825, 1837, 4620, 1821, 2824, 5115, 3063, 2604, 4654, 3085, 4401, 3432, 8593, 6720, 2957, 3821, 2607, 4132, 7474, 10923, 3248, 3462, 1870, 2612]
+pairs 0-1.0 m: 236, f median 0.88 min 0.00 max 0.99; f at the true pose median 0.91; heading err median 1.6, pos err median 0.04
+pairs 1.0-1.5 m: 182, f median 0.29 min 0.00 max 0.97; f at the true pose median 0.78; heading err median 5.4, pos err median 1.19
+pairs 1.5-99 m: 1546, f median 0.22 min 0.00 max 0.93; f at the true pose median 0.00; heading err median 86.9, pos err median 3.16

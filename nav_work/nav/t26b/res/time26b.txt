@@ -1,0 +1,7 @@
+SFMS v1 mean 1.45 p90 1.64
+SFMS v2 mean 1.38 p90 1.53
+SFMS v3 mean 1.39 p90 1.64
+SFMS v4 mean 1.39 p90 1.66
+BENCH sf06  ms/frame mean 4.50 p50 3.85 p90 5.12
+BENCH pc    ms/frame mean 4.82 p50 4.58 p90 5.49
+BENCH pcv3  ms/frame mean 5.22 p50 4.97 p90 5.94

@@ -1,0 +1,5 @@
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+t42v_l_s233 0/62 1s
+t42v_l_s233 50/62 10s
+DONE t42v_l_s233 62 frames 11s -> scr/tr_t42v_l_s233.npz

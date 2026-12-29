@@ -1,0 +1,12 @@
+fresh59 T47 {'false': 75, 'spill_major': 149, 'spill_minor': 0, 'miss': 1329, 'refl': 1, 'false_old': 75, 'spill_major_old': 149}
+fresh59 NEW {'false': 1, 'spill_major': 69, 'spill_minor': 0, 'miss': 1148, 'refl': 0, 'false_old': 1, 'spill_major_old': 69}
+sim_seq T47 {'false': 0, 'spill_major': 0, 'spill_minor': 0, 'miss': 989, 'refl': 0, 'false_old': 0, 'spill_major_old': 0}
+sim_seq NEW {'false': 0, 'spill_major': 0, 'spill_minor': 0, 'miss': 784, 'refl': 102, 'false_old': 102, 'spill_major_old': 102}
+sim_held T47 {'false': 0, 'spill_major': 0, 'spill_minor': 0, 'miss': 1071, 'refl': 33, 'false_old': 33, 'spill_major_old': 33}
+sim_held NEW {'false': 0, 'spill_major': 0, 'spill_minor': 0, 'miss': 731, 'refl': 151, 'false_old': 151, 'spill_major_old': 151}
+sim_real T47 {'false': 0, 'spill_major': 124, 'spill_minor': 4, 'miss': 1435, 'refl': 1, 'false_old': 0, 'spill_major_old': 125}
+sim_real NEW {'false': 0, 'spill_major': 160, 'spill_minor': 4, 'miss': 782, 'refl': 0, 'false_old': 0, 'spill_major_old': 160}
+sim_photo_old T47 {'false': 13, 'spill_major': 18, 'spill_minor': 0, 'miss': 621, 'refl': 15, 'false_old': 28, 'spill_major_old': 33}
+sim_photo_old NEW {'false': 0, 'spill_major': 0, 'spill_minor': 0, 'miss': 602, 'refl': 0, 'false_old': 0, 'spill_major_old': 0}
+sim_photo_gen T47 {'false': 0, 'spill_major': 11, 'spill_minor': 0, 'miss': 617, 'refl': 0, 'false_old': 0, 'spill_major_old': 11}
+sim_photo_gen NEW {'false': 1, 'spill_major': 8, 'spill_minor': 0, 'miss': 540, 'refl': 0, 'false_old': 1, 'spill_major_old': 8}

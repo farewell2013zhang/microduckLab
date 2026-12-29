@@ -1,0 +1,4 @@
+TIME c3t (c3m3) trust ms/frame mean 1.390 p50 0.440 p95 7.491
+TIME bt (m5a3) trust ms/frame mean 4.259 p50 2.060 p95 13.260
+TIME bnt (m5a3, no ToF projection) trust ms/frame mean 1.901 p50 1.320 p95 8.200
+rows 3000 diffs 0 first None

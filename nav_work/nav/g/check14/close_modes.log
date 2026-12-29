@@ -1,0 +1,18 @@
+g14_s8L3 frames<2cm by mode {} in-place turn frames <2cm: clearance fell 0 rose 0
+g14_s10L3 frames<2cm by mode {} in-place turn frames <2cm: clearance fell 0 rose 0
+g14_s12L3 frames<2cm by mode {} in-place turn frames <2cm: clearance fell 0 rose 0
+g14_s9L3 frames<2cm by mode {'Escape': (7, np.float64(0.4))} in-place turn frames <2cm: clearance fell 0 rose 0
+g14_s11L3 frames<2cm by mode {'TurnAway': (18, np.float64(0.6))} in-place turn frames <2cm: clearance fell 1 rose 3
+g14_s13L3 frames<2cm by mode {'Turn': (3, np.float64(1.6)), 'TurnAway': (12, np.float64(-0.8)), 'Escape': (13, np.float64(-1.3))} in-place turn frames <2cm: clearance fell 9 rose 6
+g12_s8L3 frames<2cm by mode {'Walk': (1, np.float64(1.9))} in-place turn frames <2cm: clearance fell 0 rose 0
+g12_s10L3 frames<2cm by mode {} in-place turn frames <2cm: clearance fell 0 rose 0
+g12_s12L3 frames<2cm by mode {'TurnAway': (36, np.float64(-2.4)), 'Escape': (15, np.float64(-1.0))} in-place turn frames <2cm: clearance fell 19 rose 18
+g12_s9L3 frames<2cm by mode {} in-place turn frames <2cm: clearance fell 0 rose 0
+g12_s11L3 frames<2cm by mode {} in-place turn frames <2cm: clearance fell 0 rose 0
+g12_s13L3 frames<2cm by mode {} in-place turn frames <2cm: clearance fell 0 rose 0
+g10_s8L3 frames<2cm by mode {'Turn': (2, np.float64(1.2))} in-place turn frames <2cm: clearance fell 2 rose 0
+g10_s10L3 frames<2cm by mode {'TurnAway': (2, np.float64(1.8))} in-place turn frames <2cm: clearance fell 2 rose 0
+g10_s12L3 frames<2cm by mode {'TurnAway': (1, np.float64(1.7))} in-place turn frames <2cm: clearance fell 1 rose 0
+g10_s9L3 frames<2cm by mode {'Walk': (6, np.float64(0.0)), 'Turn': (2, np.float64(1.5)), 'Escape': (6, np.float64(0.2))} in-place turn frames <2cm: clearance fell 2 rose 0
+g10_s11L3 frames<2cm by mode {} in-place turn frames <2cm: clearance fell 0 rose 0
+g10_s13L3 frames<2cm by mode {} in-place turn frames <2cm: clearance fell 0 rose 0

@@ -1,0 +1,6 @@
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  300M    0%   /
+train start Sun Dec  6 12:21:20 PST 2026
+train done Sun Dec  6 14:53:31 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    28Gi    28%    426k  297M    0%   /
+net evals done Sun Dec  6 15:01:40 PST 2026
+CHAIN DONE Sun Dec  6 15:16:01 PST 2026

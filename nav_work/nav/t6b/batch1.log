@@ -1,0 +1,21 @@
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  406M    0%   /
+done t6b:l:8:DROPSAFE_ALL=1,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  404M    0%   /
+done t6b:u:8:DROPSAFE_ALL=1,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  405M    0%   /
+done t6b:l:9:DROPSAFE_ALL=1,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  404M    0%   /
+done t6b:u:9:DROPSAFE_ALL=1,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  404M    0%   /
+done t6bx:u:11:FOLLOW=0,DROPSAFE_ALL=1,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  405M    0%   /
+done t6bx:u:8:FOLLOW=0,DROPSAFE_ALL=1,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  404M    0%   /
+done t6abl:l:8:TOF_FAR_EMPTY=0,MAP_DROP_KEEP=0,TOF_STEP_DZ=0,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  404M    0%   /
+done t6abl:u:8:TOF_FAR_EMPTY=0,MAP_DROP_KEEP=0,TOF_STEP_DZ=0,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  404M    0%   /
+done t6abl:l:9:TOF_FAR_EMPTY=0,MAP_DROP_KEEP=0,TOF_STEP_DZ=0,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  403M    0%   /
+done t6abl:u:9:TOF_FAR_EMPTY=0,MAP_DROP_KEEP=0,TOF_STEP_DZ=0,BIN=target_t6b
+BATCH DONE

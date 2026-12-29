@@ -1,0 +1,2 @@
+t29b: rows 249808 tr_ms mean 0.41 p95 1.89 | rs_ms mean 3.43 p95 8.11 | tr+tof_read mean 0.41 p95 1.89 | chain-force births 878
+t29v: rows 252098 tr_ms mean 0.89 p95 2.84 | rs_ms mean 3.84 p95 8.93 | tr+tof_read mean 2.02 p95 4.83 | chain-force births 754

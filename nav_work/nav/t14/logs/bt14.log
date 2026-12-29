@@ -1,0 +1,19 @@
+done t14c_l_s87 Tue Dec  8 23:53:10 PST 2026 free 12G
+done t14h_l_s87 Wed Dec  9 00:05:41 PST 2026 free 13G
+done t14c_l_s88 Wed Dec  9 00:18:29 PST 2026 free 15G
+done t14h_l_s88 Wed Dec  9 00:30:41 PST 2026 free 14G
+done t14c_l_s89 Wed Dec  9 00:43:33 PST 2026 free 14G
+done t14h_l_s89 Wed Dec  9 00:56:50 PST 2026 free 14G
+done t14c_l_s90 Wed Dec  9 01:09:51 PST 2026 free 15G
+done t14h_l_s90 Wed Dec  9 01:22:33 PST 2026 free 14G
+done t14c_l_s91 Wed Dec  9 01:35:56 PST 2026 free 14G
+done t14h_l_s91 Wed Dec  9 01:49:47 PST 2026 free 13G
+done t14c_l_s92 Wed Dec  9 02:03:39 PST 2026 free 13G
+done t14h_l_s92 Wed Dec  9 02:16:11 PST 2026 free 16G
+done t14c_l_s93 Wed Dec  9 02:28:26 PST 2026 free 16G
+done t14h_l_s93 Wed Dec  9 02:41:10 PST 2026 free 16G
+done t14c_l_s95 Wed Dec  9 02:54:24 PST 2026 free 16G
+done t14h_l_s95 Wed Dec  9 03:06:54 PST 2026 free 16G
+BATCH DONE
+t14/bt14.sh:22: no matches found: (original | result),
+t14/bt14.sh:24: parse error near `done'

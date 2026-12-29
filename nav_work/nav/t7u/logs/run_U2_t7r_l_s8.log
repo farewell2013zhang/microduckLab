@@ -1,0 +1,12 @@
+0 acquire {}
+1000 track {'init': 1}
+2000 track {'init': 1}
+3000 track {'init': 1}
+4000 track {'init': 1}
+5000 track {'init': 1}
+6000 track {'init': 2, 'lowscore': 1}
+7000 acquire {'init': 2, 'lowscore': 2}
+8000 track {'init': 4, 'lowscore': 3}
+9000 acquire {'init': 4, 'lowscore': 4}
+10000 acquire {'init': 5, 'lowscore': 5}
+EVENTS t7r_l_s8 U2 {'init': 5, 'lowscore': 5}

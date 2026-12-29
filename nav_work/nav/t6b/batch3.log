@@ -1,0 +1,17 @@
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  402M    0%   /
+done t6c:l:10:DROPSAFE_ALL=1,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  401M    0%   /
+done t6c:u:10:DROPSAFE_ALL=1,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  401M    0%   /
+done t6c:l:11:DROPSAFE_ALL=1,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  401M    0%   /
+done t6c:u:11:DROPSAFE_ALL=1,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  400M    0%   /
+done t6c:l:12:DROPSAFE_ALL=1,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  400M    0%   /
+done t6c:u:12:DROPSAFE_ALL=1,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  398M    0%   /
+done t6c:l:13:DROPSAFE_ALL=1,BIN=target_t6b
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  397M    0%   /
+done t6c:u:13:DROPSAFE_ALL=1,BIN=target_t6b
+BATCH DONE

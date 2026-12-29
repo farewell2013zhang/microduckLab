@@ -1,0 +1,1 @@
+EA: EH frames 484 | vis+ON 150 | vis wrong 27 | target not visible 307

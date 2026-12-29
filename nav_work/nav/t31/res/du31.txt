@@ -1,0 +1,5 @@
+614M	cache
+5.7M	seg
+  0B	tex
+ 80M	out
+6.7M	sc

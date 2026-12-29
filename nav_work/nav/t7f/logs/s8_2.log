@@ -1,0 +1,7 @@
+t7r_l_s8 sensor 0 mv/137 12.5 ms
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t7f/epi_eval2.py:175: RuntimeWarning: Mean of empty slice
+  meta.append(dict(name=name, cls=cl, npx=int(mvm.sum()), bb_rec=float(dec[mvm].mean()), bb_fp=float(dec[lab == 0].mean()),
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+t7r_l_s8 sensor 200 still/165 14.6 ms
+done t7r_l_s8 sensor 362 epi 14.61 ms p50

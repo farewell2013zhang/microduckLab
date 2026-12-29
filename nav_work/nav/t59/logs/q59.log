@@ -1,0 +1,35 @@
+Fri Dec 25 08:29:59 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  207M    0%   /
+linked 64 tags
+sim prep done Fri Dec 25 08:32:40 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    19Gi    36%    426k  201M    0%   /
+slot2 start s_NEW_0 Fri Dec 25 08:32:40 PST 2026
+recordings done Fri Dec 25 09:23:15 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    16Gi    40%    426k  167M    0%   /
+linked 4 tags
+twin prep done Fri Dec 25 09:25:03 PST 2026
+slot1 start t_NEW_0 Fri Dec 25 09:25:03 PST 2026
+slot2 done s_NEW_0 Fri Dec 25 10:33:30 PST 2026
+slot2 start t_NEW_1 Fri Dec 25 10:33:30 PST 2026
+slot1 done t_NEW_0 Fri Dec 25 13:13:10 PST 2026
+slot1 start t_T47_0 Fri Dec 25 13:13:10 PST 2026
+slot2 done t_NEW_1 Fri Dec 25 13:48:20 PST 2026
+slot2 start t_T47_1 Fri Dec 25 13:48:20 PST 2026
+slot1 done t_T47_0 Fri Dec 25 15:34:56 PST 2026
+slot1 start s_NEW_1 Fri Dec 25 15:34:56 PST 2026
+slot2 done t_T47_1 Fri Dec 25 16:05:38 PST 2026
+slot2 start s_T47_0 Fri Dec 25 16:05:38 PST 2026
+slot2 done s_T47_0 Fri Dec 25 17:03:17 PST 2026
+slot2 start s_T47_1 Fri Dec 25 17:03:17 PST 2026
+slot1 done s_NEW_1 Fri Dec 25 17:07:37 PST 2026
+slot2 done s_T47_1 Fri Dec 25 17:53:15 PST 2026
+eval done Fri Dec 25 17:53:15 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  444M    0%   /
+scoring resumed Fri Dec 25 18:00:43 PST 2026
+fresh59 newly missed segments 1 of 131 reverse 19
+sim_seq newly missed segments 0 of 19 reverse 6
+sim_held newly missed segments 0 of 24 reverse 7
+sim_real newly missed segments 0 of 33 reverse 14
+sim_photo_old newly missed segments 4 of 31 reverse 7
+sim_photo_gen newly missed segments 1 of 30 reverse 5
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  443M    0%   /

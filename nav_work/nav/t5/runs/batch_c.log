@@ -1,0 +1,27 @@
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  449M    0%   /
+done t5c:g:8:T5REV=1
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+done t5c:l:8:T5REV=1
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+done t5c:u:8:T5REV=1
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+done t5c:l:9:T5REV=1
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+done t5c:u:9:T5REV=1
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+done t5c:l:10:T5REV=1
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+done t5c:u:10:T5REV=1
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+done t5c:l:11:T5REV=1
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+done t5c:u:11:T5REV=1
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+done t5c:l:12:T5REV=1
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+done t5c:u:12:T5REV=1
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+done t5c:l:13:T5REV=1
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+done t5c:u:13:T5REV=1
+BATCH DONE

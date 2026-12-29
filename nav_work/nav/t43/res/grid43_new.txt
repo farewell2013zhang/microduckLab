@@ -1,0 +1,38 @@
+MF 0.2 NMIN 2 LAGREE 1 NBG 0: births move@1s right 96% wrong 80% | on m/s/ct 70/9/21 | W 38/16/45
+MF 0.2 NMIN 2 LAGREE 1 NBG 20: births move@1s right 92% wrong 73% | on m/s/ct 56/9/34 | W 31/17/52
+MF 0.2 NMIN 2 LAGREE 2 NBG 0: births move@1s right 86% wrong 63% | on m/s/ct 56/9/36 | W 23/16/60
+MF 0.2 NMIN 2 LAGREE 2 NBG 20: births move@1s right 76% wrong 47% | on m/s/ct 41/9/50 | W 16/17/66
+MF 0.2 NMIN 3 LAGREE 1 NBG 0: births move@1s right 92% wrong 76% | on m/s/ct 66/10/24 | W 34/18/48
+MF 0.2 NMIN 3 LAGREE 1 NBG 20: births move@1s right 87% wrong 69% | on m/s/ct 53/10/37 | W 27/19/54
+MF 0.2 NMIN 3 LAGREE 2 NBG 0: births move@1s right 81% wrong 57% | on m/s/ct 51/10/39 | W 20/18/62
+MF 0.2 NMIN 3 LAGREE 2 NBG 20: births move@1s right 71% wrong 42% | on m/s/ct 38/10/52 | W 14/19/67
+MF 0.3 NMIN 2 LAGREE 1 NBG 0: births move@1s right 95% wrong 80% | on m/s/ct 65/12/23 | W 36/18/46
+MF 0.3 NMIN 2 LAGREE 1 NBG 20: births move@1s right 90% wrong 72% | on m/s/ct 52/12/36 | W 29/19/52
+MF 0.3 NMIN 2 LAGREE 2 NBG 0: births move@1s right 85% wrong 60% | on m/s/ct 49/12/39 | W 22/18/61
+MF 0.3 NMIN 2 LAGREE 2 NBG 20: births move@1s right 75% wrong 45% | on m/s/ct 36/12/52 | W 15/19/66
+MF 0.3 NMIN 3 LAGREE 1 NBG 0: births move@1s right 91% wrong 76% | on m/s/ct 62/13/25 | W 33/19/48
+MF 0.3 NMIN 3 LAGREE 1 NBG 20: births move@1s right 86% wrong 68% | on m/s/ct 49/13/38 | W 25/20/54
+MF 0.3 NMIN 3 LAGREE 2 NBG 0: births move@1s right 80% wrong 55% | on m/s/ct 45/13/42 | W 19/19/62
+MF 0.3 NMIN 3 LAGREE 2 NBG 20: births move@1s right 70% wrong 41% | on m/s/ct 33/13/54 | W 13/20/67
+MF 0.4 NMIN 2 LAGREE 1 NBG 0: births move@1s right 94% wrong 79% | on m/s/ct 60/16/24 | W 34/19/46
+MF 0.4 NMIN 2 LAGREE 1 NBG 20: births move@1s right 89% wrong 70% | on m/s/ct 46/16/37 | W 27/20/53
+MF 0.4 NMIN 2 LAGREE 2 NBG 0: births move@1s right 81% wrong 58% | on m/s/ct 41/16/43 | W 20/19/61
+MF 0.4 NMIN 2 LAGREE 2 NBG 20: births move@1s right 70% wrong 43% | on m/s/ct 30/16/54 | W 14/20/66
+MF 0.4 NMIN 3 LAGREE 1 NBG 0: births move@1s right 89% wrong 75% | on m/s/ct 56/17/27 | W 31/20/49
+MF 0.4 NMIN 3 LAGREE 1 NBG 20: births move@1s right 85% wrong 66% | on m/s/ct 44/17/39 | W 24/21/55
+MF 0.4 NMIN 3 LAGREE 2 NBG 0: births move@1s right 76% wrong 53% | on m/s/ct 38/17/46 | W 17/20/63
+MF 0.4 NMIN 3 LAGREE 2 NBG 20: births move@1s right 66% wrong 39% | on m/s/ct 27/17/56 | W 12/21/67
+
+Top 12 by rec-mean AW diff with proxy fk >= -2.0:
+0.2 3 L1 nbg20 {'B': 8, 'KM': 1, 'pend': 'strict', 'T': 30, 'NST': 3}: AW -2.17 [-3.18,-1.36] fk -1.90 Wcut 14.4% on lost 545 fk lost 172 st {'rej': 41, 'end': 1, 'ver': 542, 'unk': 142}
+0.2 3 L1 nbg20 {'B': 8, 'KM': 1, 'pend': 'strict', 'T': 30, 'NST': 5}: AW -2.17 [-3.15,-1.37] fk -1.90 Wcut 14.4% on lost 545 fk lost 172 st {'rej': 41, 'end': 1, 'ver': 542, 'unk': 142}
+0.2 3 L1 nbg20 {'B': 8, 'KM': 1, 'pend': 'strict', 'T': 75, 'NST': 3}: AW -2.09 [-3.13,-1.23] fk -1.90 Wcut 14.0% on lost 545 fk lost 172 st {'rej': 41, 'end': 0, 'ver': 542, 'unk': 142}
+0.2 3 L1 nbg20 {'B': 8, 'KM': 1, 'pend': 'strict', 'T': 75, 'NST': 5}: AW -2.09 [-3.09,-1.27] fk -1.90 Wcut 14.0% on lost 545 fk lost 172 st {'rej': 41, 'end': 0, 'ver': 542, 'unk': 142}
+0.2 3 L1 nbg20 {'B': 8, 'KM': 1, 'pend': 'strict', 'T': 45, 'NST': 3}: AW -2.14 [-3.11,-1.31] fk -1.90 Wcut 14.2% on lost 545 fk lost 172 st {'rej': 41, 'end': 1, 'ver': 542, 'unk': 142}
+0.2 3 L1 nbg20 {'B': 8, 'KM': 1, 'pend': 'strict', 'T': 45, 'NST': 5}: AW -2.14 [-3.22,-1.32] fk -1.90 Wcut 14.2% on lost 545 fk lost 172 st {'rej': 41, 'end': 1, 'ver': 542, 'unk': 142}
+0.2 3 L1 nbg20 {'B': 8, 'KM': 1, 'pend': 'strict'}: AW -2.09 [-3.18,-1.25] fk -1.90 Wcut 14.0% on lost 545 fk lost 172 st {'rej': 41, 'end': 0, 'ver': 542, 'unk': 142}
+0.2 2 L1 nbg20 {'B': 15, 'KM': 1, 'pend': 'strict', 'T': 75, 'NST': 3}: AW -1.95 [-2.86,-1.19] fk -1.76 Wcut 13.1% on lost 517 fk lost 162 st {'rej': 30, 'end': 0, 'ver': 582, 'unk': 113}
+0.2 2 L1 nbg20 {'B': 15, 'KM': 1, 'pend': 'strict', 'T': 75, 'NST': 5}: AW -1.95 [-2.92,-1.23] fk -1.76 Wcut 13.1% on lost 517 fk lost 162 st {'rej': 30, 'end': 0, 'ver': 582, 'unk': 113}
+0.2 2 L1 nbg20 {'B': 15, 'KM': 1, 'pend': 'strict', 'T': 45, 'NST': 3}: AW -1.95 [-2.88,-1.22] fk -1.76 Wcut 13.1% on lost 517 fk lost 162 st {'rej': 30, 'end': 0, 'ver': 582, 'unk': 113}
+0.2 2 L1 nbg20 {'B': 15, 'KM': 1, 'pend': 'strict', 'T': 45, 'NST': 5}: AW -1.95 [-2.91,-1.19] fk -1.76 Wcut 13.1% on lost 517 fk lost 162 st {'rej': 30, 'end': 0, 'ver': 582, 'unk': 113}
+0.2 2 L1 nbg20 {'B': 15, 'KM': 1, 'pend': 'strict', 'T': 30, 'NST': 3}: AW -1.95 [-2.84,-1.22] fk -1.76 Wcut 13.1% on lost 517 fk lost 162 st {'rej': 30, 'end': 0, 'ver': 582, 'unk': 113}

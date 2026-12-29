@@ -1,0 +1,8 @@
+vpy /Users/samsung-pc/MicroduckLab/nav_work/nav/t9/vpy_t9/vpy.so cache False TRUST 0 SHOLD 0 ACQ 0
+0 acquire
+2000 acquire
+4000 acquire
+6000 acquire
+8000 track
+10000 acquire
+done

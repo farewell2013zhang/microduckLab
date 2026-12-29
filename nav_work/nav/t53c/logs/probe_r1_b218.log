@@ -1,0 +1,6 @@
+r1_b218 t42v_l_s218 5255-5320 873 ms/frame []
+contra veto 5303/0 area 9218: see-through (static interior texture) fcon 0.17
+contra veto 5305/0 area 4243: contradicting px 0.01 (7) < 0.15 fcon 0.01
+strict bodies 65, objects 1: [(5255, 5315, 65)]
+object 0: seeds 5255-5315 anchor 5297 track 5255-5320 onset 328.74 (1 estimates [328.74]) stop None -> segment 5255-5320
+ownseg object 0 seed 5296/0 area 1050 borders a mover: own-edge test PASS win30 z29.8 g19.2 grel18.3

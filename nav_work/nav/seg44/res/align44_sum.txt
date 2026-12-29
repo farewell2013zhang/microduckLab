@@ -1,0 +1,9 @@
+t42v_l_s217 n 10586 retries 0 rendered 60 vis40 52 1s
+t42v_l_s218 n 10607 retries 0 rendered 60 vis40 50 1s
+offset -12 ms: full-frame shift median 0.98 p90 8.03 max 17.99 px (n 54), grey diff 34.27
+offset -9 ms: full-frame shift median 0.34 p90 5.54 max 10.25 px (n 55), grey diff 34.19
+offset -6 ms: full-frame shift median 0.13 p90 2.30 max 9.64 px (n 55), grey diff 36.71
+offset -3 ms: full-frame shift median 0.16 p90 2.96 max 9.96 px (n 54), grey diff 34.38
+offset +0 ms: full-frame shift median 0.31 p90 4.54 max 12.03 px (n 55), grey diff 33.54
+offset +6 ms: full-frame shift median 0.86 p90 8.48 max 12.68 px (n 54), grey diff 34.51
+target edge: frames with mask>=40 102 of 120; best-shift px median 1.00 p90 2.21 max 11.3; IoU0 median 0.96; misaligned 7 (drawn as mis_*.jpg)

@@ -1,0 +1,70 @@
+Q3 start Thu Dec 17 20:07:36 PST 2026 g:0.2:3:8:1:strict:30:5:3:6:0.3:1:20
+disk free 37G
+rows 10370 10370 diffs 0 {}
+rows 180 180 diffs 0 {}
+rows 893 893 diffs 0 {}
+SET new base c3c: recs 12 pooled kept3 49.8 fk 62.8 fk2 67.9 | rec-mean kept3 46.1 fk 58.2 AW 45.1 vw 13.5 trk 13.6 gap 10.10s first 16.0s
+| arm | recs | kept3 | fk | fk2 | AW/trk | vw | pooled kept3/fk/fk2 | trk % | gap s | first s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| em43 | 12 | -2.56 [-3.27,-1.87] 0 | -1.87 [-2.50,-1.26] 0 | -0.87 [-1.65,-0.24] 0 | -2.18 [-3.12,-1.40] 12 | -0.60 [-1.40,+0.24] 7 | 47.3/61.0/67.1 | -1.3 | +3.05 | +15.4 |
+### slow-frame AW/trk, twin new: c3c vs em43
+| band | pooled base | pooled arm | rec-mean diff [CI] | tracked frames base/arm |
+|---|---|---|---|---|
+| all | 42.1 | 39.8 | -2.18 [-3.13,-1.41] | 16816/15234 |
+| <60 | 32.1 | 30.6 | -1.43 [-2.27,-0.56] | 11848/11060 |
+| <30 | 31.0 | 29.8 | -1.27 [-2.25,-0.40] | 9021/8459 |
+SET old base c3c: recs 12 pooled kept3 47.7 fk 64.5 fk2 72.7 | rec-mean kept3 46.6 fk 61.8 AW 50.6 vw 14.5 trk 15.1 gap 8.25s first 14.8s
+| arm | recs | kept3 | fk | fk2 | AW/trk | vw | pooled kept3/fk/fk2 | trk % | gap s | first s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| em43 | 12 | -2.60 [-3.22,-2.09] 0 | -1.79 [-2.89,-1.00] 0 | -1.22 [-2.32,-0.52] 0 | -3.56 [-5.09,-2.00] 10 | -0.99 [-1.71,-0.29] 10 | 45.1/63.0/71.9 | -1.8 | +2.96 | +9.8 |
+### slow-frame AW/trk, twin old: c3c vs em43
+| band | pooled base | pooled arm | rec-mean diff [CI] | tracked frames base/arm |
+|---|---|---|---|---|
+| all | 49.7 | 45.8 | -3.56 [-5.12,-2.02] | 18644/16404 |
+| <60 | 40.8 | 36.8 | -3.21 [-5.28,-1.21] | 12396/11257 |
+| <30 | 40.5 | 36.3 | -3.09 [-5.74,-0.41] | 9526/8642 |
+disk free 37G
+chk t43off rc=0
+chk t43on rc=0
+==> t43/res/chkl_off.txt <==
+rows 10597 (live 10597 offline 10597) diffs 0
+
+==> t43/res/chkl_on.txt <==
+rows 10597 (live 10597 offline 10597) diffs 124 first i=192 fields ['bb']
+T43 EMO g:0.2:3:8:1:strict:30:5:3:6:0.3:1:20 {'ms_mean': 3.52, 'ms_p95': 23.71, 'n': 1444, 'births': 82, 'ver': 48, 'unk': 2, 'rej': 3, 'end': 0, 'banned': 13, 'hidden': 155}
+
+### step E: em43 vs c3m3 (pooled base/arm diff [CI])
+| set | n | kept3 | fk | fk2 | AW/trk |
+|---|---|---|---|---|---|
+| simrec | 22 | 94.8/92.2 -2.56 [-5.17,-0.42] | 97.5/95.9 -1.64 [-3.65,+0.00] | 97.0/96.5 -0.57 [-1.42,+0.00] | 2.2/2.2 +0.06 [+0.01,+0.18] |
+| simreal | 18 | 93.3/93.3 +0.00 [+0.00,+0.00] | 97.2/97.2 +0.00 [+0.00,+0.00] | 99.0/99.0 +0.00 [+0.00,+0.00] | 0.1/0.1 +0.00 [+0.00,+0.00] |
+| photo | 24 | 67.2/65.2 -1.98 [-4.31,-0.42] | 74.2/72.1 -2.13 [-5.03,-0.29] | 77.8/75.8 -1.98 [-5.86,+0.00] | 18.5/18.7 +0.18 [-0.27,+0.77] |
+| style | 51 | 53.3/52.3 -1.02 [-2.13,-0.35] | 65.5/64.5 -0.96 [-1.95,-0.32] | 70.5/69.7 -0.79 [-1.47,-0.28] | 25.9/25.1 -0.75 [-1.71,-0.06] |
+| t13c | 100 | 50.9/48.4 -2.49 [-3.33,-1.70] | 65.5/63.1 -2.40 [-3.42,-1.44] | 75.3/73.3 -2.00 [-3.35,-0.84] | 19.5/18.1 -1.41 [-2.45,-0.52] |
+| sim5 | 215 | 66.7/64.9 -1.80 [-2.44,-1.23] | 78.6/77.1 -1.52 [-2.16,-0.93] | 85.1/84.1 -0.99 [-1.58,-0.49] | 13.8/13.1 -0.68 [-1.13,-0.31] |
+| long | 24 | 53.7/51.6 -2.15 [-4.09,-0.72] | 64.6/62.6 -2.05 [-4.40,-0.59] | 67.1/65.6 -1.54 [-4.35,+0.00] | 31.8/30.4 -1.38 [-2.89,-0.21] |
+
+### step S: em43 vs c3m3 (pooled base/arm diff [CI])
+| set | n | kept3 | fk | fk2 | AW/trk |
+|---|---|---|---|---|---|
+| simrec | 22 | 95.2/92.3 -2.89 [-5.77,-0.43] | 98.3/96.2 -2.09 [-4.39,+0.00] | 98.0/97.1 -0.97 [-2.06,+0.00] | 1.4/1.4 +0.04 [+0.00,+0.13] |
+| simreal | 18 | 93.7/93.5 -0.22 [-0.57,+0.00] | 97.9/97.6 -0.24 [-0.62,+0.00] | 99.3/99.2 -0.04 [-0.12,+0.00] | 0.0/0.0 +0.00 [+0.00,+0.00] |
+| photo | 24 | 65.2/63.8 -1.41 [-2.72,-0.42] | 71.8/70.5 -1.26 [-2.53,-0.27] | 74.8/73.7 -1.03 [-2.79,+0.00] | 18.5/18.6 +0.13 [-0.16,+0.40] |
+| style | 51 | 52.3/51.1 -1.24 [-2.13,-0.54] | 63.6/62.4 -1.17 [-1.92,-0.54] | 69.4/68.6 -0.79 [-1.54,-0.20] | 27.8/27.0 -0.78 [-1.64,-0.09] |
+| t13c | 100 | 50.4/48.5 -1.88 [-2.55,-1.28] | 64.2/62.7 -1.48 [-2.25,-0.84] | 71.7/70.8 -0.92 [-1.92,-0.23] | 21.6/20.9 -0.63 [-1.18,-0.12] |
+| sim5 | 215 | 66.2/64.6 -1.64 [-2.23,-1.10] | 77.8/76.5 -1.31 [-1.87,-0.80] | 84.0/83.3 -0.73 [-1.14,-0.36] | 14.7/14.3 -0.43 [-0.71,-0.18] |
+| long | 24 | 52.2/50.3 -1.81 [-3.42,-0.64] | 63.9/62.1 -1.88 [-4.05,-0.51] | 65.7/64.1 -1.63 [-4.35,-0.07] | 34.5/32.0 -2.46 [-4.40,-0.84] |
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t43/draw/lost_t9nf2_l_s37_f8762.jpg (11 frames)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t43/draw/lost_t9nf2_l_s42_f1568.jpg (8 frames)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t43/draw/lost_t9nf2_l_s39_f5452.jpg (8 frames)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t43/draw/lost_t9nf2_l_s37_f682.jpg (8 frames)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t43/draw/lost_t9nf1_l_s37_f8206.jpg (8 frames)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t43/draw/lost_t9nf1_l_s37_f4184.jpg (8 frames)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t43/draw/kept_t9nf1_l_s42_f7973.jpg (110 frames)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t43/draw/kept_t9nb_l_s37_f7572.jpg (108 frames)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t43/draw/kept_t9nf2_l_s42_f7898.jpg (105 frames)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t43/draw/kept_t9nf2_l_s37_f5914.jpg (105 frames)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t43/draw/kept_t9nf12_l_s37_f9908.jpg (100 frames)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t43/draw/kept_t9nf12_l_s39_f9151.jpg (98 frames)
+disk free 35G
+Q3 DONE Fri Dec 18 00:56:59 PST 2026

@@ -1,0 +1,18 @@
+t42v_l_s217 fix Counter({('F', 'unk'): 22, ('F', 'rej'): 9, ('Tm', 'rej'): 2, ('F', 'ok'): 1, ('Tm', 'unk'): 1, ('Ts', 'rej'): 1, ('Ts', 'ok'): 1}) synwin 186 synTwin 28 synT 28 synS 50
+t42v_l_s217 depth frames 151 median depth 0.422119140625
+t42v_l_s217 cases 115 fix E4==online 19 / 37 436s
+t42v_l_s217 windows 114 rows 856 180s
+t42v_l_s218 fix Counter({('F', 'unk'): 24, ('F', 'rej'): 19, ('Tx', 'unk'): 2, ('F', 'replaced'): 2, ('Tm', 'unk'): 2, ('Tm', 'timeout'): 1}) synwin 180 synTwin 21 synT 21 synS 50
+t42v_l_s218 depth frames 166 median depth 0.52880859375
+t42v_l_s218 cases 121 fix E4==online 29 / 50 353s
+t42v_l_s218 windows 118 rows 886 147s
+t42v_l_s233 fix Counter({('F', 'unk'): 8, ('F', 'rej'): 2, ('Tm', 'ok'): 1}) synwin 260 synTwin 61 synT 61 synS 50
+t42v_l_s233 depth frames 131 median depth 0.79296875
+t42v_l_s233 cases 122 fix E4==online 5 / 11 607s
+t42v_l_s233 windows 120 rows 944 216s
+t42v_l_s217 look45b cases 115
+t42v_l_s218 look45b cases 121
+t42v_l_s233 look45b cases 122
+t42v_l_s217 look45b cases 33
+t42v_l_s218 look45b cases 26
+t42v_l_s233 look45b cases 62

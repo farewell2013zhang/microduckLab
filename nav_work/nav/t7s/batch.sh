@@ -1,0 +1,11 @@
+#!/bin/zsh
+# design 055 T7s batch: RUNS="tag:mv:seed:env ..." (env = comma-separated VAR=val, or -) one twin at a time
+cd /Users/samsung-pc/MicroduckLab/nav_work/nav
+for r in ${=RUNS}; do
+  IFS=: read tag mv s ev <<< "$r"
+  df -h / | tail -1
+  ENVV=(); [ "$ev" != "-" ] && ENVV=(${(s:,:)ev})
+  env $ENVV TAG=$tag MV=$mv EXPLORE_S=${EXPLORE_S:-600} ./t7s/run_t7s.sh $s > t7s/runs/log_${tag}_${mv}_s$s.txt 2>&1
+  echo "done $r"
+done
+echo BATCH DONE

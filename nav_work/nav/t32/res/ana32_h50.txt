@@ -1,0 +1,24 @@
+== net be7f: 224 checks, 12 recs
+  S1/truth n=72 outcomes {'mov': 6, 'seg_fail': 21, 'still': 27, 'lost': 18} | held on truth (ov>=0.5) 19/72 (26%); truth<=40k px 13/46 (28%)
+  S1/h2 n=23 outcomes {'still': 10, 'lost': 2, 'mov': 2, 'seg_fail': 9} | held on truth (ov>=0.5) 7/23 (30%); truth<=40k px 6/14 (43%); h2 on at end 15
+  S2/h2 n=67 outcomes {'lost': 16, 'still': 21, 'seg_fail': 21, 'mov': 9} | flags "no mover here" (still/seg_fail) 42/67 (63%); on truth 0
+  S3/h2 n=62 outcomes {'mov': 30, 'still': 19, 'seg_fail': 2, 'lost': 11} | false alarm (still/seg_fail) 21/62 (34%); mov & on truth 24
+  ms/frame (P-core, 1 thread) med 82 p90 157; check (WARM+K frames) med 1.7 s p90 2.9 s
+== net none: 224 checks, 12 recs
+  S1/truth n=72 outcomes {'mov': 9, 'seg_fail': 19, 'still': 25, 'lost': 19} | held on truth (ov>=0.5) 22/72 (31%); truth<=40k px 16/46 (35%)
+  S1/h2 n=23 outcomes {'still': 9, 'lost': 1, 'mov': 4, 'seg_fail': 9} | held on truth (ov>=0.5) 9/23 (39%); truth<=40k px 7/14 (50%); h2 on at end 15
+  S2/h2 n=67 outcomes {'lost': 13, 'mov': 12, 'still': 21, 'seg_fail': 21} | flags "no mover here" (still/seg_fail) 42/67 (63%); on truth 0
+  S3/h2 n=62 outcomes {'mov': 38, 'lost': 10, 'still': 12, 'seg_fail': 2} | false alarm (still/seg_fail) 14/62 (23%); mov & on truth 31
+  ms/frame (P-core, 1 thread) med 87 p90 167; check (WARM+K frames) med 1.9 s p90 3.1 s
+== net surface: 224 checks, 12 recs
+  S1/truth n=72 outcomes {'mov': 16, 'seg_fail': 21, 'still': 23, 'lost': 12} | held on truth (ov>=0.5) 24/72 (33%); truth<=40k px 16/46 (35%)
+  S1/h2 n=23 outcomes {'still': 11, 'mov': 4, 'seg_fail': 8} | held on truth (ov>=0.5) 8/23 (35%); truth<=40k px 7/14 (50%); h2 on at end 15
+  S2/h2 n=67 outcomes {'mov': 16, 'seg_fail': 19, 'lost': 10, 'still': 22} | flags "no mover here" (still/seg_fail) 41/67 (61%); on truth 0
+  S3/h2 n=62 outcomes {'lost': 13, 'mov': 35, 'still': 12, 'seg_fail': 2} | false alarm (still/seg_fail) 14/62 (23%); mov & on truth 28
+  ms/frame (P-core, 1 thread) med 103 p90 177; check (WARM+K frames) med 2.2 s p90 3.3 s
+S1T be7f: held 19 wrong 14 lost 18 seg_fail 21 / 72 | 0-10k n=23 held 9 wrong 10 lost 3 fail 1 ; 10-40k n=23 held 4 wrong 4 lost 10 fail 5 ; 40-k n=26 held 6 wrong 0 lost 5 fail 15
+    drops (lost): {None: 9, 'jumped_off': 1, 'shadow': 8}; held by mov/still: {'mov': 4, 'still': 15}
+S1T none: held 22 wrong 12 lost 19 seg_fail 19 / 72 | 0-10k n=23 held 9 wrong 6 lost 6 fail 2 ; 10-40k n=23 held 7 wrong 6 lost 8 fail 2 ; 40-k n=26 held 6 wrong 0 lost 5 fail 15
+    drops (lost): {'shadow': 9, None: 8, 'jumped_off': 2}; held by mov/still: {'mov': 6, 'still': 16}
+S1T surface: held 24 wrong 15 lost 12 seg_fail 21 / 72 | 0-10k n=23 held 7 wrong 11 lost 3 fail 2 ; 10-40k n=23 held 9 wrong 3 lost 7 fail 4 ; 40-k n=26 held 8 wrong 1 lost 2 fail 15
+    drops (lost): {'shadow': 9, None: 3}; held by mov/still: {'mov': 10, 'still': 14}

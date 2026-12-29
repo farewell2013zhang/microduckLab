@@ -1,0 +1,11 @@
+params {'S_HI': 6.0, 'C_MIN': 2.0, 'NPIX': 6, 'PROB_PX': 8.0, 'PROB_ROT': 0.15, 'TENT': 1}
+0 search
+1000 search
+2000 search
+3000 search
+4000 search
+5000 search
+6000 search
+7000 search
+8000 search
+9000 search

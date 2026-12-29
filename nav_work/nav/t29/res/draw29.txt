@@ -1,0 +1,8 @@
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t29/draw/step1/wrong_net_W230_t9f1_l_s39_f6248.jpg e 4.692 q99 21.053 turn 4.64 deg ToF nc7 fl4 hit2 still0 mov2 dmin0.95
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t29/draw/step1/wrong_chain_W163_t9f1_l_s37_f2560.jpg e 5.527 q99 8.32 turn 0.24 deg ToF nc0 fl0 hit0 still0 mov0 dminNone
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t29/draw/step1/wrong_mem_W151_t9b_l_s39_f1134.jpg e 8.199 q99 19.197 turn 3.08 deg ToF nc12 fl6 hit6 still0 mov0 dmin0.87
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t29/draw/step1/wrong_chain_W138_t9f12_l_s39_f378.jpg e 82.137 q99 107.256 turn 0.41 deg ToF nc0 fl0 hit0 still0 mov0 dminNone
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t29/draw/step1/wrong_mem_W126_t9f2_l_s42_f912.jpg e 4.241 q99 3.406 turn 3.91 deg ToF nc0 fl0 hit0 still0 mov0 dminNone
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t29/draw/step1/right_net_ON17_t9b_l_s39_f922.jpg e 55.828 q99 14.558 turn 1.44 deg ToF nc0 fl0 hit0 still0 mov0 dminNone
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t29/draw/step1/right_net_ON18_t9b_l_s39_f7180.jpg e 50.098 q99 58.5 turn 1.23 deg ToF nc8 fl8 hit0 still0 mov0 dminNone
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t29/draw/step1/right_chain_ON17_t9f1_l_s37_f7896.jpg e 7.177 q99 65.875 turn 1.95 deg ToF nc13 fl12 hit1 still0 mov0 dmin2.44

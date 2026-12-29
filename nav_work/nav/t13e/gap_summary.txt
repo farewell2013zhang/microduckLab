@@ -1,0 +1,29 @@
+T13e step 1 - twin vs vision-sim gap at the net input (160x90). Scripts: gap_stats.py, diag_tx.py, diag_miss.py, diag_fp.py,
+diag_rot.py, diag_reg.py, regfix.py (all diagnostic; twin val clips 1007/1008/1024/1025 only, never trained).
+
+A. Image statistics (median per frame; res/gap_stats.json)        twin   old    gen    t7f    t7t    t13c
+   luminance mean                                                  156    95     90     88     104    97
+   luminance std (contrast)                                        51     24     34     29     34     41
+   p98                                                             216    138    141    143    167    181
+   pixels with a channel > 250 (clipping)                          27%    0      0      0      0      0.6%
+   colour cast (B-G)/mean                                          -.21   .02    .01    .04    .01    -.08
+   mover saturation                                                .94    .52    .45    .43    .47    .65
+   mover vs ring colour contrast (Lab dE)                          87     46     51     41     41     59
+   mover inner edge share                                          .08    .30    .20    .24    .26    .15
+   sharpness hf ratio / edge density / shading share               same range (.18/.07/.81 vs .17-.19/.05-.08/.78-.86)
+   noise (after JPEG + 4x area down)                               ~0 in both (the val noise is added on top)
+B. Test-time transforms (Be7f moving AP): twin none .242, darker x0.6 .202, gamma 1.6 .192, desat .232, grey-world .227, blur .228
+   -> no global photometric factor explains the twin gap. Sim: genval .746 -> brighter x1.65 .657, clip .693, sat x1.6 .717
+   -> the net is NOT robust to over-exposure (worth randomising, but not the twin gap).
+C. Net behaviour (Be7f, calibrated argmax): mover recall twin .42 vs t13cval .36 / genval .52 (similar; small movers < 150 px
+   worse: .10-.27); background FP twin 4.5 % vs sim 0.6-0.9 % (5-7x), spread over the whole frame (far from mover 4.1 %,
+   frames without mover 5.5 %), worst frames 45-51 % (whole walls / columns / floor). Twin FP grows with the camera's rotation
+   per frame: 1.4 % (<0.5 deg) -> 5.9 % (1.5-3 deg); sim stays 0.1-2 %. Not explained by baseline length.
+D. Cause: the twin clips' camera steps do not match their pictures. Carried-frame registration residual (phase correlation,
+   frames with >= 1 deg rotation): twin median 1.65 px / p90 6.5 px vs t13c 0.46 / 1.28; picture-estimated step error
+   twin sd ~1.2 deg at fast turns (18 % of the rotation) vs datagen 5-7 %. Constant errors ruled out: focal x0.93/1.07,
+   rotation scale x0.9/1.1, time offset +-0.5 / +-1 frame all same or worse. Correcting each step from the pictures
+   (regfix.py, diagnostic only): twin bg FP 3.9 % -> 1.3 %, twinval AP Be7f .242 -> .369, Ct13g1e2 .299 -> .417.
+=> Main gap factor = per-step camera-step (pose vs picture) error ~3x larger than the datagen sensor model; second: content
+   (plain saturated small movers, flat high-contrast scenes, over-exposure). A real robot's IMU/encoder-to-exposure timing
+   will also be off -> randomise step errors in training (GEOX) + exposure/saturation/contrast (AUGX).

@@ -1,0 +1,30 @@
+
+## t34s: 24 seeds
+| truth | kept3 | fk | AW/trk | vw | kept3 frames | vis frames |
+|---|---|---|---|---|---|---|
+| old | 45.8 (46.0) | 59.1 (59.1) | 72.5 (78.6) | 24.3 (24.7) | 26610 | 33426 |
+| oldL | 47.9 (48.0) | 59.1 (59.1) | 75.6 (81.2) | 22.3 (22.3) | 24430 | 24430 |
+| mask | 44.0 (43.9) | 56.0 (55.5) | 72.8 (78.8) | 26.6 (27.7) | 28319 | 35931 |
+| maskL | 45.9 (45.7) | 56.0 (55.5) | 75.8 (81.3) | 24.8 (25.4) | 26238 | 26238 |
+huge (old kept3 frames with w>360 or h>640): {"k3_old": 26610, "huge_k3": 9795, "huge_vis_mask": 9511, "huge_hidden_mask": 284, "huge_nopose": 0, "on_old": 4704, "on_mask": 4593, "on_to_off": 250, "off_to_on": 139, "on_mask_L": 4039, "notarget_L": 1451}
+all-frame flips old->mask: {"n": 251982, "nopose": 3228, "vis_old_only": 744, "vis_mask_only": 3249, "on_old_only": 447, "on_mask_only": 329, "trk_nopose": 6}
+
+## t42f: 24 seeds
+| truth | kept3 | fk | AW/trk | vw | kept3 frames | vis frames |
+|---|---|---|---|---|---|---|
+| old | 37.9 (39.0) | 51.0 (52.5) | 59.2 (61.5) | 17.9 (17.8) | 29394 | 36010 |
+| oldL | 40.5 (41.6) | 51.0 (52.5) | 62.7 (64.4) | 15.7 (15.1) | 27136 | 27136 |
+| mask | 37.2 (38.6) | 49.8 (52.0) | 59.5 (61.8) | 19.5 (19.2) | 31077 | 38443 |
+| maskL | 39.6 (41.2) | 49.8 (52.0) | 62.8 (64.5) | 17.4 (16.3) | 28736 | 28736 |
+huge (old kept3 frames with w>360 or h>640): {"k3_old": 29394, "huge_k3": 10689, "huge_vis_mask": 10450, "huge_hidden_mask": 239, "huge_nopose": 0, "on_old": 4390, "on_mask": 4302, "on_to_off": 156, "off_to_on": 68, "on_mask_L": 4043, "notarget_L": 1313}
+all-frame flips old->mask: {"n": 253349, "nopose": 3238, "vis_old_only": 816, "vis_mask_only": 3249, "on_old_only": 282, "on_mask_only": 200, "trk_nopose": 6}
+
+## t42g: 24 seeds
+| truth | kept3 | fk | AW/trk | vw | kept3 frames | vis frames |
+|---|---|---|---|---|---|---|
+| old | 36.2 (36.6) | 49.3 (50.4) | 67.6 (74.0) | 22.8 (24.2) | 25373 | 30857 |
+| oldL | 38.8 (39.1) | 49.3 (50.4) | 69.8 (76.5) | 21.3 (21.9) | 23475 | 23475 |
+| mask | 35.7 (36.2) | 47.3 (48.7) | 67.5 (74.1) | 23.5 (25.6) | 26834 | 33098 |
+| maskL | 38.2 (38.6) | 47.3 (48.7) | 69.6 (76.4) | 21.8 (23.0) | 24944 | 24944 |
+huge (old kept3 frames with w>360 or h>640): {"k3_old": 25373, "huge_k3": 9115, "huge_vis_mask": 8868, "huge_hidden_mask": 247, "huge_nopose": 0, "on_old": 3364, "on_mask": 3316, "on_to_off": 118, "off_to_on": 70, "on_mask_L": 3175, "notarget_L": 1066}
+all-frame flips old->mask: {"n": 252983, "nopose": 3232, "vis_old_only": 837, "vis_mask_only": 3078, "on_old_only": 260, "on_mask_only": 225, "trk_nopose": 58}

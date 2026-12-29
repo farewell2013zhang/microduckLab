@@ -1,0 +1,204 @@
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+# t53 evaluation, set simall_NEW_nd (vs59seq_carpet_rolling_s300 + vs59seq_plain_crossing_s300 + vs59seq_pulsing_light_circle_s300 + vs59seq_pulsing_light_wood_s300 + vs59seq_stop_and_go_s300 + vs59seq_tile_approach_s301 + vs59seq_tile_fast_s301 + vs59seq_walker_on_wood_s300 + vs59seq_wood_circle_s300 + vs59seq_wood_fast_s300 + vs59hld_camo_wood_s303 + vs59hld_camo_wood_s304 + vs59hld_capsule_carpet_s303 + vs59hld_capsule_carpet_s304 + vs59hld_cylinder_tile_pulsing_s303 + vs59hld_cylinder_tile_pulsing_s304 + vs59hld_rival_on_wood_s303 + vs59hld_rival_on_wood_s304 + vs59hld_stop_and_go_wood_s303 + vs59hld_stop_and_go_wood_s304 + vs59hld_walker_on_tile_s303 + vs59hld_walker_on_tile_s304 + vs59rea_bedroom_carpet_walker_s310 + vs59rea_bedroom_carpet_walker_s320 + vs59rea_bedroom_carpet_walker_s321 + vs59rea_boxes_tile_cardboard_s310 + vs59rea_boxes_tile_cardboard_s320 + vs59rea_boxes_tile_cardboard_s321 + vs59rea_hall_wood_window_s310 + vs59rea_hall_wood_window_s320 + vs59rea_hall_wood_window_s321 + vs59rea_kitchen_tile_exposure_s310 + vs59rea_kitchen_tile_exposure_s320 + vs59rea_kitchen_tile_exposure_s321 + vs59rea_office_grey_clutter_s310 + vs59rea_office_grey_clutter_s320 + vs59rea_office_grey_clutter_s321 + vs59rea_room_wood_ball_s310 + vs59rea_room_wood_ball_s320 + vs59rea_room_wood_ball_s321 + vs59pho_s9000 + vs59pho_s9001 + vs59pho_s9002 + vs59pho_s9003 + vs59pho_s9004 + vs59pho_s9005 + vs59pho_s9006 + vs59pho_s9007 + vs59pho_s9008 + vs59pho_s9009 + vs59pho_s9010 + vs59pho_s9011 + vs59phg_s9100 + vs59phg_s9101 + vs59phg_s9102 + vs59phg_s9103 + vs59phg_s9104 + vs59phg_s9105 + vs59phg_s9106 + vs59phg_s9107 + vs59phg_s9108 + vs59phg_s9109 + vs59phg_s9110 + vs59phg_s9111); frozen detector seg53+con53 (T51 base) {'X': {'TRAJ2': 1, 'TNONE': 1, 'BIGZONE': 1}, 'X9': {'TRAJ3': 1, 'WINU': 2, 'BORDER': 1, 'SIZEK': 0.07, 'OWN': 2, 'JIT': 8.0, 'ZSH': 3, 'ZSHM': 6, 'CARRYZ': 1, 'INT': 1, 'LRING': 1, 'RRMAX': 10.5, 'PKT': 1}, 'CX': {'CHAIN': 3}, 'PS': {'OKN': 0, 'STOPF': 1, 'LINKGAP2': 8, 'BANC': 1, 'LDIR': 1, 'OWNSEG': 1, 'ANCH': 1}} on ref47/ref46 BM=5, one run; windows +-2 s context, segment logic
+
+ms per frame (half res, M1 Python, 1 thread, nice, 2 processes in parallel; incl. ~20 DIS flows ~600 ms + bodies/segment ~30 ms): mean 1199, chunk range 714-3819 (n chunks 64, frames 10674)
+
+## window 0.5 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 353 | 141 (40 %) |
+| synT: case point covered by a mover region | 353 | 0 % |
+| synS still points 'move' (covered by a mover region) | 95 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 0 | 0 / 0 |
+| all wrong fixations (F): 'move' | 0 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 0 | 0 (0 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 0 | 0 (0 %) / nan |
+| full-frame: recall (windows with target visible+moving) | 363 | 143 (39 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 448 | 0.06 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 116/254 / 0/0 / 25/99 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 116/258 / 0/0 / 27/105 |
+| synT found, s233 only | 0 | 0 % |
+
+## window 1.0 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 353 | 150 (42 %) |
+| synT: case point covered by a mover region | 353 | 0 % |
+| synS still points 'move' (covered by a mover region) | 95 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 0 | 0 / 0 |
+| all wrong fixations (F): 'move' | 0 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 0 | 0 (0 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 0 | 0 (0 %) / nan |
+| full-frame: recall (windows with target visible+moving) | 364 | 158 (43 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 448 | 0.07 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 122/254 / 0/0 / 28/99 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 130/269 / 0/0 / 28/95 |
+| synT found, s233 only | 0 | 0 % |
+
+## outline and segment metrics (all evaluated frames counted once; truth = seg44 mask, half res)
+
+| metric | value |
+|---|---|
+| outline IoU vs seg44 mask, frames hit (visible mask >= 300 px, moving > 0.1 m/s), n=2001: median / p10 / min | 0.620 / 0.274 / 0.029 |
+| same, misses counted as IoU 0 (n=5440): median / p10 | 0.000 / 0.000 |
+| rule (a) spin-in-place frames (|yaw| > 15 deg/s, translation <= 0.1 m/s, mask >= 40 px): detected (right) / total (misses neutral) | 0/0 |
+| frames with a WRONG still-target flag (rule 5: before the start by > 3 frames or never moved; <= 3 s after a stop is OK) / still frames | 0/183 |
+| truth mover segments (>= 5 visible-moving frames, not cut by chunk border) / detected | 94 / 43 |
+| start error (detected first hit - truth onset, frames; segments with a real onset, n=8): median / p10 / p90 / within +-3 | 0 / 0 / 0 / 100 % |
+| end error (truth last - detected last hit, frames; real stops, n=6): median / p90 | 0 / 12 |
+| middle-frame misses (visible >= 300 px frames between first and last hit) | 385/2386 (16.1 %), segments with any miss 14/43 |
+| frames hit / all visible-moving frames (>= 300 px, > 0.1 m/s) | 2001/5440 (36.8 %) |
+| flags before the onset (still target, 4-15 frames before the segment) | 0 frames |
+
+## absolute bar (no comparison; any criterion below 100 % = FAIL, discard)
+
+| criterion | pass | rate |
+|---|---|---|
+| 1. 0 false movers while nothing moves (windows without a visible moving target, both window lengths) | 94/94 | 100.0 % |
+| 1b. no wrong still-target flag (rule 5 + rule a: spinning in place counts as moving) (frames) | 183/183 | 100.0 % |
+| 1c. 0 leak blobs (false-pixel blobs >= 30 half px outside truth dilated 3 px): frames with blobs 425/6834 evaluated frames, 28 events, 427 blob-frames (pass = frames without blobs) | 6409/6834 | 93.8 % |
+| 2. every visible moving segment found | 43/94 | 45.7 % |
+| 3. start within <= 3 frames of the truth onset | 8/8 | 100.0 % |
+| 4. at most 2 frames missed at the stop/end | 31/43 | 72.1 % |
+| 5. 0 misses on middle frames (segments) | 29/43 | 67.4 % |
+| 6. outline IoU median >= 0.7 (all hit frames) | 0/1 | 0.0 % |
+
+OVERALL: FAIL
+
+## too near (user rule 2026-12-20)
+
+vs59seq_carpet_rolling_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_carpet_rolling_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_plain_crossing_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_plain_crossing_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_pulsing_light_circle_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_pulsing_light_circle_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_pulsing_light_wood_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_pulsing_light_wood_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_stop_and_go_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_stop_and_go_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_tile_approach_s301: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_tile_approach_s301: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_tile_fast_s301: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_tile_fast_s301: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_walker_on_wood_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_walker_on_wood_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_wood_circle_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_wood_circle_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_wood_fast_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_wood_fast_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_camo_wood_s303: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_camo_wood_s303: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_camo_wood_s304: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_camo_wood_s304: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_capsule_carpet_s303: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_capsule_carpet_s303: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_capsule_carpet_s304: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_capsule_carpet_s304: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_cylinder_tile_pulsing_s303: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_cylinder_tile_pulsing_s303: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_cylinder_tile_pulsing_s304: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_cylinder_tile_pulsing_s304: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_rival_on_wood_s303: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_rival_on_wood_s303: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_rival_on_wood_s304: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_rival_on_wood_s304: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_stop_and_go_wood_s303: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_stop_and_go_wood_s303: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_stop_and_go_wood_s304: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_stop_and_go_wood_s304: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_walker_on_tile_s303: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_walker_on_tile_s303: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_walker_on_tile_s304: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_walker_on_tile_s304: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_bedroom_carpet_walker_s310: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_bedroom_carpet_walker_s310: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_bedroom_carpet_walker_s320: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_bedroom_carpet_walker_s320: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_bedroom_carpet_walker_s321: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_bedroom_carpet_walker_s321: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_boxes_tile_cardboard_s310: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_boxes_tile_cardboard_s310: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_boxes_tile_cardboard_s320: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_boxes_tile_cardboard_s320: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_boxes_tile_cardboard_s321: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_boxes_tile_cardboard_s321: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_hall_wood_window_s310: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_hall_wood_window_s310: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_hall_wood_window_s320: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_hall_wood_window_s320: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_hall_wood_window_s321: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_hall_wood_window_s321: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_kitchen_tile_exposure_s310: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_kitchen_tile_exposure_s310: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_kitchen_tile_exposure_s320: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_kitchen_tile_exposure_s320: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_kitchen_tile_exposure_s321: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_kitchen_tile_exposure_s321: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_office_grey_clutter_s310: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_office_grey_clutter_s310: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_office_grey_clutter_s320: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_office_grey_clutter_s320: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_office_grey_clutter_s321: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_office_grey_clutter_s321: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_room_wood_ball_s310: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_room_wood_ball_s310: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_room_wood_ball_s320: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_room_wood_ball_s320: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_room_wood_ball_s321: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_room_wood_ball_s321: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59pho_s9000: camera inside the mover box (+-2) excludes 0 run frames
+vs59pho_s9000: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59pho_s9001: camera inside the mover box (+-2) excludes 0 run frames
+vs59pho_s9001: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59pho_s9002: camera inside the mover box (+-2) excludes 0 run frames
+vs59pho_s9002: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59pho_s9003: camera inside the mover box (+-2) excludes 0 run frames
+vs59pho_s9003: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59pho_s9004: camera inside the mover box (+-2) excludes 0 run frames
+vs59pho_s9004: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59pho_s9005: camera inside the mover box (+-2) excludes 0 run frames
+vs59pho_s9005: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59pho_s9006: camera inside the mover box (+-2) excludes 0 run frames
+vs59pho_s9006: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59pho_s9007: camera inside the mover box (+-2) excludes 0 run frames
+vs59pho_s9007: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59pho_s9008: camera inside the mover box (+-2) excludes 0 run frames
+vs59pho_s9008: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59pho_s9009: camera inside the mover box (+-2) excludes 0 run frames
+vs59pho_s9009: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59pho_s9010: camera inside the mover box (+-2) excludes 0 run frames
+vs59pho_s9010: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59pho_s9011: camera inside the mover box (+-2) excludes 0 run frames
+vs59pho_s9011: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9100: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9100: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9101: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9101: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9102: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9102: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9103: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9103: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9104: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9104: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9105: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9105: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9106: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9106: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9107: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9107: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9108: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9108: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9109: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9109: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9110: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9110: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9111: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9111: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+
+NEW wrong frames {'false': 254, 'spill': 425, 'miss': 3439, 'spill_major': 421, 'spill_minor': 4} /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/res/sets/wrong_simall_NEW_nd.txt

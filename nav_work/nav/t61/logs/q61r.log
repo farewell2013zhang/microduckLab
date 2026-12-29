@@ -1,0 +1,21 @@
+start Fri Dec 25 22:27:32 PST 2026
+render y61a_l_s601 start Fri Dec 25 22:27:32 PST 2026
+render+conv y61a_l_s601 done Fri Dec 25 22:39:22 PST 2026 y61a_l_s601 frames 1500 windows 85 animal-visible frames 386 visible-moving 135 neutral px mean % 8.8
+render y61b_l_s602 start Fri Dec 25 22:39:22 PST 2026
+render+conv y61b_l_s602 done Fri Dec 25 22:52:45 PST 2026 y61b_l_s602 frames 1500 windows 85 animal-visible frames 437 visible-moving 100 neutral px mean % 12.2
+render y61c_l_s603 start Fri Dec 25 22:52:45 PST 2026
+render+conv y61c_l_s603 done Fri Dec 25 23:06:41 PST 2026 y61c_l_s603 frames 1500 windows 85 animal-visible frames 524 visible-moving 154 neutral px mean % 7.5
+render y61d_l_s604 start Fri Dec 25 23:06:41 PST 2026
+render+conv y61d_l_s604 done Fri Dec 25 23:21:01 PST 2026 y61d_l_s604 frames 1500 windows 85 animal-visible frames 0 visible-moving 0 neutral px mean % 14.3
+render y61e_l_s605 start Fri Dec 25 23:21:01 PST 2026
+render+conv y61e_l_s605 done Fri Dec 25 23:35:49 PST 2026 y61e_l_s605 frames 1500 windows 85 animal-visible frames 260 visible-moving 124 neutral px mean % 12.0
+render y61f_l_s606 start Fri Dec 25 23:35:49 PST 2026
+render+conv y61f_l_s606 done Fri Dec 25 23:50:50 PST 2026 y61f_l_s606 frames 1500 windows 85 animal-visible frames 548 visible-moving 183 neutral px mean % 37.1
+render y61g_l_s607 start Fri Dec 25 23:50:50 PST 2026
+render+conv y61g_l_s607 done Sat Dec 26 00:05:29 PST 2026 y61g_l_s607 frames 1500 windows 85 animal-visible frames 0 visible-moving 0 neutral px mean % 17.3
+render y61h_l_s608 start Sat Dec 26 00:05:29 PST 2026
+render+conv y61h_l_s608 done Sat Dec 26 00:20:15 PST 2026 y61h_l_s608 frames 1500 windows 85 animal-visible frames 497 visible-moving 149 neutral px mean % 7.2
+/dev/disk3s1s1   460Gi    10Gi    40Gi    21%    426k  418M    0%   /
+662M	root
+134M	truth
+DONE Sat Dec 26 00:20:16 PST 2026

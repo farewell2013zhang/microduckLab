@@ -1,0 +1,23 @@
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:155: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9nb_l_s37 t=954 500 frames 0.081 s/f
+t9nb_l_s37 t=1856 1000 frames 0.077 s/f
+t9nb_l_s37 t=2535 1500 frames 0.087 s/f
+t9nb_l_s37 t=3091 2000 frames 0.083 s/f
+t9nb_l_s37 t=3625 2500 frames 0.090 s/f
+t9nb_l_s37 t=4202 3000 frames 0.081 s/f
+t9nb_l_s37 t=4777 3500 frames 0.089 s/f
+t9nb_l_s37 t=5332 4000 frames 0.079 s/f
+t9nb_l_s37 t=5883 4500 frames 0.086 s/f
+t9nb_l_s37 t=6452 5000 frames 0.086 s/f
+t9nb_l_s37 t=7027 5500 frames 0.063 s/f
+t9nb_l_s37 t=7812 6000 frames 0.071 s/f
+t9nb_l_s37 t=8629 6500 frames 0.075 s/f
+t9nb_l_s37 t=9411 7000 frames 0.071 s/f
+t9nb_l_s37 t=9944 7500 frames 0.087 s/f
+t9nb_l_s37 pass1 623.7 s
+t9nb_l_s37 pass2 507.5 s states [5477, 1279, 514, 440, 2470]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:155: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9nf2_l_s42 t=990 500 frames 0.090 s/f
+t9nf2_l_s42 t=1998 1000 frames 0.089 s/f

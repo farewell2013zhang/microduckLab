@@ -1,0 +1,35 @@
+/dev/disk3s1s1   460Gi    10Gi    41Gi    21%    426k  434M    0%   /
+restarted
+camera heading rows fed: 1407
+camera floor rows fed: 1411
+slam: 72 nodes, 52 loop edges of 58 matches, slam us median Some(15.625) max Some(42354.75)
+vmh_live 1411 frames, 14.1 ms/frame floor 34.8 ms/frame
+== gf_s8L3:     1407 camera rows
+== gf_s8L3.jsonl: 1036 s, walked 144.0 m, goals 61; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 19, ('frontier', 'loop_return'): 8, ('loop', 'loop'): 8, ('frontier', 'seen'): 18, ('loop', 'noloop'): 1, ('look', 'looked'): 1, ('try', 'try_fail'): 3, ('retry_home', 'reached'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 95.5%  |  obstacle cells 6953: within 5 cm 70.4%, true wall edge covered 98.6%, clusters<=3 75 (46 false)
+  frontiers left unreachable at the end 1, goals on the tight route 5
+  stair hole marked 100%, false drop cells 41  |  nodes 72, loops 52
+  node error after fit mean 4.7 max 11.9 cm, heading mean 1.3 max 9.9 deg; tied at node 0 mean 13.0 max 30.3 cm
+  gf_s8L3.jsonl: frames 13985 (1046 s), walked 146.2 m, goals reached 2/61, collision events 0 (0 frames) at t=[], vnav time per frame median 116 us max 47019 us
+  static: min clearance 2.9 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 4
+  under overhang (bottom >= 0.32 m: ['off_desk']): events 5 (169 frames)
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+  /Users/samsung-pc/MicroduckLab/nav_work/nav/g/gf_s8L3_cov.png
+/dev/disk3s1s1   460Gi    10Gi    41Gi    21%    426k  433M    0%   /
+restarted
+camera heading rows fed: 1077
+camera floor rows fed: 1081
+slam: 56 nodes, 38 loop edges of 41 matches, slam us median Some(15.875) max Some(57661.5)
+vmh_live 1081 frames, 14.0 ms/frame floor 35.6 ms/frame
+== gf_s9L3:     1077 camera rows
+== gf_s9L3.jsonl: 794 s, walked 111.4 m, goals 49; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 16, ('frontier', 'seen'): 10, ('frontier', 'loop_return'): 7, ('loop', 'noloop'): 3, ('loop', 'loop'): 4, ('frontier', 'timeout'): 2, ('look', 'looked'): 1, ('try', 'try_fail'): 3, ('retry_home', 'reached'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 82.9%  |  obstacle cells 6147: within 5 cm 68.5%, true wall edge covered 93.7%, clusters<=3 91 (52 false)
+  frontiers left unreachable at the end 3, goals on the tight route 1
+  stair hole marked 99%, false drop cells 44  |  nodes 56, loops 38
+  node error after fit mean 5.3 max 20.7 cm, heading mean 1.5 max 7.3 deg; tied at node 0 mean 16.0 max 39.3 cm
+  gf_s9L3.jsonl: frames 10549 (797 s), walked 113.1 m, goals reached 1/49, collision events 0 (0 frames) at t=[], vnav time per frame median 114 us max 57789 us
+  static: min clearance 4.5 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  under overhang (bottom >= 0.32 m: ['off_desk']): events 0 (0 frames)
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+  /Users/samsung-pc/MicroduckLab/nav_work/nav/g/gf_s9L3_cov.png
+GF DONE

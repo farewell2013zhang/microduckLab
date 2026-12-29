@@ -1,0 +1,15 @@
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t26c/mover_l_s139.json leash 5.0 start [-3.175, -0.4249999999999998] grid 180 140 walk share 0.38 zone d 0.94
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t26c/mover_l_s140.json leash 5.0 start [-0.3250000000000002, 0.7750000000000004] grid 180 140 walk share 0.38 zone d 1.68
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t26c/mover_l_s141.json leash 5.0 start [0.9250000000000007, -2.275] grid 180 140 walk share 0.38 zone d 0.65
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t26c/mover_l_s142.json leash 5.0 start [-3.175, -0.4249999999999998] grid 180 140 walk share 0.38 zone d 0.34
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t26c/mover_l_s143.json leash 5.0 start [0.07500000000000018, 2.625] grid 180 140 walk share 0.38 zone d 1.26
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t26c/mover_l_s144.json leash 5.0 start [-1.6749999999999998, -1.375] grid 180 140 walk share 0.38 zone d 0.42
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t26c/mover_l_s145.json leash 5.0 start [-2.025, -1.825] grid 180 140 walk share 0.38 zone d 1.28
+146 -0.47,1.99,-44 skip: zone distance 0.27
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t26c/mover_l_s147.json leash 5.0 start [0.025000000000000355, -0.4249999999999998] grid 180 140 walk share 0.38 zone d 0.43
+148 -3.25,-2.21,18 skip: zone distance 0.25
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t26c/mover_l_s149.json leash 5.0 start [-0.3250000000000002, -1.625] grid 180 140 walk share 0.38 zone d 0.54
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t26c/mover_l_s150.json leash 5.0 start [3.625, -0.625] grid 180 140 walk share 0.38 zone d 2.27
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t26c/mover_l_s151.json leash 5.0 start [-1.4749999999999996, -2.275] grid 180 140 walk share 0.38 zone d 2.72
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t26c/mover_l_s152.json leash 5.0 start [3.625, 0.6749999999999998] grid 180 140 walk share 0.38 zone d 2.00
+OK [139, 140, 141, 142, 143, 144, 145, 147, 149, 150, 151, 152]

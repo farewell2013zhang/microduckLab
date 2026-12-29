@@ -1,0 +1,24 @@
+map corners 200
+f52 drift 0.40 m -18.4 deg -> after 0.10 m 2.7 deg; matches 5.0 (2nd 4.0), image edges 26; at the true correction 1.0
+f52 drift 0.06 m +16.5 deg -> after 0.21 m 7.1 deg; matches 6.5 (2nd 5.0), image edges 26; at the true correction 1.0
+f852 drift 0.39 m +1.7 deg -> after 0.56 m 5.0 deg; matches 11.5 (2nd 11.0), image edges 28; at the true correction 7.0
+f852 drift 0.48 m -19.9 deg -> after 0.34 m 7.7 deg; matches 10.5 (2nd 10.0), image edges 28; at the true correction 7.0
+f1652 drift 0.46 m +9.2 deg -> after 0.07 m 4.2 deg; matches 5.5 (2nd 4.5), image edges 29; at the true correction 2.0
+f1652 drift 0.21 m +1.7 deg -> after 0.04 m 1.2 deg; matches 5.5 (2nd 5.0), image edges 29; at the true correction 2.0
+f2452 drift 0.27 m -18.9 deg -> after 0.03 m 0.8 deg; matches 12.5 (2nd 12.5), image edges 19; at the true correction 8.0
+f2452 drift 0.18 m +5.9 deg -> after 0.03 m 0.8 deg; matches 12.5 (2nd 12.5), image edges 19; at the true correction 8.0
+f3252 drift 0.39 m +19.9 deg -> after 0.16 m 3.8 deg; matches 3.0 (2nd 2.0), image edges 14; at the true correction 2.5
+f3252 drift 0.50 m +6.0 deg -> after 0.57 m 14.5 deg; matches 3.0 (2nd 3.0), image edges 14; at the true correction 2.5
+f4052 drift 0.41 m -14.6 deg -> after 0.17 m 34.7 deg; matches 13.5 (2nd 13.0), image edges 58; at the true correction 6.0
+f4052 drift 0.42 m -7.6 deg -> after 1.15 m 19.6 deg; matches 20.0 (2nd 18.5), image edges 58; at the true correction 6.0
+f4852 drift 0.35 m +17.4 deg -> after 0.24 m 25.7 deg; matches 26.5 (2nd 24.5), image edges 48; at the true correction 10.5
+f4852 drift 0.30 m -7.1 deg -> after 0.93 m 2.7 deg; matches 17.0 (2nd 16.0), image edges 48; at the true correction 10.5
+f5652 drift 0.39 m -4.3 deg -> after 10471.48 m 101.4 deg; matches 7.0 (2nd 7.0), image edges 32; at the true correction 3.5
+f5652 drift 0.47 m +4.9 deg -> after 23392.87 m 138.7 deg; matches 7.0 (2nd 7.0), image edges 32; at the true correction 3.5
+f6452 drift 0.14 m +11.5 deg -> after 0.41 m 9.3 deg; matches 14.0 (2nd 12.0), image edges 59; at the true correction 5.0
+f6452 drift 0.24 m -17.7 deg -> after 0.41 m 10.2 deg; matches 14.5 (2nd 12.5), image edges 59; at the true correction 5.0
+f7252 drift 0.29 m -2.0 deg -> after 0.06 m 1.3 deg; matches 5.5 (2nd 4.0), image edges 42; at the true correction 2.0
+f7252 drift 0.45 m -17.9 deg -> after 0.08 m 2.1 deg; matches 4.5 (2nd 3.5), image edges 42; at the true correction 2.0
+f8052 drift 0.32 m -16.4 deg -> after 0.25 m 5.1 deg; matches 5.5 (2nd 3.0), image edges 28; at the true correction 1.0
+f8052 drift 0.38 m +6.9 deg -> after 0.13 m 1.1 deg; matches 4.5 (2nd 3.5), image edges 28; at the true correction 1.0
+ALL 22: corrected (< 15 cm, < 3 deg) 32%; worse than before 41%; after pos median 0.23 m, yaw median 5.0 deg

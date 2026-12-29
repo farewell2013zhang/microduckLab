@@ -1,0 +1,113 @@
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+# t53 evaluation, set sim_held_T47 (vs59hld_camo_wood_s303 + vs59hld_camo_wood_s304 + vs59hld_capsule_carpet_s303 + vs59hld_capsule_carpet_s304 + vs59hld_cylinder_tile_pulsing_s303 + vs59hld_cylinder_tile_pulsing_s304 + vs59hld_rival_on_wood_s303 + vs59hld_rival_on_wood_s304 + vs59hld_stop_and_go_wood_s303 + vs59hld_stop_and_go_wood_s304 + vs59hld_walker_on_tile_s303 + vs59hld_walker_on_tile_s304); frozen detector seg53+con53 (T51 base) {'X': {'TRAJ2': 1, 'TNONE': 1, 'BIGZONE': 1}, 'X9': {'TRAJ3': 1, 'WINU': 2, 'BORDER': 1, 'SIZEK': 0.07, 'OWN': 2, 'JIT': 8.0, 'ZSH': 3, 'ZSHM': 6, 'CARRYZ': 1, 'INT': 1, 'LRING': 1, 'RRMAX': 10.5, 'PKT': 1}, 'CX': {'CHAIN': 3}, 'PS': {'OKN': 0, 'STOPF': 1, 'LINKGAP2': 8, 'BANC': 1, 'LDIR': 1, 'OWNSEG': 1, 'ANCH': 1}} on ref47/ref46 BM=5, one run; windows +-2 s context, segment logic
+
+ms per frame (half res, M1 Python, 1 thread, nice, 2 processes in parallel; incl. ~20 DIS flows ~600 ms + bodies/segment ~30 ms): mean 587, chunk range 514-664 (n chunks 12, frames 2004)
+
+## window 0.5 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 74 | 7 (9 %) |
+| synT: case point covered by a mover region | 74 | 0 % |
+| synS still points 'move' (covered by a mover region) | 10 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 0 | 0 / 0 |
+| all wrong fixations (F): 'move' | 0 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 0 | 0 (0 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 0 | 0 (0 %) / nan |
+| full-frame: recall (windows with target visible+moving) | 76 | 7 (9 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 84 | 0.02 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 7/74 / 0/0 / 0/0 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 7/76 / 0/0 / 0/0 |
+| synT found, s233 only | 0 | 0 % |
+
+## window 1.0 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 74 | 7 (9 %) |
+| synT: case point covered by a mover region | 74 | 0 % |
+| synS still points 'move' (covered by a mover region) | 10 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 0 | 0 / 0 |
+| all wrong fixations (F): 'move' | 0 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 0 | 0 (0 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 0 | 0 (0 %) / nan |
+| full-frame: recall (windows with target visible+moving) | 80 | 7 (9 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 84 | 0.04 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 7/74 / 0/0 / 0/0 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 7/80 / 0/0 / 0/0 |
+| synT found, s233 only | 0 | 0 % |
+
+## outline and segment metrics (all evaluated frames counted once; truth = seg44 mask, half res)
+
+| metric | value |
+|---|---|
+| outline IoU vs seg44 mask, frames hit (visible mask >= 300 px, moving > 0.1 m/s), n=107: median / p10 / min | 0.692 / 0.562 / 0.519 |
+| same, misses counted as IoU 0 (n=1178): median / p10 | 0.000 / 0.000 |
+| rule (a) spin-in-place frames (|yaw| > 15 deg/s, translation <= 0.1 m/s, mask >= 40 px): detected (right) / total (misses neutral) | 0/0 |
+| frames with a WRONG still-target flag (rule 5: before the start by > 3 frames or never moved; <= 3 s after a stop is OK) / still frames | 0/62 |
+| truth mover segments (>= 5 visible-moving frames, not cut by chunk border) / detected | 16 / 1 |
+| middle-frame misses (visible >= 300 px frames between first and last hit) | 0/107 (0.0 %), segments with any miss 0/1 |
+| frames hit / all visible-moving frames (>= 300 px, > 0.1 m/s) | 107/1178 (9.1 %) |
+| flags before the onset (still target, 4-15 frames before the segment) | 0 frames |
+
+## absolute bar (no comparison; any criterion below 100 % = FAIL, discard)
+
+| criterion | pass | rate |
+|---|---|---|
+| 1. 0 false movers while nothing moves (windows without a visible moving target, both window lengths) | 2/2 | 100.0 % |
+| 1b. no wrong still-target flag (rule 5 + rule a: spinning in place counts as moving) (frames) | 62/62 | 100.0 % |
+| 1c. 0 leak blobs (false-pixel blobs >= 30 half px outside truth dilated 3 px): frames with blobs 33/1284 evaluated frames, 1 events, 33 blob-frames (pass = frames without blobs) | 1251/1284 | 97.4 % |
+| 2. every visible moving segment found | 1/16 | 6.2 % |
+| 4. at most 2 frames missed at the stop/end | 1/1 | 100.0 % |
+| 5. 0 misses on middle frames (segments) | 1/1 | 100.0 % |
+| 6. outline IoU median >= 0.7 (all hit frames) | 0/1 | 0.0 % |
+
+OVERALL: FAIL
+
+## too near (user rule 2026-12-20)
+
+vs59hld_camo_wood_s303: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_camo_wood_s303: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_camo_wood_s304: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_camo_wood_s304: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_capsule_carpet_s303: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_capsule_carpet_s303: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_capsule_carpet_s304: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_capsule_carpet_s304: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_cylinder_tile_pulsing_s303: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_cylinder_tile_pulsing_s303: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_cylinder_tile_pulsing_s304: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_cylinder_tile_pulsing_s304: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_rival_on_wood_s303: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_rival_on_wood_s303: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_rival_on_wood_s304: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_rival_on_wood_s304: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_stop_and_go_wood_s303: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_stop_and_go_wood_s303: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_stop_and_go_wood_s304: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_stop_and_go_wood_s304: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_walker_on_tile_s303: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_walker_on_tile_s303: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59hld_walker_on_tile_s304: camera inside the mover box (+-2) excludes 0 run frames
+vs59hld_walker_on_tile_s304: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+
+## worst 5 false movers (object with most false frames inside the evaluated windows; PNG = original | result, downscaled; video 1 s before .. 1 s after)
+
+1. vs59hld_cylinder_tile_pulsing_s304 object 0 (chunk 0-166): 33 false frames, t 5.73-7.87 s (frames 86-118), drawn t 7.20 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_held_T47/sim_held_T47_false1_vs59hld_cylinder_tile_pulsing_s304_f108_t7.2.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_held_T47/vsim_held_T47_false1_vs59hld_cylinder_tile_pulsing_s304_f108.mp4 (h264,avc1,63; decode ok)
+
+## worst 5 leak events (largest false-pixel blob; blobs >= 30 half px outside truth dilated 3 px, grouped gap <= 2 frames; video 1 s before .. 1 s after)
+
+1. vs59hld_cylinder_tile_pulsing_s304 t 5.73-7.87 s (frames 86-118, 33 frames with the blob), max blob 330 half px at frame 108: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_held_T47/sim_held_T47_leak1_vs59hld_cylinder_tile_pulsing_s304_f108_t7.2.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_held_T47/vsim_held_T47_leak1_vs59hld_cylinder_tile_pulsing_s304_f108.mp4 (h264,avc1,63; decode ok)
+
+## worst 5 wrong still flags (rule 5; frames grouped gap <= 5, largest first; video 1 s before .. 1 s after)
+
+
+## worst 3 misses (longest runs of visible (>= 300 px) moving (> 0.1 m/s) frames without a hit; video 1 s before .. 1 s after)
+
+1. vs59hld_camo_wood_s303 t 2.00-9.07 s (frames 30-136, 107 frames, mask 4715 px, speed 0.18 m/s), drawn t 5.53 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_held_T47/sim_held_T47_miss1_vs59hld_camo_wood_s303_f83_t5.5.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_held_T47/vsim_held_T47_miss1_vs59hld_camo_wood_s303_f83.mp4 (h264,avc1,137; decode ok)
+2. vs59hld_camo_wood_s304 t 2.00-9.07 s (frames 30-136, 107 frames, mask 4723 px, speed 0.18 m/s), drawn t 5.53 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_held_T47/sim_held_T47_miss2_vs59hld_camo_wood_s304_f83_t5.5.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_held_T47/vsim_held_T47_miss2_vs59hld_camo_wood_s304_f83.mp4 (h264,avc1,137; decode ok)
+3. vs59hld_capsule_carpet_s303 t 2.00-9.07 s (frames 30-136, 107 frames, mask 1705 px, speed 0.36 m/s), drawn t 5.53 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_held_T47/sim_held_T47_miss3_vs59hld_capsule_carpet_s303_f83_t5.5.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_held_T47/vsim_held_T47_miss3_vs59hld_capsule_carpet_s303_f83.mp4 (h264,avc1,137; decode ok)
+T47 wrong frames {'false': 33, 'spill': 33, 'miss': 1071, 'spill_major': 33, 'spill_minor': 0} /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/res/sets/wrong_sim_held_T47.txt

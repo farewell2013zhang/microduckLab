@@ -1,0 +1,11 @@
+Be7f sim E: net frames 18716, false blobs/frame 0.587, blob-frames in chains>=23 /frame 0.0081, chains>=23 5
+  simrec   netfr   1958 fb/fr 0.427 inlong/fr 0.0419 chains>=23 3
+  simreal  netfr   1602 fb/fr 0.350 inlong/fr 0.0000 chains>=23 0
+  photo    netfr   2131 fb/fr 0.354 inlong/fr 0.0192 chains>=23 1
+  style    netfr   4324 fb/fr 0.936 inlong/fr 0.0000 chains>=23 0
+  t13c     netfr   8701 fb/fr 0.550 inlong/fr 0.0032 chains>=23 1
+  photo/photo_test/s9002             n  40 f12-90 area   1760 uv (104,275) e 0.00 q99 0.00 e>q99 0.20 q 0.98
+  simrec/seq039bTF/wood_circle_s300  n  27 f126-178 area   1363 uv (77,330) e 0.00 q99 0.57 e>q99 0.00 q 0.98
+  t13c/datagen_t13c/s6006            n  26 f120-170 area   6356 uv (102,382) e 0.13 q99 0.40 e>q99 0.07 q 0.98
+  simrec/held039bTF/camo_wood_s303   n  23 f126-170 area   1406 uv (68,336) e 0.00 q99 0.88 e>q99 0.00 q 0.98
+  simrec/held039bTF/camo_wood_s304   n  23 f126-170 area   1315 uv (67,331) e 0.00 q99 0.65 e>q99 0.00 q 0.98

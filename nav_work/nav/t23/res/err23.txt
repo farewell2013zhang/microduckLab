@@ -1,0 +1,8 @@
+c3r    net Be7f: wrong-lock frames 10677 (53.1% of tracked): falseblob 7269 (68.1%)  slide 1737 (16.3%)  hold 1671 (15.7%)
+c3r    net Be7f: lost-kept frames 11719 (58.3% of visible): stopped 6055 (51.7%)  missed 2277 (19.4%)  notlocked 1550 (13.2%)  sparse 1319 (11.3%)  slide 307 (2.6%)  falseblob 211 (1.8%)
+e3     net Et13e3: wrong-lock frames 7268 (46.7% of tracked): falseblob 4556 (62.7%)  slide 1504 (20.7%)  hold 1208 (16.6%)
+e3     net Et13e3: lost-kept frames 12769 (63.5% of visible): stopped 6355 (49.8%)  missed 3155 (24.7%)  notlocked 1543 (12.1%)  sparse 1382 (10.8%)  slide 183 (1.4%)  falseblob 151 (1.2%)
+pe     net Pt23e: wrong-lock frames 6375 (46.7% of tracked): falseblob 4194 (65.8%)  slide 1263 (19.8%)  hold 918 (14.4%)
+pe     net Pt23e: lost-kept frames 13638 (67.8% of visible): stopped 6769 (49.6%)  missed 3592 (26.3%)  notlocked 1514 (11.1%)  sparse 1446 (10.6%)  slide 191 (1.4%)  falseblob 126 (0.9%)
+pb     net Pt23b: wrong-lock frames 9499 (53.6% of tracked): falseblob 6656 (70.1%)  hold 1493 (15.7%)  slide 1350 (14.2%)
+pb     net Pt23b: lost-kept frames 12746 (63.4% of visible): stopped 6514 (51.1%)  missed 3098 (24.3%)  notlocked 1401 (11.0%)  sparse 1326 (10.4%)  slide 227 (1.8%)  falseblob 180 (1.4%)

@@ -1,0 +1,3 @@
+BLOBS cache_m4     mover strong  58.7%  static strong   7.5% (static blobs 2372)
+BLOBS cache_sf06   mover strong  56.9%  static strong  15.2% (static blobs 2952)
+BLOBS cache_real   mover strong  56.7%  static strong  15.0% (static blobs 3106)

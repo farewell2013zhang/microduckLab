@@ -1,0 +1,12 @@
+2026-12-23 14:54:17 stage 1+2 truth + measurement (2 workers)
+/dev/disk3s1s1   460Gi    10Gi    21Gi    34%    426k  221M    0%   /
+2026-12-23 15:15:34 worker done t42v_l_s218
+2026-12-23 15:17:22 worker done t42v_l_s217
+2026-12-23 15:37:42 worker done t54e_l_s276
+2026-12-23 15:38:52 worker done t42v_l_s233
+2026-12-23 15:39:15 worker done t54d_l_s275
+2026-12-23 15:39:31 worker done t54a_l_s270
+2026-12-23 15:39:31 stage 3 analysis + drawings
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  211M    0%   /
+2026-12-23 15:41:23 done
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  211M    0%   /

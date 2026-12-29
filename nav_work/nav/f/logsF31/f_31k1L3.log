@@ -1,0 +1,22 @@
+trial 31k1 start -0.10,-1.86,-77
+/dev/disk3s1s1   460Gi    10Gi    44Gi    20%    426k  465M    0%   /
+restarted
+slam: 1 nodes, 0 loop edges of 0 matches, slam us median Some(18.292) max Some(47.458)
+frames       67
+{"map": "31", "q": "31k1", "qspin": null, "spin_frames": [0, 66], "landmarks": 58, "tof_pts": 2695, "n_cands": 19, "t_map_s": 40.8, "t_match_s": 9.7, "truth_map": [-1.709, -1.671, 102.3], "nearest_stored_m": 0.2, "fsp_rejected": [], "unk_rejected": [], "result": "known", "mcl_init": "-1.711,-1.721,104.07", "stored": 30, "cam": 14, "second": 1, "f": 0.895, "err_m": 0.05, "err_deg": 1.7, "rivals": [[0.87, 12, 31]]}
+route grid: 136 obstacle cells in clusters of <= 3 cells -> kind 5 (small_k 20)
+route grid: 37 drop cells in clusters of < 4 cells -> SMALL
+robot said reached: 2
+  goals reached (true distance < 0.25 m): 2/3; believed reached but > 0.25 m away: 0
+  spins 0 (0 s); frames without a route 0
+    goal 2: NOT reached, robot said not, true distance 29 cm, 90 s, spins 0, no-route frames 0
+   2462 (185 s), walked 29.6 m, goals reached 2/3, collision events 0 (0 frames) at t=[], vnav time per frame median 246 us max 5615 us
+  static: min clearance 14.1 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+  MCL            position error mean   4.9 cm  p95  10.1  max  12.5 cm;  heading mean  1.4 p95  3.9 max 10.8 deg
+  MCL time over 10 cm 5.6%, over 20 cm 0.0%
+  honest spread: truth within 2x reported position spread 100% of frames, heading within 2x 100%; spread median 5.5 cm / 3.6 deg
+  lost episodes (> 30 cm for > 5 s): 0; longest stretch over 30 cm 0.0 s
+  stretches over 10 cm: 22
+  /Users/samsung-pc/MicroduckLab/vision-sim/samples/design_054/f_31k1L3_g02.png
+== step F L3 trial 31k1L3 done

@@ -1,0 +1,8 @@
+start 1.71,-0.27,-156 level L3
+/dev/disk3s1s1   460Gi    10Gi    46Gi    19%    426k  479M    0%   /
+restarted
+camera heading rows fed: 1456
+slam: 75 nodes, 47 loop edges of 67 matches, slam us median Some(15.0) max Some(46478.291999999994)
+logged 8047 frames to /Users/samsung-pc/MicroduckLab/vision-sim/data/stepG_cam4/s31L3
+vmh_live 1464 frames, 13.7 ms/frame
+== gx4_s31L3:     8047 frames, 294M,     1456 camera rows

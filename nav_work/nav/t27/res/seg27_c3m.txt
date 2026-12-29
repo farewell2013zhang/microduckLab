@@ -1,0 +1,5 @@
+chain    locks   355 wrong-born   210  W(wrong-born)   3526  W(all)   4160  ON   3184
+net      locks   516 wrong-born   337  W(wrong-born)   2736  W(all)   3536  ON   3809
+mem      locks   114 wrong-born    69  W(wrong-born)   2145  W(all)   2327  ON    753
+coast    locks    49 wrong-born     8  W(wrong-born)    136  W(all)    446  ON    877
+switch   locks    33 wrong-born     4  W(wrong-born)     22  W(all)    208  ON    811

@@ -1,0 +1,9 @@
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  387M    0%   /
+== wy1 s8 STL=0 SG=0,0.03 SLAG=0 STI=0,0
+== wy1_s8L3:      433 camera rows
+== wy1_s8L3.jsonl: 319 s, walked 43.5 m, goals 25; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 6, ('frontier', 'seen'): 3, ('frontier', 'loop_return'): 6, ('loop', 'loop'): 2, ('loop', 'noloop'): 6, ('home', 'reached'): 1}
+  coverage of reachable floor 42.2%  |  obstacle cells 3628: within 5 cm 60.3%, true wall edge covered 64.4%, clusters<=3 129 (91 false)
+  static: min clearance 2.2 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  387M    0%   /
+== wa1 s8 STL=1 SG=1,0.03 SLAG=30 STI=1,0.5

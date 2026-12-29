@@ -1,0 +1,20 @@
+trial 31k2 start 1.67,0.04,-68
+/dev/disk3s1s1   460Gi    10Gi    44Gi    20%    426k  465M    0%   /
+restarted
+slam: 1 nodes, 0 loop edges of 0 matches, slam us median Some(18.75) max Some(177.333)
+frames       68
+{"map": "31", "q": "31k2", "qspin": null, "spin_frames": [0, 67], "landmarks": 20, "tof_pts": 3522, "n_cands": 5, "t_map_s": 0.0, "t_match_s": 3.3, "truth_map": [0.027, 0.255, 159.2], "nearest_stored_m": 0.27, "fsp_rejected": [], "unk_rejected": [], "result": "known", "mcl_init": "0.052,0.286,159.59", "stored": 6, "cam": 5, "second": 0, "f": 0.867, "err_m": 0.04, "err_deg": 0.4, "rivals": []}
+route grid: 136 obstacle cells in clusters of <= 3 cells -> kind 5 (small_k 20)
+route grid: 37 drop cells in clusters of < 4 cells -> SMALL
+robot said reached: 3
+  goals reached (true distance < 0.25 m): 3/3; believed reached but > 0.25 m away: 0
+  spins 0 (0 s); frames without a route 0
+   2921 (220 s), walked 35.2 m, goals reached 3/3, collision events 0 (0 frames) at t=[], vnav time per frame median 255 us max 5877 us
+  static: min clearance 4.2 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+  MCL            position error mean   5.9 cm  p95  11.7  max  14.4 cm;  heading mean  2.1 p95  4.2 max 16.5 deg
+  MCL time over 10 cm 10.8%, over 20 cm 0.0%
+  honest spread: truth within 2x reported position spread 99% of frames, heading within 2x 99%; spread median 5.5 cm / 3.5 deg
+  lost episodes (> 30 cm for > 5 s): 0; longest stretch over 30 cm 0.0 s
+  stretches over 10 cm: 15
+== step F L3 trial 31k2L3 done

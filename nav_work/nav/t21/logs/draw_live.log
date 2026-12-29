@@ -1,0 +1,130 @@
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/why_13l_live.json'
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/fresh_t21b_l_s130_f6890_vw53_n130.jpg | dist 3.57 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/fresh_t21b_l_s130_f2975_vw9_n176.jpg | dist 2.44 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s130_f7401_vw31_n31.jpg | dist 1.09 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s130_f3454_vw21_n21.jpg | dist 0.81 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/relock_t21b_l_s130_f6816_vw61_n64.jpg | dist 3.57 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/inv_t21b_l_s130_f2975_vw167_n167.jpg 167
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/fresh_t21p_l_s130_f8437_vw3_n6.jpg | dist 2.00 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/fresh_t21p_l_s130_f9289_vw3_n4.jpg | dist 3.64 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s130_f4374_vw3_n3.jpg | dist 0.45 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s130_f4638_vw3_n3.jpg | dist 0.48 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/inv_t21p_l_s130_f9455_vw87_n87.jpg 87
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/fresh_t21b_l_s131_f692_vw4_n10.jpg | dist 1.30 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/fresh_t21b_l_s131_f8221_vw4_n4.jpg | dist 1.11 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s131_f5617_vw41_n57.jpg | dist 0.47 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s131_f598_vw12_n18.jpg | dist 1.71 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/inv_t21b_l_s131_f838_vw89_n89.jpg 89
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/fresh_t21p_l_s131_f8528_vw17_n20.jpg | dist 1.44 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/fresh_t21p_l_s131_f272_vw6_n8.jpg | dist 0.38 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s131_f7406_vw24_n26.jpg | dist 0.49 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s131_f8318_vw12_n22.jpg | dist 2.13 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/relock_t21p_l_s131_f5860_vw7_n10.jpg | dist 0.34 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/inv_t21p_l_s131_f9746_vw132_n132.jpg 132
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/fresh_t21b_l_s132_f6400_vw49_n49.jpg | dist 1.20 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/fresh_t21b_l_s132_f6486_vw45_n45.jpg | dist 1.18 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s132_f6605_vw65_n68.jpg | dist 1.94 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s132_f5514_vw26_n31.jpg | dist 2.25 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/inv_t21b_l_s132_f9842_vw86_n86.jpg 86
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/fresh_t21p_l_s132_f10400_vw10_n20.jpg | dist 0.71 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/fresh_t21p_l_s132_f198_vw4_n4.jpg | dist 0.37 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s132_f9856_vw8_n106.jpg | dist 2.27 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s132_f10268_vw5_n6.jpg | dist 0.38 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/inv_t21p_l_s132_f9864_vw98_n98.jpg 98
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s133_f1377_vw22_n22.jpg | dist 1.70 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s133_f4613_vw22_n30.jpg | dist 0.48 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/inv_t21b_l_s133_f9724_vw54_n54.jpg 54
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/fresh_t21p_l_s133_f9618_vw4_n4.jpg | dist 1.00 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s133_f1451_vw14_n14.jpg | dist 0.48 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s133_f1226_vw2_n2.jpg | dist 0.59 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/inv_t21p_l_s133_f931_vw45_n45.jpg 45
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/fresh_t21b_l_s134_f2345_vw3_n10.jpg | dist 3.47 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/fresh_t21b_l_s134_f4025_vw3_n48.jpg | dist 3.09 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s134_f950_vw22_n22.jpg | dist 0.43 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s134_f9323_vw10_n10.jpg | dist 0.39 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/relock_t21b_l_s134_f5581_vw4_n4.jpg | dist 0.35 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/inv_t21b_l_s134_f6397_vw455_n455.jpg 455
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/fresh_t21p_l_s134_f1788_vw1_n1.jpg | dist 1.27 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/fresh_t21p_l_s134_f4057_vw1_n4.jpg | dist 3.31 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s134_f3620_vw13_n25.jpg | dist 0.53 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s134_f336_vw6_n6.jpg | dist 0.65 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/inv_t21p_l_s134_f8213_vw140_n140.jpg 140
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/fresh_t21b_l_s135_f1928_vw4_n4.jpg | dist 0.86 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/fresh_t21b_l_s135_f3542_vw4_n4.jpg | dist 2.84 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s135_f343_vw22_n36.jpg | dist 0.93 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s135_f2030_vw18_n22.jpg | dist 0.47 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/inv_t21b_l_s135_f7540_vw67_n67.jpg 67
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/fresh_t21p_l_s135_f2035_vw8_n12.jpg | dist 0.46 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/fresh_t21p_l_s135_f7394_vw1_n4.jpg | dist 1.85 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s135_f1111_vw5_n5.jpg | dist 0.52 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s135_f2899_vw3_n3.jpg | dist 0.35 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/inv_t21p_l_s135_f3627_vw57_n57.jpg 57
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/fresh_t21b_l_s136_f7529_vw14_n28.jpg | dist 2.37 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/fresh_t21b_l_s136_f3945_vw5_n8.jpg | dist 0.33 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s136_f7107_vw12_n12.jpg | dist 0.37 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s136_f3917_vw2_n2.jpg | dist 0.36 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/inv_t21b_l_s136_f7227_vw78_n78.jpg 78
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/fresh_t21p_l_s136_f9041_vw8_n66.jpg | dist 3.16 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/fresh_t21p_l_s136_f5575_vw6_n6.jpg | dist 0.48 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s136_f7990_vw5_n53.jpg | dist 0.64 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s136_f3656_vw3_n23.jpg | dist 0.52 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/inv_t21p_l_s136_f5281_vw62_n62.jpg 62
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/fresh_t21b_l_s137_f870_vw1_n4.jpg | dist 2.82 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/fresh_t21b_l_s137_f6348_vw1_n88.jpg | dist 0.44 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s137_f9817_vw42_n42.jpg | dist 1.57 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/slide_t21b_l_s137_f1179_vw16_n49.jpg | dist 0.52 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/relock_t21b_l_s137_f9894_vw5_n6.jpg | dist 2.04 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21b/inv_t21b_l_s137_f5502_vw152_n152.jpg 152
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s137_f2692_vw14_n20.jpg | dist 0.51 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/slide_t21p_l_s137_f2678_vw4_n4.jpg | dist 0.32 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/switch_t21p_l_s137_f9474_vw4_n4.jpg | dist 0.47 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21p/inv_t21p_l_s137_f5750_vw62_n62.jpg 62
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/fresh_t21m_l_s130_f3657_vw16_n16.jpg | dist 1.99 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/fresh_t21m_l_s130_f7785_vw5_n10.jpg | dist 2.87 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/slide_t21m_l_s130_f6101_vw41_n42.jpg | dist 2.75 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/slide_t21m_l_s130_f3682_vw15_n38.jpg | dist 1.90 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/inv_t21m_l_s130_f6293_vw123_n123.jpg 123
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/fresh_t21d_l_s130_f10152_vw16_n24.jpg | dist 2.14 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/fresh_t21d_l_s130_f9252_vw8_n10.jpg | dist 1.29 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/slide_t21d_l_s130_f5787_vw32_n32.jpg | dist 0.44 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/slide_t21d_l_s130_f4617_vw3_n3.jpg | dist 0.95 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/inv_t21d_l_s130_f7815_vw21_n21.jpg 21
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/fresh_t21m_l_s131_f8497_vw39_n47.jpg | dist 1.98 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/fresh_t21m_l_s131_f8569_vw37_n45.jpg | dist 1.97 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/slide_t21m_l_s131_f576_vw58_n58.jpg | dist 1.47 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/slide_t21m_l_s131_f8419_vw42_n47.jpg | dist 1.18 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/inv_t21m_l_s131_f8809_vw228_n228.jpg 228
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/fresh_t21d_l_s131_f2759_vw4_n6.jpg | dist 0.49 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/fresh_t21d_l_s131_f3382_vw3_n14.jpg | dist 0.72 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/slide_t21d_l_s131_f8710_vw33_n33.jpg | dist 2.46 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/slide_t21d_l_s131_f7693_vw19_n23.jpg | dist 1.07 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/inv_t21d_l_s131_f10194_vw78_n78.jpg 78
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/fresh_t21m_l_s132_f8828_vw9_n14.jpg | dist 0.53 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/fresh_t21m_l_s132_f4982_vw2_n2.jpg | dist 2.07 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/slide_t21m_l_s132_f4878_vw32_n34.jpg | dist 1.28 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/slide_t21m_l_s132_f4916_vw27_n27.jpg | dist 2.07 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/relock_t21m_l_s132_f3944_vw4_n4.jpg | dist 0.79 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/inv_t21m_l_s132_f3702_vw200_n200.jpg 200
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/fresh_t21d_l_s132_f6093_vw10_n43.jpg | dist 0.51 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/fresh_t21d_l_s132_f3197_vw5_n14.jpg | dist 1.36 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/slide_t21d_l_s132_f9221_vw29_n29.jpg | dist 0.47 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/slide_t21d_l_s132_f5989_vw5_n8.jpg | dist 0.38 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/inv_t21d_l_s132_f8437_vw63_n63.jpg 63
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/fresh_t21m_l_s133_f10036_vw9_n45.jpg | dist 1.55 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/fresh_t21m_l_s133_f8514_vw3_n6.jpg | dist 2.15 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/slide_t21m_l_s133_f1252_vw20_n33.jpg | dist 0.87 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/slide_t21m_l_s133_f1228_vw15_n20.jpg | dist 0.47 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21m/inv_t21m_l_s133_f6916_vw55_n55.jpg 55
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/fresh_t21d_l_s133_f9952_vw1_n6.jpg | dist 0.45 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/slide_t21d_l_s133_f1393_vw24_n24.jpg | dist 0.99 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/slide_t21d_l_s133_f9553_vw2_n2.jpg | dist 0.49 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/draw/wrong_types_live_t21d/inv_t21d_l_s133_f740_vw73_n73.jpg 73

@@ -1,0 +1,34 @@
+DET T47 ROOT /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/root tags ['vs59seq_carpet_rolling_s300', 'vs59seq_plain_crossing_s300', 'vs59seq_pulsing_light_circle_s300', 'vs59seq_pulsing_light_wood_s300', 'vs59seq_stop_and_go_s300', 'vs59seq_tile_approach_s301', 'vs59seq_tile_fast_s301', 'vs59seq_walker_on_wood_s300', 'vs59seq_wood_circle_s300', 'vs59seq_wood_fast_s300', 'vs59hld_camo_wood_s303', 'vs59hld_camo_wood_s304', 'vs59hld_capsule_carpet_s303', 'vs59hld_capsule_carpet_s304', 'vs59hld_cylinder_tile_pulsing_s303', 'vs59hld_cylinder_tile_pulsing_s304', 'vs59hld_rival_on_wood_s303', 'vs59hld_rival_on_wood_s304', 'vs59hld_stop_and_go_wood_s303', 'vs59hld_stop_and_go_wood_s304', 'vs59hld_walker_on_tile_s303', 'vs59hld_walker_on_tile_s304', 'vs59rea_bedroom_carpet_walker_s310', 'vs59rea_bedroom_carpet_walker_s320', 'vs59rea_bedroom_carpet_walker_s321', 'vs59rea_boxes_tile_cardboard_s310', 'vs59rea_boxes_tile_cardboard_s320', 'vs59rea_boxes_tile_cardboard_s321', 'vs59rea_hall_wood_window_s310', 'vs59rea_hall_wood_window_s320', 'vs59rea_hall_wood_window_s321', 'vs59rea_kitchen_tile_exposure_s310', 'vs59rea_kitchen_tile_exposure_s320', 'vs59rea_kitchen_tile_exposure_s321', 'vs59rea_office_grey_clutter_s310', 'vs59rea_office_grey_clutter_s320', 'vs59rea_office_grey_clutter_s321', 'vs59rea_room_wood_ball_s310', 'vs59rea_room_wood_ball_s320', 'vs59rea_room_wood_ball_s321', 'vs59pho_s9000', 'vs59pho_s9001', 'vs59pho_s9002', 'vs59pho_s9003', 'vs59pho_s9004', 'vs59pho_s9005', 'vs59pho_s9006', 'vs59pho_s9007', 'vs59pho_s9008', 'vs59pho_s9009', 'vs59pho_s9010', 'vs59pho_s9011', 'vs59phg_s9100', 'vs59phg_s9101', 'vs59phg_s9102', 'vs59phg_s9103', 'vs59phg_s9104', 'vs59phg_s9105', 'vs59phg_s9106', 'vs59phg_s9107', 'vs59phg_s9108', 'vs59phg_s9109', 'vs59phg_s9110', 'vs59phg_s9111']
+chunk vs59phg_s9101 1-181 frames 181 objects 1 ms/frame 631
+chunk vs59phg_s9108 1-175 frames 175 objects 3 ms/frame 693
+chunk vs59phg_s9110 1-174 frames 174 objects 0 ms/frame 643
+chunk vs59phg_s9102 1-168 frames 168 objects 0 ms/frame 632
+chunk vs59seq_plain_crossing_s300 0-166 frames 167 objects 0 ms/frame 623
+chunk vs59seq_pulsing_light_wood_s300 0-166 frames 167 objects 0 ms/frame 601
+chunk vs59seq_tile_approach_s301 0-166 frames 167 objects 1 ms/frame 696
+chunk vs59seq_walker_on_wood_s300 0-166 frames 167 objects 0 ms/frame 627
+chunk vs59seq_wood_fast_s300 0-166 frames 167 objects 0 ms/frame 595
+chunk vs59hld_camo_wood_s304 0-166 frames 167 objects 0 ms/frame 623
+chunk vs59hld_capsule_carpet_s304 0-166 frames 167 objects 0 ms/frame 618
+chunk vs59hld_cylinder_tile_pulsing_s304 0-166 frames 167 objects 1 ms/frame 664
+chunk vs59hld_rival_on_wood_s304 0-166 frames 167 objects 0 ms/frame 593
+chunk vs59hld_stop_and_go_wood_s304 0-166 frames 167 objects 0 ms/frame 593
+chunk vs59hld_walker_on_tile_s304 0-166 frames 167 objects 0 ms/frame 650
+chunk vs59rea_bedroom_carpet_walker_s320 0-166 frames 167 objects 1 ms/frame 671
+chunk vs59rea_boxes_tile_cardboard_s310 0-166 frames 167 objects 0 ms/frame 695
+chunk vs59rea_boxes_tile_cardboard_s321 0-166 frames 167 objects 1 ms/frame 685
+chunk vs59rea_hall_wood_window_s320 0-166 frames 167 objects 0 ms/frame 664
+chunk vs59rea_kitchen_tile_exposure_s310 0-166 frames 167 objects 1 ms/frame 695
+chunk vs59rea_kitchen_tile_exposure_s321 0-166 frames 167 objects 2 ms/frame 696
+chunk vs59rea_office_grey_clutter_s320 0-166 frames 167 objects 1 ms/frame 660
+chunk vs59rea_room_wood_ball_s310 0-166 frames 167 objects 0 ms/frame 637
+chunk vs59rea_room_wood_ball_s321 0-166 frames 167 objects 0 ms/frame 634
+chunk vs59pho_s9001 0-166 frames 167 objects 2 ms/frame 622
+chunk vs59pho_s9003 0-166 frames 167 objects 5 ms/frame 700
+chunk vs59pho_s9005 0-166 frames 167 objects 0 ms/frame 610
+chunk vs59pho_s9007 0-166 frames 167 objects 2 ms/frame 642
+chunk vs59pho_s9009 0-166 frames 167 objects 0 ms/frame 649
+chunk vs59pho_s9011 0-166 frames 167 objects 2 ms/frame 653
+chunk vs59phg_s9105 1-157 frames 157 objects 0 ms/frame 656
+chunk vs59phg_s9111 1-151 frames 151 objects 0 ms/frame 631
+WORKER DONE 0

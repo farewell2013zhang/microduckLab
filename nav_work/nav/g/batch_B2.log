@@ -1,0 +1,38 @@
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  389M    0%   /
+== ab1 s8 all stress LRX=12
+yaw est retro: k 0.0321 heading -15.8 deg
+loop return: two failed, next after 6.0 m
+loop return: two failed, next after 6.0 m
+== ab1_s8L3:      436 camera rows
+== ab1_s8L3.jsonl: 322 s, walked 39.8 m, goals 20; ends {('spin', 'reached'): 1, ('frontier', 'seen'): 8, ('frontier', 'loop_return'): 3, ('loop', 'noloop'): 4, ('frontier', 'timeout'): 1, ('loop', 'loop'): 1, ('frontier', 'reached'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 34.5%  |  obstacle cells 4302: within 5 cm 59.0%, true wall edge covered 63.9%, clusters<=3 178 (120 false)
+  static: min clearance 5.7 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  389M    0%   /
+== ab1 s10 all stress LRX=12
+yaw est retro: k 0.0286 heading -14.8 deg
+loop return: two failed, next after 6.0 m
+loop return: two failed, next after 6.0 m
+loop return: two failed, next after 12.0 m
+== ab1_s10L3:      469 camera rows
+== ab1_s10L3.jsonl: 345 s, walked 43.7 m, goals 20; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 2, ('frontier', 'loop_return'): 5, ('loop', 'noloop'): 7, ('frontier', 'seen'): 3, ('loop', 'loop'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 33.2%  |  obstacle cells 4055: within 5 cm 66.2%, true wall edge covered 64.2%, clusters<=3 159 (108 false)
+  static: min clearance 5.5 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  389M    0%   /
+== ab3 s8 no stress LRX=12
+== ab3_s8L3:     1252 camera rows
+== ab3_s8L3.jsonl: 925 s, walked 129.8 m, goals 56; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 18, ('frontier', 'seen'): 14, ('frontier', 'loop_return'): 9, ('loop', 'noloop'): 3, ('loop', 'loop'): 8, ('frontier', 'noroute'): 1, ('retry_home', 'reached'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 93.7%  |  obstacle cells 6731: within 5 cm 69.0%, true wall edge covered 98.0%, clusters<=3 66 (47 false)
+  static: min clearance 4.0 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  389M    0%   /
+== ab3 s9 no stress LRX=12
+loop return: two failed, next after 6.0 m
+loop return: two failed, next after 6.0 m
+== ab3_s9L3:     1347 camera rows
+== ab3_s9L3.jsonl: 991 s, walked 140.4 m, goals 55; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 19, ('frontier', 'loop_return'): 10, ('loop', 'loop'): 8, ('frontier', 'seen'): 8, ('loop', 'noloop'): 5, ('frontier', 'timeout'): 1, ('look', 'looked'): 1, ('retry_home', 'reached'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 95.3%  |  obstacle cells 6825: within 5 cm 72.0%, true wall edge covered 98.3%, clusters<=3 83 (55 false)
+  static: min clearance 1.2 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+B2 DONE

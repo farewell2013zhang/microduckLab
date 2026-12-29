@@ -1,0 +1,5 @@
+half done 13:36:07       12
+xargs: command line cannot be assembled, too long
+./q32b.sh:12: no matches found: logs/chks_*.log
+sim done        0
+Q32B FAIL

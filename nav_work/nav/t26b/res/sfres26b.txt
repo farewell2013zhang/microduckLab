@@ -1,0 +1,36 @@
+turn bin   frames | imu med p90 >0.5
+SFRES imu   0-1    53346 | 0.094 0.177   0.1%
+SFRES imu   1-2     8674 | 0.155 0.343   2.8%
+SFRES imu   2-4    18279 | 0.264 0.535  13.0%
+SFRES imu   4-99   42014 | 0.366 0.697  27.6%
+SFRES imu   0-99  122313 | 0.166 0.528  11.7%
+SFRES m4r   0-1    53346 | 0.026 0.101   0.4% acc  86.8% corr 0.109 worse   9.5% mask  2.5%
+SFRES m4r   1-2     8674 | 0.142 0.499   9.9% acc  80.3% corr 0.236 worse  48.4% mask  3.7%
+SFRES m4r   2-4    18279 | 0.345 1.089  34.6% acc  87.6% corr 0.452 worse  66.7% mask  3.3%
+SFRES m4r   4-99   42014 | 0.538 1.354  53.8% acc  89.1% corr 0.625 worse  71.7% mask  2.9%
+SFRES m4r   0-99  122313 | 0.142 0.941  24.5% acc  87.3% corr 0.350 worse  42.4% mask  2.8%
+SFMS m4r refine ms mean 1.52 p90 1.71 (replay process, mixed cores)
+SFRES v1    0-1    53346 | 0.026 0.101   0.4% acc  86.8% corr 0.109 worse   9.5% mask  2.5%
+SFRES v1    1-2     8674 | 0.141 0.499   9.9% acc  80.2% corr 0.236 worse  48.1% mask  3.7%
+SFRES v1    2-4    18279 | 0.345 1.089  34.5% acc  87.6% corr 0.452 worse  66.6% mask  3.2%
+SFRES v1    4-99   42014 | 0.538 1.354  53.8% acc  89.1% corr 0.625 worse  71.7% mask  2.9%
+SFRES v1    0-99  122313 | 0.142 0.940  24.5% acc  87.3% corr 0.350 worse  42.4% mask  2.8%
+SFMS v1 refine ms mean 1.45 p90 1.64 (replay process, mixed cores)
+SFRES v2    0-1    53346 | 0.028 0.105   0.2% acc  86.7% corr 0.089 worse   7.4% mask  2.6%
+SFRES v2    1-2     8674 | 0.138 0.354   3.8% acc  80.0% corr 0.075 worse  32.3% mask  4.3%
+SFRES v2    2-4    18279 | 0.261 0.546  13.7% acc  87.5% corr 0.067 worse  43.0% mask  4.3%
+SFRES v2    4-99   42014 | 0.373 0.695  28.7% acc  89.1% corr 0.121 worse  47.7% mask  4.1%
+SFRES v2    0-99  122313 | 0.131 0.537  12.2% acc  87.2% corr 0.096 worse  28.5% mask  3.5%
+SFMS v2 refine ms mean 1.38 p90 1.53 (replay process, mixed cores)
+SFRES v3    0-1    53346 | 0.028 0.113   0.3% acc  80.3% corr 0.107 worse   9.1% mask  5.3%
+SFRES v3    1-2     8674 | 0.143 0.480   9.1% acc  72.0% corr 0.233 worse  48.3% mask  9.1%
+SFRES v3    2-4    18279 | 0.330 1.031  32.5% acc  78.6% corr 0.453 worse  66.7% mask  7.9%
+SFRES v3    4-99   42014 | 0.514 1.314  51.5% acc  81.1% corr 0.626 worse  71.6% mask  7.0%
+SFRES v3    0-99  122313 | 0.145 0.897  23.3% acc  79.7% corr 0.347 worse  41.9% mask  6.5%
+SFMS v3 refine ms mean 1.39 p90 1.64 (replay process, mixed cores)
+SFRES v4    0-1    53346 | 0.030 0.117   0.1% acc  79.9% corr 0.090 worse   7.0% mask  5.6%
+SFRES v4    1-2     8674 | 0.139 0.351   3.7% acc  70.8% corr 0.075 worse  32.3% mask 10.2%
+SFRES v4    2-4    18279 | 0.261 0.545  13.6% acc  76.9% corr 0.069 worse  43.1% mask 10.1%
+SFRES v4    4-99   42014 | 0.373 0.694  28.5% acc  79.3% corr 0.122 worse  47.6% mask  9.4%
+SFRES v4    0-99  122313 | 0.136 0.536  12.2% acc  78.6% corr 0.097 worse  28.0% mask  7.9%
+SFMS v4 refine ms mean 1.39 p90 1.66 (replay process, mixed cores)

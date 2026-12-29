@@ -1,0 +1,131 @@
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+# t53 evaluation, set sim_real_NEW (vs59rea_bedroom_carpet_walker_s310 + vs59rea_bedroom_carpet_walker_s320 + vs59rea_bedroom_carpet_walker_s321 + vs59rea_boxes_tile_cardboard_s310 + vs59rea_boxes_tile_cardboard_s320 + vs59rea_boxes_tile_cardboard_s321 + vs59rea_hall_wood_window_s310 + vs59rea_hall_wood_window_s320 + vs59rea_hall_wood_window_s321 + vs59rea_kitchen_tile_exposure_s310 + vs59rea_kitchen_tile_exposure_s320 + vs59rea_kitchen_tile_exposure_s321 + vs59rea_office_grey_clutter_s310 + vs59rea_office_grey_clutter_s320 + vs59rea_office_grey_clutter_s321 + vs59rea_room_wood_ball_s310 + vs59rea_room_wood_ball_s320 + vs59rea_room_wood_ball_s321); frozen detector seg53+con53 (T51 base) {'X': {'TRAJ2': 1, 'TNONE': 1, 'BIGZONE': 1}, 'X9': {'TRAJ3': 1, 'WINU': 2, 'BORDER': 1, 'SIZEK': 0.07, 'OWN': 2, 'JIT': 8.0, 'ZSH': 3, 'ZSHM': 6, 'CARRYZ': 1, 'INT': 1, 'LRING': 1, 'RRMAX': 10.5, 'PKT': 1}, 'CX': {'CHAIN': 3}, 'PS': {'OKN': 0, 'STOPF': 1, 'LINKGAP2': 8, 'BANC': 1, 'LDIR': 1, 'OWNSEG': 1, 'ANCH': 1}} on ref47/ref46 BM=5, one run; windows +-2 s context, segment logic
+
+ms per frame (half res, M1 Python, 1 thread, nice, 2 processes in parallel; incl. ~20 DIS flows ~600 ms + bodies/segment ~30 ms): mean 1353, chunk range 821-2201 (n chunks 18, frames 3006)
+
+## window 0.5 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 117 | 72 (62 %) |
+| synT: case point covered by a mover region | 117 | 0 % |
+| synS still points 'move' (covered by a mover region) | 9 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 0 | 0 / 0 |
+| all wrong fixations (F): 'move' | 0 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 0 | 0 (0 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 0 | 0 (0 %) / nan |
+| full-frame: recall (windows with target visible+moving) | 117 | 72 (62 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 126 | 0.00 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 72/117 / 0/0 / 0/0 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 72/117 / 0/0 / 0/0 |
+| synT found, s233 only | 0 | 0 % |
+
+## window 1.0 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 117 | 76 (65 %) |
+| synT: case point covered by a mover region | 117 | 0 % |
+| synS still points 'move' (covered by a mover region) | 9 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 0 | 0 / 0 |
+| all wrong fixations (F): 'move' | 0 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 0 | 0 (0 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 0 | 0 (0 %) / nan |
+| full-frame: recall (windows with target visible+moving) | 123 | 82 (67 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 126 | 0.00 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 76/117 / 0/0 / 0/0 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 82/123 / 0/0 / 0/0 |
+| synT found, s233 only | 0 | 0 % |
+
+## outline and segment metrics (all evaluated frames counted once; truth = seg44 mask, half res)
+
+| metric | value |
+|---|---|
+| outline IoU vs seg44 mask, frames hit (visible mask >= 300 px, moving > 0.1 m/s), n=1054: median / p10 / min | 0.649 / 0.286 / 0.098 |
+| same, misses counted as IoU 0 (n=1836): median / p10 | 0.314 / 0.000 |
+| rule (a) spin-in-place frames (|yaw| > 15 deg/s, translation <= 0.1 m/s, mask >= 40 px): detected (right) / total (misses neutral) | 0/0 |
+| frames with a WRONG still-target flag (rule 5: before the start by > 3 frames or never moved; <= 3 s after a stop is OK) / still frames | 0/3 |
+| truth mover segments (>= 5 visible-moving frames, not cut by chunk border) / detected | 21 / 19 |
+| start error (detected first hit - truth onset, frames; segments with a real onset, n=6): median / p10 / p90 / within +-3 | 0 / 0 / 0 / 100 % |
+| end error (truth last - detected last hit, frames; real stops, n=3): median / p90 | 0 / 0 |
+| middle-frame misses (visible >= 300 px frames between first and last hit) | 203/1257 (16.1 %), segments with any miss 7/19 |
+| frames hit / all visible-moving frames (>= 300 px, > 0.1 m/s) | 1054/1836 (57.4 %) |
+| flags before the onset (still target, 4-15 frames before the segment) | 0 frames |
+
+## absolute bar (no comparison; any criterion below 100 % = FAIL, discard)
+
+| criterion | pass | rate |
+|---|---|---|
+| 1. 0 false movers while nothing moves (windows without a visible moving target, both window lengths) | 0/0 | 0.0 % |
+| 1b. no wrong still-target flag (rule 5 + rule a: spinning in place counts as moving) (frames) | 3/3 | 100.0 % |
+| 1c. 0 leak blobs (false-pixel blobs >= 30 half px outside truth dilated 3 px): frames with blobs 164/1926 evaluated frames, 16 events, 166 blob-frames (pass = frames without blobs) | 1762/1926 | 91.5 % |
+| 2. every visible moving segment found | 19/21 | 90.5 % |
+| 3. start within <= 3 frames of the truth onset | 6/6 | 100.0 % |
+| 4. at most 2 frames missed at the stop/end | 15/19 | 78.9 % |
+| 5. 0 misses on middle frames (segments) | 12/19 | 63.2 % |
+| 6. outline IoU median >= 0.7 (all hit frames) | 0/1 | 0.0 % |
+
+OVERALL: FAIL
+
+## too near (user rule 2026-12-20)
+
+vs59rea_bedroom_carpet_walker_s310: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_bedroom_carpet_walker_s310: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_bedroom_carpet_walker_s320: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_bedroom_carpet_walker_s320: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_bedroom_carpet_walker_s321: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_bedroom_carpet_walker_s321: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_boxes_tile_cardboard_s310: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_boxes_tile_cardboard_s310: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_boxes_tile_cardboard_s320: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_boxes_tile_cardboard_s320: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_boxes_tile_cardboard_s321: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_boxes_tile_cardboard_s321: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_hall_wood_window_s310: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_hall_wood_window_s310: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_hall_wood_window_s320: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_hall_wood_window_s320: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_hall_wood_window_s321: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_hall_wood_window_s321: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_kitchen_tile_exposure_s310: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_kitchen_tile_exposure_s310: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_kitchen_tile_exposure_s320: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_kitchen_tile_exposure_s320: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_kitchen_tile_exposure_s321: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_kitchen_tile_exposure_s321: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_office_grey_clutter_s310: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_office_grey_clutter_s310: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_office_grey_clutter_s320: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_office_grey_clutter_s320: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_office_grey_clutter_s321: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_office_grey_clutter_s321: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_room_wood_ball_s310: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_room_wood_ball_s310: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_room_wood_ball_s320: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_room_wood_ball_s320: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59rea_room_wood_ball_s321: camera inside the mover box (+-2) excludes 0 run frames
+vs59rea_room_wood_ball_s321: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+
+## worst 5 false movers (object with most false frames inside the evaluated windows; PNG = original | result, downscaled; video 1 s before .. 1 s after)
+
+
+## worst 5 leak events (largest false-pixel blob; blobs >= 30 half px outside truth dilated 3 px, grouped gap <= 2 frames; video 1 s before .. 1 s after)
+
+1. vs59rea_boxes_tile_cardboard_s320 t 4.73-5.07 s (frames 71-76, 6 frames with the blob), max blob 1472 half px at frame 71: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/sim_real_NEW_leak1_vs59rea_boxes_tile_cardboard_s320_f71_t4.7.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/vsim_real_NEW_leak1_vs59rea_boxes_tile_cardboard_s320_f71.mp4 (h264,avc1,36; decode ok)
+2. vs59rea_bedroom_carpet_walker_s310 t 4.33-4.80 s (frames 65-72, 8 frames with the blob), max blob 708 half px at frame 72: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/sim_real_NEW_leak2_vs59rea_bedroom_carpet_walker_s310_f72_t4.8.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/vsim_real_NEW_leak2_vs59rea_bedroom_carpet_walker_s310_f72.mp4 (h264,avc1,38; decode ok)
+3. vs59rea_boxes_tile_cardboard_s310 t 2.27-3.07 s (frames 34-46, 13 frames with the blob), max blob 678 half px at frame 34: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/sim_real_NEW_leak3_vs59rea_boxes_tile_cardboard_s310_f34_t2.3.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/vsim_real_NEW_leak3_vs59rea_boxes_tile_cardboard_s310_f34.mp4 (h264,avc1,43; decode ok)
+4. vs59rea_boxes_tile_cardboard_s320 t 2.27-3.00 s (frames 34-45, 12 frames with the blob), max blob 646 half px at frame 34: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/sim_real_NEW_leak4_vs59rea_boxes_tile_cardboard_s320_f34_t2.3.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/vsim_real_NEW_leak4_vs59rea_boxes_tile_cardboard_s320_f34.mp4 (h264,avc1,42; decode ok)
+5. vs59rea_boxes_tile_cardboard_s321 t 3.67-4.20 s (frames 55-63, 9 frames with the blob), max blob 619 half px at frame 63: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/sim_real_NEW_leak5_vs59rea_boxes_tile_cardboard_s321_f63_t4.2.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/vsim_real_NEW_leak5_vs59rea_boxes_tile_cardboard_s321_f63.mp4 (h264,avc1,39; decode ok)
+
+## worst 5 wrong still flags (rule 5; frames grouped gap <= 5, largest first; video 1 s before .. 1 s after)
+
+
+## worst 3 misses (longest runs of visible (>= 300 px) moving (> 0.1 m/s) frames without a hit; video 1 s before .. 1 s after)
+
+1. vs59rea_room_wood_ball_s310 t 2.00-9.07 s (frames 30-136, 107 frames, mask 1046 px, speed 0.23 m/s), drawn t 5.53 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/sim_real_NEW_miss1_vs59rea_room_wood_ball_s310_f83_t5.5.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/vsim_real_NEW_miss1_vs59rea_room_wood_ball_s310_f83.mp4 (h264,avc1,137; decode ok)
+2. vs59rea_room_wood_ball_s320 t 2.00-9.07 s (frames 30-136, 107 frames, mask 1040 px, speed 0.23 m/s), drawn t 5.53 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/sim_real_NEW_miss2_vs59rea_room_wood_ball_s320_f83_t5.5.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/vsim_real_NEW_miss2_vs59rea_room_wood_ball_s320_f83.mp4 (h264,avc1,137; decode ok)
+3. vs59rea_hall_wood_window_s321 t 2.00-8.33 s (frames 30-125, 96 frames, mask 1887 px, speed 0.17 m/s), drawn t 5.13 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/sim_real_NEW_miss3_vs59rea_hall_wood_window_s321_f77_t5.1.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_real_NEW/vsim_real_NEW_miss3_vs59rea_hall_wood_window_s321_f77.mp4 (h264,avc1,126; decode ok)
+NEW wrong frames {'false': 0, 'spill': 164, 'miss': 782, 'spill_major': 160, 'spill_minor': 4} /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/res/sets/wrong_sim_real_NEW.txt

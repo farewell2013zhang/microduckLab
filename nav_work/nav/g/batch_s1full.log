@@ -1,0 +1,22 @@
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  413M    0%   /
+== f3 STL=0 SG=1,0.03 SLAG=0 STI=0,0
+== f3_s8L3:      109 camera rows
+== f3_s8L3.jsonl: 81 s, walked 9.7 m, goals 10; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 4, ('frontier', 'loop_return'): 1, ('loop', 'noloop'): 2, ('retry_home', 'reached'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 15.0%  |  obstacle cells 2134: within 5 cm 30.7%, true wall edge covered 34.4%, clusters<=3 270 (208 false)
+  static: min clearance 17.5 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  413M    0%   /
+== f2 STL=0 SG=0,0 SLAG=0 STI=1,0.5
+== f2_s8L3:      393 camera rows
+== f2_s8L3.jsonl: 290 s, walked 37.8 m, goals 26; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 6, ('frontier', 'seen'): 4, ('frontier', 'loop_return'): 5, ('loop', 'noloop'): 6, ('loop', 'loop'): 1, ('retry_home', 'reached'): 1, ('look', 'looked'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 33.3%  |  obstacle cells 4576: within 5 cm 48.9%, true wall edge covered 60.6%, clusters<=3 196 (142 false)
+  static: min clearance 4.6 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  412M    0%   /
+== f4 STL=0 SG=0,0 SLAG=30 STI=0,0
+== f4_s8L3:     1985 camera rows
+== f4_s8L3.jsonl: 1456 s, walked 197.3 m, goals 102; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 12, ('frontier', 'seen'): 19, ('frontier', 'loop_return'): 25, ('loop', 'noloop'): 30, ('loop', 'loop'): 10, ('frontier', 'noroute'): 2, ('look', 'looked'): 1, ('retry_home', 'timeout'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 89.6%  |  obstacle cells 8935: within 5 cm 60.9%, true wall edge covered 98.3%, clusters<=3 133 (104 false)
+  static: min clearance 1.7 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+FULL DONE

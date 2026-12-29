@@ -1,0 +1,2 @@
+Be7t3 t7t_l_s9 base moving {'n': 200, 'recall_mean': 0.3352, 'recall_p50': 0.2595, 'flagged_pct': 76.0, 'bg_fp_pct': 0.955, 'fp_frames_pct': 21.0}
+Be7t3 t7t_l_s9 base still {'n': 200, 'recall_mean': 0.3246, 'recall_p50': 0.2894, 'flagged_pct': 80.5, 'bg_fp_pct': 0.299, 'fp_frames_pct': 9.0}

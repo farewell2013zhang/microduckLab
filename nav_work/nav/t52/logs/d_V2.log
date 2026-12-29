@@ -1,0 +1,18 @@
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t52/ex52b.py:546: RuntimeWarning: All-NaN slice encountered
+  mo_ = np.nanmedian(np.stack(co), 0); ms_ = np.nanmedian(np.stack(cs), 0)
+== V2   (1939 ms/frame)
+LEAK MISS: windows with leak blobs 14/38, blob-frames 170: [('s217', 332, [(344, 815, 173, 61), (345, 733, 158, 99)]), ('s217', 3945, [(3945, 28059, 72, 179), (3945, 173, 132, 235)]), ('s217', 5296, [(5296, 5055, 83, 41), (5297, 1490, 117, 114)]), ('s217', 7299, [(7299, 2797, 64, 81), (7301, 2626, 70, 80)]), ('s217', 8147, [(8153, 968, 156, 160), (8154, 956, 145, 153)]), ('s217', 8761, [(8769, 491, 59, 82), (8770, 468, 75, 80)])]
+LEAK FOUND: windows with leak blobs 14/16, blob-frames 164: [('s217', 159, [(159, 5859, 77, 119), (160, 7447, 68, 109)]), ('s217', 366, [(367, 233, 75, 60), (369, 273, 64, 60)]), ('s217', 7438, [(7451, 234, 75, 67), (7452, 271, 66, 67)]), ('s217', 7472, [(7481, 228, 83, 28), (7483, 292, 86, 28)]), ('s217', 8795, [(8800, 185, 39, 47), (8801, 104, 38, 48)]), ('s218', 1925, [(1931, 118, 92, 57), (1932, 124, 92, 58)])]
+LEAK NEG: windows with leak blobs 0/55, blob-frames 0: []
+LEAK CLIP: windows with leak blobs 1/2, blob-frames 52: [('s218', 2612, [(2613, 571, 69, 97), (2614, 617, 65, 102)])]
+LEAK ERR: windows with leak blobs 2/4, blob-frames 58: [('s217', 7435, [(7451, 234, 75, 67), (7452, 271, 66, 67)]), ('s218', 6250, [(6250, 4218, 121, 15), (6250, 1183, 155, 143)])]
+ERR s217 7435-7490: objs [(7446, 7463, [7442, 7444, 7445]), (7461, 7490, [7466, 7467, 7468])] hits 44 false [] still []
+ERR s217 6455-6500: objs [] hits 0 false [] still []
+ERR s218 8740-8768: objs [(8759, 8768, [8753, 8755, 8756])] hits 6 false [] still []
+ERR s218 6250-6290: objs [(6250, 6275, [6256, 6258, 6260])] hits 10 false [] still []
+MISS: detected 16/38; false-frame windows 3; still-target frames 0
+FOUND: detected 15/16; false-frame windows 1; still-target frames 0
+NEG: windows with false frames 0/55; still-target frames 0; bad: []
+CLIP 2612-2678: labelled [2613]..[2670] n56 hits 32 false [2613, 2614, 2615, 2617, 2618] still [] iou_med 0.709
+CLIP 7278-7353: labelled []..[] n0 hits 0 false [] still [] iou_med 0.000
+IoU median (MISS+FOUND hit frames) 0.691 n 388

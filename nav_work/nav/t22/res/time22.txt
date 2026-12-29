@@ -1,0 +1,2 @@
+Be7f    E-core (taskpolicy background, 1 thread) net+epi ms per net frame (= per 2 frames): n 1198 mean 107.0 p50 92.9 p95 155.6
+Et13e3  E-core (taskpolicy background, 1 thread) net+epi ms per net frame (= per 2 frames): n 1198 mean 112.0 p50 114.3 p95 152.2

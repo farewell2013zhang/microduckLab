@@ -1,0 +1,19 @@
+locks 70 ever on 24
+('bad', 'left') 27 27.7 s
+('bad', 'lost') 23 22.6 s
+('good', 'left') 9 32.7 s
+('good', 'lost') 11 11.2 s
+bad lock dur p50/p90 [0.50989802 2.5134973 ]
+bad lock start rot p50/p90 [ 49.55 132.42] good [32.6  86.63]
+  bad 3795 4.8 left 81 vis% 21
+  bad 1076 4.6 left 81 vis% 54
+  bad 5275 4.4 lost 1 vis% 18
+  bad 2635 4.0 lost 107 vis% 0
+  bad 8915 3.0 lost 0 vis% 64
+  bad 3297 2.5 left 35 vis% 0
+  bad 7035 2.3 left 57 vis% 0
+  bad 2215 2.0 left 56 vis% 0
+  bad 1287 1.9 left 149 vis% 0
+  bad 999 1.4 left 100 vis% 0
+  bad 6147 1.2 left 36 vis% 0
+  bad 6891 1.2 left 10 vis% 0

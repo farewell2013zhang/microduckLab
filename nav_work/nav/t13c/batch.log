@@ -1,0 +1,33 @@
+done t13c_l_s1010 13:28:30 free 25G
+post t13c_l_s1010 rc 0
+done t13c_l_s1011 13:35:59 free 25G
+post t13c_l_s1011 rc 0
+done t13c_l_s1012 13:43:38 free 25G
+post t13c_l_s1012 rc 0
+done t13c_l_s1013 13:51:16 free 25G
+post t13c_l_s1013 rc 0
+done t13c_l_s1014 14:00:07 free 25G
+post t13c_l_s1014 rc 0
+done t13c_l_s1015 14:07:38 free 24G
+post t13c_l_s1015 rc 0
+done t13c_l_s1016 14:15:21 free 25G
+post t13c_l_s1016 rc 0
+done t13c_l_s1017 14:23:01 free 25G
+post t13c_l_s1017 rc 0
+done t13c_l_s1018 14:30:38 free 25G
+post t13c_l_s1018 rc 0
+done t13c_l_s1019 14:38:26 free 25G
+post t13c_l_s1019 rc 0
+done t13c_l_s1020 14:46:10 free 25G
+post t13c_l_s1020 rc 0
+done t13c_l_s1021 14:54:04 free 25G
+post t13c_l_s1021 rc 0
+done t13c_l_s1022 15:03:27 free 25G
+post t13c_l_s1022 rc 0
+done t13c_l_s1023 15:12:09 free 24G
+post t13c_l_s1023 rc 0
+done t13c_l_s1024 15:19:39 free 24G
+post t13c_l_s1024 rc 0
+done t13c_l_s1025 15:27:31 free 24G
+post t13c_l_s1025 rc 0
+BATCH DONE

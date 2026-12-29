@@ -1,0 +1,2 @@
+t9b_l_s37 b7chk vs c3r rows 10597 10597 diffs 0
+t9f12_l_s42 b7chk vs c3r rows 10348 10348 diffs 0

@@ -1,0 +1,25 @@
+t9nb_l_s37 track frames gated 1388 proxy 1388 diffs 0 other-field diffs 0
+t9nb_l_s39 track frames gated 762 proxy 762 diffs 0 other-field diffs 0
+t9nb_l_s42 track frames gated 622 proxy 622 diffs 0 other-field diffs 0
+t9nf1_l_s37 track frames gated 2303 proxy 2303 diffs 0 other-field diffs 0
+t9nf1_l_s39 track frames gated 548 proxy 548 diffs 0 other-field diffs 0
+t9nf1_l_s42 track frames gated 1351 proxy 1351 diffs 0 other-field diffs 0
+t9nf2_l_s37 track frames gated 2593 proxy 2593 diffs 0 other-field diffs 0
+t9nf2_l_s39 track frames gated 747 proxy 747 diffs 0 other-field diffs 0
+t9nf2_l_s42 track frames gated 1265 proxy 1265 diffs 0 other-field diffs 0
+t9nf12_l_s37 track frames gated 1160 proxy 1160 diffs 0 other-field diffs 0
+t9nf12_l_s39 track frames gated 646 proxy 646 diffs 0 other-field diffs 0
+t9nf12_l_s42 track frames gated 757 proxy 757 diffs 0 other-field diffs 0
+t9b_l_s37 track frames gated 1098 proxy 1098 diffs 0 other-field diffs 0
+t9b_l_s39 track frames gated 720 proxy 720 diffs 0 other-field diffs 0
+t9b_l_s42 track frames gated 1220 proxy 1220 diffs 0 other-field diffs 0
+t9f1_l_s37 track frames gated 1624 proxy 1624 diffs 0 other-field diffs 0
+t9f1_l_s39 track frames gated 995 proxy 995 diffs 0 other-field diffs 0
+t9f1_l_s42 track frames gated 1556 proxy 1556 diffs 0 other-field diffs 0
+t9f2_l_s37 track frames gated 1583 proxy 1583 diffs 0 other-field diffs 0
+t9f2_l_s39 track frames gated 1149 proxy 1149 diffs 0 other-field diffs 0
+t9f2_l_s42 track frames gated 1314 proxy 1314 diffs 0 other-field diffs 0
+t9f12_l_s37 track frames gated 1507 proxy 1507 diffs 0 other-field diffs 0
+t9f12_l_s39 track frames gated 1076 proxy 1076 diffs 0 other-field diffs 0
+t9f12_l_s42 track frames gated 1526 proxy 1526 diffs 0 other-field diffs 0
+TOTAL DIFFS 0

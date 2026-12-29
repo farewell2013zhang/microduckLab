@@ -1,0 +1,13 @@
+queue start Tue Dec 29 10:06:19 PST 2026 HP=
+/dev/disk3s1s1   460Gi    10Gi    30Gi    26%    426k  314M    0%   /
+A hold done Tue Dec 29 10:08:44 PST 2026
+B scoring done Tue Dec 29 10:09:23 PST 2026
+s233 2280-2380 lines (T65_C12_S3+S4):        5, false/spill: 0
+('draw/videos/yard_y61c_s603_bird_140_212_T61e_vs_T65.mp4', 'h264,avc1,73', 'decode ok')
+video draw/videos/yard_y61c_s603_bird_140_212_T61e_vs_T65.mp4 decode errors:        0
+('draw/videos/sim_s321_red_ball_35_130_T61e_vs_T65.mp4', 'h264,avc1,96', 'decode ok')
+video draw/videos/sim_s321_red_ball_35_130_T61e_vs_T65.mp4 decode errors:        0
+('draw/videos/sim_s300_white_ball_35_100_T61e_vs_T65.mp4', 'h264,avc1,66', 'decode ok')
+video draw/videos/sim_s300_white_ball_35_100_T61e_vs_T65.mp4 decode errors:        0
+/dev/disk3s1s1   460Gi    10Gi    30Gi    27%    426k  311M    0%   /
+DONE Tue Dec 29 10:09:34 PST 2026

@@ -1,0 +1,8 @@
+DBGCAM f 31 bg 150 ok 150 sensor-predicted residual med [0.05 0.58]
+DBGCAM f 33 bg 150 ok 14 sensor-predicted residual med [ 1.12 -2.13]
+DBG f 33 me (131, 345) vel [12.56 -0.5 ] half 38 [(131, 345, [12.5, -0.6], 4, 98.9, 0.05, 1979), (333, 373, [0.34, -0.33], 16, 1.6, 0.19, 1923), (3, 381, [0.0, 0.0], 1, 0.0, 0.13, 89)]
+DBGCAM f 35 bg 37 ok 34 sensor-predicted residual med [-1.96  0.64]
+DBG f 35 me (168, 325) vel [12.4  -0.22] half 39 [(168, 325, [12.23, -0.25], 5, 123.4, 0.08, 2406), (343, 359, [-0.06, -0.08], 17, 1.8, 0.2, 1533)]
+DBGCAM f 37 bg 57 ok 50 sensor-predicted residual med [-0.11 -0.67]
+DBG f 37 me (177, 329) vel [12.25 -0.08] half 36 [(177, 329, [12.0, 3.88], 6, 148.6, 0.08, 1797), (330, 354, [2.02, -0.53], 18, 6.0, 0.2, 2021)]
+{"world": "capsule_carpet", "seed": 303, "locked_pct": 23.3, "well_outlined_pct": 14.4, "not_object_frames": 120, "matches_summary": false}

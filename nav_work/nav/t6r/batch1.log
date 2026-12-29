@@ -1,0 +1,9 @@
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  384M    0%   /
+done t6ra:l:8:FOLLOW_HALF=22.5,FOLLOW_RETREAT_MEM=1
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  384M    0%   /
+done t6ra:u:8:FOLLOW_HALF=22.5,FOLLOW_RETREAT_MEM=1
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  384M    0%   /
+done t6ra:l:9:FOLLOW_HALF=22.5,FOLLOW_RETREAT_MEM=1
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  384M    0%   /
+done t6ra:u:9:FOLLOW_HALF=22.5,FOLLOW_RETREAT_MEM=1
+BATCH DONE

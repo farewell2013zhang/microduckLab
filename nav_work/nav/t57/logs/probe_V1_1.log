@@ -1,0 +1,14 @@
+VAR V1 PS3 {'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'V1': 1, 'V1U': 1, 'V1A': 1} CP flags {'V2': 0, 'V2TS': 0.01, 'V2ROT': 0.45, 'V3': 0, 'V3F': 0.12, 'V3ROT': 0.145, 'V3REL': 0.12, 'V3LOW': 1, 'EB': 7, 'OWNT': 20, 'OWNC': 6, 'OWNW': 0.5}
+chunk t42v_l_s233 7319-7689 frames 371 objects 4 ms/frame 1003
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+chunk t54a_l_s270 5567-5902 frames 336 objects 2 ms/frame 881
+chunk t42v_l_s233 2144-2394 frames 251 objects 2 ms/frame 903
+chunk t42v_l_s217 3870-4069 frames 200 objects 1 ms/frame 801
+chunk t42v_l_s218 2506-2700 frames 195 objects 1 ms/frame 696
+chunk t42v_l_s233 2464-2638 frames 175 objects 1 ms/frame 878
+chunk t54b_l_s271 1964-2065 frames 102 objects 1 ms/frame 975
+chunk t42v_l_s217 126-210 frames 85 objects 1 ms/frame 900
+WORKER DONE 1

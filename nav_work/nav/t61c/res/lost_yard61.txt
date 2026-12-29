@@ -1,0 +1,41 @@
+y61a_l_s601 visit 1 f620 obj 10016 px 26 animal 46 -> light change (same surface, gain/offset) {"n": 26, "chg0": 26, "chg": 26, "unk": 0, "lfr": 0.62, "gmed": 0.51, "nmul": 16, "nadd": 0}
+y61a_l_s601 visit 1 f621 obj 10016 px 14 animal 71 -> light change (same surface, gain/offset) {"n": 14, "chg0": 14, "chg": 14, "unk": 0, "lfr": 0.71, "gmed": 0.63, "nmul": 10, "nadd": 0}
+y61a_l_s601 visit 1 f622 obj 10016 px 14 animal 55 -> pose error (corresponds after re-registration) {"n": 14, "chg0": 0, "chg": 0, "unk": 0}
+y61a_l_s601 visit 1 f623 obj 10016 px 43 animal 79 -> light change (same surface, gain/offset) {"n": 43, "chg0": 42, "chg": 42, "unk": 0, "lfr": 0.79, "gmed": 0.64, "nmul": 25, "nadd": 8}
+y61a_l_s601 visit 1 f624 obj 10016 px 14 animal 58 -> light change (same surface, gain/offset) {"n": 14, "chg0": 14, "chg": 14, "unk": 0, "lfr": 0.79, "gmed": 0.45, "nmul": 11, "nadd": 0}
+y61a_l_s601 visit 1 f629 obj 10017 px 17 animal 48 -> light change (same surface, gain/offset) {"n": 17, "chg0": 15, "chg": 15, "unk": 0, "lfr": 0.87, "gmed": 0.5, "nmul": 10, "nadd": 3}
+y61a_l_s601 visit 1 f630 obj 10017 px 16 animal 81 -> light change (same surface, gain/offset) {"n": 16, "chg0": 16, "chg": 16, "unk": 0, "lfr": 1.0, "gmed": 0.45, "nmul": 15, "nadd": 1}
+y61a_l_s601 visit 1 f631 obj 10017 px 16 animal 63 -> pose error (corresponds after re-registration) {"n": 16, "chg0": 0, "chg": 0, "unk": 0}
+y61a_l_s601 visit 1 f632 obj 10017 px 16 animal 65 -> pose error (corresponds after re-registration) {"n": 16, "chg0": 0, "chg": 0, "unk": 0}
+y61a_l_s601 visit 1 f633 obj 10017 px 29 animal 86 -> light change (same surface, gain/offset) {"n": 29, "chg0": 29, "chg": 29, "unk": 0, "lfr": 0.69, "gmed": 0.37, "nmul": 19, "nadd": 1}
+y61a_l_s601 visit 1 f780 obj 10022 px 29 animal 71 -> light change (same surface, gain/offset) {"n": 29, "chg0": 29, "chg": 29, "unk": 0, "lfr": 0.76, "gmed": 0.56, "nmul": 13, "nadd": 9}
+y61a_l_s601 visit 1 f781 obj 10022 px 29 animal 69 -> light change (same surface, gain/offset) {"n": 29, "chg0": 17, "chg": 17, "unk": 0, "lfr": 0.76, "gmed": 0.79, "nmul": 3, "nadd": 10}
+y61a_l_s601 visit 1 f782 obj 10022 px 20 animal 70 -> kept frame, object dropped (object rule) {"n": 20, "chg0": 20, "chg": 20, "unk": 0, "lfr": 0.3, "gmed": 0.53, "nmul": 6, "nadd": 0, "ntrim": 6}
+y61a_l_s601 visit 1 f783 obj 10022 px 17 animal 60 -> light change (same surface, gain/offset) {"n": 17, "chg0": 17, "chg": 17, "unk": 0, "lfr": 0.53, "gmed": 0.52, "nmul": 8, "nadd": 1, "ntrim": 9}
+y61a_l_s601 visit 1 f784 obj 10022 px 65 animal 68 -> light change (same surface, gain/offset) {"n": 65, "chg0": 65, "chg": 65, "unk": 0, "lfr": 0.71, "gmed": 0.67, "nmul": 8, "nadd": 38}
+y61a_l_s601 visit 1 f785 obj 10022 px 37 animal 61 -> light change (same surface, gain/offset) {"n": 37, "chg0": 34, "chg": 34, "unk": 0, "lfr": 0.79, "gmed": 0.71, "nmul": 11, "nadd": 16}
+y61a_l_s601 visit 1 f786 obj 10022 px 41 animal 59 -> light change (same surface, gain/offset) {"n": 41, "chg0": 41, "chg": 41, "unk": 0, "lfr": 0.73, "gmed": 0.71, "nmul": 8, "nadd": 22}
+y61a_l_s601 visit 1 f787 obj 10022 px 51 animal 53 -> light change (same surface, gain/offset) {"n": 51, "chg0": 51, "chg": 51, "unk": 0, "lfr": 0.78, "gmed": 0.69, "nmul": 9, "nadd": 31}
+y61a_l_s601 visit 1 f788 obj 10022 px 20 animal 56 -> light change (same surface, gain/offset) {"n": 20, "chg0": 20, "chg": 20, "unk": 0, "lfr": 0.6, "gmed": 0.74, "nmul": 9, "nadd": 3}
+y61c_l_s603 visit 2 f1168 obj 10004 px 19 animal 81 -> light change (same surface, gain/offset) {"n": 19, "chg0": 19, "chg": 19, "unk": 0, "lfr": 1.0, "gmed": 0.63, "nmul": 19, "nadd": 0}
+y61c_l_s603 visit 2 f1169 obj 10004 px 53 animal 78 -> light change (same surface, gain/offset) {"n": 53, "chg0": 53, "chg": 52, "unk": 0, "lfr": 0.98, "gmed": 2.15, "nmul": 40, "nadd": 11}
+y61c_l_s603 visit 2 f1170 obj 10004 px 56 animal 55 -> light change (same surface, gain/offset) {"n": 56, "chg0": 55, "chg": 56, "unk": 0, "lfr": 0.79, "gmed": 2.48, "nmul": 19, "nadd": 25}
+y61c_l_s603 visit 2 f1171 obj 10004 px 53 animal 74 -> light change (same surface, gain/offset) {"n": 53, "chg0": 53, "chg": 53, "unk": 0, "lfr": 0.7, "gmed": 1.65, "nmul": 14, "nadd": 23}
+y61c_l_s603 visit 2 f1172 obj 10004 px 67 animal 85 -> light change (same surface, gain/offset) {"n": 67, "chg0": 67, "chg": 67, "unk": 0, "lfr": 0.63, "gmed": 0.78, "nmul": 22, "nadd": 20}
+y61c_l_s603 visit 2 f1173 obj 10004 px 80 animal 53 -> light change (same surface, gain/offset) {"n": 80, "chg0": 77, "chg": 76, "unk": 0, "lfr": 0.97, "gmed": 1.64, "nmul": 32, "nadd": 42}
+y61c_l_s603 visit 2 f1174 obj 10004 px 90 animal 71 -> light change (same surface, gain/offset) {"n": 90, "chg0": 90, "chg": 89, "unk": 0, "lfr": 0.98, "gmed": 2.07, "nmul": 61, "nadd": 26}
+y61c_l_s603 visit 2 f1175 obj 10004 px 94 animal 80 -> light change (same surface, gain/offset) {"n": 94, "chg0": 94, "chg": 89, "unk": 0, "lfr": 1.0, "gmed": 2.11, "nmul": 63, "nadd": 26}
+y61c_l_s603 visit 2 f1176 obj 10004 px 29 animal 64 -> light change (same surface, gain/offset) {"n": 29, "chg0": 29, "chg": 29, "unk": 0, "lfr": 0.72, "gmed": 2.64, "nmul": 8, "nadd": 13}
+y61f_l_s606 visit 1 f708 obj 10008 px 64 animal 109 -> light change (same surface, gain/offset) {"n": 64, "chg0": 55, "chg": 40, "unk": 0, "lfr": 0.68, "gmed": 0.78, "nmul": 20, "nadd": 7}
+y61f_l_s606 visit 1 f709 obj 10008 px 59 animal 103 -> kept frame, object dropped (object rule) {"n": 59, "chg0": 59, "chg": 57, "unk": 0, "lfr": 0.39, "gmed": 0.73, "nmul": 22, "nadd": 0, "DP": 1.2, "ext": 10.0, "side": -9.6, "ntrim": 22}
+y61f_l_s606 visit 1 f710 obj 10008 px 15 animal 104 -> light change (same surface, gain/offset) {"n": 15, "chg0": 15, "chg": 13, "unk": 0, "lfr": 0.38, "gmed": 0.78, "nmul": 5, "nadd": 0, "ntrim": 5}
+y61f_l_s606 visit 1 f711 obj 10008 px 13 animal 109 -> light change (same surface, gain/offset) {"n": 13, "chg0": 13, "chg": 13, "unk": 0, "lfr": 1.0, "gmed": 0, "nmul": 0, "nadd": 13}
+y61f_l_s606 visit 1 f712 obj 10008 px 16 animal 124 -> light change (same surface, gain/offset) {"n": 16, "chg0": 15, "chg": 15, "unk": 0, "lfr": 1.0, "gmed": 0, "nmul": 0, "nadd": 15}
+y61f_l_s606 visit 2 f1185 obj 10012 px 225 animal 920 -> light change (same surface, gain/offset) {"n": 225, "chg0": 221, "chg": 175, "unk": 0, "lfr": 0.62, "gmed": 0.77, "nmul": 59, "nadd": 49}
+y61f_l_s606 visit 2 f1186 obj 10012 px 202 animal 499 -> kept frame, object dropped (object rule) {"n": 202, "chg0": 201, "chg": 192, "unk": 0, "lfr": 0.59, "gmed": 0.64, "nmul": 70, "nadd": 44, "DP": 7.1, "ext": 43.7, "side": 18.5, "ntrim": 114}
+y61f_l_s606 visit 2 f1187 obj 10012 px 292 animal 494 -> kept frame, object dropped (object rule) {"n": 292, "chg0": 279, "chg": 193, "unk": 0, "lfr": 0.43, "gmed": 0.54, "nmul": 77, "nadd": 6, "DP": 1.2, "ext": 25.5, "side": -7.0, "ntrim": 83}
+y61f_l_s606 visit 2 f1188 obj 10012 px 284 animal 431 -> light change (same surface, gain/offset) {"n": 284, "chg0": 281, "chg": 200, "unk": 0, "lfr": 0.68, "gmed": 0.81, "nmul": 100, "nadd": 35}
+y61f_l_s606 visit 2 f1189 obj 10012 px 301 animal 367 -> parallax disocclusion {"n": 301, "chg0": 301, "chg": 300, "unk": 0, "lfr": 0.46, "gmed": 0.59, "nmul": 119, "nadd": 18, "DP": 36.4, "ext": 21.8, "side": 1.1, "ntrim": 137}
+y61f_l_s606 visit 2 f1190 obj 10012 px 40 animal 296 -> parallax disocclusion {"n": 40, "chg0": 35, "chg": 34, "unk": 0, "lfr": 0.53, "gmed": 1.66, "nmul": 15, "nadd": 3, "DP": 18.3, "ext": 4.3, "side": 8.4, "ntrim": 18}
+SUMMARY {'light change (same surface, gain/offset)': 30, 'pose error (corresponds after re-registration)': 3, 'kept frame, object dropped (object rule)': 4, 'parallax disocclusion': 2}
+LOST [('y61a_l_s601', 1, 619, 789), ('y61c_l_s603', 2, 1033, 1177), ('y61f_l_s606', 1, 704, 1051), ('y61f_l_s606', 2, 1142, 1451)]

@@ -1,0 +1,25 @@
+pairs exact 66222 accepted 57031
+WT turn bin 0 r0 bin 0 n   2275 w 0.27 (turn-bin 0.75)
+WT turn bin 0 r0 bin 1 n  10318 w 0.88 (turn-bin 0.75)
+WT turn bin 0 r0 bin 2 n  12517 w 0.92 (turn-bin 0.75)
+WT turn bin 1 r0 bin 0 n   1377 w 0.17 (turn-bin 0.29)
+WT turn bin 1 r0 bin 1 n   1541 w 0.44 (turn-bin 0.29)
+WT turn bin 1 r0 bin 2 n    996 w 0.45 (turn-bin 0.29)
+WT turn bin 2 r0 bin 0 n   3466 w 0.07 (turn-bin 0.14)
+WT turn bin 2 r0 bin 1 n   2697 w 0.29 (turn-bin 0.14)
+WT turn bin 2 r0 bin 2 n   2191 w 0.23 (turn-bin 0.14)
+WT turn bin 3 r0 bin 0 n  11873 w 0.17 (turn-bin 0.20)
+WT turn bin 3 r0 bin 1 n   4493 w 0.32 (turn-bin 0.20)
+WT turn bin 3 r0 bin 2 n   3287 w 0.28 (turn-bin 0.20)
+rb [0.96  0.997]
+TEXBIN 0 tex 0.008-0.076 n 5722 fix 0.002 imu 0.003
+TEXBIN 1 tex 0.076-0.103 n 5711 fix 0.003 imu 0.003
+TEXBIN 2 tex 0.103-0.122 n 5719 fix 0.002 imu 0.003
+TEXBIN 3 tex 0.122-0.135 n 5721 fix 0.001 imu 0.002
+TEXBIN 4 tex 0.135-0.151 n 5743 fix 0.001 imu 0.002
+TEXBIN 5 tex 0.151-0.186 n 5705 fix 0.003 imu 0.003
+TEXBIN 6 tex 0.186-0.235 n 5713 fix 0.003 imu 0.003
+TEXBIN 7 tex 0.235-0.293 n 5729 fix 0.003 imu 0.004
+TEXBIN 8 tex 0.293-0.367 n 5708 fix 0.004 imu 0.004
+TEXBIN 9 tex 0.367-0.682 n 5709 fix 0.003 imu 0.003
+TEX 0.0586

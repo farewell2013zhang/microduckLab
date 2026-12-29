@@ -1,0 +1,7 @@
+Q {'S_HI': 6.0, 'C_MIN': 2.0, 'NPIX': 6, 'PROB_PX': 8.0, 'PROB_ROT': 0.15, 'TENT': 1} FU {} COAST_H 1
+3000 search None mism 0
+4000 search None mism 0
+done mism 0
+frames 1500 per 2 frames mean ms: {'epi': 24.76, 'h': 35.74, 'e': 10.09, 'fix': 4.36, 'fu': 2.43, 'netpre': 1.54, 'netpost': 9.16, 'netall': 108.95}
+tracker without net (epi+h+e+fix+fu) 77.4 ms; + net pre/post CPU 88.1 ms; robot est x2.5-3: 220-264 ms
+epi per net frame p50 27.03 p90 30.92

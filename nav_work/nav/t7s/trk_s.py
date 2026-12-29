@@ -1,0 +1,97 @@
+"""t7s/trk_s.py TAG SUF [F0 F1]: design 055 T7s - the h2 net tracker alone (Be7f + FIX=epi:mean:0.1 + COAST_H h2 env from
+the caller), epi in Rust, as the H stream of t7r/trk_r.py (FU_SYNC=0 FU_GATE=0). Env VPY_DIR picks the vpy build
+(default t7s/vpy_t7s; t7r/vpy_t7r = the T7r baseline build). Speed-only flags are read by vcore (see RUNS.txt).
+Out t7s/out/TAG.trk_aligned_H{SUF}.jsonl (row format as t7h; score with score_s.py). Timing per frame in T (ms):
+epi, h (vcore update), hs (vcore stage_ms if the build has it), fix, netpre / netpost (Python CPU around the net), netall."""
+import sys, os, json, time
+VD = os.environ.get('VPY_DIR', '/Users/samsung-pc/MicroduckLab/nav_work/nav/t7s/vpy_t7s')
+sys.path.insert(0, VD)
+for p in ('t7q', 't7g'):
+    sys.path.insert(0, '/Users/samsung-pc/MicroduckLab/nav_work/nav/' + p)
+sys.path.insert(0, '/Users/samsung-pc/MicroduckLab/vision-sim')
+sys.path.insert(0, '/Users/samsung-pc/MicroduckLab/nav_work/nav/t7s')
+import numpy as np, cv2
+import vpy
+assert vpy.__file__.startswith(VD), vpy.__file__
+from collections import deque
+from common import frames, K
+import epi_cue as EC
+import torch
+from motion_net import Runner
+import fix_g
+torch.set_num_threads(1); cv2.setNumThreads(1)
+vpy.set_threads(int(os.environ.get('VPY_THREADS', '1')))
+NW, NH = 90, 160
+tag, suf = sys.argv[1], sys.argv[2]
+f0 = int(sys.argv[3]) if len(sys.argv) > 3 else 0; f1 = int(sys.argv[4]) if len(sys.argv) > 4 else None
+print('vpy', vpy.__file__, 'COAST_H', os.environ.get('COAST_H'), flush=True)
+CH = [None]
+EC.epi_channels = lambda *a, **k: CH[0]
+net = Runner('Be7f'); assert net.epi
+import fast_s
+FAST_FIX = int(os.environ.get("FAST_FIX", "0")); FAST_NET = int(os.environ.get('FAST_NET', '0'))
+FX = fast_s.FixFast('epi:mean:0.1') if FAST_FIX else fix_g.Fix('epi:mean:0.1')
+print('FAST_FIX', FAST_FIX, 'FAST_NET', FAST_NET, flush=True)
+trk = vpy.Tracker(np.ascontiguousarray(K))
+Kn = K.astype(float).copy(); Kn[:2] *= NW / 360.0
+OD = '/Users/samsung-pc/MicroduckLab/nav_work/nav/t7s/out'
+out = open(f'{OD}/{tag}.trk_aligned_H{suf}.jsonl', 'w')
+HFs, HS, HL = deque(maxlen=EC.LONG_CAP + 1), deque(maxlen=EC.LONG_CAP + 1), deque(maxlen=EC.LONG_CAP + 1)
+f64 = lambda a: np.ascontiguousarray(a, np.float64)
+prev = None; nn = 0; floor_prev = None
+for fr in frames(tag, f0, f1):
+    i = fr['i']; T = {}; Tc = {}; tc = time.thread_time
+    rgb = cv2.cvtColor(fr['bgr'], cv2.COLOR_BGR2RGB)
+    t0 = time.perf_counter()
+    small = cv2.resize(rgb, (NW, NH), interpolation=cv2.INTER_AREA)
+    T['small'] = (time.perf_counter() - t0) * 1000
+    rel, stp, gap = fr['rel'], fr['stp'], fr['gap']
+    HFs.append(small); HS.append(None if gap else (rel, stp)); HL.append((fr['normal'], fr['height']))
+    no = None
+    if prev is not None and nn % 2 == 0:
+        t0 = time.perf_counter(); c0 = tc()
+        past = mid = None
+        if len(HFs) >= 3 and HS[-1] is not None:
+            _pv, _R1, _t1, _n1, _h1, past, mid = EC.history_pairs(list(HFs), list(HS), list(HL))
+        cv = lambda q: None if q is None else (q[0], f64(q[1]), f64(q[2]), f64(q[3]), float(q[4]))
+        s, c1 = vpy.epi_score(HFs[-1], HFs[-2], f64(rel), f64(stp), f64(floor_prev[0]), float(floor_prev[1]), f64(Kn), cv(past), cv(mid))
+        T['epi'] = (time.perf_counter() - t0) * 1000; Tc['epi'] = (tc() - c0) * 1000
+        ep = np.stack([np.log1p(s) / 4, np.log1p(c1) / 4], -1).astype(np.float32); CH[0] = ep
+        t0 = time.perf_counter()
+        if FAST_NET:
+            no = fast_s.net_call(net, vpy, rgb, prev, HFs[-1], HFs[-2], rel, stp, floor_prev[0], floor_prev[1], K, ep)
+        else:
+            no = net(rgb, prev, rel, stp, floor_prev[0], floor_prev[1], K, None, None)
+        T['netall'] = (time.perf_counter() - t0) * 1000
+        T['netpre'] = 1000 * net.timing['pre'][-1]; T['netpost'] = 1000 * net.timing['post'][-1]
+        t0 = time.perf_counter(); c0 = tc()
+        if FAST_FIX == 2:   # the gate in Rust (vcore fixgate), same decisions
+            scs = (np.expm1(ep[..., 0] * 4.0) * np.minimum(np.expm1(ep[..., 1] * 4.0), 1.0)).astype(np.float32)
+            mm, _nb, _nd = trk.epi_gate(np.ascontiguousarray(no['mask'], np.uint8), np.ascontiguousarray(scs), 0.1)
+            no = dict(no); no['mask'] = mm
+        else:
+            no = FX(no, ep, trk)
+        T['fix'] = (time.perf_counter() - t0) * 1000; Tc['fix'] = (tc() - c0) * 1000
+    nn += 1
+    Hm = K @ (rel + np.outer(stp, fr['normal']) / max(fr['height'], 1e-6)) @ np.linalg.inv(K)
+    rn = None
+    if no is not None:
+        rn = {'mask': np.ascontiguousarray(no['mask'], np.uint8), 'light': np.ascontiguousarray(no['light'], np.float32),
+              'q_lo': np.ascontiguousarray(no['q_lo'], np.float32), 'light_lo': np.ascontiguousarray(no['light_lo'], np.float32)}
+    t0 = time.perf_counter(); c0 = tc()
+    st, u, v, sc, half = trk.update(np.ascontiguousarray(rgb), np.ascontiguousarray(Hm), (float(-fr['normal'][0]), float(-fr['normal'][1])), rn)
+    T['h'] = (time.perf_counter() - t0) * 1000; Tc['h'] = (tc() - c0) * 1000
+    if hasattr(trk, 'stage_ms'): T['hs'] = [round(x, 2) for x in trk.stage_ms]
+    om = trk.object_mask if st == 'track' else None
+    hbb = None
+    if om is not None and om.any():
+        ys, xs = np.nonzero(om); hbb = [int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())]
+    rs = T.get('epi', 0) + T['h'] + T.get('fix', 0) + T.get('netpre', 0) + T.get('netpost', 0)
+    out.write(json.dumps({'i': i, 'sim_t': fr['sim_t'], 'score': None, 'net': no is not None, 'rs_ms': round(rs, 2), 'net_ms': round(T.get('netall', 0), 2),
+                          'st': st, 'u': u, 'v': v, 'half': half, 'misses': int(trk.misses), 'still': int(trk.still_frames), 'ntg': int(len(trk.tg_pts)), 'bb': hbb,
+                          'T': {k: (round(x, 2) if not isinstance(x, list) else x) for k, x in T.items()}, 'Tc': {k: round(x, 2) for k, x in Tc.items()}}) + '\n')
+    prev = rgb; floor_prev = (fr['normal'], fr['height'])
+    if i % 1000 == 0:
+        out.flush(); print(i, st, flush=True)
+out.close()
+print('done')

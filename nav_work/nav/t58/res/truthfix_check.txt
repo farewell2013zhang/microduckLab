@@ -1,0 +1,19 @@
+t42v_l_s217: re-rendered visible 170, mask changed 114; IoU old/new p10/p50 [0.952, 0.994]; score ratio new/old p10/p50/p90 [0.962, 1.002, 1.493], better (>1.02) 39, worse (<0.98) 19
+  tt57 misaligned frames 16: in re-rendered set 1, ratio new/old median 1.916, improved >1.02: 1
+  T frame 3949: not re-rendered (no filled state in its gap)
+t42v_l_s218: re-rendered visible 299, mask changed 211; IoU old/new p10/p50 [0.798, 0.989]; score ratio new/old p10/p50/p90 [0.895, 1.015, 2.328], better (>1.02) 99, worse (<0.98) 36
+  tt57 misaligned frames 13: in re-rendered set 3, ratio new/old median 1.053, improved >1.02: 2
+t42v_l_s233: re-rendered visible 829, mask changed 511; IoU old/new p10/p50 [0.915, 0.994]; score ratio new/old p10/p50/p90 [0.972, 1.001, 1.079], better (>1.02) 95, worse (<0.98) 58
+t54a_l_s270: re-rendered visible 558, mask changed 431; IoU old/new p10/p50 [0.84, 0.983]; score ratio new/old p10/p50/p90 [0.75, 1.036, 3.61], better (>1.02) 230, worse (<0.98) 122
+  tt57 misaligned frames 17: in re-rendered set 10, ratio new/old median 3.733, improved >1.02: 8
+t54b_l_s271: re-rendered visible 597, mask changed 465; IoU old/new p10/p50 [0.856, 0.987]; score ratio new/old p10/p50/p90 [0.803, 1.019, 2.322], better (>1.02) 231, worse (<0.98) 131
+  tt57 misaligned frames 31: in re-rendered set 12, ratio new/old median 1.708, improved >1.02: 11
+  T frame 532: iou 0.698 score old 45.77 new 155.04 ratio 3.388
+  T frame 538: iou 0.701 score old 51.82 new 72.27 ratio 1.395
+  T frame 1560: iou 0.971 score old 78.70 new 71.27 ratio 0.906
+  T frame 1561: not re-rendered (no filled state in its gap)
+  T frame 2002: not re-rendered (no filled state in its gap)
+  T frame 8827: not re-rendered (no filled state in its gap)
+t54c_l_s272: re-rendered visible 256, mask changed 175; IoU old/new p10/p50 [0.724, 0.993]; score ratio new/old p10/p50/p90 [0.95, 1.002, 1.93], better (>1.02) 48, worse (<0.98) 22
+t54d_l_s275: re-rendered visible 13, mask changed 4; IoU old/new p10/p50 [0.984, 0.996]; score ratio new/old p10/p50/p90 [0.988, 0.998, 1.02], better (>1.02) 1, worse (<0.98) 0
+t54e_l_s276: re-rendered visible 182, mask changed 88; IoU old/new p10/p50 [0.99, 0.996]; score ratio new/old p10/p50/p90 [0.991, 1.002, 1.02], better (>1.02) 11, worse (<0.98) 3

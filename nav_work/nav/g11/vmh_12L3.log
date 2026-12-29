@@ -1,0 +1,9 @@
+300 frames
+600 frames
+900 frames
+1200 frames
+12L3 windows 2.0 m conf >= 0.0: 85/85  |err| median 0.50 p90 1.50 max 5.41 deg, > 5 deg: 1
+12L3 windows 2.0 m conf >= 0.2: 85/85  |err| median 0.50 p90 1.50 max 5.41 deg, > 5 deg: 1
+12L3 windows 2.0 m conf >= 0.3: 85/85  |err| median 0.50 p90 1.50 max 5.41 deg, > 5 deg: 1
+12L3 windows 2.0 m conf >= 0.45: 85/85  |err| median 0.50 p90 1.50 max 5.41 deg, > 5 deg: 1
+12L3 1459 frames written

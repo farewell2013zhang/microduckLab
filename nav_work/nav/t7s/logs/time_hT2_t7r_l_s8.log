@@ -1,0 +1,5 @@
+vpy /Users/samsung-pc/MicroduckLab/nav_work/nav/t7s/vpy_t7s3/vpy.so COAST_H 1
+FAST_FIX 2 FAST_NET 1
+2000 acquire
+3000 track
+done

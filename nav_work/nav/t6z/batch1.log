@@ -1,0 +1,13 @@
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  390M    0%   /
+done t6za:l:8:FOLLOW_HALF=22.5,NOGO_FILE=/Users/samsung-pc/MicroduckLab/nav_work/nav/t6z/zones_a.json
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  389M    0%   /
+done t6za:u:8:FOLLOW_HALF=22.5,NOGO_FILE=/Users/samsung-pc/MicroduckLab/nav_work/nav/t6z/zones_a.json
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  389M    0%   /
+done t6za:l:9:FOLLOW_HALF=22.5,NOGO_FILE=/Users/samsung-pc/MicroduckLab/nav_work/nav/t6z/zones_a.json
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  388M    0%   /
+done t6za:u:9:FOLLOW_HALF=22.5,NOGO_FILE=/Users/samsung-pc/MicroduckLab/nav_work/nav/t6z/zones_a.json
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  388M    0%   /
+done t6ze:u:8:FOLLOW=0,NOGO_FILE=/Users/samsung-pc/MicroduckLab/nav_work/nav/t6z/zones_a.json
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  388M    0%   /
+done t6ze:u:9:FOLLOW=0,NOGO_FILE=/Users/samsung-pc/MicroduckLab/nav_work/nav/t6z/zones_a.json
+BATCH DONE

@@ -1,0 +1,26 @@
+accepted right pairs: f-fs [0.15 0.16 0.16 0.18 0.21 0.22 0.23 0.24 0.27 0.27 0.3  0.32]  f-fr [-0.01  0.02  0.02  0.04  0.04  0.05  0.05  0.05  0.05  0.05  0.05  0.06]
+accepted wrong pairs: f-fs [-0.    0.24  0.27  0.83]  f-fr [-0.01  0.03  0.04  0.06]
+DS 0.00 DR 0.00: right 56 near 3 WRONG 0 [] missed 5 | right pos err max 0.06
+DS 0.00 DR 0.05: right 53 near 3 WRONG 1 [(9, 21, 1)] missed 7 | right pos err max 0.06
+DS 0.00 DR 0.10: right 43 near 4 WRONG 0 [] missed 17 | right pos err max 0.06
+DS 0.00 DR 0.15: right 30 near 4 WRONG 0 [] missed 30 | right pos err max 0.06
+DS 0.05 DR 0.00: right 56 near 3 WRONG 0 [] missed 5 | right pos err max 0.06
+DS 0.05 DR 0.05: right 53 near 3 WRONG 1 [(9, 21, 1)] missed 7 | right pos err max 0.06
+DS 0.05 DR 0.10: right 43 near 4 WRONG 0 [] missed 17 | right pos err max 0.06
+DS 0.05 DR 0.15: right 30 near 4 WRONG 0 [] missed 30 | right pos err max 0.06
+DS 0.10 DR 0.00: right 56 near 3 WRONG 0 [] missed 5 | right pos err max 0.06
+DS 0.10 DR 0.05: right 53 near 3 WRONG 1 [(9, 21, 1)] missed 7 | right pos err max 0.06
+DS 0.10 DR 0.10: right 43 near 4 WRONG 0 [] missed 17 | right pos err max 0.06
+DS 0.10 DR 0.15: right 30 near 4 WRONG 0 [] missed 30 | right pos err max 0.06
+DS 0.15 DR 0.00: right 56 near 3 WRONG 0 [] missed 5 | right pos err max 0.06
+DS 0.15 DR 0.05: right 53 near 3 WRONG 1 [(9, 21, 1)] missed 7 | right pos err max 0.06
+DS 0.15 DR 0.10: right 43 near 4 WRONG 0 [] missed 17 | right pos err max 0.06
+DS 0.15 DR 0.15: right 30 near 4 WRONG 0 [] missed 30 | right pos err max 0.06
+DS 0.20 DR 0.00: right 55 near 3 WRONG 0 [] missed 6 | right pos err max 0.06
+DS 0.20 DR 0.05: right 52 near 3 WRONG 1 [(9, 21, 1)] missed 8 | right pos err max 0.06
+DS 0.20 DR 0.10: right 42 near 4 WRONG 0 [] missed 18 | right pos err max 0.06
+DS 0.20 DR 0.15: right 30 near 4 WRONG 0 [] missed 30 | right pos err max 0.06
+DS 0.25 DR 0.00: right 53 near 3 WRONG 0 [] missed 8 | right pos err max 0.06
+DS 0.25 DR 0.05: right 51 near 3 WRONG 0 [] missed 10 | right pos err max 0.06
+DS 0.25 DR 0.10: right 41 near 4 WRONG 0 [] missed 19 | right pos err max 0.06
+DS 0.25 DR 0.15: right 29 near 4 WRONG 0 [] missed 31 | right pos err max 0.06

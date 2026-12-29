@@ -1,0 +1,41 @@
+/dev/disk3s1s1   460Gi    10Gi    41Gi    21%    426k  430M    0%   /
+== gt s33
+  coverage of reachable floor 93.5%  |  obstacle cells 7095: within 5 cm 67.6%, true wall edge covered 98.0%, clusters<=3 136 (105 false)
+  static: min clearance 4.4 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    41Gi    21%    426k  430M    0%   /
+== gf s33
+  coverage of reachable floor 93.9%  |  obstacle cells 6822: within 5 cm 68.8%, true wall edge covered 97.7%, clusters<=3 96 (65 false)
+  static: min clearance 0.7 cm, deepest 0.0 cm, frames closer than 1 cm 2; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    41Gi    21%    426k  428M    0%   /
+== gt s34
+  coverage of reachable floor 81.0%  |  obstacle cells 6573: within 5 cm 68.5%, true wall edge covered 93.7%, clusters<=3 103 (82 false)
+  static: min clearance 5.0 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    41Gi    21%    426k  429M    0%   /
+== gf s34
+  coverage of reachable floor 93.9%  |  obstacle cells 7140: within 5 cm 67.8%, true wall edge covered 97.4%, clusters<=3 83 (60 false)
+  static: min clearance 4.3 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    41Gi    21%    426k  428M    0%   /
+== gt s35
+  coverage of reachable floor 94.7%  |  obstacle cells 7116: within 5 cm 70.1%, true wall edge covered 98.3%, clusters<=3 115 (83 false)
+  static: min clearance 4.4 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    41Gi    21%    426k  426M    0%   /
+== gf s35
+  coverage of reachable floor 83.8%  |  obstacle cells 6321: within 5 cm 70.9%, true wall edge covered 95.5%, clusters<=3 107 (61 false)
+  static: min clearance 3.0 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 2
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    41Gi    21%    426k  426M    0%   /
+== gt s36
+  coverage of reachable floor 94.3%  |  obstacle cells 7647: within 5 cm 70.7%, true wall edge covered 98.7%, clusters<=3 112 (92 false)
+  static: min clearance 1.5 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    41Gi    21%    426k  427M    0%   /
+== gf s36
+  coverage of reachable floor 94.5%  |  obstacle cells 6992: within 5 cm 67.7%, true wall edge covered 98.6%, clusters<=3 70 (44 false)
+  static: min clearance 1.2 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+BASE DONE

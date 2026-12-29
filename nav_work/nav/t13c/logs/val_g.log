@@ -1,0 +1,5 @@
+Be7f {'simval': 0.8749, 'genval': 0.7464, 't13cval': 0.5327, 't7tval': 0.3683, 'twinval': 0.242}
+Ct13g0 {'simval': 0.8953, 'genval': 0.7538, 't13cval': 0.5494, 't7tval': 0.3688, 'twinval': 0.2836}
+Ct13g0:ep2 {'simval': 0.9061, 'genval': 0.7336, 't13cval': 0.5331, 't7tval': 0.3911, 'twinval': 0.2989}
+Ct13g1 {'simval': 0.8895, 'genval': 0.7655, 't13cval': 0.549, 't7tval': 0.3638, 'twinval': 0.2955}
+Ct13g1:ep2 {'simval': 0.9032, 'genval': 0.7651, 't13cval': 0.5342, 't7tval': 0.3954, 'twinval': 0.2986}

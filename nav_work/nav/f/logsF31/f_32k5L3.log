@@ -1,0 +1,7 @@
+trial 32k5 start 2.67,-1.76,-11
+/dev/disk3s1s1   460Gi    10Gi    44Gi    20%    426k  463M    0%   /
+restarted
+slam: 1 nodes, 0 loop edges of 0 matches, slam us median Some(19.625) max Some(144.0)
+frames       67
+{"map": "32", "q": "32k5", "qspin": null, "spin_frames": [0, 66], "landmarks": 38, "tof_pts": 3536, "n_cands": 13, "t_map_s": 0.0, "t_match_s": 7.0, "truth_map": [2.952, -3.736, -157.7], "nearest_stored_m": 1.71, "result": "unknown", "best": [[0.68, 2, 12], [0.62, 2, 25], [0.6, 3, 17], [0.55, 4, 14]]}
+== step F L3 trial 32k5L3 done

@@ -1,0 +1,10 @@
+stopped: runs lost by Bf33 (det by Be7f): 61, frames 100, >= 8 net frames 2
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t33/draw/lost_stopped_Bf33_t9f2_l_s42_f4698_n10.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t33/draw/lost_stopped_Bf33_t9f2_l_s42_f4776_n9.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t33/draw/lost_stopped_Bf33_t9f12_l_s37_f9514_n7.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t33/draw/lost_stopped_Bf33_t9f2_l_s39_f9668_n5.jpg
+moving: runs lost by Bf33 (det by Be7f): 105, frames 140, >= 8 net frames 0
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t33/draw/lost_moving_Bf33_t9b_l_s42_f5368_n7.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t33/draw/lost_moving_Bf33_t9f1_l_s42_f3266_n4.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t33/draw/lost_moving_Bf33_t9b_l_s37_f9240_n3.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t33/draw/lost_moving_Bf33_t9f1_l_s42_f2606_n3.jpg

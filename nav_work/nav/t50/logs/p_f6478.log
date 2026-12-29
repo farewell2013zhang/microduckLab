@@ -1,0 +1,17 @@
+f6478 1166 ms/frame
+strict bodies 3, objects 1: [(6473, 6478, 3)]
+object 0: seeds 6473-6478 anchor 6478 track 6475-6488 onset None (0 estimates []) stop None -> segment 6473-6488
+6475 sp 0.37 det 4841 truth 0 blobs [(4841, 151, 41)]
+6476 sp 0.37 det 4469 truth 0 blobs [(4469, 151, 38)]
+6477 sp 0.37 det 5621 truth 0 blobs [(5621, 144, 38)]
+6478 sp 0.37 det 7251 truth 0 blobs [(7251, 139, 42)]
+6479 sp 0.37 det 6778 truth 0 blobs [(6778, 141, 42)]
+6480 sp 0.37 det 5281 truth 0 blobs [(5281, 147, 39)]
+6481 sp 0.37 det 5314 truth 0 blobs [(5314, 149, 43)]
+6482 sp 0.37 det 5853 truth 0 blobs [(5853, 150, 59)]
+6483 sp 0.37 det 7474 truth 0 blobs [(7474, 147, 70)]
+6484 sp 0.37 det 10235 truth 0 blobs [(10235, 140, 71)]
+6485 sp 0.37 det 11535 truth 0 blobs [(11535, 135, 68)]
+6486 sp 0.37 det 10674 truth 0 blobs [(10674, 134, 60)]
+6487 sp 0.37 det 8133 truth 0 blobs [(8133, 139, 47)]
+6488 sp 0.37 det 5496 truth 0 blobs [(5496, 148, 42)]

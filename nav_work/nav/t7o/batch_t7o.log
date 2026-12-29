@@ -1,0 +1,9 @@
+/dev/disk3s1s1   460Gi    10Gi    30Gi    27%    426k  309M    0%   /
+done t7o:8:- Sat Dec  5 19:20:04 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  302M    0%   /
+done t7o:9:- Sat Dec  5 19:30:51 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    31Gi    26%    426k  323M    0%   /
+done t7ot:8:tex Sat Dec  5 19:42:08 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    30Gi    26%    426k  316M    0%   /
+done t7ot:9:tex Sat Dec  5 19:53:03 PST 2026
+BATCH DONE

@@ -1,0 +1,3 @@
+simrec__seq039bTF__pulsing_light_circle_s300 S1 [] S2 [] S3 [15, 143]
+{"kind": "S3", "seed": "h2", "s": 15, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 1.0, "h2_on": true} ms_med 336
+{"kind": "S3", "seed": "h2", "s": 143, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 1.0, "h2_on": true} ms_med 295

@@ -1,0 +1,4 @@
+FUSE a:0.9742 E-core proxy warp+fuse ms per net frame: mean 1.986 p50 1.843 p95 2.710
+FUSE b:0.9742:0.95 E-core proxy warp+fuse ms per net frame: mean 3.250 p50 3.329 p95 4.108
+FUSE a:0.9742 E-core proxy warp+fuse ms per net frame: mean 1.727 p50 1.725 p95 2.304
+FUSE b:0.9742:0.95 E-core proxy warp+fuse ms per net frame: mean 3.282 p50 3.362 p95 4.274

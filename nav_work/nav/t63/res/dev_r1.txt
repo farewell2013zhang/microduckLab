@@ -1,0 +1,6 @@
+tw base 1/5/266/28 of 67 r1 1/9/271/29 of 67
+simdev base 0/23/133/2 of 2 r1 0/22/133/2 of 2
+dP base 0/4/308/21 of 27 r1 0/3/314/22 of 27
+dY 'false_frames': 0 'spill_major': 0 'visits_found': 4 'vm_hit': 27 
+s233 2280-2380 lines        5 false/spill 0
+detector 1647 ms/frame over 12160 frames

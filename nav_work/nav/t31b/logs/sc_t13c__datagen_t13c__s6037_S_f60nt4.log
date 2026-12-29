@@ -1,0 +1,1 @@
+{"seq": "t13c/datagen_t13c/s6037", "setting": "S", "suf": "f60nt4", "n": 192, "unk": 0, "trk": 48, "tv": 43, "vw": 4, "aw": 9, "vis": 109, "onvis": 39, "vis3": 101, "onvis3": 39, "visstill": 28, "onvisstill": 0, "births": {"chain": {"n": 1, "wrong": 1, "W": 4}, "net": {"n": 2, "wrong": 0, "W": 0}, "mem": {"n": 1, "wrong": 0, "W": 0}}, "ms_trk_per_frame": 3.073697916666667}

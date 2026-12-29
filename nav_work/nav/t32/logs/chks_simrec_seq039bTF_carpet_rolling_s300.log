@@ -1,0 +1,5 @@
+simrec__seq039bTF__carpet_rolling_s300 S1 [] S2 [] S3 [59]
+{"kind": "S3", "seed": "h2", "s": 59, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 1.0, "h2_on": true} ms_med 252
+{"kind": "S3", "seed": "h2", "s": 59, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 1.0, "h2_on": true} ms_med 235
+{"kind": "S3", "seed": "h2", "s": 59, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 1.0, "h2_on": true} ms_med 248
+CHK32 DONE simrec__seq039bTF__carpet_rolling_s300

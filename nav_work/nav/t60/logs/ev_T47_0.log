@@ -1,0 +1,6 @@
+DET T47 ROOT /Users/samsung-pc/MicroduckLab/nav_work/nav/t60/root tags ['y60a_l_s601', 'y60b_l_s602', 'y60c_l_s603', 'y60d_l_s604', 'y60e_l_s605', 'y60f_l_s606', 'y60g_l_s607', 'y60h_l_s608']
+chunk y60a_l_s601 1-1485 frames 1485 objects 0 ms/frame 674
+chunk y60c_l_s603 1-1485 frames 1485 objects 0 ms/frame 665
+chunk y60e_l_s605 1-1485 frames 1485 objects 0 ms/frame 687
+chunk y60g_l_s607 1-1485 frames 1485 objects 0 ms/frame 653
+WORKER DONE 0

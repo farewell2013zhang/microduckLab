@@ -1,0 +1,5 @@
+f8753 body 1399 iou 0.62 strict True tex 169 shared 141 excl 96 free 28 | all rel (5.49, 1.45, 7.6) vote (55, 0) | free-px vote(body fit) (24, 0) shared-px vote (31, 0) | free fit rel (4.38, 2.67, 3.9) vote (24, 0)
+f8753 body 383 iou 0.17 strict False tex 114 shared 92 excl 21 free 22 | all rel (2.7, 1.27, 4.3) vote (19, 0) | free-px vote(body fit) (5, 0) shared-px vote (14, 0) | free fit rel (2.03, 2.77, 1.9) vote (5, 0)
+f8755 body 461 iou 0.18 strict True tex 132 shared 104 excl 34 free 28 | all rel (2.99, 1.43, 5.0) vote (37, 0) | free-px vote(body fit) (18, 0) shared-px vote (19, 0) | free fit rel (5.96, 7.26, 3.7) vote (17, 0)
+f8756 body 426 iou 0.17 strict True tex 138 shared 107 excl 35 free 31 | all rel (3.09, 1.45, 5.6) vote (41, 0) | free-px vote(body fit) (17, 0) shared-px vote (24, 0) | free fit rel (3.53, 6.09, 2.5) vote (17, 0)
+f8757 body 369 iou 0.16 strict True tex 128 shared 102 excl 39 free 26 | all rel (2.45, 1.47, 5.3) vote (34, 0) | free-px vote(body fit) (12, 0) shared-px vote (22, 0) | free fit rel (2.4, 7.01, 2.2) vote (12, 0)

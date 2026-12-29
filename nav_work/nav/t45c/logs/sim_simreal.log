@@ -1,0 +1,19 @@
+simreal simreal__spd_realU__bedroom_carpet_walker_s310 15
+simreal simreal__spd_realU__bedroom_carpet_walker_s320 30
+simreal simreal__spd_realU__bedroom_carpet_walker_s321 45
+simreal simreal__spd_realU__boxes_tile_cardboard_s310 60
+simreal simreal__spd_realU__boxes_tile_cardboard_s320 75
+simreal simreal__spd_realU__boxes_tile_cardboard_s321 90
+simreal simreal__spd_realU__hall_wood_window_s310 105
+simreal simreal__spd_realU__hall_wood_window_s320 120
+simreal simreal__spd_realU__hall_wood_window_s321 135
+simreal simreal__spd_realU__kitchen_tile_exposure_s310 150
+simreal simreal__spd_realU__kitchen_tile_exposure_s320 165
+simreal simreal__spd_realU__kitchen_tile_exposure_s321 180
+simreal simreal__spd_realU__office_grey_clutter_s310 195
+simreal simreal__spd_realU__office_grey_clutter_s320 210
+simreal simreal__spd_realU__office_grey_clutter_s321 225
+simreal simreal__spd_realU__room_wood_ball_s310 240
+simreal simreal__spd_realU__room_wood_ball_s320 255
+simreal simreal__spd_realU__room_wood_ball_s321 270
+simreal standing right n=270 move%: new G5 comb 73.0 G10 comb 83.0 (look 68.5 tile 66.3) E4 32.6 R4 88.1 T45b 54.1; still% new G5 5.2 E4 13.0

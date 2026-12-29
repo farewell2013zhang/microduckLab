@@ -1,0 +1,6 @@
+g15_s8L3 frames<2cm by mode {'TurnAway': (5, np.float64(1.3))} in-place turn frames <2cm: clearance fell 3 rose 2
+g15_s10L3 frames<2cm by mode {'TurnAway': (8, np.float64(1.2)), 'Escape': (1, np.float64(1.9))} in-place turn frames <2cm: clearance fell 3 rose 0
+g15_s12L3 frames<2cm by mode {} in-place turn frames <2cm: clearance fell 0 rose 0
+g15_s9L3 frames<2cm by mode {} in-place turn frames <2cm: clearance fell 0 rose 0
+g15_s11L3 frames<2cm by mode {} in-place turn frames <2cm: clearance fell 0 rose 0
+g15_s13L3 frames<2cm by mode {'Turn': (2, np.float64(1.8)), 'TurnAway': (4, np.float64(1.2)), 'Escape': (1, np.float64(2.0))} in-place turn frames <2cm: clearance fell 4 rose 2

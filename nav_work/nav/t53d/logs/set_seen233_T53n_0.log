@@ -1,0 +1,46 @@
+T53n config vs T53 (t53c seg53, FROZEN53): PS3 T53 = {'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 1, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4} | T53n = {'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4} | differs only in {'CEXT': (1, 0)}
+chunk t42v_l_s233 6676-7088 frames 413 objects 4 ms/frame 916
+chunk t42v_l_s233 7319-7689 frames 371 objects 4 ms/frame 925
+chunk t42v_l_s233 8247-8525 frames 279 objects 3 ms/frame 980
+chunk t42v_l_s233 6104-6327 frames 224 objects 1 ms/frame 858
+chunk t42v_l_s233 1935-2140 frames 206 objects 3 ms/frame 1012
+chunk t42v_l_s233 2464-2638 frames 175 objects 1 ms/frame 791
+chunk t42v_l_s233 2707-2860 frames 154 objects 0 ms/frame 776
+chunk t42v_l_s233 5631-5756 frames 126 objects 1 ms/frame 814
+chunk t42v_l_s233 1282-1402 frames 121 objects 0 ms/frame 804
+chunk t42v_l_s233 6360-6478 frames 119 objects 0 ms/frame 766
+chunk t42v_l_s233 7158-7276 frames 119 objects 1 ms/frame 925
+chunk t42v_l_s233 164-266 frames 103 objects 0 ms/frame 710
+chunk t42v_l_s233 702-786 frames 85 objects 0 ms/frame 703
+chunk t42v_l_s233 1737-1821 frames 85 objects 0 ms/frame 743
+chunk t42v_l_s233 2873-2957 frames 85 objects 0 ms/frame 765
+chunk t42v_l_s233 3251-3335 frames 85 objects 0 ms/frame 759
+chunk t42v_l_s233 4251-4335 frames 85 objects 0 ms/frame 776
+chunk t42v_l_s233 4708-4792 frames 85 objects 0 ms/frame 777
+chunk t42v_l_s233 5009-5093 frames 85 objects 0 ms/frame 786
+chunk t42v_l_s233 8111-8195 frames 85 objects 0 ms/frame 798
+chunk t42v_l_s233 8689-8773 frames 85 objects 0 ms/frame 798
+chunk t42v_l_s233 9957-10041 frames 85 objects 0 ms/frame 766
+WORKER DONE 0
+chunk t42v_l_s233 9553-9926 frames 374 objects 5 ms/frame 915
+chunk t42v_l_s233 5252-5556 frames 305 objects 4 ms/frame 882
+chunk t42v_l_s233 2144-2394 frames 251 objects 2 ms/frame 821
+chunk t42v_l_s233 9135-9354 frames 220 objects 1 ms/frame 803
+chunk t42v_l_s233 8825-9029 frames 205 objects 1 ms/frame 1005
+chunk t42v_l_s233 394-557 frames 164 objects 0 ms/frame 706
+chunk t42v_l_s233 10154-10290 frames 137 objects 0 ms/frame 807
+chunk t42v_l_s233 4109-4230 frames 122 objects 0 ms/frame 745
+chunk t42v_l_s233 5766-5886 frames 121 objects 1 ms/frame 834
+chunk t42v_l_s233 6499-6617 frames 119 objects 1 ms/frame 1000
+chunk t42v_l_s233 7737-7847 frames 111 objects 0 ms/frame 791
+chunk t42v_l_s233 10302-10388 frames 87 objects 2 ms/frame 1090
+chunk t42v_l_s233 888-972 frames 85 objects 0 ms/frame 760
+chunk t42v_l_s233 1846-1930 frames 85 objects 0 ms/frame 753
+chunk t42v_l_s233 3106-3190 frames 85 objects 0 ms/frame 757
+chunk t42v_l_s233 3990-4074 frames 85 objects 0 ms/frame 811
+chunk t42v_l_s233 4612-4696 frames 85 objects 0 ms/frame 788
+chunk t42v_l_s233 4912-4996 frames 85 objects 0 ms/frame 779
+chunk t42v_l_s233 5978-6062 frames 85 objects 0 ms/frame 785
+chunk t42v_l_s233 8553-8637 frames 85 objects 0 ms/frame 801
+chunk t42v_l_s233 9406-9490 frames 85 objects 0 ms/frame 800
+WORKER DONE 1

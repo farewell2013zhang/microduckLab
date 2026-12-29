@@ -1,0 +1,63 @@
+start -0.00,1.15,175
+/dev/disk3s1s1   460Gi    10Gi    47Gi    19%    426k  496M    0%   /
+/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Resources/Python.app/Contents/MacOS/Python: can't open file '/private/tmp/claude-502/-Users-samsung-pc-MicroduckLab/f76b1733-92d5-450d-b524-2eb5435ad915/scratchpad/nav/truth.py': [Errno 2] No such file or directory
+slam: 76 nodes, 52 loop edges of 60 matches, slam us median Some(6.792000000000001) max Some(39282.833000000006)
+== explore seed 8 level 1 v17
+  coverage of reachable floor 95.5%  |  obstacle cells 5896: within 5 cm 71.7%, true wall edge covered 97.5%, clusters<=3 61 (39 false)
+  frontiers left unreachable at the end 0, goals on the tight route 6
+  stair hole marked 93%, false drop cells 0  |  nodes 76, loops 52
+  node error after fit mean 5.1 max 9.6 cm, heading mean 0.8 max 5.4 deg; tied at node 0 mean 9.9 max 16.4 cm
+start -0.00,1.15,175
+/dev/disk3s1s1   460Gi    10Gi    47Gi    19%    426k  495M    0%   /
+/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Resources/Python.app/Contents/MacOS/Python: can't open file '/private/tmp/claude-502/-Users-samsung-pc-MicroduckLab/f76b1733-92d5-450d-b524-2eb5435ad915/scratchpad/nav/truth.py': [Errno 2] No such file or directory
+slam: 64 nodes, 44 loop edges of 50 matches, slam us median Some(7.042) max Some(36292.541)
+== explore seed 8 level 2 v17
+  coverage of reachable floor 95.1%  |  obstacle cells 5880: within 5 cm 78.6%, true wall edge covered 97.0%, clusters<=3 61 (41 false)
+  frontiers left unreachable at the end 0, goals on the tight route 4
+  stair hole marked 100%, false drop cells 0  |  nodes 64, loops 44
+  node error after fit mean 3.1 max 7.6 cm, heading mean 0.7 max 4.3 deg; tied at node 0 mean 7.0 max 17.2 cm
+start -0.79,-1.40,-77
+/dev/disk3s1s1   460Gi    10Gi    47Gi    19%    426k  494M    0%   /
+/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Resources/Python.app/Contents/MacOS/Python: can't open file '/private/tmp/claude-502/-Users-samsung-pc-MicroduckLab/f76b1733-92d5-450d-b524-2eb5435ad915/scratchpad/nav/truth.py': [Errno 2] No such file or directory
+slam: 87 nodes, 67 loop edges of 75 matches, slam us median Some(6.625) max Some(49600.875)
+== explore seed 9 level 1 v17
+  coverage of reachable floor 95.6%  |  obstacle cells 6452: within 5 cm 76.3%, true wall edge covered 97.8%, clusters<=3 49 (31 false)
+  frontiers left unreachable at the end 0, goals on the tight route 1
+  stair hole marked 99%, false drop cells 0  |  nodes 87, loops 67
+  node error after fit mean 3.7 max 8.5 cm, heading mean 0.8 max 6.5 deg; tied at node 0 mean 5.3 max 12.0 cm
+start -0.79,-1.40,-77
+/dev/disk3s1s1   460Gi    10Gi    47Gi    19%    426k  493M    0%   /
+/private/tmp/claude-502/-Users-samsung-pc-MicroduckLab/f76b1733-92d5-450d-b524-2eb5435ad915/scratchpad/nav/run_e.sh:14: no such file or directory: /private/tmp/claude-502/-Users-samsung-pc-MicroduckLab/f76b1733-92d5-450d-b524-2eb5435ad915/scratchpad/nav/restart_cam.sh
+
+thread 'main' (11535107) panicked at vnav-twin/src/main.rs:138:62:
+/Users/samsung-pc/.cache/duck-sim/duck-a.sock: No such file or directory (os error 2)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+== explore seed 9 level 2 v17
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/debug/design_054/eval_explore.py", line 22, in <module>
+    S = json.load(open(run + ".slam.json"))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'ex_s9_L2_v17.jsonl.slam.json'
+start -0.42,1.54,-105
+/dev/disk3s1s1   460Gi    10Gi    47Gi    19%    426k  493M    0%   /
+/private/tmp/claude-502/-Users-samsung-pc-MicroduckLab/f76b1733-92d5-450d-b524-2eb5435ad915/scratchpad/nav/run_e.sh:14: no such file or directory: /private/tmp/claude-502/-Users-samsung-pc-MicroduckLab/f76b1733-92d5-450d-b524-2eb5435ad915/scratchpad/nav/restart_cam.sh
+
+thread 'main' (11535972) panicked at vnav-twin/src/main.rs:138:62:
+/Users/samsung-pc/.cache/duck-sim/duck-a.sock: No such file or directory (os error 2)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+== explore seed 10 level 3 v17
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/debug/design_054/eval_explore.py", line 22, in <module>
+    S = json.load(open(run + ".slam.json"))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'ex_s10_L3_v17.jsonl.slam.json'
+start -1.83,-2.13,-0
+/dev/disk3s1s1   460Gi    10Gi    47Gi    19%    426k  493M    0%   /
+/private/tmp/claude-502/-Users-samsung-pc-MicroduckLab/f76b1733-92d5-450d-b524-2eb5435ad915/scratchpad/nav/run_e.sh:14: no such file or directory: /private/tmp/claude-502/-Users-samsung-pc-MicroduckLab/f76b1733-92d5-450d-b524-2eb5435ad915/scratchpad/nav/restart_cam.sh
+
+thread 'main' (11536829) panicked at vnav-twin/src/main.rs:138:62:
+/Users/samsung-pc/.cache/duck-sim/duck-a.sock: No such file or directory (os error 2)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+== explore seed 11 level 3 v17
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/debug/design_054/eval_explore.py", line 22, in <module>
+    S = json.load(open(run + ".slam.json"))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'ex_s11_L3_v17.jsonl.slam.json'

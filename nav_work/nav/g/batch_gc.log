@@ -1,0 +1,16 @@
+slam: 61 nodes, 38 loop edges of 48 matches, slam us median Some(14.458) max Some(49093.291999999994)
+vmh_live 1189 frames, 14.0 ms/frame
+== gc_s8L3:     1186 camera rows
+slam: 46 nodes, 30 loop edges of 36 matches, slam us median Some(15.125) max Some(39476.292)
+vmh_live 880 frames, 13.0 ms/frame
+== gc_s9L3:      878 camera rows
+slam: 79 nodes, 53 loop edges of 66 matches, slam us median Some(14.834000000000001) max Some(49609.292)
+vmh_live 1549 frames, 13.4 ms/frame
+== gc_s10L3:     1542 camera rows
+slam: 77 nodes, 56 loop edges of 61 matches, slam us median Some(13.957999999999998) max Some(53497.25)
+vmh_live 1465 frames, 13.0 ms/frame
+== gc_s11L3:     1461 camera rows
+slam: 59 nodes, 35 loop edges of 48 matches, slam us median Some(14.75) max Some(45977.166)
+vmh_live 1139 frames, 12.5 ms/frame
+== gc_s12L3:     1137 camera rows
+GC DONE

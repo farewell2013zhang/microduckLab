@@ -1,0 +1,29 @@
+queue start Sun Dec 27 19:05:10 PST 2026 CFG=NEW+S1+S2+S3+S4+OVX=0+CVR
+/dev/disk3s1s1   460Gi    10Gi    32Gi    25%    426k  332M    0%   /
+/dev/disk3s5   460Gi   408Gi    32Gi    93%    3.1M  332M    1%   /System/Volumes/Data
+job jobs/01.run fin_fresh59 w0 start Sun Dec 27 19:05:10 PST 2026
+job jobs/02.run fin_fresh59 w1 start Sun Dec 27 19:05:30 PST 2026
+job jobs/02.run done Sun Dec 27 21:37:07 PST 2026
+job jobs/03.run fin_sim w0 start Sun Dec 27 21:37:07 PST 2026
+job jobs/01.run done Sun Dec 27 21:48:09 PST 2026
+job jobs/04.run fin_sim w1 start Sun Dec 27 21:48:09 PST 2026
+job jobs/04.run done Mon Dec 28 00:09:12 PST 2026
+job jobs/05.run fin_yard61 w0 start Mon Dec 28 00:09:12 PST 2026
+job jobs/03.run done Mon Dec 28 00:17:16 PST 2026
+job jobs/06.run fin_yard61 w1 start Mon Dec 28 00:17:16 PST 2026
+job jobs/05.run done Mon Dec 28 02:10:10 PST 2026
+job jobs/07.run fin_dP w0 start Mon Dec 28 02:10:10 PST 2026
+job jobs/07.run done Mon Dec 28 02:15:52 PST 2026
+job jobs/06.run done Mon Dec 28 02:32:28 PST 2026
+A detector done Mon Dec 28 02:32:28 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    30Gi    27%    426k  312M    0%   /
+pf env TCB=0 TCBA=5000
+B post-filter done Mon Dec 28 02:51:36 PST 2026
+combo self S3+S4 -> out/final/fresh59/main1/C12_S3+S4 80 chunks
+combo self S3+S4 -> out/final/sim/main1/C12_S3+S4 64 chunks
+combo self S3+S4 -> out/final/yard61/main1/C12_S3+S4 8 chunks
+combo self S3+S4 -> out/final/dP/main1/C12_S3+S4 1 chunks
+D scoring done Mon Dec 28 02:52:21 PST 2026
+s233 2280-2380 lines (T62_C12_S3+S4):        5, false/spill: 0
+/dev/disk3s1s1   460Gi    10Gi    30Gi    26%    426k  315M    0%   /
+DONE Mon Dec 28 02:52:21 PST 2026

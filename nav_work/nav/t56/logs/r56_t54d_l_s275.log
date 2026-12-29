@@ -1,0 +1,10 @@
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+t54d_l_s275 0/337 1s
+t54d_l_s275 50/337 48s
+t54d_l_s275 100/337 95s
+t54d_l_s275 150/337 143s
+t54d_l_s275 200/337 190s
+t54d_l_s275 250/337 238s
+t54d_l_s275 300/337 285s
+DONE t54d_l_s275 337 frames 322s -> scr/tr_t54d_l_s275.npz

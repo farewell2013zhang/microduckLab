@@ -1,0 +1,5 @@
+start r2 HP= Tue Dec 29 08:53:43 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  306M    0%   /
+hold done Tue Dec 29 08:53:49 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  305M    0%   /
+DONE Tue Dec 29 08:54:00 PST 2026

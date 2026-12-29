@@ -1,0 +1,12 @@
+held sensor 0 camo_wood_s303/1 5.3 ms
+held sensor 200 camo_wood_s304/22 16.5 ms
+held sensor 400 capsule_carpet_s303/57 17.3 ms
+held sensor 600 capsule_carpet_s304/92 17.3 ms
+held sensor 800 cylinder_tile_pulsing_s303/113 16.9 ms
+held sensor 1000 cylinder_tile_pulsing_s304/134 16.4 ms
+held sensor 1200 rival_on_wood_s303/155 16.0 ms
+held sensor 1400 rival_on_wood_s304/176 15.7 ms
+held sensor 1600 stop_and_go_wood_s304/18 15.5 ms
+held sensor 1800 walker_on_tile_s303/53 15.5 ms
+held sensor 2000 walker_on_tile_s304/88 15.3 ms
+done held sensor 2092 epi 15.30 ms p50

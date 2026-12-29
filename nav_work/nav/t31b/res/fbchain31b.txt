@@ -1,0 +1,3 @@
+Be7f: net frames 61728, false blobs/frame 1.266, blob-frames >= 8 into a chain 24.3% (per frame 0.307), >= 23 15.63% (per frame 0.1979), longest chain 877 net frames (116.9 s) t9f2_l_s42 end f7526
+fb60: net frames 61728, false blobs/frame 1.324, blob-frames >= 8 into a chain 26.2% (per frame 0.347), >= 23 16.55% (per frame 0.2192), longest chain 877 net frames (116.9 s) t9f2_l_s42 end f7526
+fb30: net frames 61728, false blobs/frame 1.318, blob-frames >= 8 into a chain 25.9% (per frame 0.341), >= 23 16.28% (per frame 0.2147), longest chain 877 net frames (116.9 s) t9f2_l_s42 end f7526

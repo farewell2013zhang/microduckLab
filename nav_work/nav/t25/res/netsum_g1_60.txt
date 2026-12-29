@@ -1,0 +1,39 @@
+T22 net level, 12 tuning recs, REALSTEP=real nets as cached, TRUTH=v19. A=Be7f B=g1_60
+mover recall %               Be7f   63.6 (n 5751) | g1_60   65.6 (n 5751)
+stopped-target det %         Be7f   38.6 (n 4317) | g1_60   39.9 (n 4317)
+false blobs/frame raw        Be7f  1.266 (n 61728) | g1_60  1.266 (n 61728)
+false blobs/frame gate0.1    Be7f  0.469 (n 61728) | g1_60  0.470 (n 61728)
+false blobs/frame strong4    Be7f  0.202 (n 61728) | g1_60  0.201 (n 61728)
+false px/frame raw           Be7f   2829 (n 61728) | g1_60   2859 (n 61728)
+recall dist 0-1 m            Be7f   80.8 (n 1990) | g1_60   82.3 (n 1990)   Be7f   40.1 (n 2669) | g1_60   41.4 (n 2669)
+  strong false/fr dist 0-1   Be7f  0.313 (n 4804) | g1_60  0.305 (n 4804)
+recall dist 1-2 m            Be7f   71.3 (n 2181) | g1_60   73.2 (n 2181)   Be7f   45.9 (n 1106) | g1_60   47.6 (n 1106)
+  strong false/fr dist 1-2   Be7f  0.136 (n 3940) | g1_60  0.132 (n 3940)
+recall dist 2-4 m            Be7f   32.1 (n 1507) | g1_60   34.9 (n 1507)   Be7f   17.4 (n 488) | g1_60   17.4 (n 488)
+  strong false/fr dist 2-4   Be7f  0.133 (n 5899) | g1_60  0.133 (n 5899)
+recall dist 4-99 m           Be7f   13.7 (n 73) | g1_60   15.1 (n 73)   Be7f    9.3 (n 54) | g1_60    9.3 (n 54)
+  strong false/fr dist 4-99  Be7f  0.217 (n 746) | g1_60  0.217 (n 746)
+recall turn 0-1 deg/fr       Be7f   64.3 (n 2381) | g1_60   66.1 (n 2381)
+  false/fr raw turn 0-1      Be7f  0.975 (n 26665) | g1_60  0.969 (n 26665)   Be7f  0.171 (n 26665) | g1_60  0.170 (n 26665)   Be7f  0.028 (n 26665) | g1_60  0.027 (n 26665)
+recall turn 1-3 deg/fr       Be7f   68.5 (n 1317) | g1_60   70.9 (n 1317)
+  false/fr raw turn 1-3      Be7f  1.012 (n 8658) | g1_60  1.011 (n 8658)   Be7f  0.402 (n 8658) | g1_60  0.401 (n 8658)   Be7f  0.191 (n 8658) | g1_60  0.187 (n 8658)
+recall turn 3-5 deg/fr       Be7f   62.9 (n 958) | g1_60   65.0 (n 958)
+  false/fr raw turn 3-5      Be7f  1.475 (n 10421) | g1_60  1.478 (n 10421)   Be7f  0.758 (n 10421) | g1_60  0.760 (n 10421)   Be7f  0.376 (n 10421) | g1_60  0.376 (n 10421)
+recall turn 5-99 deg/fr      Be7f   56.7 (n 1095) | g1_60   58.4 (n 1095)
+  false/fr raw turn 5-99     Be7f  1.720 (n 15406) | g1_60  1.727 (n 15406)   Be7f  0.815 (n 15406) | g1_60  0.819 (n 15406)   Be7f  0.374 (n 15406) | g1_60  0.375 (n 15406)
+false/fr strong, target in view Be7f  0.194 (n 15389) | g1_60  0.191 (n 15389)
+false/fr strong, target out  Be7f  0.204 (n 46339) | g1_60  0.204 (n 46339)
+paired per rec (g1_60 - Be7f), better n/12, bootstrap 95% CI over recs:
+  mover recall    +1.982 [+1.642,+2.458] better 12/12
+  stopped det     +1.233 [+0.805,+1.694] better 11/12
+  false raw       -0.000 [-0.003,+0.002] better 6/12
+  false gate      +0.001 [-0.000,+0.002] better 6/12
+  false strong    -0.001 [-0.002,+0.000] better 7/12
+det speed 0-0.05 m/s         Be7f   38.0 (n 4223) | g1_60   39.1 (n 4223)
+det speed 0.05-0.1 m/s       Be7f   69.1 (n 94) | g1_60   76.6 (n 94)
+det speed 0.1-0.3 m/s        Be7f   67.2 (n 250) | g1_60   70.8 (n 250)
+det speed 0.3-99 m/s         Be7f   63.4 (n 5501) | g1_60   65.3 (n 5501)
+stopped <3 s det %           Be7f    0.0 (n 0) | g1_60   40.2 (n 2529)
+stopped >=3 s det %          Be7f    0.0 (n 0) | g1_60   39.5 (n 1788)
+  det v<0.05      +1.108 [+0.672,+1.623] better 11/12
+  det v>0.3       +1.896 [+1.574,+2.371] better 12/12

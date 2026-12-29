@@ -1,0 +1,4 @@
+tm_c3.jsonl    all n  3000 | tr_ms mean 1.46 p95 9.08 | tof_read mean 0.00 p95 0.00 | sum mean 1.46 p95 9.08
+tm_c3.jsonl    net n  1499 | tr_ms mean 2.41 p95 9.92 | tof_read mean 0.00 p95 0.00 | sum mean 2.41 p95 9.92
+tm_tof.jsonl   all n  3000 | tr_ms mean 4.53 p95 14.24 | tof_read mean 8.40 p95 9.33 | sum mean 12.92 p95 22.70
+tm_tof.jsonl   net n  1499 | tr_ms mean 8.48 p95 16.17 | tof_read mean 6.87 p95 11.48 | sum mean 15.35 p95 25.48

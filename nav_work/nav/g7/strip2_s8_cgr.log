@@ -1,0 +1,42 @@
+s8: 8135 frames, 37 spins
+s8 q0: best 0.000 second 0.000 at truth 0.000; pos err 0.96 heading err -19.2 (drift 0.96 m 33 deg); cam h 0.233 fwd 0.075; query frames 164/182; coloured cells 0
+s8 q1: best 0.000 second 0.000 at truth 0.000; pos err 2.10 heading err -24.2 (drift 0.88 m 28 deg); cam h 0.232 fwd 0.076; query frames 54/67; coloured cells 0
+/Users/samsung-pc/MicroduckLab/nav_work/nav/g7/strip2.py:100: RuntimeWarning: overflow encountered in divide
+  bnd = np.clip((np.nan_to_num(z, posinf=0) / BH).astype(int), 0, NB - 1)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/g7/strip2.py:100: RuntimeWarning: invalid value encountered in cast
+  bnd = np.clip((np.nan_to_num(z, posinf=0) / BH).astype(int), 0, NB - 1)
+s8 q2: best 0.314 second 0.168 at truth 0.266; pos err 0.10 heading err 0.2 (drift 0.83 m 30 deg); cam h 0.230 fwd 0.076; query frames 58/90; coloured cells 3101
+s8 q3: best 0.243 second 0.216 at truth 0.161; pos err 0.40 heading err 6.5 (drift 0.85 m 33 deg); cam h 0.231 fwd 0.076; query frames 104/138; coloured cells 4630
+s8 q4: best 0.269 second 0.205 at truth 0.235; pos err 0.09 heading err 8.4 (drift 0.58 m -28 deg); cam h 0.230 fwd 0.078; query frames 84/91; coloured cells 4828
+s8 q5: best 0.409 second 0.218 at truth 0.381; pos err 0.08 heading err 1.9 (drift 0.83 m -25 deg); cam h 0.226 fwd 0.078; query frames 76/86; coloured cells 6197
+s8 q6: best 0.307 second 0.176 at truth 0.293; pos err 0.02 heading err -3.0 (drift 0.97 m -27 deg); cam h 0.229 fwd 0.078; query frames 115/137; coloured cells 6547
+s8 q7: best 0.401 second 0.186 at truth 0.298; pos err 0.03 heading err 5.9 (drift 0.49 m -38 deg); cam h 0.225 fwd 0.080; query frames 60/86; coloured cells 7433
+s8 q8: best 0.312 second 0.200 at truth 0.175; pos err 0.03 heading err -6.0 (drift 0.38 m -24 deg); cam h 0.231 fwd 0.076; query frames 113/125; coloured cells 8104
+s8 q9: best 0.181 second 0.118 at truth 0.049; pos err 0.28 heading err -15.4 (drift 0.73 m 36 deg); cam h 0.230 fwd 0.077; query frames 112/122; coloured cells 8281
+s8 q10: best 0.162 second 0.124 at truth 0.051; pos err 0.42 heading err -23.9 (drift 0.62 m -43 deg); cam h 0.231 fwd 0.077; query frames 55/69; coloured cells 9500
+s8 q11: best 0.287 second 0.233 at truth 0.203; pos err 0.03 heading err 4.4 (drift 0.90 m -22 deg); cam h 0.226 fwd 0.080; query frames 44/93; coloured cells 10874
+s8 q12: best 0.310 second 0.178 at truth 0.238; pos err 0.07 heading err -0.2 (drift 0.66 m 35 deg); cam h 0.227 fwd 0.078; query frames 139/175; coloured cells 11316
+s8 q13: best 0.170 second 0.160 at truth 0.158; pos err 1.02 heading err 19.2 (drift 0.40 m -33 deg); cam h 0.230 fwd 0.077; query frames 103/123; coloured cells 11507
+s8 q14: best 0.225 second 0.167 at truth 0.174; pos err 0.13 heading err -4.5 (drift 0.43 m -40 deg); cam h 0.231 fwd 0.076; query frames 101/112; coloured cells 12469
+s8 q15: best 0.196 second 0.185 at truth 0.139; pos err 1.45 heading err 84.1 (drift 0.36 m 40 deg); cam h 0.224 fwd 0.080; query frames 68/100; coloured cells 13153
+s8 q16: best 0.400 second 0.248 at truth 0.283; pos err 0.17 heading err -6.6 (drift 0.63 m 41 deg); cam h 0.225 fwd 0.080; query frames 51/142; coloured cells 14784
+s8 q17: best 0.263 second 0.161 at truth 0.159; pos err 0.08 heading err -2.1 (drift 0.75 m 27 deg); cam h 0.229 fwd 0.077; query frames 111/149; coloured cells 15043
+s8 q18: best 0.424 second 0.304 at truth 0.384; pos err 0.04 heading err -1.0 (drift 0.45 m -38 deg); cam h 0.227 fwd 0.078; query frames 67/98; coloured cells 16132
+s8 q19: best 0.295 second 0.195 at truth 0.251; pos err 0.22 heading err -7.0 (drift 0.97 m 36 deg); cam h 0.230 fwd 0.077; query frames 43/55; coloured cells 16720
+s8 q20: best 0.305 second 0.210 at truth 0.242; pos err 0.09 heading err -0.8 (drift 0.60 m -24 deg); cam h 0.231 fwd 0.076; query frames 69/80; coloured cells 16721
+s8 q21: best 0.329 second 0.240 at truth 0.254; pos err 0.20 heading err -7.7 (drift 0.77 m -35 deg); cam h 0.223 fwd 0.081; query frames 46/95; coloured cells 16734
+s8 q22: best 0.387 second 0.223 at truth 0.330; pos err 0.02 heading err -5.0 (drift 0.76 m 43 deg); cam h 0.232 fwd 0.075; query frames 62/74; coloured cells 18457
+s8 q23: best 0.338 second 0.186 at truth 0.299; pos err 0.05 heading err 6.1 (drift 0.45 m 26 deg); cam h 0.231 fwd 0.075; query frames 104/113; coloured cells 18466
+s8 q24: best 0.231 second 0.154 at truth 0.097; pos err 0.41 heading err -0.8 (drift 0.42 m -41 deg); cam h 0.232 fwd 0.076; query frames 56/66; coloured cells 18724
+s8 q25: best 0.228 second 0.174 at truth 0.084; pos err 0.26 heading err -4.4 (drift 0.78 m -29 deg); cam h 0.227 fwd 0.078; query frames 120/208; coloured cells 18906
+s8 q26: best 0.275 second 0.243 at truth 0.237; pos err 0.25 heading err 6.5 (drift 0.48 m 24 deg); cam h 0.226 fwd 0.079; query frames 63/93; coloured cells 20055
+s8 q27: best 0.375 second 0.211 at truth 0.268; pos err 0.13 heading err 0.5 (drift 0.74 m -31 deg); cam h 0.228 fwd 0.078; query frames 110/192; coloured cells 20248
+s8 q28: best 0.317 second 0.224 at truth 0.219; pos err 0.10 heading err -7.5 (drift 0.60 m -30 deg); cam h 0.225 fwd 0.079; query frames 62/91; coloured cells 20459
+s8 q29: best 0.395 second 0.169 at truth 0.301; pos err 0.05 heading err 1.7 (drift 0.87 m 42 deg); cam h 0.224 fwd 0.080; query frames 73/110; coloured cells 20459
+s8 q30: best 0.348 second 0.306 at truth 0.306; pos err 0.09 heading err 1.5 (drift 1.00 m 29 deg); cam h 0.232 fwd 0.075; query frames 109/150; coloured cells 21706
+s8 q31: best 0.376 second 0.340 at truth 0.291; pos err 0.54 heading err 0.1 (drift 0.35 m 26 deg); cam h 0.225 fwd 0.081; query frames 51/136; coloured cells 21722
+s8 q32: best 0.307 second 0.301 at truth 0.128; pos err 1.19 heading err -18.6 (drift 0.39 m 26 deg); cam h 0.229 fwd 0.077; query frames 53/70; coloured cells 22934
+s8 q33: best 0.340 second 0.233 at truth 0.298; pos err 0.03 heading err -0.6 (drift 0.77 m 29 deg); cam h 0.229 fwd 0.077; query frames 91/100; coloured cells 23122
+s8 q34: best 0.437 second 0.187 at truth 0.345; pos err 0.02 heading err 2.6 (drift 0.81 m -31 deg); cam h 0.225 fwd 0.080; query frames 73/83; coloured cells 23506
+s8 q35: best 0.385 second 0.279 at truth 0.354; pos err 0.04 heading err -1.9 (drift 0.56 m 29 deg); cam h 0.231 fwd 0.076; query frames 52/65; coloured cells 23513
+s8 q36: best 0.380 second 0.253 at truth 0.359; pos err 0.01 heading err 3.3 (drift 0.52 m -23 deg); cam h 0.229 fwd 0.077; query frames 53/64; coloured cells 23513

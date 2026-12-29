@@ -1,0 +1,1 @@
+{"tag": "t7t_l_s9", "frames": [2700, 3100], "nano_update_ms_p50_p90": [46.49, 51.0], "nano_n": 374, "nano_init_ms": [25.14, 25.14], "net_cpu_part_ms_p50_p90": [187.93, 209.4], "net_pre": [90.33, 100.97], "net_epi": [88.99, 99.11], "net_post": [8.5, 17.25], "net_total_ms": [196.19, 228.77], "net_forward_ms": [13.04, 44.79], "net_calls": 199}

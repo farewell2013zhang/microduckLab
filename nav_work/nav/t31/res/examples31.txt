@@ -1,0 +1,3 @@
+drawn /Users/samsung-pc/MicroduckLab/nav_work/nav/t31/draw/sanity_photo_on_s9003_f116.jpg
+drawn /Users/samsung-pc/MicroduckLab/nav_work/nav/t31/draw/sanity_style_on_s5049_f101.jpg
+drawn /Users/samsung-pc/MicroduckLab/nav_work/nav/t31/draw/sanity_t13c_wrong_s6041_f99.jpg

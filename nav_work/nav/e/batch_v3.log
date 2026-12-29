@@ -1,0 +1,30 @@
+start -0.00,1.15,175
+/dev/disk3s1s1   460Gi    10Gi    46Gi    19%    426k  485M    0%   /
+truth trunk [-0.041, 1.146, 0.116] sim_time 13.3
+slam: 37 nodes, 21 loop edges of 22 matches, slam us median Some(3.167) max Some(30292.916999999998)
+== explore seed 8 level 1 v3
+start -0.00,1.15,175
+/dev/disk3s1s1   460Gi    10Gi    46Gi    19%    426k  485M    0%   /
+truth trunk [-0.049, 1.155, 0.116] sim_time 13.1
+slam: 45 nodes, 27 loop edges of 30 matches, slam us median Some(3.292) max Some(27164.25)
+== explore seed 8 level 2 v3
+start -0.00,1.15,175
+/dev/disk3s1s1   460Gi    10Gi    46Gi    19%    426k  485M    0%   /
+truth trunk [-0.045, 1.15, 0.116] sim_time 13.1
+slam: 20 nodes, 6 loop edges of 13 matches, slam us median Some(7.583) max Some(34634.334)
+== explore seed 8 level 3 v3
+start -0.79,-1.40,-77
+/dev/disk3s1s1   460Gi    10Gi    46Gi    19%    426k  484M    0%   /
+truth trunk [-0.786, -1.447, 0.115] sim_time 13.2
+slam: 43 nodes, 24 loop edges of 28 matches, slam us median Some(3.5) max Some(26885.5)
+== explore seed 9 level 1 v3
+start -0.79,-1.40,-77
+/dev/disk3s1s1   460Gi    10Gi    46Gi    19%    426k  484M    0%   /
+truth trunk [-0.781, -1.448, 0.116] sim_time 13.1
+slam: 67 nodes, 48 loop edges of 52 matches, slam us median Some(3.292) max Some(30430.958000000002)
+== explore seed 9 level 2 v3
+start -0.79,-1.40,-77
+/dev/disk3s1s1   460Gi    10Gi    46Gi    19%    426k  484M    0%   /
+truth trunk [-0.784, -1.447, 0.116] sim_time 13.2
+slam: 20 nodes, 0 loop edges of 11 matches, slam us median Some(6.792000000000001) max Some(31422.291999999998)
+== explore seed 9 level 3 v3

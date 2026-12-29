@@ -1,0 +1,12 @@
+Bf33raw t9b_l_s37 netfr 5298 mover-recall 63.4 (n 396) stopped-det 37.9 (n 314) false/fr raw 0.94 gate 0.37 strong 0.19
+Bf33raw t9b_l_s39 netfr 5112 mover-recall 54.6 (n 284) stopped-det 28.5 (n 288) false/fr raw 0.49 gate 0.28 strong 0.16
+Bf33raw t9b_l_s42 netfr 5065 mover-recall 53.3 (n 503) stopped-det 30.3 (n 455) false/fr raw 0.81 gate 0.40 strong 0.19
+Bf33raw t9f1_l_s37 netfr 5106 mover-recall 51.8 (n 624) stopped-det 27.6 (n 362) false/fr raw 0.98 gate 0.36 strong 0.19
+Bf33raw t9f1_l_s39 netfr 5267 mover-recall 37.0 (n 357) stopped-det 44.3 (n 314) false/fr raw 0.70 gate 0.38 strong 0.23
+Bf33raw t9f1_l_s42 netfr 5095 mover-recall 53.3 (n 563) stopped-det 18.7 (n 412) false/fr raw 0.87 gate 0.33 strong 0.18
+Bf33raw t9f2_l_s37 netfr 5128 mover-recall 51.4 (n 590) stopped-det 14.9 (n 451) false/fr raw 0.40 gate 0.11 strong 0.06
+Bf33raw t9f2_l_s39 netfr 5127 mover-recall 42.0 (n 541) stopped-det 44.7 (n 349) false/fr raw 0.47 gate 0.25 strong 0.14
+Bf33raw t9f2_l_s42 netfr 5135 mover-recall 46.4 (n 487) stopped-det 8.0 (n 426) false/fr raw 1.17 gate 0.32 strong 0.14
+Bf33raw t9f12_l_s37 netfr 5104 mover-recall 50.4 (n 391) stopped-det 9.6 (n 209) false/fr raw 0.56 gate 0.26 strong 0.15
+Bf33raw t9f12_l_s39 netfr 5118 mover-recall 45.3 (n 397) stopped-det 35.8 (n 313) false/fr raw 0.67 gate 0.34 strong 0.21
+Bf33raw t9f12_l_s42 netfr 5173 mover-recall 57.1 (n 618) stopped-det 24.8 (n 424) false/fr raw 0.74 gate 0.24 strong 0.13

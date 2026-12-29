@@ -1,0 +1,95 @@
+"""t48/seg48.py (copy of t47/seg47.py; F from the core48 raw cache, bodies from ref48): SEGMENT logic on top of ref47 (no frame-by-frame decisions).
+1. seeds = strict one-body movers (ref47.verify strict: one body, all windows, whole-window trajectory) per frame;
+2. object = strict bodies linked over >= NSEED frames (rotation-warped overlap, gaps <= 2 frames);
+3. anchor body (typical area, best edge vote) carried frame by frame forward and backward with appearance continuity;
+4. segment START = onset estimated from the hinge test (motion starting at t0 on the forward lags) of the carried body in frames
+   before the first seed (median of T[r] + t0 over frames with significant motion); END = stop estimated likewise on the backward lags
+   after the last seed, or the end of the track (lost / out of view);
+5. output = carried filled body on every tracked frame inside [START, END]."""
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import numpy as np, cv2
+import ref46 as M, ref47 as Q, ref48 as R8, core48 as C
+PS = dict(OKN=0, NSEED=3, LINKGAP=2, AR=(0.6, 1.6), LABD=18.0, CIOU=0.4, HSIG=9.0, NONSET=6, MINPX=40, NSTILL=3, NDIR=6, OWIN=4, TSTART=0.0)
+
+
+def warp_mask(clip, m, f, g):
+    R, _ = clip.rel(f, g); Hm = M.KH @ R @ np.linalg.inv(M.KH)
+    return cv2.warpPerspective(m.astype(np.uint8), Hm, (M.W, M.H), flags=cv2.INTER_NEAREST) > 0
+
+
+def run(clip, frames, cache, log=print, store=True):
+    frames = sorted(frames); Fs = {}; B = {}; LZ = {}
+    def F_(f):
+        if f not in Fs:
+            Fs[f] = C.build_F(clip, f, cache, store)
+            if len(Fs) > 12: Fs.pop(next(iter(Fs)))
+        return Fs[f]
+    for f in frames:
+        bl, lab, edge = R8.frame_bodies(F_(f)); B[f] = bl; LZ[f] = (lab, edge)
+    # 2. link strict bodies
+    nodes = [(f, i) for f in frames for i, b in enumerate(B[f]) if b['strict'] or (PS['OKN'] > 0 and b['ok'])]   # t48 OKN: ok bodies on >= OKN linked frames seed too
+    par = {n: n for n in nodes}
+    def find(a):
+        while par[a] != a: par[a] = par[par[a]]; a = par[a]
+        return a
+    K = np.ones((15, 15), np.uint8)
+    for (f, i) in nodes:
+        for (g, j) in nodes:
+            if 0 < g - f <= PS['LINKGAP'] + 1:
+                w = cv2.dilate(warp_mask(clip, B[f][i]['body'], f, g).astype(np.uint8), K) > 0
+                if (w & B[g][j]['body']).sum() >= 10: par[find((f, i))] = find((g, j))
+    groups = {}
+    for n in nodes: groups.setdefault(find(n), []).append(n)
+    objs = [sorted(v) for v in groups.values() if len(set(f for f, i in v if B[f][i]['strict'])) >= PS['NSEED'] or (PS['OKN'] > 0 and len(set(f for f, _ in v)) >= PS['OKN'])]
+    log(f"strict bodies {len(nodes)}, objects {len(objs)}: " + str([(o[0][0], o[-1][0], len(o)) for o in objs]))
+    res = {}
+    for oi, ob in enumerate(objs):
+        areas = np.array([B[f][i]['area'] for f, i in ob]); med = np.median(areas)
+        cand = [(B[f][i]['vw'] / max(B[f][i]['vw'] + B[f][i]['va'], 1), f, i) for f, i in ob if 0.5 * med <= B[f][i]['area'] <= 2 * med]
+        _, fa, ia = max(cand)
+        track = {fa: B[fa][ia]['body']}; info = {fa: 'anchor'}
+        for step in (1, -1):
+            f = fa; prev = track[fa]; col = Q.mean_lab(clip.img(fa), prev)
+            while True:
+                g = f + step
+                if g < frames[0] or g > frames[-1]: break
+                lab, edge = LZ[g]
+                m, wm, cinfo = Q.carry(clip, f, g, prev, lab, edge)
+                # a strict / ok seed body that overlaps strongly refines the outline (union of same-object bodies)
+                for b in B[g]:
+                    if (b['strict'] or (PS['OKN'] > 0 and b['ok'])) and Q.iou(b['body'], m) >= 0.5 and (m | b['body']).sum() <= 1.25 * m.sum(): m = Q.closed_fill(m | b['body'])
+                a0, a1 = prev.sum(), m.sum(); c1 = Q.mean_lab(clip.img(g), m)
+                ar = a1 / max(a0, 1); cd = float(np.linalg.norm(c1 - col)); ci = Q.iou(m, wm)
+                if a1 < PS['MINPX'] or not (PS['AR'][0] <= ar <= PS['AR'][1]) or cd > PS['LABD'] or ci < PS['CIOU']:
+                    info[g] = f'lost ar{ar:.2f} cd{cd:.1f} ci{ci:.2f} a{a1}'; break
+                track[g] = m; info[g] = f'ar{ar:.2f} cd{cd:.1f} ci{ci:.2f}'
+                prev = m; f = g; col = 0.8 * col + 0.2 * c1
+        seeds = sorted(set(f for f, _ in ob)); s0, s1 = seeds[0], seeds[-1]
+        # 4. onset from evidence: every carried frame before the first seed estimates the onset time from its own forward lags
+        # (hinge: still until t0, then moving; t0 scanned; kept if the hinge beats 'still' clearly); onset = median estimate
+        ons = []; hl = {}
+        for r in [f for f in sorted(track) if f <= s0][::-1]:
+            h = Q.hinge(F_(r), track[r], 1)
+            if h is None: continue
+            hl[r] = (h['t0'], round(h['dstill'], 1))
+            if h['dstill'] >= PS['HSIG']: ons.append(clip.T[r] + h['t0'])
+            if len(ons) >= PS['NONSET'] and h['t0'] > 0.6: break
+        t_on = float(np.median(ons)) if ons else None
+        # stop from evidence: the carried body confidently still (growth upper bound < D0 over the centred window) for NSTILL frames
+        offs = []; stl = {}; run_ = []
+        for r in [f for f in sorted(track) if f >= s1]:
+            bm = Q.body_motion(F_(r), track[r], -16, 16)
+            if bm is None: continue
+            still = bm['g'] + 2 * bm['gse'] < M.P['D0'] and bm['grel'] + 2 * bm['gse'] < M.P['D0']
+            stl[r] = (round(bm['g'], 1), round(bm['gse'], 1), round(bm['grel'], 1), still)
+            run_ = run_ + [r] if still else []
+            if len(run_) >= PS['NSTILL']: offs = [clip.T[run_[0]]]; break
+        t_off = offs[0] - 0.01 if offs else None
+        start = min([f for f in track if t_on is not None and clip.T[f] >= t_on - 0.03] + [s0])
+        end = max([f for f in track if t_off is None or clip.T[f] <= t_off + 0.03])
+        log(f"object {oi}: seeds {s0}-{s1} anchor {fa} track {min(track)}-{max(track)} onset {t_on} ({len(ons)} estimates {np.round(sorted(ons), 2).tolist()}) stop {t_off} -> "
+            f"segment {start}-{end}")
+        res[oi] = dict(track=track, info=info, seeds=seeds, start=start, end=end, t_on=t_on, t_off=t_off, ons=ons, offs=offs,
+                       hinge=hl, still=stl)
+    return res, B

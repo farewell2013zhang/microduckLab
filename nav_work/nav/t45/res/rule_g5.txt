@@ -1,0 +1,2 @@
+tuning synT_ok 65.3 synT_still 0.0 wrong_move 2.2 still_move 23.0 near_move 23.3 recall 67.3 fpw 1.7 ms_cand 6.0 ms_full 60.5
+pooled synT_ok 65.3 synT_still 0.0 wrong_move 2.2 still_move 23.0 near_move 23.3 recall 67.3 fpw 1.7 ms_cand 6.0 ms_full 60.5

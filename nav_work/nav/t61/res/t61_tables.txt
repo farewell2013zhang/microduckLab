@@ -1,0 +1,56 @@
+| set/det | false | false2 | spill_major | spill_minor | spill2 | refl | miss | hit | mov | seg_found | seg | iou |
+| fresh59 NEW | 1 | 0 | 69 | 0 | 69 | 0 | 1148 | 474 | 1681 | 42 | 124 | 0.577 |
+| fresh59 C12 | 22 | 21 | 113 | 0 | 113 | 6 | 1065 | 558 | 1681 | 51 | 124 | 0.522 |
+| fresh59 C12_S3 | 188 | 168 | 215 | 1 | 227 | 26 | 873 | 751 | 1681 | 67 | 124 | 0.425 | s4g={'light_highlight': 37, 'disocclusion_sliver': 110, 'beside_mover': 20}
+| fresh59 C12_S4 | 1064 | 1021 | 1172 | 0 | 1173 | 99 | 1007 | 626 | 1681 | 61 | 124 | 0.473 | s4g={'disocclusion_sliver': 844, 'light_highlight': 323, 'beside_mover': 60}
+| fresh59 C12_S3+S4 | 1222 | 1160 | 1271 | 1 | 1284 | 119 | 819 | 815 | 1681 | 75 | 124 | 0.397 | s4g={'disocclusion_sliver': 946, 'light_highlight': 360, 'beside_mover': 80}
+| fresh59_a NEW | 0 | 0 | 6 | 0 | 6 | 0 | 336 | 208 | 564 | 17 | 42 | 0.558 |
+| fresh59_a C12 | 0 | 0 | 0 | 0 | 0 | 0 | 343 | 202 | 564 | 17 | 42 | 0.565 |
+| fresh59_a C12_S3 | 0 | 0 | 1 | 0 | 1 | 0 | 331 | 214 | 564 | 20 | 42 | 0.534 |
+| fresh59_a C12_S4 | 203 | 198 | 219 | 0 | 220 | 18 | 305 | 244 | 564 | 22 | 42 | 0.472 | s4g={'disocclusion_sliver': 175, 'light_highlight': 41, 'beside_mover': 7}
+| fresh59_a C12_S3+S4 | 203 | 198 | 220 | 0 | 221 | 18 | 297 | 252 | 564 | 24 | 42 | 0.458 | s4g={'disocclusion_sliver': 175, 'light_highlight': 41, 'beside_mover': 7}
+| fresh59_b NEW | 0 | 0 | 0 | 0 | 0 | 0 | 294 | 50 | 362 | 4 | 27 | 0.279 |
+| fresh59_b C12 | 8 | 8 | 8 | 0 | 8 | 0 | 289 | 55 | 362 | 6 | 27 | 0.27 |
+| fresh59_b C12_S3 | 55 | 42 | 52 | 1 | 60 | 17 | 164 | 181 | 362 | 17 | 27 | 0.197 | s4g={'light_highlight': 11, 'disocclusion_sliver': 23, 'beside_mover': 14}
+| fresh59_b C12_S4 | 380 | 354 | 382 | 0 | 382 | 22 | 289 | 55 | 362 | 6 | 27 | 0.27 | s4g={'disocclusion_sliver': 300, 'light_highlight': 138, 'beside_mover': 42}
+| fresh59_b C12_S3+S4 | 427 | 388 | 425 | 1 | 433 | 39 | 164 | 181 | 362 | 17 | 27 | 0.197 | s4g={'disocclusion_sliver': 323, 'light_highlight': 149, 'beside_mover': 56}
+| fresh59_c NEW | 1 | 0 | 53 | 0 | 53 | 0 | 239 | 179 | 434 | 16 | 31 | 0.685 |
+| fresh59_c C12 | 14 | 13 | 71 | 0 | 71 | 6 | 206 | 212 | 434 | 20 | 31 | 0.644 |
+| fresh59_c C12_S3 | 67 | 61 | 102 | 0 | 105 | 9 | 160 | 258 | 434 | 22 | 31 | 0.555 | s4g={'disocclusion_sliver': 26, 'light_highlight': 22, 'beside_mover': 5}
+| fresh59_c C12_S4 | 249 | 242 | 313 | 0 | 313 | 25 | 186 | 238 | 434 | 25 | 31 | 0.588 | s4g={'light_highlight': 87, 'disocclusion_sliver': 173, 'beside_mover': 6}
+| fresh59_c C12_S3+S4 | 302 | 290 | 344 | 0 | 347 | 28 | 140 | 284 | 434 | 26 | 31 | 0.516 | s4g={'disocclusion_sliver': 199, 'light_highlight': 109, 'beside_mover': 11}
+| fresh59_d NEW | 0 | 0 | 10 | 0 | 10 | 0 | 279 | 37 | 321 | 5 | 24 | 0.564 |
+| fresh59_d C12 | 0 | 0 | 34 | 0 | 34 | 0 | 227 | 89 | 321 | 8 | 24 | 0.291 |
+| fresh59_d C12_S3 | 66 | 65 | 60 | 0 | 61 | 0 | 218 | 98 | 321 | 8 | 24 | 0.265 | s4g={'disocclusion_sliver': 61, 'light_highlight': 4, 'beside_mover': 1}
+| fresh59_d C12_S4 | 232 | 227 | 258 | 0 | 258 | 34 | 227 | 89 | 321 | 8 | 24 | 0.291 | s4g={'light_highlight': 57, 'disocclusion_sliver': 196, 'beside_mover': 5}
+| fresh59_d C12_S3+S4 | 290 | 284 | 282 | 0 | 283 | 34 | 218 | 98 | 321 | 8 | 24 | 0.265 | s4g={'light_highlight': 61, 'disocclusion_sliver': 249, 'beside_mover': 6}
+| sim_seq NEW | 0 | 0 | 0 | 0 | 0 | 102 | 784 | 222 | 989 | 4 | 15 | 0.623 |
+| sim_seq C12 | 0 | 0 | 0 | 0 | 0 | 102 | 598 | 410 | 989 | 9 | 15 | 0.562 |
+| sim_seq C12_S3 | 12 | 11 | 19 | 0 | 19 | 211 | 221 | 787 | 989 | 15 | 15 | 0.486 | s4g={'light_highlight': 6, 'disocclusion_sliver': 5, 'beside_mover': 1}
+| sim_seq C12_S4 | 62 | 62 | 58 | 0 | 58 | 145 | 595 | 413 | 989 | 9 | 15 | 0.558 | s4g={'light_highlight': 30, 'disocclusion_sliver': 32}
+| sim_seq C12_S3+S4 | 72 | 71 | 73 | 0 | 73 | 253 | 218 | 790 | 989 | 15 | 15 | 0.485 | s4g={'light_highlight': 34, 'disocclusion_sliver': 37, 'beside_mover': 1}
+| sim_held NEW | 0 | 0 | 0 | 0 | 0 | 151 | 731 | 447 | 1178 | 6 | 18 | 0.557 |
+| sim_held C12 | 0 | 0 | 1 | 0 | 1 | 161 | 636 | 543 | 1178 | 9 | 18 | 0.513 |
+| sim_held C12_S3 | 18 | 11 | 28 | 0 | 28 | 296 | 238 | 941 | 1178 | 18 | 18 | 0.41 | s4g={'disocclusion_sliver': 9, 'beside_mover': 7, 'light_highlight': 2}
+| sim_held C12_S4 | 70 | 62 | 72 | 0 | 72 | 166 | 635 | 544 | 1178 | 10 | 18 | 0.512 | s4g={'beside_mover': 8, 'disocclusion_sliver': 25, 'light_highlight': 40}
+| sim_held C12_S3+S4 | 88 | 73 | 99 | 0 | 99 | 301 | 238 | 941 | 1178 | 18 | 18 | 0.41 | s4g={'beside_mover': 15, 'disocclusion_sliver': 34, 'light_highlight': 42}
+| sim_real NEW | 0 | 0 | 160 | 4 | 164 | 0 | 782 | 1122 | 1836 | 19 | 21 | 0.594 |
+| sim_real C12 | 0 | 0 | 168 | 5 | 173 | 5 | 664 | 1239 | 1836 | 21 | 21 | 0.597 |
+| sim_real C12_S3 | 25 | 16 | 179 | 5 | 190 | 5 | 502 | 1401 | 1836 | 21 | 21 | 0.534 | s4g={'disocclusion_sliver': 12, 'beside_mover': 9, 'light_highlight': 4}
+| sim_real C12_S4 | 120 | 90 | 302 | 5 | 307 | 26 | 625 | 1278 | 1836 | 21 | 21 | 0.58 | s4g={'beside_mover': 32, 'disocclusion_sliver': 50, 'light_highlight': 55}
+| sim_real C12_S3+S4 | 145 | 106 | 313 | 5 | 324 | 26 | 474 | 1429 | 1836 | 21 | 21 | 0.525 | s4g={'beside_mover': 41, 'disocclusion_sliver': 62, 'light_highlight': 59}
+| sim_realnodev NEW | 0 | 0 | 139 | 4 | 143 | 0 | 639 | 1052 | 1623 | 18 | 19 | 0.596 |
+| sim_realnodev C12 | 0 | 0 | 145 | 5 | 150 | 5 | 569 | 1121 | 1623 | 19 | 19 | 0.592 |
+| sim_realnodev C12_S3 | 25 | 16 | 155 | 5 | 166 | 5 | 426 | 1264 | 1623 | 19 | 19 | 0.531 | s4g={'disocclusion_sliver': 12, 'beside_mover': 9, 'light_highlight': 4}
+| sim_realnodev C12_S4 | 100 | 73 | 256 | 5 | 261 | 26 | 531 | 1159 | 1623 | 19 | 19 | 0.574 | s4g={'beside_mover': 29, 'disocclusion_sliver': 50, 'light_highlight': 38}
+| sim_realnodev C12_S3+S4 | 125 | 89 | 266 | 5 | 277 | 26 | 399 | 1291 | 1623 | 19 | 19 | 0.521 | s4g={'beside_mover': 38, 'disocclusion_sliver': 62, 'light_highlight': 42}
+| sim_photo_old NEW | 0 | 0 | 0 | 0 | 0 | 0 | 602 | 171 | 794 | 9 | 27 | 0.587 |
+| sim_photo_old C12 | 0 | 0 | 0 | 0 | 0 | 0 | 587 | 190 | 794 | 14 | 27 | 0.543 |
+| sim_photo_old C12_S3 | 3 | 3 | 14 | 0 | 14 | 0 | 484 | 305 | 794 | 18 | 27 | 0.454 | s4g={'disocclusion_sliver': 3}
+| sim_photo_old C12_S4 | 17 | 1 | 28 | 0 | 28 | 3 | 552 | 225 | 794 | 16 | 27 | 0.462 | s4g={'beside_mover': 17, 'light_highlight': 1}
+| sim_photo_old C12_S3+S4 | 20 | 4 | 42 | 0 | 42 | 3 | 452 | 337 | 794 | 19 | 27 | 0.413 | s4g={'beside_mover': 17, 'light_highlight': 1, 'disocclusion_sliver': 3}
+| sim_photo_gen NEW | 1 | 0 | 8 | 0 | 8 | 0 | 540 | 126 | 669 | 5 | 22 | 0.49 |
+| sim_photo_gen C12 | 2 | 0 | 24 | 0 | 24 | 0 | 463 | 204 | 669 | 8 | 22 | 0.535 |
+| sim_photo_gen C12_S3 | 16 | 6 | 41 | 0 | 44 | 14 | 395 | 272 | 669 | 10 | 22 | 0.446 | s4g={'beside_mover': 8, 'disocclusion_sliver': 5, 'light_highlight': 1}
+| sim_photo_gen C12_S4 | 35 | 15 | 63 | 0 | 63 | 7 | 425 | 249 | 669 | 10 | 22 | 0.442 | s4g={'disocclusion_sliver': 13, 'beside_mover': 19, 'light_highlight': 2}
+| sim_photo_gen C12_S3+S4 | 44 | 21 | 72 | 0 | 73 | 14 | 360 | 314 | 669 | 11 | 22 | 0.389 | s4g={'beside_mover': 22, 'disocclusion_sliver': 18, 'light_highlight': 3}

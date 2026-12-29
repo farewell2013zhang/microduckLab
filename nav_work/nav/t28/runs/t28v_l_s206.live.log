@@ -1,0 +1,37 @@
+trk_live13d: started Be7f epi:mean:0.1:touch=0.03 APP llr:0.5:0.1:3:c TRUST ev:4:1:3:30 ACQ gap:2:22:4:2 SHOLD mem:150:0:1:0.5 SHW 0 TRX 0 impl py touch 0.03 False aim point 0.5 vpy /Users/samsung-pc/MicroduckLab/nav_work/nav/t13d/vpy_t13d/vpy.so FAST_FIX 2 FAST_NET 1 threads 2 port 7911
+300 frames, skipped 1 acquire
+600 frames, skipped 1 acquire
+900 frames, skipped 1 acquire
+1200 frames, skipped 1 acquire
+1500 frames, skipped 1 acquire
+1800 frames, skipped 1 acquire
+2100 frames, skipped 1 acquire
+2400 frames, skipped 1 acquire
+2700 frames, skipped 1 acquire
+3000 frames, skipped 1 acquire
+3300 frames, skipped 1 acquire
+3600 frames, skipped 1 track
+3900 frames, skipped 1 acquire
+4200 frames, skipped 1 acquire
+4500 frames, skipped 1 acquire
+4800 frames, skipped 1 track
+5100 frames, skipped 1 track
+5400 frames, skipped 1 track
+5700 frames, skipped 1 track
+drop request: tracker restarted, lock 40
+6000 frames, skipped 1 track
+6300 frames, skipped 1 acquire
+6600 frames, skipped 1 track
+6900 frames, skipped 1 track
+7200 frames, skipped 1 acquire
+7500 frames, skipped 1 acquire
+7800 frames, skipped 1 track
+8100 frames, skipped 1 track
+8400 frames, skipped 1 track
+8700 frames, skipped 1 track
+drop request: tracker restarted, lock 91
+9000 frames, skipped 1 acquire
+9300 frames, skipped 1 acquire
+9600 frames, skipped 1 acquire
+9900 frames, skipped 1 acquire
+trk_live done: processed 10106 skipped 1 drop requests 2

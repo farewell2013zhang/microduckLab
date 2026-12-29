@@ -1,0 +1,49 @@
+chunk t42v_l_s218 3670-4040 frames 371 objects 0 ms/frame 586
+chunk t42v_l_s217 3172-3495 frames 324 objects 0 ms/frame 606
+chunk t42v_l_s217 8641-8936 frames 296 objects 3 ms/frame 766
+chunk t42v_l_s218 9753-10047 frames 295 objects 0 ms/frame 583
+chunk t42v_l_s218 1813-2068 frames 256 objects 2 ms/frame 661
+chunk t42v_l_s217 236-471 frames 236 objects 1 ms/frame 677
+chunk t42v_l_s218 6619-6852 frames 234 objects 1 ms/frame 620
+chunk t42v_l_s217 7405-7632 frames 228 objects 2 ms/frame 753
+chunk t42v_l_s218 365-577 frames 213 objects 0 ms/frame 623
+chunk t42v_l_s218 7273-7483 frames 211 objects 3 ms/frame 654
+chunk t42v_l_s218 2506-2700 frames 195 objects 1 ms/frame 614
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+chunk t42v_l_s217 7192-7384 frames 193 objects 0 ms/frame 614
+chunk t42v_l_s217 1040-1226 frames 187 objects 0 ms/frame 564
+chunk t42v_l_s217 6210-6396 frames 187 objects 0 ms/frame 583
+chunk t42v_l_s217 742-920 frames 179 objects 0 ms/frame 547
+chunk t42v_l_s218 4345-4511 frames 167 objects 1 ms/frame 594
+chunk t42v_l_s217 8114-8276 frames 163 objects 0 ms/frame 600
+chunk t42v_l_s217 9260-9412 frames 153 objects 0 ms/frame 591
+chunk t42v_l_s218 697-843 frames 147 objects 0 ms/frame 607
+chunk t42v_l_s217 4136-4278 frames 143 objects 0 ms/frame 569
+chunk t42v_l_s218 8211-8337 frames 127 objects 0 ms/frame 600
+chunk t42v_l_s218 4931-5050 frames 120 objects 0 ms/frame 577
+chunk t42v_l_s218 6357-6475 frames 119 objects 0 ms/frame 581
+chunk t42v_l_s217 4687-4803 frames 117 objects 0 ms/frame 627
+chunk t42v_l_s217 3020-3121 frames 102 objects 0 ms/frame 601
+chunk t42v_l_s217 7064-7164 frames 101 objects 0 ms/frame 613
+chunk t42v_l_s218 8369-8467 frames 99 objects 0 ms/frame 596
+chunk t42v_l_s218 5495-5585 frames 91 objects 0 ms/frame 595
+chunk t42v_l_s217 484-572 frames 89 objects 0 ms/frame 614
+chunk t42v_l_s218 7995-8080 frames 86 objects 0 ms/frame 562
+chunk t42v_l_s217 640-724 frames 85 objects 0 ms/frame 536
+chunk t42v_l_s217 2594-2678 frames 85 objects 0 ms/frame 668
+chunk t42v_l_s217 4336-4420 frames 85 objects 0 ms/frame 579
+chunk t42v_l_s217 5850-5934 frames 85 objects 0 ms/frame 583
+chunk t42v_l_s217 8362-8446 frames 85 objects 0 ms/frame 594
+chunk t42v_l_s218 191-275 frames 85 objects 0 ms/frame 564
+chunk t42v_l_s218 943-1027 frames 85 objects 0 ms/frame 611
+chunk t42v_l_s218 4058-4142 frames 85 objects 0 ms/frame 637
+chunk t42v_l_s218 4836-4920 frames 85 objects 0 ms/frame 572
+chunk t42v_l_s218 6868-6952 frames 85 objects 0 ms/frame 563
+chunk t42v_l_s218 7157-7241 frames 85 objects 0 ms/frame 510
+chunk t42v_l_s218 7669-7753 frames 85 objects 0 ms/frame 513
+chunk t42v_l_s218 9336-9420 frames 85 objects 0 ms/frame 513
+chunk t42v_l_s218 10307-10391 frames 85 objects 0 ms/frame 548
+WORKER DONE 0

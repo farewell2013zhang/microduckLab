@@ -1,0 +1,6 @@
+t59a_l_s280 regions 963 judged 72 kept 6 time 21 s frames 10456
+t59b_l_s281 regions 1953 judged 604 kept 223 time 333 s frames 10189
+S3 {'false': 13, 'false2': 11, 'spill_major': 25, 'spill_minor': 0, 'spill2': 27, 'refl': 0, 'hit': 339, 'mov': 926, 'seg_found': 34, 'seg': 69, 'iou': 0.428, 's4g': {'beside_mover': 2, 'disocclusion_sliver': 3}}
+S4 {'false': 11, 'false2': 11, 'spill_major': 32, 'spill_minor': 0, 'spill2': 32, 'refl': 0, 'hit': 264, 'mov': 926, 'seg_found': 25, 'seg': 69, 'iou': 0.488, 's4g': {'disocclusion_sliver': 3}}
+S3+S4 {'false': 16, 'false2': 14, 'spill_major': 49, 'spill_minor': 0, 'spill2': 51, 'refl': 0, 'hit': 346, 'mov': 926, 'seg_found': 36, 'seg': 69, 'iou': 0.419, 's4g': {'disocclusion_sliver': 6, 'beside_mover': 2}}
+FIN

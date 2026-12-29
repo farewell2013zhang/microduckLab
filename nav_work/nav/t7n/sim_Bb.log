@@ -1,0 +1,3 @@
+Bb seq {'n': 1762, 'recall_mean': 0.9452, 'recall_p50': 1.0, 'flagged_pct': 99.0, 'bg_fp_pct': 0.501, 'bg_fp_nolight_pct': 0.474, 'ap': 0.7606}
+Bb held {'n': 2092, 'recall_mean': 0.7846, 'recall_p50': 0.9906, 'flagged_pct': 93.4, 'bg_fp_pct': 0.472, 'bg_fp_nolight_pct': 0.465, 'ap': 0.6806}
+Bb real {'n': 3182, 'recall_mean': 0.9179, 'recall_p50': 0.9935, 'flagged_pct': 98.8, 'bg_fp_pct': 0.447, 'bg_fp_nolight_pct': 0.434, 'ap': 0.9073}

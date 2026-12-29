@@ -1,0 +1,12 @@
+logs/trk_t9b_l_s37_g3_60.log:GATESTAT g3 2 {'nf': 5298, 'lock': 676, 'mem': 396, 'none': 4226, 'px': 581495}
+logs/trk_t9b_l_s39_g3_60.log:GATESTAT g3 2 {'nf': 5112, 'lock': 489, 'mem': 430, 'none': 4193, 'px': 383077}
+logs/trk_t9b_l_s42_g3_60.log:GATESTAT g3 2 {'nf': 5065, 'lock': 1009, 'mem': 384, 'none': 3672, 'px': 1103539}
+logs/trk_t9f1_l_s37_g3_60.log:GATESTAT g3 2 {'nf': 5106, 'lock': 1137, 'mem': 548, 'none': 3421, 'px': 963088}
+logs/trk_t9f1_l_s39_g3_60.log:GATESTAT g3 2 {'nf': 5267, 'lock': 550, 'mem': 235, 'none': 4482, 'px': 697414}
+logs/trk_t9f1_l_s42_g3_60.log:GATESTAT g3 2 {'nf': 5095, 'lock': 892, 'mem': 435, 'none': 3768, 'px': 724781}
+logs/trk_t9f12_l_s37_g3_60.log:GATESTAT g3 2 {'nf': 5104, 'lock': 674, 'mem': 774, 'none': 3656, 'px': 431616}
+logs/trk_t9f12_l_s39_g3_60.log:GATESTAT g3 2 {'nf': 5118, 'lock': 714, 'mem': 407, 'none': 3997, 'px': 437167}
+logs/trk_t9f12_l_s42_g3_60.log:GATESTAT g3 2 {'nf': 5173, 'lock': 678, 'mem': 424, 'none': 4071, 'px': 674530}
+logs/trk_t9f2_l_s37_g3_60.log:GATESTAT g3 2 {'nf': 5128, 'lock': 748, 'mem': 906, 'none': 3474, 'px': 615158}
+logs/trk_t9f2_l_s39_g3_60.log:GATESTAT g3 2 {'nf': 5127, 'lock': 572, 'mem': 504, 'none': 4051, 'px': 503060}
+logs/trk_t9f2_l_s42_g3_60.log:GATESTAT g3 2 {'nf': 5135, 'lock': 683, 'mem': 493, 'none': 3959, 'px': 520045}

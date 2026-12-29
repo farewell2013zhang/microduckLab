@@ -1,0 +1,154 @@
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw17.py", line 17, in <module>
+    RD = f'{O}/runs'; W = json.load(open(f'{O}/why_13l_live.json'))
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/why_13l_live.json'
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s106_f4126_vw14_n45.jpg | dist 2.22 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s106_f2496_vw3_n45.jpg | dist 2.92 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s106_f9088_vw71_n71.jpg | dist 0.56 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s106_f6503_vw26_n40.jpg | dist 0.38 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/fresh_t18x_l_s106_f3758_vw2_n2.jpg | dist 0.49 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/fresh_t18x_l_s106_f8750_vw2_n2.jpg | dist 0.36 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s106_f2326_vw10_n14.jpg | dist 0.48 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s106_f4900_vw7_n59.jpg | dist 0.78 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s108_f1528_vw4_n4.jpg | dist 2.62 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s108_f1878_vw4_n10.jpg | dist 0.29 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s108_f1857_vw9_n9.jpg | dist 0.38 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s108_f1214_vw8_n8.jpg | dist 0.68 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/fresh_t18x_l_s108_f2684_vw10_n10.jpg | dist 0.48 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/fresh_t18x_l_s108_f2620_vw3_n58.jpg | dist 0.68 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s108_f7811_vw48_n66.jpg | dist 0.41 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s108_f6327_vw8_n8.jpg | dist 0.43 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s109_f200_vw6_n12.jpg | dist 0.48 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s109_f4458_vw6_n8.jpg | dist 0.35 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s109_f6648_vw29_n56.jpg | dist 0.50 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s109_f8891_vw10_n27.jpg | dist 0.64 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/relock_t18c_l_s109_f8276_vw4_n4.jpg | dist 0.83 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/fresh_t18x_l_s109_f8374_vw8_n12.jpg | dist 1.88 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/fresh_t18x_l_s109_f5407_vw6_n58.jpg | dist 0.80 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s109_f4428_vw34_n62.jpg | dist 0.50 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s109_f10010_vw33_n56.jpg | dist 0.38 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/relock_t18x_l_s109_f7163_vw32_n86.jpg | dist 2.03 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/relock_t18x_l_s109_f7061_vw11_n96.jpg | dist 0.55 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s110_f3405_vw6_n12.jpg | dist 0.42 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s110_f9392_vw2_n57.jpg | dist 3.55 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s110_f3159_vw3_n10.jpg | dist 0.70 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s110_f6679_vw1_n8.jpg | dist 0.59 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s110_f2065_vw1_n1.jpg | dist 0.50 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s110_f2237_vw1_n3.jpg | dist 0.91 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s111_f7351_vw2_n4.jpg | dist 2.00 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s111_f7897_vw1_n1.jpg | dist 0.48 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s111_f2964_vw42_n43.jpg | dist 0.87 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s111_f2318_vw28_n30.jpg | dist 0.89 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/relock_t18c_l_s111_f8055_vw6_n64.jpg | dist 1.62 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/fresh_t18x_l_s111_f127_vw4_n4.jpg | dist 0.78 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/fresh_t18x_l_s111_f4003_vw3_n8.jpg | dist 1.05 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s111_f4691_vw59_n67.jpg | dist 0.37 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s111_f8981_vw34_n37.jpg | dist 0.44 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s112_f6221_vw38_n45.jpg | dist 0.91 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s112_f7257_vw10_n10.jpg | dist 0.57 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s112_f3508_vw82_n82.jpg | dist 1.04 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s112_f5492_vw82_n97.jpg | dist 0.66 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/relock_t18c_l_s112_f5593_vw11_n60.jpg | dist 0.75 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/relock_t18c_l_s112_f3147_vw6_n6.jpg | dist 1.02 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/fresh_t18x_l_s112_f3121_vw83_n122.jpg | dist 1.16 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/fresh_t18x_l_s112_f8396_vw13_n83.jpg | dist 2.23 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s112_f522_vw18_n18.jpg | dist 0.37 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s112_f8120_vw12_n14.jpg | dist 0.88 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/relock_t18x_l_s112_f5581_vw4_n4.jpg | dist 0.47 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/relock_t18x_l_s112_f1372_vw1_n20.jpg | dist 1.57 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s113_f3762_vw60_n309.jpg | dist 3.87 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s113_f3217_vw58_n62.jpg | dist 1.97 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s113_f9399_vw20_n21.jpg | dist 0.87 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s113_f6486_vw18_n18.jpg | dist 2.56 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/relock_t18c_l_s113_f9424_vw19_n28.jpg | dist 0.88 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/relock_t18c_l_s113_f5958_vw12_n64.jpg | dist 0.72 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/fresh_t18x_l_s113_f1628_vw5_n10.jpg | dist 0.26 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/fresh_t18x_l_s113_f1544_vw4_n6.jpg | dist 0.59 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s113_f1803_vw7_n7.jpg | dist 0.39 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s113_f5430_vw3_n49.jpg | dist 0.47 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s114_f6685_vw61_n65.jpg | dist 0.47 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/fresh_t18c_l_s114_f1536_vw15_n26.jpg | dist 0.39 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s114_f9429_vw35_n121.jpg | dist 0.36 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/slide_t18c_l_s114_f6257_vw12_n12.jpg | dist 1.18 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18c/relock_t18c_l_s114_f6607_vw2_n2.jpg | dist 0.52 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/fresh_t18x_l_s114_f6686_vw40_n41.jpg | dist 3.08 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/fresh_t18x_l_s114_f6308_vw18_n24.jpg | dist 0.96 fast True
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s114_f2880_vw43_n43.jpg | dist 0.70 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/slide_t18x_l_s114_f6417_vw20_n49.jpg | dist 3.14 fast False
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/draw/wrong_types_live_t18x/relock_t18x_l_s114_f10148_vw1_n1.jpg | dist 0.31 fast False

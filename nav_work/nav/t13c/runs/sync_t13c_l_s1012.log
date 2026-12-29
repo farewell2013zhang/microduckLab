@@ -1,0 +1,11 @@
+sim time - linear(mono) at body reads, ms p5/50/95 [-169.8   -1.1  148.5]
+robotd head yaw: state at (truth read time + 2 ms) matches the truth best: rms 0.60 deg (at 0 ms 0.60); 2367 samples with the head turning
+robotd odometry yaw: best at + 0 ms
+image yaw steps vs truth_sim : best   -6 ms, rms 1.846 deg/step (0 ms: 1.862), corr 0.945, slope 1.271, n 3917
+image yaw steps vs truth_mono: best   +6 ms, rms 2.052 deg/step (0 ms: 2.065), corr 0.921, slope 1.221, n 3856
+image yaw steps vs robotd    : best  +10 ms, rms 1.756 deg/step (0 ms: 1.880), corr 0.947, slope 1.221, n 3898
+frame delivery (receive - render stamp) ms p5/50/95 [43.6 60.9 81. ]
+newest robotd state at frame receipt: render stamp - state stamp ms p5/50/95 [-71.2 -46.5 -21.2] (negative = state newer than the frame)
+head yaw error at the frame (667 frames with exact truth), aligned           : p50 0.00 p95 0.89 p99 2.22 deg
+head yaw error at the frame (667 frames with exact truth), newest_at_receive : p50 0.09 p95 3.11 p99 4.38 deg
+head yaw rate deg/s p50/p95 [13.1 51.9]

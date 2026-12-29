@@ -1,0 +1,4 @@
+t59a_l_s280 fix Counter({('F', 'unk'): 28, ('F', 'rej'): 22, ('F', 'ok'): 5, ('Tm', 'unk'): 1, ('F', 'replaced'): 1, ('F', 'timeout'): 1, ('Tm', 'ok'): 1}) synwin 220 synTwin 38 synT 38 synS 50
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+t59a_l_s280 depth frames 197 median depth 0.5595703125

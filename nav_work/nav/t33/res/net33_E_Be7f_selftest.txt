@@ -1,0 +1,7 @@
+T33 sim net level setting E: raw cached mask (before F1 gate); per frame recall mean / flagged >2% / bg FP %; paired seq recall diff Be7f-Be7f
+simrec   frames  7664 seqs  22 | Be7f recall  91.2 flagged  99.8 bgFP 0.334 | Be7f recall  91.2 flagged  99.8 bgFP 0.334 | diff +0.00 [+0.00, +0.00]
+ALL      frames 46840 seqs 211 | Be7f recall  60.0 flagged  84.6 bgFP 0.837 | Be7f recall  60.0 flagged  84.6 bgFP 0.837 | diff +0.00 [+0.00, +0.00]
+simreal  frames  6340 seqs  18 | Be7f recall  89.9 flagged  99.2 bgFP 0.227 | Be7f recall  89.9 flagged  99.2 bgFP 0.227 | diff +0.00 [+0.00, +0.00]
+photo    frames  5196 seqs  24 | Be7f recall  59.8 flagged  91.1 bgFP 0.506 | Be7f recall  59.8 flagged  91.1 bgFP 0.506 | diff +0.00 [+0.00, +0.00]
+style    frames  9324 seqs  50 | Be7f recall  40.1 flagged  73.2 bgFP 1.335 | Be7f recall  40.1 flagged  73.2 bgFP 1.335 | diff +0.00 [+0.00, +0.00]
+t13c     frames 18316 seqs  97 | Be7f recall  46.8 flagged  77.0 bgFP 1.100 | Be7f recall  46.8 flagged  77.0 bgFP 1.100 | diff +0.00 [+0.00, +0.00]

@@ -1,0 +1,4 @@
+BLOBS cache_v1     mover strong  59.0%  static strong   7.6% (static blobs 2367)
+BLOBS cache_v2     mover strong  56.8%  static strong  13.2% (static blobs 2897)
+BLOBS cache_v3     mover strong  59.4%  static strong   7.9% (static blobs 2430)
+BLOBS cache_v4     mover strong  57.2%  static strong  13.5% (static blobs 2927)

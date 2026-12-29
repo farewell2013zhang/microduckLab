@@ -1,0 +1,91 @@
+# t53 evaluation, set tune_V1w_old (t42v_l_s217 + t42v_l_s218); frozen detector seg53+con53 (T51 base) {'X': {'TRAJ2': 1, 'TNONE': 1, 'BIGZONE': 1}, 'X9': {'TRAJ3': 1, 'WINU': 2, 'BORDER': 1, 'SIZEK': 0.07, 'OWN': 2, 'JIT': 8.0, 'ZSH': 3, 'ZSHM': 6, 'CARRYZ': 1, 'INT': 1, 'LRING': 1, 'RRMAX': 10.5, 'PKT': 1}, 'CX': {'CHAIN': 3}, 'PS': {'OKN': 0, 'STOPF': 1, 'LINKGAP2': 8, 'BANC': 1, 'LDIR': 1, 'OWNSEG': 1, 'ANCH': 1}} on ref47/ref46 BM=5, one run; windows +-2 s context, segment logic
+
+ms per frame (half res, M1 Python, 1 thread, nice, 2 processes in parallel; incl. ~20 DIS flows ~600 ms + bodies/segment ~30 ms): mean 820, chunk range 638-1092 (n chunks 87, frames 12989)
+
+## window 0.5 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 49 | 21 (43 %) |
+| synT: case point covered by a mover region | 49 | 43 % |
+| synS still points 'move' (covered by a mover region) | 100 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 6 | 2 / 2 |
+| all wrong fixations (F): 'move' | 77 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 6 | 3 (50 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 77 | 0 (0 %) / 0.00 |
+| full-frame: recall (windows with target visible+moving) | 56 | 29 (52 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 236 | 0.00 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 2/14 / 11/13 / 8/20 / 0/2 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 3/18 / 13/14 / 13/24 / 0/0 |
+| synT found, s233 only | 0 | 0 % |
+
+## window 1.0 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 49 | 24 (49 %) |
+| synT: case point covered by a mover region | 49 | 49 % |
+| synS still points 'move' (covered by a mover region) | 100 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 6 | 2 / 2 |
+| all wrong fixations (F): 'move' | 77 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 6 | 3 (50 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 77 | 0 (0 %) / 0.00 |
+| full-frame: recall (windows with target visible+moving) | 47 | 32 (68 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 236 | 0.00 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 3/14 / 11/13 / 10/20 / 0/2 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 4/14 / 13/14 / 15/19 / 0/0 |
+| synT found, s233 only | 0 | 0 % |
+
+## outline and segment metrics (all evaluated frames counted once; truth = seg44 mask, half res)
+
+| metric | value |
+|---|---|
+| outline IoU vs seg44 mask, frames hit (visible mask >= 300 px, moving > 0.1 m/s), n=313: median / p10 / min | 0.807 / 0.462 / 0.192 |
+| same, misses counted as IoU 0 (n=669): median / p10 | 0.000 / 0.000 |
+| rule (a) spin-in-place frames (|yaw| > 15 deg/s, translation <= 0.1 m/s, mask >= 40 px): detected (right) / total (misses neutral) | 20/76 |
+| frames with a WRONG still-target flag (rule 5: before the start by > 3 frames or never moved; <= 3 s after a stop is OK) / still frames | 0/270 |
+| truth mover segments (>= 5 visible-moving frames, not cut by chunk border) / detected | 48 / 25 |
+| start error (detected first hit - truth onset, frames; segments with a real onset, n=2): median / p10 / p90 / within +-3 | 0 / 0 / 0 / 100 % |
+| end error (truth last - detected last hit, frames; real stops, n=4): median / p90 | 0 / 6 |
+| middle-frame misses (visible >= 300 px frames between first and last hit) | 0/312 (0.0 %), segments with any miss 0/25 |
+| frames hit / all visible-moving frames (>= 300 px, > 0.1 m/s) | 313/669 (46.8 %) |
+| flags before the onset (still target, 4-15 frames before the segment) | 8 frames |
+
+## absolute bar (no comparison; any criterion below 100 % = FAIL, discard)
+
+| criterion | pass | rate |
+|---|---|---|
+| 1. 0 false movers while nothing moves (windows without a visible moving target, both window lengths) | 340/340 | 100.0 % |
+| 1b. no wrong still-target flag (rule 5 + rule a: spinning in place counts as moving) (frames) | 270/270 | 100.0 % |
+| 1c. 0 leak blobs (false-pixel blobs >= 30 half px outside truth dilated 3 px): frames with blobs 1/3950 evaluated frames, 1 events, 1 blob-frames (pass = frames without blobs) | 3949/3950 | 100.0 % |
+| 2. every visible moving segment found | 25/48 | 52.1 % |
+| 3. start within <= 3 frames of the truth onset | 2/2 | 100.0 % |
+| 4. at most 2 frames missed at the stop/end | 17/25 | 68.0 % |
+| 5. 0 misses on middle frames (segments) | 25/25 | 100.0 % |
+| 6. outline IoU median >= 0.7 (all hit frames) | 1/1 | 100.0 % |
+
+OVERALL: FAIL
+
+## too near (user rule 2026-12-20)
+
+t42v_l_s217: camera inside the mover box (+-2) excludes 24 run frames
+t42v_l_s217: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+t42v_l_s218: camera inside the mover box (+-2) excludes 102 run frames
+t42v_l_s218: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+
+## worst 5 false movers (object with most false frames inside the evaluated windows; PNG = original | result, downscaled; video 1 s before .. 1 s after)
+
+
+## worst 5 leak events (largest false-pixel blob; blobs >= 30 half px outside truth dilated 3 px, grouped gap <= 2 frames; video 1 s before .. 1 s after)
+
+1. t42v_l_s217 t 250.02-250.02 s (frames 3949-3949, 1 frames with the blob), max blob 171 half px at frame 3949: /Users/samsung-pc/MicroduckLab/nav_work/nav/t58/dev/olddraw/tune_V1w_old/tune_V1w_old_leak1_t42v_l_s217_f3949_t250.0.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t58/dev/olddraw/tune_V1w_old/vtune_V1w_old_leak1_t42v_l_s217_f3949.mp4 (h264,avc1,34; decode ok)
+
+## worst 5 wrong still flags (rule 5; frames grouped gap <= 5, largest first; video 1 s before .. 1 s after)
+
+
+## worst 3 misses (longest runs of visible (>= 300 px) moving (> 0.1 m/s) frames without a hit; video 1 s before .. 1 s after)
+
+1. t42v_l_s217 t 492.60-493.62 s (frames 7991-8008, 18 frames, mask 76621 px, speed 1.07 m/s), drawn t 493.08 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t58/dev/olddraw/tune_V1w_old/tune_V1w_old_miss1_t42v_l_s217_f7999_t493.1.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t58/dev/olddraw/tune_V1w_old/vtune_V1w_old_miss1_t42v_l_s217_f7999.mp4 (h264,avc1,51; decode ok)
+2. t42v_l_s217 t 22.74-23.64 s (frames 161-176, 16 frames, mask 40008 px, speed 0.46 m/s), drawn t 23.16 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t58/dev/olddraw/tune_V1w_old/tune_V1w_old_miss2_t42v_l_s217_f168_t23.2.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t58/dev/olddraw/tune_V1w_old/vtune_V1w_old_miss2_t42v_l_s217_f168.mp4 (h264,avc1,49; decode ok)
+3. t42v_l_s217 t 543.00-543.90 s (frames 8831-8846, 16 frames, mask 685 px, speed 0.57 m/s), drawn t 543.42 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t58/dev/olddraw/tune_V1w_old/tune_V1w_old_miss3_t42v_l_s217_f8838_t543.4.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t58/dev/olddraw/tune_V1w_old/vtune_V1w_old_miss3_t42v_l_s217_f8838.mp4 (h264,avc1,49; decode ok)
+V1w wrong frames {'false': 0, 'spill': 1, 'miss': 356, 'spill_major': 1, 'spill_minor': 0} /Users/samsung-pc/MicroduckLab/nav_work/nav/t58/res/sets/wrong_tune_V1w_old.txt

@@ -1,0 +1,37 @@
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  447M    0%   /
+== g7 s8
+== g7_s8L3.jsonl: 963 s, walked 132.4 m, goals 57; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 19, ('frontier', 'loop_return'): 9, ('loop', 'loop'): 7, ('frontier', 'seen'): 14, ('loop', 'noloop'): 4, ('fronti
+  coverage of reachable floor 94.6%  |  obstacle cells 6382: within 5 cm 70.2%, true wall edge covered 97.1%, clusters<=3 63 (36 false)
+  static: min clearance 3.1 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  446M    0%   /
+== g7 s10
+== g7_s10L3.jsonl: 1196 s, walked 170.7 m, goals 66; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 19, ('frontier', 'loop_return'): 14, ('loop', 'loop'): 9, ('loop', 'noloop'): 10, ('frontier', 'seen'): 8, ('fro
+  coverage of reachable floor 93.2%  |  obstacle cells 7038: within 5 cm 67.0%, true wall edge covered 97.9%, clusters<=3 77 (49 false)
+  static: min clearance 0.5 cm, deepest 0.0 cm, frames closer than 1 cm 3; movable (start footprint, maybe): contact events 5
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  446M    0%   /
+== g7 s12
+== g7_s12L3.jsonl: 94 s, walked 11.9 m, goals 9; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 4, ('frontier', 'loop_return'): 1, ('loop', 'loop'): 1, ('frontier', 'seen'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 15.0%  |  obstacle cells 1207: within 5 cm 50.2%, true wall edge covered 23.5%, clusters<=3 19 (8 false)
+  static: min clearance 8.5 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  446M    0%   /
+== g7 s9
+== g7_s9L3.jsonl: 1103 s, walked 156.1 m, goals 56; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 16, ('frontier', 'seen'): 15, ('frontier', 'loop_return'): 7, ('loop', 'loop'): 5, ('loop', 'noloop'): 2, ('front
+  coverage of reachable floor 94.4%  |  obstacle cells 6736: within 5 cm 70.3%, true wall edge covered 97.8%, clusters<=3 84 (58 false)
+  static: min clearance -0.3 cm, deepest 0.3 cm, frames closer than 1 cm 19; movable (start footprint, maybe): contact events 0
+  penalised collision events 3 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  446M    0%   /
+== g7 s11
+== g7_s11L3.jsonl: 1405 s, walked 202.4 m, goals 63; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 15, ('frontier', 'seen'): 22, ('frontier', 'loop_return'): 8, ('loop', 'loop'): 5, ('loop', 'noloop'): 6, ('fron
+  coverage of reachable floor 95.0%  |  obstacle cells 6938: within 5 cm 68.9%, true wall edge covered 97.5%, clusters<=3 77 (53 false)
+  static: min clearance 2.7 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  445M    0%   /
+== g7 s13
+== g7_s13L3.jsonl: 1324 s, walked 188.4 m, goals 70; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 16, ('frontier', 'seen'): 22, ('frontier', 'loop_return'): 7, ('loop', 'noloop'): 6, ('loop', 'loop'): 5, ('fron
+  coverage of reachable floor 94.9%  |  obstacle cells 7154: within 5 cm 72.8%, true wall edge covered 97.9%, clusters<=3 86 (53 false)
+  static: min clearance 3.3 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 5
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+G7 DONE

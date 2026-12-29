@@ -1,0 +1,31 @@
+t42v_l_s218 0 (0/3536) 0s pts 0 conf 0
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/mem54.py:136: RuntimeWarning: invalid value encountered in cast
+  x = np.rint(u).astype(np.int32); y = np.rint(v).astype(np.int32)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/mem54.py:267: RuntimeWarning: overflow encountered in multiply
+  edge = known & (rmax > MP['EDGER'] * np.maximum(rmin, 0.05)) & (rmax - rmin > 0.1)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/mem54.py:267: RuntimeWarning: overflow encountered in subtract
+  edge = known & (rmax > MP['EDGER'] * np.maximum(rmin, 0.05)) & (rmax - rmin > 0.1)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/build54.py:40: RuntimeWarning: overflow encountered in cast
+  return dict(lo=P['lo'].astype(np.float16), hi=P['hi'].astype(np.float16), rc=P['rc'].astype(np.float16), edge=P['edge'],
+t42v_l_s218 600 (200/3536) 109s pts 113 conf 113
+t42v_l_s218 1200 (400/3536) 227s pts 3586 conf 1385
+t42v_l_s218 1800 (600/3536) 335s pts 1355 conf 927
+t42v_l_s218 2400 (800/3536) 441s pts 3717 conf 922
+t42v_l_s218 3000 (1000/3536) 543s pts 3797 conf 2104
+t42v_l_s218 3600 (1200/3536) 646s pts 3555 conf 927
+t42v_l_s218 4200 (1400/3536) 763s pts 843 conf 843
+t42v_l_s218 4800 (1600/3536) 872s pts 3490 conf 1105
+t42v_l_s218 5400 (1800/3536) 976s pts 3948 conf 1655
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+t42v_l_s218 6000 (2000/3536) 1093s pts 344 conf 344
+t42v_l_s218 6600 (2200/3536) 1204s pts 957 conf 213
+t42v_l_s218 7200 (2400/3536) 1310s pts 1966 conf 360
+t42v_l_s218 7800 (2600/3536) 1407s pts 4160 conf 1985
+t42v_l_s218 8400 (2800/3536) 1515s pts 3770 conf 918
+t42v_l_s218 9000 (3000/3536) 1618s pts 2343 conf 646
+t42v_l_s218 9600 (3200/3536) 1722s pts 3126 conf 2234
+t42v_l_s218 10200 (3400/3536) 1829s pts 2663 conf 420
+DONE t42v_l_s218 0-10606 3536 frames 1905s (539 ms/frame)

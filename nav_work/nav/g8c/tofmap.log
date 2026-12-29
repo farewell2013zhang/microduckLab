@@ -1,0 +1,5 @@
+s8: 35 spins, query points [12983, 2817, 1884, 2916, 1938, 2607, 3066, 3244, 4858, 7336, 3598, 2879, 3432, 5368, 2280, 5013, 2702, 6114, 4737, 1817, 7556, 2948, 3360, 3623, 7965, 4565, 4782, 6844, 3357, 4445, 3012, 3559, 4457, 3802, 6861]
+s9: 32 spins, query points [12056, 3899, 6168, 5656, 3826, 2344, 2446, 1866, 2927, 2365, 3162, 1619, 2072, 5042, 2710, 5319, 7904, 6331, 7781, 3538, 8540, 7783, 9053, 4630, 2803, 6760, 5235, 7957, 2712, 2745, 2940, 3451]
+pairs 0-1.0 m: 194, f median 0.86 min 0.43 max 1.00; f at the true pose median 0.80; heading err median 1.4, pos err median 0.04
+pairs 1.0-1.5 m: 142, f median 0.75 min 0.41 max 0.98; f at the true pose median 0.75; heading err median 10.5, pos err median 1.26
+pairs 1.5-99 m: 1064, f median 0.64 min 0.36 max 1.00; f at the true pose median 0.70; heading err median 90.1, pos err median 3.33

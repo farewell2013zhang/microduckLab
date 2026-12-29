@@ -1,0 +1,33 @@
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  444M    0%   /
+== gt s10
+  coverage of reachable floor 92.4%  |  obstacle cells 6686: within 5 cm 68.6%, true wall edge covered 97.2%, clusters<=
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm d
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  444M    0%   /
+== gf s10
+  coverage of reachable floor 93.7%  |  obstacle cells 6704: within 5 cm 67.3%, true wall edge covered 97.6%, clusters<=
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm d
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  443M    0%   /
+== gt s11
+  coverage of reachable floor 94.0%  |  obstacle cells 6986: within 5 cm 67.0%, true wall edge covered 98.2%, clusters<=
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm d
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  443M    0%   /
+== gf s11
+  coverage of reachable floor 82.4%  |  obstacle cells 6008: within 5 cm 71.8%, true wall edge covered 91.7%, clusters<=
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm d
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  443M    0%   /
+== gt s12
+  coverage of reachable floor 94.3%  |  obstacle cells 6865: within 5 cm 68.2%, true wall edge covered 98.3%, clusters<=
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm d
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  443M    0%   /
+== gf s12
+  coverage of reachable floor 95.1%  |  obstacle cells 6821: within 5 cm 71.9%, true wall edge covered 98.2%, clusters<=
+  penalised collision events 4 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm d
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  443M    0%   /
+== gt s13
+  coverage of reachable floor 93.6%  |  obstacle cells 7140: within 5 cm 67.5%, true wall edge covered 98.1%, clusters<=
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm d
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  442M    0%   /
+== gf s13
+  coverage of reachable floor 96.2%  |  obstacle cells 6692: within 5 cm 73.4%, true wall edge covered 97.6%, clusters<=
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm d
+GTGF DONE

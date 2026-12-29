@@ -1,0 +1,120 @@
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+# t53 evaluation, set sim_seq_NEW (vs59seq_carpet_rolling_s300 + vs59seq_plain_crossing_s300 + vs59seq_pulsing_light_circle_s300 + vs59seq_pulsing_light_wood_s300 + vs59seq_stop_and_go_s300 + vs59seq_tile_approach_s301 + vs59seq_tile_fast_s301 + vs59seq_walker_on_wood_s300 + vs59seq_wood_circle_s300 + vs59seq_wood_fast_s300); frozen detector seg53+con53 (T51 base) {'X': {'TRAJ2': 1, 'TNONE': 1, 'BIGZONE': 1}, 'X9': {'TRAJ3': 1, 'WINU': 2, 'BORDER': 1, 'SIZEK': 0.07, 'OWN': 2, 'JIT': 8.0, 'ZSH': 3, 'ZSHM': 6, 'CARRYZ': 1, 'INT': 1, 'LRING': 1, 'RRMAX': 10.5, 'PKT': 1}, 'CX': {'CHAIN': 3}, 'PS': {'OKN': 0, 'STOPF': 1, 'LINKGAP2': 8, 'BANC': 1, 'LDIR': 1, 'OWNSEG': 1, 'ANCH': 1}} on ref47/ref46 BM=5, one run; windows +-2 s context, segment logic
+
+ms per frame (half res, M1 Python, 1 thread, nice, 2 processes in parallel; incl. ~20 DIS flows ~600 ms + bodies/segment ~30 ms): mean 1339, chunk range 774-3819 (n chunks 10, frames 1670)
+
+## window 0.5 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 63 | 13 (21 %) |
+| synT: case point covered by a mover region | 63 | 0 % |
+| synS still points 'move' (covered by a mover region) | 7 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 0 | 0 / 0 |
+| all wrong fixations (F): 'move' | 0 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 0 | 0 (0 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 0 | 0 (0 %) / nan |
+| full-frame: recall (windows with target visible+moving) | 65 | 13 (20 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 70 | 0.10 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 13/63 / 0/0 / 0/0 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 13/65 / 0/0 / 0/0 |
+| synT found, s233 only | 0 | 0 % |
+
+## window 1.0 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 63 | 13 (21 %) |
+| synT: case point covered by a mover region | 63 | 0 % |
+| synS still points 'move' (covered by a mover region) | 7 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 0 | 0 / 0 |
+| all wrong fixations (F): 'move' | 0 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 0 | 0 (0 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 0 | 0 (0 %) / nan |
+| full-frame: recall (windows with target visible+moving) | 66 | 15 (23 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 70 | 0.13 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 13/63 / 0/0 / 0/0 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 15/66 / 0/0 / 0/0 |
+| synT found, s233 only | 0 | 0 % |
+
+## outline and segment metrics (all evaluated frames counted once; truth = seg44 mask, half res)
+
+| metric | value |
+|---|---|
+| outline IoU vs seg44 mask, frames hit (visible mask >= 300 px, moving > 0.1 m/s), n=205: median / p10 / min | 0.635 / 0.492 / 0.428 |
+| same, misses counted as IoU 0 (n=989): median / p10 | 0.000 / 0.000 |
+| rule (a) spin-in-place frames (|yaw| > 15 deg/s, translation <= 0.1 m/s, mask >= 40 px): detected (right) / total (misses neutral) | 0/0 |
+| frames with a WRONG still-target flag (rule 5: before the start by > 3 frames or never moved; <= 3 s after a stop is OK) / still frames | 0/41 |
+| truth mover segments (>= 5 visible-moving frames, not cut by chunk border) / detected | 13 / 4 |
+| start error (detected first hit - truth onset, frames; segments with a real onset, n=2): median / p10 / p90 / within +-3 | 0 / 0 / 0 / 100 % |
+| end error (truth last - detected last hit, frames; real stops, n=1): median / p90 | 0 / 0 |
+| middle-frame misses (visible >= 300 px frames between first and last hit) | 6/211 (2.8 %), segments with any miss 1/4 |
+| frames hit / all visible-moving frames (>= 300 px, > 0.1 m/s) | 205/989 (20.7 %) |
+| flags before the onset (still target, 4-15 frames before the segment) | 0 frames |
+
+## absolute bar (no comparison; any criterion below 100 % = FAIL, discard)
+
+| criterion | pass | rate |
+|---|---|---|
+| 1. 0 false movers while nothing moves (windows without a visible moving target, both window lengths) | 2/2 | 100.0 % |
+| 1b. no wrong still-target flag (rule 5 + rule a: spinning in place counts as moving) (frames) | 41/41 | 100.0 % |
+| 1c. 0 leak blobs (false-pixel blobs >= 30 half px outside truth dilated 3 px): frames with blobs 102/1070 evaluated frames, 5 events, 102 blob-frames (pass = frames without blobs) | 968/1070 | 90.5 % |
+| 2. every visible moving segment found | 4/13 | 30.8 % |
+| 3. start within <= 3 frames of the truth onset | 2/2 | 100.0 % |
+| 4. at most 2 frames missed at the stop/end | 3/4 | 75.0 % |
+| 5. 0 misses on middle frames (segments) | 3/4 | 75.0 % |
+| 6. outline IoU median >= 0.7 (all hit frames) | 0/1 | 0.0 % |
+
+OVERALL: FAIL
+
+## too near (user rule 2026-12-20)
+
+vs59seq_carpet_rolling_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_carpet_rolling_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_plain_crossing_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_plain_crossing_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_pulsing_light_circle_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_pulsing_light_circle_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_pulsing_light_wood_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_pulsing_light_wood_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_stop_and_go_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_stop_and_go_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_tile_approach_s301: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_tile_approach_s301: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_tile_fast_s301: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_tile_fast_s301: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_walker_on_wood_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_walker_on_wood_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_wood_circle_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_wood_circle_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59seq_wood_fast_s300: camera inside the mover box (+-2) excludes 0 run frames
+vs59seq_wood_fast_s300: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+
+## worst 5 false movers (object with most false frames inside the evaluated windows; PNG = original | result, downscaled; video 1 s before .. 1 s after)
+
+1. vs59seq_plain_crossing_s300 object 1 (chunk 0-166): 33 false frames, t 6.93-9.07 s (frames 104-136), drawn t 7.80 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/sim_seq_NEW_false1_vs59seq_plain_crossing_s300_f117_t7.8.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/vsim_seq_NEW_false1_vs59seq_plain_crossing_s300_f117.mp4 (h264,avc1,63; decode ok)
+2. vs59seq_plain_crossing_s300 object 0 (chunk 0-166): 29 false frames, t 2.00-3.87 s (frames 30-58), drawn t 2.53 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/sim_seq_NEW_false2_vs59seq_plain_crossing_s300_f38_t2.5.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/vsim_seq_NEW_false2_vs59seq_plain_crossing_s300_f38.mp4 (h264,avc1,59; decode ok)
+3. vs59seq_tile_approach_s301 object 3 (chunk 0-166): 25 false frames, t 6.27-7.87 s (frames 94-118), drawn t 6.33 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/sim_seq_NEW_false3_vs59seq_tile_approach_s301_f95_t6.3.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/vsim_seq_NEW_false3_vs59seq_tile_approach_s301_f95.mp4 (h264,avc1,55; decode ok)
+4. vs59seq_pulsing_light_circle_s300 object 0 (chunk 0-166): 9 false frames, t 6.13-6.67 s (frames 92-100), drawn t 6.60 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/sim_seq_NEW_false4_vs59seq_pulsing_light_circle_s300_f99_t6.6.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/vsim_seq_NEW_false4_vs59seq_pulsing_light_circle_s300_f99.mp4 (h264,avc1,39; decode ok)
+5. vs59seq_tile_approach_s301 object 5 (chunk 0-166): 6 false frames, t 8.73-9.07 s (frames 131-136), drawn t 9.00 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/sim_seq_NEW_false5_vs59seq_tile_approach_s301_f135_t9.0.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/vsim_seq_NEW_false5_vs59seq_tile_approach_s301_f135.mp4 (h264,avc1,35; decode ok)
+
+## worst 5 leak events (largest false-pixel blob; blobs >= 30 half px outside truth dilated 3 px, grouped gap <= 2 frames; video 1 s before .. 1 s after)
+
+1. vs59seq_tile_approach_s301 t 8.73-9.07 s (frames 131-136, 6 frames with the blob), max blob 525 half px at frame 135: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/sim_seq_NEW_leak1_vs59seq_tile_approach_s301_f135_t9.0.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/vsim_seq_NEW_leak1_vs59seq_tile_approach_s301_f135.mp4 (h264,avc1,35; decode ok)
+2. vs59seq_tile_approach_s301 t 6.27-7.87 s (frames 94-118, 25 frames with the blob), max blob 388 half px at frame 95: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/sim_seq_NEW_leak2_vs59seq_tile_approach_s301_f95_t6.3.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/vsim_seq_NEW_leak2_vs59seq_tile_approach_s301_f95.mp4 (h264,avc1,55; decode ok)
+3. vs59seq_plain_crossing_s300 t 6.93-9.07 s (frames 104-136, 33 frames with the blob), max blob 340 half px at frame 117: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/sim_seq_NEW_leak3_vs59seq_plain_crossing_s300_f117_t7.8.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/vsim_seq_NEW_leak3_vs59seq_plain_crossing_s300_f117.mp4 (h264,avc1,63; decode ok)
+4. vs59seq_plain_crossing_s300 t 2.00-3.87 s (frames 30-58, 29 frames with the blob), max blob 311 half px at frame 38: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/sim_seq_NEW_leak4_vs59seq_plain_crossing_s300_f38_t2.5.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/vsim_seq_NEW_leak4_vs59seq_plain_crossing_s300_f38.mp4 (h264,avc1,59; decode ok)
+5. vs59seq_pulsing_light_circle_s300 t 6.13-6.67 s (frames 92-100, 9 frames with the blob), max blob 161 half px at frame 99: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/sim_seq_NEW_leak5_vs59seq_pulsing_light_circle_s300_f99_t6.6.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/vsim_seq_NEW_leak5_vs59seq_pulsing_light_circle_s300_f99.mp4 (h264,avc1,39; decode ok)
+
+## worst 5 wrong still flags (rule 5; frames grouped gap <= 5, largest first; video 1 s before .. 1 s after)
+
+
+## worst 3 misses (longest runs of visible (>= 300 px) moving (> 0.1 m/s) frames without a hit; video 1 s before .. 1 s after)
+
+1. vs59seq_plain_crossing_s300 t 2.00-9.07 s (frames 30-136, 107 frames, mask 1127 px, speed 0.36 m/s), drawn t 5.53 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/sim_seq_NEW_miss1_vs59seq_plain_crossing_s300_f83_t5.5.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/vsim_seq_NEW_miss1_vs59seq_plain_crossing_s300_f83.mp4 (h264,avc1,137; decode ok)
+2. vs59seq_pulsing_light_circle_s300 t 2.00-9.07 s (frames 30-136, 107 frames, mask 1910 px, speed 0.18 m/s), drawn t 5.53 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/sim_seq_NEW_miss2_vs59seq_pulsing_light_circle_s300_f83_t5.5.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/vsim_seq_NEW_miss2_vs59seq_pulsing_light_circle_s300_f83.mp4 (h264,avc1,137; decode ok)
+3. vs59seq_wood_circle_s300 t 2.00-9.07 s (frames 30-136, 107 frames, mask 1909 px, speed 0.18 m/s), drawn t 5.53 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/sim_seq_NEW_miss3_vs59seq_wood_circle_s300_f83_t5.5.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_seq_NEW/vsim_seq_NEW_miss3_vs59seq_wood_circle_s300_f83.mp4 (h264,avc1,137; decode ok)
+NEW wrong frames {'false': 102, 'spill': 102, 'miss': 784, 'spill_major': 102, 'spill_minor': 0} /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/res/sets/wrong_sim_seq_NEW.txt

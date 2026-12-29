@@ -1,0 +1,5 @@
+v1: net frames 61728, false blobs/frame 1.005, blob-frames >= 8 into a chain 29.6% (per frame 0.297), >= 23 19.51% (per frame 0.1961), longest chain 877 net frames (116.9 s) t9f2_l_s42 end f7526
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t26b/draw/fbchain_v1_t9f2_l_s42_f6648_n877.jpg
+v2: net frames 61728, false blobs/frame 1.179, blob-frames >= 8 into a chain 25.9% (per frame 0.305), >= 23 16.83% (per frame 0.1985), longest chain 877 net frames (116.9 s) t9f2_l_s42 end f7526
+v3: net frames 61728, false blobs/frame 1.019, blob-frames >= 8 into a chain 29.4% (per frame 0.299), >= 23 19.27% (per frame 0.1964), longest chain 877 net frames (116.9 s) t9f2_l_s42 end f7526
+v4: net frames 61728, false blobs/frame 1.184, blob-frames >= 8 into a chain 25.8% (per frame 0.305), >= 23 16.77% (per frame 0.1985), longest chain 877 net frames (116.9 s) t9f2_l_s42 end f7526

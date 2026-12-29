@@ -1,0 +1,43 @@
+queue start Sat Dec 26 05:02:56 PST 2026 ALL=NEW+S1+S2+S3+S4+OVX=0
+/dev/disk3s1s1   460Gi    10Gi    40Gi    21%    426k  424M    0%   /
+job jobs/01.run NEW+S1+S2+S3+S4+OVX=0 fresh59 w0 start Sat Dec 26 05:02:56 PST 2026
+job jobs/02.run NEW+S1+S2+S3+S4+OVX=0 fresh59 w1 start Sat Dec 26 05:03:16 PST 2026
+job jobs/02.run done Sat Dec 26 10:27:19 PST 2026
+job jobs/03.run NEW+S1+S2+S3+S4+OVX=0 sim w0 start Sat Dec 26 10:27:19 PST 2026
+job jobs/01.run done Sat Dec 26 10:28:09 PST 2026
+job jobs/04.run NEW+S1+S2+S3+S4+OVX=0 sim w1 start Sat Dec 26 10:28:09 PST 2026
+job jobs/04.run done Sat Dec 26 12:47:24 PST 2026
+job jobs/05.run NEW yard61 w0 start Sat Dec 26 12:47:24 PST 2026
+job jobs/03.run done Sat Dec 26 13:06:26 PST 2026
+job jobs/06.run NEW yard61 w1 start Sat Dec 26 13:06:26 PST 2026
+job jobs/05.run done Sat Dec 26 14:14:59 PST 2026
+job jobs/07.run NEW+S1+S2+S3+S4+OVX=0 yard61 w0 start Sat Dec 26 14:14:59 PST 2026
+job jobs/06.run done Sat Dec 26 14:36:05 PST 2026
+job jobs/08.run NEW+S1+S2+S3+S4+OVX=0 yard61 w1 start Sat Dec 26 14:36:05 PST 2026
+job jobs/07.run done Sat Dec 26 16:12:21 PST 2026
+job jobs/08.run done Sat Dec 26 16:44:54 PST 2026
+eval done Sat Dec 26 16:44:54 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    40Gi    21%    426k  420M    0%   /
+combo self  -> out/sets/fresh59/C12 156 chunks
+combo self S3 -> out/sets/fresh59/C12_S3 156 chunks
+combo self S4 -> out/sets/fresh59/C12_S4 156 chunks
+combo self S3+S4 -> out/sets/fresh59/C12_S3+S4 156 chunks
+combo self  -> out/sets/sim/C12 64 chunks
+combo self S3 -> out/sets/sim/C12_S3 64 chunks
+combo self S4 -> out/sets/sim/C12_S4 64 chunks
+combo self S3+S4 -> out/sets/sim/C12_S3+S4 64 chunks
+combo self  -> out/sets/yard61/C12 8 chunks
+combo self S3 -> out/sets/yard61/C12_S3 8 chunks
+combo self S4 -> out/sets/yard61/C12_S4 8 chunks
+combo self S3+S4 -> out/sets/yard61/C12_S3+S4 8 chunks
+combos done Sat Dec 26 16:45:15 PST 2026
+dsc C12 done Sat Dec 26 16:45:17 PST 2026
+dsc C12_S3 done Sat Dec 26 16:45:20 PST 2026
+dsc C12_S4 done Sat Dec 26 16:45:22 PST 2026
+dsc C12_S3+S4 done Sat Dec 26 16:45:25 PST 2026
+S4 detections 195 rejections 4260 -> draw/s4_fresh59
+S4 detections 59 rejections 7259 -> draw/s4_sim
+S4 detections 10 rejections 203 -> draw/s4_yard61
+scoring done Sat Dec 26 16:47:50 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  408M    0%   /
+DONE Sat Dec 26 16:47:50 PST 2026

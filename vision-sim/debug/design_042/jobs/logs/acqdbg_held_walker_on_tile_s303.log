@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/debug/design_029/record_runs.py", line 131, in <module>
+    main()
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/debug/design_029/record_runs.py", line 122, in main
+    r = record(world, seed)
+        ^^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/debug/design_029/record_runs.py", line 110, in record
+    result = T.run(path, float(os.environ.get('SIM_FPS', '15')), seed, False, model, v2=True, on_frame=on_frame, stem=f'{world}_s{seed}', recorder=rec)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/track_sim.py", line 350, in run
+    obs = tracker.update(noisy, rel, detect=True, H=Hp, up=(-sensor_normal)[:2], object_map=lite_net["map"], light_map=lite_net["light"], fovea=fovea,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/net_tracker.py", line 62, in update
+    if os.environ.get("NET_DEBUG") and self.frame_no in {int(x) for x in os.environ["NET_DEBUG"].split(",")}:
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/vision-sim/net_tracker.py", line 62, in <setcomp>
+    if os.environ.get("NET_DEBUG") and self.frame_no in {int(x) for x in os.environ["NET_DEBUG"].split(",")}:
+                                                         ^^^^^^
+ValueError: invalid literal for int() with base 10: ''

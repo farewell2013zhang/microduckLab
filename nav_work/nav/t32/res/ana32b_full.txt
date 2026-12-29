@@ -1,0 +1,9 @@
+surface recs 12 h2_on_end=False n=56: held 18 (still tracking at end 12) wrong 7 lost 5 seg_fail 26
+surface recs 12 h2_on_end=True n=16: held 3 (still tracking at end 2) wrong 2 lost 5 seg_fail 6
+surface S1/h2 n=23: held 7 (tracking at end 3) wrong 3 lost 3 seg_fail 10; h2 on at end 15
+be7f recs 12 h2_on_end=False n=56: held 15 (still tracking at end 8) wrong 7 lost 8 seg_fail 26
+be7f recs 12 h2_on_end=True n=16: held 4 (still tracking at end 1) wrong 3 lost 3 seg_fail 6
+be7f S1/h2 n=23: held 5 (tracking at end 2) wrong 5 lost 3 seg_fail 10; h2 on at end 15
+none recs 12 h2_on_end=False n=56: held 14 (still tracking at end 6) wrong 10 lost 7 seg_fail 25
+none recs 12 h2_on_end=True n=16: held 5 (still tracking at end 2) wrong 3 lost 2 seg_fail 6
+none S1/h2 n=23: held 5 (tracking at end 2) wrong 5 lost 3 seg_fail 10; h2 on at end 15

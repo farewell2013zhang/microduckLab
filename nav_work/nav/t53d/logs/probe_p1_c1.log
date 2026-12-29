@@ -1,0 +1,23 @@
+p1_c1 t42v_l_s218 2612-2678 836 ms/frame []
+contra veto 2625/1 area 562: contradicting px 0.03 (2) < 0.15 fcon 0.03 (shared edges excluded)
+contra veto 2634/0 area 902: contradicting px 0.03 (10) < 0.15 fcon 0.03
+contra veto 2635/0 area 1869: contradicting px 0.01 (6) < 0.15 fcon 0.01
+contra veto 2639/1 area 2708: contradicting px 0.02 (3) < 0.15 fcon 0.02 (shared edges excluded)
+contra veto 2640/2 area 2924: contradicting px 0.04 (4) < 0.15 fcon 0.04 (shared edges excluded)
+contra veto 2650/1 area 2202: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 2665/1 area 1010: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+strict bodies 28, objects 1: [(2638, 2671, 27)]
+track lost at 2675: lost ar1.00 cd41.0 ci1.00 a201 (unknown tail 0 dropped)
+track lost at 2633: lost ar0.44 cd46.7 ci0.92 a374 (unknown tail 1 dropped)
+object 0: seeds 2638-2671 anchor 2659 track 2635-2674 onset 171.63 (4 estimates [171.42, 171.6, 171.66, 171.66]) stop None -> segment 2638-2674
+ownseg object 0 seed 2647/0 area 216 borders a mover: own-edge test FAIL win8 z14.4 g99.0 grel95.6
+ownseg object 0 seed 2648/1 area 377 borders a mover: own-edge test FAIL win8 z7.1 g14.8 grel14.8
+ownseg object 0 seed 2651/1 area 436 borders a mover: own-edge test PASS win8 z28.3 g28.5 grel27.9
+ownseg object 0 seed 2653/0 area 468 borders a mover: own-edge test PASS win8 z27.3 g29.0 grel27.6
+ownseg object 0 seed 2654/0 area 481 borders a mover: own-edge test PASS win16 z17.9 g39.7 grel39.1
+ownseg object 0 seed 2655/0 area 488 borders a mover: own-edge test PASS win16 z18.3 g39.7 grel39.7
+ownseg object 0 seed 2656/0 area 506 borders a mover: own-edge test PASS win8 z22.2 g21.6 grel21.7
+ownseg object 0 seed 2658/0 area 426 borders a mover: own-edge test PASS win8 z34.1 g21.1 grel20.8
+track lost at 2675: lost ar1.00 cd41.0 ci1.00 a201 (unknown tail 0 dropped)
+track lost at 2633: lost ar0.44 cd46.7 ci0.92 a374 (unknown tail 1 dropped)
+object 0: seeds 2638-2671 anchor 2659 track 2635-2674 onset 171.63 (4 estimates [171.42, 171.6, 171.66, 171.66]) stop None -> segment 2638-2674

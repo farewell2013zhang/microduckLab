@@ -1,0 +1,11 @@
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+start -0.42,1.54,-105
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+restarted
+slam: 92 nodes, 57 loop edges of 80 matches, slam us median Some(11.209000000000001) max Some(58416.916)
+== explore seed 10 level 3 v18c
+  coverage of reachable floor 85.5%  |  obstacle cells 7612: within 5 cm 61.1%, true wall edge covered 95.2%, clusters<=3 161 (129 false)
+  frontiers left unreachable at the end 7, goals on the tight route 16
+  stair hole marked 85%, false drop cells 53  |  nodes 92, loops 57
+  node error after fit mean 10.7 max 36.0 cm, heading mean 1.9 max 10.6 deg; tied at node 0 mean 13.0 max 47.1 cm
+  ex_s10_L3_v18c.jsonl: frames 16754 (1259 s), walked 181.8 m, goals reached 5/73, collision events 1 (1 frames) at t=[843.7], vnav time per frame median 104 us max 58506 us

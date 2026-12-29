@@ -1,0 +1,17 @@
+== G data seed 29:    11614 frames, 411M
+== G data seed 29:     8885 frames, 368M
+/dev/disk3s1s1   460Gi    10Gi    49Gi    18%    426k  510M    0%   /
+== G data seed 30:     9801 frames, 314M
+== G data seed 30:    10344 frames, 358M
+/dev/disk3s1s1   460Gi    10Gi    48Gi    19%    426k  500M    0%   /
+trial 29:1 done
+trial 29:2 done
+trial 29:3 done
+trial 29:4 done
+trial 29:5 done
+trial 30:1 done
+trial 30:2 done
+trial 30:3 done
+trial 30:4 done
+trial 30:5 done
+FORMAL DONE

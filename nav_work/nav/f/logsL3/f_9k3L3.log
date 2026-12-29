@@ -1,0 +1,7 @@
+trial 9k3 start 1.73,2.45,-101
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  452M    0%   /
+restarted
+slam: 1 nodes, 0 loop edges of 0 matches, slam us median Some(24.417) max Some(90.583)
+frames       68
+{"map": "9", "q": "9k3", "qspin": null, "spin_frames": [0, 67], "landmarks": 39, "tof_pts": 4970, "n_cands": 11, "t_map_s": 25.2, "t_match_s": 6.7, "truth_map": [2.112, 4.059, 131.9], "nearest_stored_m": 1.49, "result": "unknown", "best": [[0.72, 2, 19], [0.72, 2, 12], [0.61, 3, 9], [0.59, 5, 10]]}
+== step F L3 trial 9k3L3 done

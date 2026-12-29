@@ -1,0 +1,44 @@
+style style__datagen_t7t__s5000 3
+style style__datagen_t7t__s5007 27
+style style__datagen_t7t__s5008 33
+style style__datagen_t7t__s5011 50
+style style__datagen_t7t__s5012 91
+style style__datagen_t7t__s5021 94
+style style__datagen_t7t__s5022 94
+style style__datagen_t7t__s5025 97
+style style__datagen_t7t__s5027 97
+style style__datagen_t7t__s5030 97
+style style__datagen_t7t__s5034 97
+style style__datagen_t7t__s5037 97
+style style__datagen_t7t__s5042 137
+style style__datagen_t7t__s5043 167
+style style__datagen_t7t__s5046 171
+style style__datagen_t7t__s5048 171
+style style__datagen_t7t__s5049 208
+style style__datagen_t7t__s5052 211
+style style__datagen_t7t__s5055 213
+style style__datagen_t7t__s5061 213
+style style__datagen_t7t__s5063 260
+style style__datagen_t7t__s5064 260
+style style__datagen_t7t__s5065 262
+style style__datagen_t7t__s5067 268
+style style__datagen_t7t__s5068 287
+style style__datagen_t7t__s5069 298
+style style__datagen_t7t__s5070 298
+style style__datagen_t7t__s5071 300
+style style__datagen_t7t__s5072 306
+style style__datagen_t7t__s5073 313
+style style__datagen_t7t__s5075 332
+style style__datagen_t7t__s5076 351
+style style__datagen_t7t__s5079 352
+style style__datagen_t7t__s5080 380
+style style__datagen_t7t__s5081 380
+style style__datagen_t7t__s5082 381
+style style__datagen_t7t__s5085 393
+style style__datagen_t7t__s5086 393
+style style__datagen_t7t__s5087 393
+style style__datagen_t7t__s5089 393
+style all slow right n=323 rel move 65.6 grow move 5.3 grow still 0.0
+style all slow wrong n=70 rel move 7.1 grow move 2.9 grow still 0.0
+style standing right n=193 rel move 71.5 grow move 8.3 grow still 0.0
+style standing wrong n=37 rel move 13.5 grow move 5.4 grow still 0.0

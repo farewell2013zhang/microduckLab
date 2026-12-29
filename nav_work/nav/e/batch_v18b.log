@@ -1,0 +1,36 @@
+/dev/disk3s1s1   460Gi    10Gi    44Gi    20%    426k  456M    0%   /
+start -0.42,1.54,-105
+/dev/disk3s1s1   460Gi    10Gi    44Gi    20%    426k  456M    0%   /
+restarted
+slam: 64 nodes, 36 loop edges of 55 matches, slam us median Some(10.583) max Some(50417.166)
+== explore seed 10 level 3 v18b
+  coverage of reachable floor 68.3%  |  obstacle cells 6692: within 5 cm 51.5%, true wall edge covered 83.8%, clusters<=3 143 (102 false)
+  frontiers left unreachable at the end 9, goals on the tight route 6
+  stair hole marked 90%, false drop cells 10  |  nodes 64, loops 36
+  node error after fit mean 16.4 max 59.4 cm, heading mean 3.3 max 20.6 deg; tied at node 0 mean 51.4 max 70.9 cm
+  ex_s10_L3_v18b.jsonl: frames 12426 (910 s), walked 125.8 m, goals reached 4/51, collision events 0 (0 frames) at t=[], vnav time per frame median 113 us max 50535 us
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  456M    0%   /
+start -1.83,-2.13,-0
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  456M    0%   /
+restarted
+slam: 94 nodes, 74 loop edges of 86 matches, slam us median Some(10.875) max Some(57309.25)
+== explore seed 11 level 3 v18b
+  coverage of reachable floor 81.9%  |  obstacle cells 7112: within 5 cm 65.3%, true wall edge covered 93.0%, clusters<=3 148 (117 false)
+  frontiers left unreachable at the end 6, goals on the tight route 3
+  stair hole marked 98%, false drop cells 109  |  nodes 94, loops 74
+  node error after fit mean 5.2 max 14.1 cm, heading mean 1.5 max 6.7 deg; tied at node 0 mean 33.4 max 58.1 cm
+  ex_s11_L3_v18b.jsonl: frames 18080 (1352 s), walked 193.5 m, goals reached 2/62, collision events 0 (0 frames) at t=[], vnav time per frame median 111 us max 57386 us
+/dev/disk3s1s1   460Gi    10Gi    44Gi    20%    426k  456M    0%   /
+start -0.00,1.15,175
+/dev/disk3s1s1   460Gi    10Gi    44Gi    20%    426k  456M    0%   /
+restarted
+slam: 74 nodes, 52 loop edges of 60 matches, slam us median Some(11.666) max Some(41043.958999999995)
+logged 8135 frames to /Users/samsung-pc/MicroduckLab/vision-sim/data/stepG_cam3/s8
+== G data seed 8:     8135 frames, 294M
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  452M    0%   /
+start -0.79,-1.40,-77
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  452M    0%   /
+restarted
+slam: 70 nodes, 50 loop edges of 56 matches, slam us median Some(12.042) max Some(42654.167)
+logged 7707 frames to /Users/samsung-pc/MicroduckLab/vision-sim/data/stepG_cam3/s9
+== G data seed 9:     7707 frames, 254M

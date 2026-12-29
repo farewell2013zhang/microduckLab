@@ -1,0 +1,10 @@
+Bt13a t11b_l_s57 n {'moving': 120, 'still': 60, 'none': 60, 'hp': 1000, 'hn': 1000} mov rec 0.174 det 34.2% prec(mov) 0.863 falseblob/frame 0.15 frames w/ false blob 9.2% still det 0.0% AP 0.654 rec@FP1% 0.666
+Bt13a t11b_l_s58 n {'moving': 120, 'still': 60, 'none': 60, 'hp': 1000, 'hn': 1000} mov rec 0.118 det 26.7% prec(mov) 0.822 falseblob/frame 0.13 frames w/ false blob 8.8% still det 11.7% AP 0.831 rec@FP1% 0.796
+Bt13a t11b_l_s59 n {'moving': 120, 'still': 60, 'none': 60, 'hp': 1000, 'hn': 1000} mov rec 0.190 det 40.0% prec(mov) 0.797 falseblob/frame 0.18 frames w/ false blob 11.2% still det 10.0% AP 0.781 rec@FP1% 0.639
+Bt13a t11b_l_s60 n {'moving': 120, 'still': 60, 'none': 60, 'hp': 1000, 'hn': 1000} mov rec 0.233 det 45.0% prec(mov) 0.768 falseblob/frame 0.47 frames w/ false blob 32.5% still det 10.0% AP 0.705 rec@FP1% 0.410
+Bt13a t11b_l_s61 n {'moving': 120, 'still': 60, 'none': 60, 'hp': 1000, 'hn': 1000} mov rec 0.268 det 52.5% prec(mov) 0.744 falseblob/frame 0.58 frames w/ false blob 37.1% still det 11.7% AP 0.648 rec@FP1% 0.358
+Bt13a t11b_l_s62 n {'moving': 120, 'still': 60, 'none': 60, 'hp': 1000, 'hn': 1000} mov rec 0.221 det 50.8% prec(mov) 0.574 falseblob/frame 0.99 frames w/ false blob 51.7% still det 10.0% AP 0.486 rec@FP1% 0.094
+Bt13a t9b_l_s46 n {'moving': 120, 'still': 60, 'none': 60, 'hp': 1000, 'hn': 1000} mov rec 0.192 det 37.5% prec(mov) 0.884 falseblob/frame 0.12 frames w/ false blob 8.3% still det 6.7% AP 0.849 rec@FP1% 0.649
+Bt13a t9b_l_s48 n {'moving': 120, 'still': 60, 'none': 60, 'hp': 1000, 'hn': 1000} mov rec 0.193 det 38.3% prec(mov) 0.850 falseblob/frame 0.16 frames w/ false blob 11.2% still det 5.0% AP 0.823 rec@FP1% 0.787
+Bt13a t9b_l_s50 n {'moving': 120, 'still': 60, 'none': 60, 'hp': 1000, 'hn': 1000} mov rec 0.236 det 45.8% prec(mov) 0.924 falseblob/frame 0.09 frames w/ false blob 7.1% still det 5.0% AP 0.880 rec@FP1% 0.858
+Bt13a t13b_l_s1009 n {'moving': 120, 'still': 60, 'none': 59, 'hp': 1000, 'hn': 1000} mov rec 0.113 det 21.7% prec(mov) 0.816 falseblob/frame 0.12 frames w/ false blob 6.7% still det 13.3% AP 0.879 rec@FP1% 0.841

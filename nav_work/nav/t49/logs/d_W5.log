@@ -1,0 +1,7 @@
+== W5 TRAJ3=1 WINU=2 BORDER=1 CHAIN=3 STOPF=1 SIZEK=0.07 LINKGAP2=8 JIT=8 OWN=3 OWNA=8  (449 ms/frame)
+MISS: detected 16/38; false-frame windows 1; still-target frames 0
+FOUND: detected 16/16; false-frame windows 0; still-target frames 0
+NEG: windows with false frames 0/55; still-target frames 0; bad: []
+CLIP 2612-2678: labelled [2637]..[2667] n31 hits 30 false [] still [] iou_med 0.878
+CLIP 7278-7353: labelled []..[] n0 hits 0 false [] still [] iou_med 0.000
+IoU median (MISS+FOUND hit frames) 0.828 n 369

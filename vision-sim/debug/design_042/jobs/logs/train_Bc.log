@@ -1,0 +1,26 @@
+{"name": "Bc", "width": 16, "h": 160, "w": 90, "class_weights": [2.40681027022713, 25.655758515172977, 0.5286654782299349, 0.6046024521947699, 0.25], "light_pos_weight": 348.1773216604109, "gmac": 0.79852032, "train_scenes": 400, "val_seeds": [1140, 1141, 1142, 1143, 1144, 1145, 1146, 1147, 1148, 1149]}
+{"epoch": 0, "loss": 1.1433, "val_moving_ap": 0.5034, "val_moving_iou": 0.2098, "val_moving_iou_raw": 0.3298, "val_light_iou": 0.081, "minutes": 13.0}
+{"epoch": 1, "loss": 0.7044, "val_moving_ap": 0.4707, "val_moving_iou": 0.1366, "val_moving_iou_raw": 0.3321, "val_light_iou": 0.1065, "minutes": 12.7}
+{"epoch": 2, "loss": 0.6242, "val_moving_ap": 0.5318, "val_moving_iou": 0.3903, "val_moving_iou_raw": 0.2952, "val_light_iou": 0.1707, "minutes": 12.8}
+{"epoch": 3, "loss": 0.5867, "val_moving_ap": 0.7555, "val_moving_iou": 0.5107, "val_moving_iou_raw": 0.1925, "val_light_iou": 0.1463, "minutes": 12.7}
+{"epoch": 4, "loss": 0.5202, "val_moving_ap": 0.7404, "val_moving_iou": 0.4812, "val_moving_iou_raw": 0.29, "val_light_iou": 0.0558, "minutes": 13.2}
+{"epoch": 5, "loss": 0.4982, "val_moving_ap": 0.7834, "val_moving_iou": 0.5295, "val_moving_iou_raw": 0.4516, "val_light_iou": 0.1323, "minutes": 13.5}
+{"epoch": 6, "loss": 0.4582, "val_moving_ap": 0.8111, "val_moving_iou": 0.5858, "val_moving_iou_raw": 0.2634, "val_light_iou": 0.1043, "minutes": 13.5}
+{"epoch": 7, "loss": 0.4306, "val_moving_ap": 0.834, "val_moving_iou": 0.6231, "val_moving_iou_raw": 0.4221, "val_light_iou": 0.163, "minutes": 13.5}
+{"epoch": 8, "loss": 0.3668, "val_moving_ap": 0.8057, "val_moving_iou": 0.6076, "val_moving_iou_raw": 0.449, "val_light_iou": 0.1357, "minutes": 13.5}
+{"epoch": 9, "loss": 0.3541, "val_moving_ap": 0.8628, "val_moving_iou": 0.5544, "val_moving_iou_raw": 0.4917, "val_light_iou": 0.113, "minutes": 13.5}
+{"epoch": 10, "loss": 0.3317, "val_moving_ap": 0.8797, "val_moving_iou": 0.6902, "val_moving_iou_raw": 0.4573, "val_light_iou": 0.1444, "minutes": 13.5}
+{"epoch": 11, "loss": 0.2955, "val_moving_ap": 0.7925, "val_moving_iou": 0.5572, "val_moving_iou_raw": 0.3529, "val_light_iou": 0.2578, "minutes": 13.5}
+{"epoch": 12, "loss": 0.2843, "val_moving_ap": 0.9089, "val_moving_iou": 0.7183, "val_moving_iou_raw": 0.4961, "val_light_iou": 0.2529, "minutes": 13.5}
+{"epoch": 13, "loss": 0.278, "val_moving_ap": 0.8533, "val_moving_iou": 0.5993, "val_moving_iou_raw": 0.6034, "val_light_iou": 0.2693, "minutes": 13.5}
+{"epoch": 14, "loss": 0.2685, "val_moving_ap": 0.884, "val_moving_iou": 0.6848, "val_moving_iou_raw": 0.6352, "val_light_iou": 0.1566, "minutes": 13.5}
+{"epoch": 15, "loss": 0.2475, "val_moving_ap": 0.874, "val_moving_iou": 0.6171, "val_moving_iou_raw": 0.6198, "val_light_iou": 0.1975, "minutes": 13.5}
+{"epoch": 16, "loss": 0.2183, "val_moving_ap": 0.9122, "val_moving_iou": 0.6911, "val_moving_iou_raw": 0.6549, "val_light_iou": 0.3365, "minutes": 13.5}
+{"epoch": 17, "loss": 0.2085, "val_moving_ap": 0.9397, "val_moving_iou": 0.7666, "val_moving_iou_raw": 0.5886, "val_light_iou": 0.3025, "minutes": 13.5}
+{"epoch": 18, "loss": 0.1969, "val_moving_ap": 0.9308, "val_moving_iou": 0.7617, "val_moving_iou_raw": 0.6515, "val_light_iou": 0.2178, "minutes": 13.5}
+{"epoch": 19, "loss": 0.1823, "val_moving_ap": 0.9357, "val_moving_iou": 0.7698, "val_moving_iou_raw": 0.6646, "val_light_iou": 0.2122, "minutes": 13.5}
+{"epoch": 20, "loss": 0.1715, "val_moving_ap": 0.9535, "val_moving_iou": 0.8103, "val_moving_iou_raw": 0.6833, "val_light_iou": 0.3125, "minutes": 13.5}
+{"epoch": 21, "loss": 0.1681, "val_moving_ap": 0.9451, "val_moving_iou": 0.7823, "val_moving_iou_raw": 0.6527, "val_light_iou": 0.3167, "minutes": 13.6}
+{"epoch": 22, "loss": 0.1593, "val_moving_ap": 0.9475, "val_moving_iou": 0.7738, "val_moving_iou_raw": 0.6166, "val_light_iou": 0.3686, "minutes": 13.5}
+{"epoch": 23, "loss": 0.1616, "val_moving_ap": 0.9392, "val_moving_iou": 0.7779, "val_moving_iou_raw": 0.6617, "val_light_iou": 0.3549, "minutes": 13.5}
+{"epoch": 24, "loss": 0.154, "val_moving_ap": 0.9425, "val_moving_iou": 0.7867, "val_moving_iou_raw": 0.6868, "val_light_iou": 0.3361, "minutes": 13.5}

@@ -1,0 +1,14 @@
+netBb real {"world": "hall_wood_window", "seed": 310, "locked_pct": 30.0, "well_outlined_pct": 11.1, "not_object_frames": 124}
+netBb real {"world": "boxes_tile_cardboard", "seed": 321, "locked_pct": 50.0, "well_outlined_pct": 50.0, "not_object_frames": 70}
+netBb real {"world": "hall_wood_window", "seed": 321, "locked_pct": 30.6, "well_outlined_pct": 17.8, "not_object_frames": 106}
+netBb real {"world": "hall_wood_window", "seed": 320, "locked_pct": 75.6, "well_outlined_pct": 64.4, "not_object_frames": 54}
+netBb real {"world": "kitchen_tile_exposure", "seed": 320, "locked_pct": 11.1, "well_outlined_pct": 7.8, "not_object_frames": 4}
+netBb real {"world": "kitchen_tile_exposure", "seed": 310, "locked_pct": 95.6, "well_outlined_pct": 87.8, "not_object_frames": 0}
+netBb real {"world": "kitchen_tile_exposure", "seed": 321, "locked_pct": 95.6, "well_outlined_pct": 92.2, "not_object_frames": 0}
+netBb real {"world": "office_grey_clutter", "seed": 310, "locked_pct": 86.7, "well_outlined_pct": 56.7, "not_object_frames": 54}
+netBb real {"world": "office_grey_clutter", "seed": 320, "locked_pct": 86.7, "well_outlined_pct": 61.1, "not_object_frames": 53}
+netBb real {"world": "office_grey_clutter", "seed": 321, "locked_pct": 87.8, "well_outlined_pct": 58.9, "not_object_frames": 50}
+netBb real {"world": "room_wood_ball", "seed": 310, "locked_pct": 76.7, "well_outlined_pct": 51.1, "not_object_frames": 58}
+netBb real {"world": "room_wood_ball", "seed": 320, "locked_pct": 81.1, "well_outlined_pct": 56.7, "not_object_frames": 52}
+netBb real {"world": "room_wood_ball", "seed": 321, "locked_pct": 78.9, "well_outlined_pct": 57.2, "not_object_frames": 48}
+ALL_DONE

@@ -1,0 +1,7 @@
+== V2 TRAJ3=1 WINU=1  (284 ms/frame)
+MISS: detected 6/38; false-frame windows 2; still-target frames 0
+FOUND: detected 14/16; false-frame windows 0; still-target frames 0
+NEG: windows with false frames 0/55; still-target frames 0; bad: []
+CLIP 2612-2678: labelled [2628]..[2674] n39 hits 36 false [] still [2628, 2629, 2630] iou_med 0.796
+CLIP 7278-7353: labelled []..[] n0 hits 0 false [] still [] iou_med 0.000
+IoU median (MISS+FOUND hit frames) 0.723 n 269

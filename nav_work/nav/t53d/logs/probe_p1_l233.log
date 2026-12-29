@@ -1,0 +1,7 @@
+p1_l233 t42v_l_s233 9600-9660 1557 ms/frame []
+contra veto 9618/1 area 746: too few own px fcon 0.00 (shared edges excluded)
+strict bodies 8, objects 1: [(9617, 9625, 7)]
+9621 grow zone 74 area 95: object-level contradiction fcon 0.67 n 51
+track lost at 9638: lost ar1.00 cd20.7 ci1.00 a89 (unknown tail 4 dropped)
+9619 grow zone 74 area 113: object-level contradiction fcon 0.64 n 55
+object 0: seeds 9617-9625 anchor 9620 track 9600-9633 onset 590.13 (16 estimates [589.86, 589.92, 589.92, 589.98, 590.04, 590.04, 590.1, 590.1, 590.16, 590.28, 590.34, 590.34, 590.4, 590.52, 590.58, 590.64]) stop None -> segment 9614-9633

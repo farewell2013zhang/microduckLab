@@ -1,0 +1,19 @@
+p1_sp2 t42v_l_s217 3925-3965 1041 ms/frame T53p PS3={'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'OWNE': 1, 'ZPRUNE': 1} CP={'RHOMAX': 12.5, 'NG': 56, 'KAP': 0.3, 'ZC': 3.0, 'DMIN': 2.0, 'NCON': 3, 'LMINC': 4, 'NBR': 4, 'NBF': 1.5, 'MINV': 4, 'TRUNC': 3.0, 'BZ': 5.0, 'BCORR': 16.0, 'BCOS': 0.5, 'BFRAC': 0.15, 'SEEI': 3, 'SEEN': 25, 'SEEC': 0.12, 'SEEK': 0.5, 'OWNR': 5, 'NCMIN': 12, 'BVEL': 0, 'TZ': 3.0, 'TINF': 20, 'TST': 0.6, 'TWITH': 0.2, 'TCORE': 10, 'OWNV': 6, 'OWNF': 0.5, 'OWNT': 20, 'EB': 7, 'ONB': 7, 'OZB': 5}
+contra veto 3942/0 area 11590: contradicting px 0.13 (187) < 0.15 fcon 0.13
+contra veto 3944/0 area 3311: see-through (static interior texture) fcon 0.00
+contra veto 3945/2 area 711: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 3947/0 area 256: contradicting px 0.00 (0) < 0.15 fcon 0.00
+contra veto 3953/0 area 3860: contradicting px 0.09 (72) < 0.15 fcon 0.09
+contra veto 3956/0 area 4766: see-through (static interior texture) fcon 0.02
+strict bodies 9, objects 1: [(3945, 3952, 8)]
+track lost at 3960: lost ar0.80 cd25.7 ci0.94 a1765 (unknown tail 4 dropped)
+track lost at 3936: lost ar0.00 cd28.3 ci1.00 a11 (unknown tail 1 dropped)
+object 0: seeds 3945-3952 anchor 3951 track 3938-3955 onset 249.57 (8 estimates [249.36, 249.42, 249.48, 249.54, 249.6, 249.66, 249.72, 250.02]) stop None -> segment 3941-3955
+3944 prune zone 10 area 2673 static {'nall': 266, 'nt': 256, 'ncon': 0, 'fcon': 0.0}
+3950 prune zone 6 area 3595 static {'nall': 500, 'nt': 498, 'ncon': 59, 'fcon': 0.118}
+3953 prune zone 6 area 3116 static {'nall': 473, 'nt': 471, 'ncon': 54, 'fcon': 0.115}
+3955 prune zone 3 area 1895 static {'nall': 83, 'nt': 76, 'ncon': 3, 'fcon': 0.039}
+object 0: pruned 4 frames
+ownseg object 0 seed 3945/1 area 3893 borders a mover: own-edge test PASS win30 z27.0 g110.1 grel55.5
+ownseg object 0 seed 3946/0 area 4134 borders a mover: own-edge test PASS win8 z36.0 g73.8 grel50.0
+ownseg object 0 seed 3950/1 area 4480 borders a mover: own-edge test PASS win8 z34.6 g30.3 grel43.8

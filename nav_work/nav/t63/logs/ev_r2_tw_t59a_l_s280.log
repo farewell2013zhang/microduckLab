@@ -1,0 +1,16 @@
+CFG NEW+S1+S2+S3+S4+OVX=0+CVR+BC PS3 {'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'V1': 1, 'V1U': 0, 'V1A': 1, 'W1': 1, 'W1DBG': 0, 'S1': 1, 'S1BV': 1, 'S3': 1, 'S4': 1, 'CPOS': 0, 'CPF': 0.35, 'CPA': 20, 'CVR': 1, 'CVN': 40, 'CVF': 0.05, 'BC': 1, 'BCS3': 1} CP W2 2 SP {'SBMAX': 12.5, 'S2MIN': 20, 'S2CORE': 10, 'S1OV': 0.5, 'S3PRE': 10.0, 'S3MIN': 10, 'S3MAXA': 2500, 'S3FAR': (4, 8, 16, 30), 'S3NSEED': 3, 'S3SPAN': 6, 'S3LINK': 12, 'S3HOLD': 0, 'S4MIN': 13, 'S4PREV': (4, 8), 'S4TMAX': 0.03, 'S4EDGE': 0.5, 'S4MOV': 15, 'S4THICK': 0.3, 'S4BEFORE': (4, 8), 'S3THICK': 0.5, 'S4N': 8, 'S4HOLD': 3.0, 'S4HOLDM': 0.6, 'EB': 5, 'SEEC': 0.12, 'SEEK': 0.5, 'SEEN': 25, 'OVX': 0.0, 'BANS': 3.0, 'BANK': 0.3} CR {'RHOMAX': 12.5, 'JK': 2.5, 'JMIN': 1, 'JMAX': 3, 'JNOOM': 1, 'TOL': 12.0, 'BM': 3, 'SMEARDEG': 6.0, 'MAXS': 48}
+ROOT t59 /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/root tags ['t59a_l_s280']
+chunk t59a_l_s280 7348-7761 frames 414 objects 10 ms/frame 1310
+chunk t59a_l_s280 1344-1725 frames 382 objects 5 ms/frame 1442
+chunk t59a_l_s280 10042-10403 frames 362 objects 0 ms/frame 1164
+chunk t59a_l_s280 8133-8462 frames 330 objects 8 ms/frame 1649
+chunk t59a_l_s280 138-368 frames 231 objects 1 ms/frame 959
+chunk t59a_l_s280 8552-8665 frames 114 objects 2 ms/frame 1254
+WORKER DONE 0
+chunk t59a_l_s280 5416-5813 frames 398 objects 11 ms/frame 1278
+chunk t59a_l_s280 8753-9128 frames 376 objects 5 ms/frame 1184
+chunk t59a_l_s280 6162-6518 frames 357 objects 2 ms/frame 997
+chunk t59a_l_s280 2336-2602 frames 267 objects 3 ms/frame 1326
+chunk t59a_l_s280 5867-5985 frames 119 objects 2 ms/frame 1433
+chunk t59a_l_s280 7828-7912 frames 85 objects 1 ms/frame 1292
+WORKER DONE 1

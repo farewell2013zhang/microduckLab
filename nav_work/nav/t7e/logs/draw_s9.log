@@ -1,0 +1,11 @@
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t7e/draw.py:15: RuntimeWarning: Mean of empty slice
+  efp = np.array([(z[(fr == i) & (lab == 0)] > th).mean() for i in range(nf)])
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+threshold z 4.5898438 picked {'still/1109': 'bbmiss', 'still/5921': 'bbmiss', 'mv/4379': 'epifp', 'mv/1458': 'epifp', 'mv/2882': 'epimiss', 'still/5367': 'epimiss'}
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t7e/draw/t7t_l_s9_sensor_epifp_mv_1458.png
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t7e/draw/t7t_l_s9_sensor_epimiss_mv_2882.png
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t7e/draw/t7t_l_s9_sensor_epifp_mv_4379.png
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t7e/draw/t7t_l_s9_sensor_bbmiss_still_1109.png
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t7e/draw/t7t_l_s9_sensor_epimiss_still_5367.png
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t7e/draw/t7t_l_s9_sensor_bbmiss_still_5921.png

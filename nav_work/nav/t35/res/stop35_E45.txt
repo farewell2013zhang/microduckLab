@@ -1,0 +1,6 @@
+E45 vs c3m3, classes by the base run, visible frames 20101
+locked at stop (<=0.2s)    still<3s vis  2726 base on  70.1% lost 4.05% | arm on  57.7% lost 5.74% | recovered -41.6% of base lost
+0.2-1s before              still<3s vis   586 base on  16.9% lost 2.42% | arm on  16.7% lost 2.43% | recovered  -0.2% of base lost
+1-3s before                still<3s vis   212 base on  11.3% lost 0.94% | arm on  11.3% lost 0.94% | recovered  +0.0% of base lost
+3-10s before               still<3s vis   618 base on   4.5% lost 2.94% | arm on   4.5% lost 2.94% | recovered  +0.0% of base lost
+>10s / never               still<3s vis   918 base on   5.7% lost 4.31% | arm on   6.4% lost 4.27% | recovered  +0.8% of base lost

@@ -1,0 +1,10 @@
+t54a_l_s270 fix Counter({('F', 'unk'): 26, ('F', 'rej'): 14, ('F', 'ok'): 6, ('Tm', 'ok'): 3, ('Tm', 'rej'): 3, ('Tm', 'unk'): 3, ('F', 'replaced'): 3, ('Tm', 'replaced'): 1}) synwin 137 synTwin 25 synT 25 synS 48
+t54a_l_s270 depth frames 179 median depth 0.473388671875
+t54b_l_s271 fix Counter({('Tm', 'unk'): 10, ('Tm', 'rej'): 7, ('F', 'rej'): 6, ('F', 'unk'): 4, ('Tx', 'ok'): 1, ('Tm', 'ok'): 1, ('Tm', 'replaced'): 1, ('Tx', 'rej'): 1, ('Ts', 'rej'): 1}) synwin 119 synTwin 32 synT 32 synS 50
+t54b_l_s271 depth frames 141 median depth 0.45458984375
+t54c_l_s272 fix Counter({('F', 'unk'): 43, ('F', 'rej'): 31, ('F', 'replaced'): 7, ('F', 'ok'): 4}) synwin 204 synTwin 3 synT 3 synS 50
+t54c_l_s272 depth frames 212 median depth 0.56787109375
+t54d_l_s275 fix Counter() synwin 298 synTwin 3 synT 3 synS 50
+t54d_l_s275 depth frames 53 median depth 0.4453125
+t54e_l_s276 fix Counter() synwin 255 synTwin 6 synT 6 synS 50
+t54e_l_s276 depth frames 56 median depth 0.53369140625

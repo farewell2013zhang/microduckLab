@@ -1,0 +1,11 @@
+t42v_l_s233 1300 (0/373) 1s pts 2427 conf 0
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/mem54.py:250: RuntimeWarning: overflow encountered in multiply
+  edge = known & (rmax > MP['EDGER'] * np.maximum(rmin, 0.05)) & (rmax - rmin > 0.1)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/mem54.py:250: RuntimeWarning: overflow encountered in subtract
+  edge = known & (rmax > MP['EDGER'] * np.maximum(rmin, 0.05)) & (rmax - rmin > 0.1)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/build54.py:39: RuntimeWarning: overflow encountered in cast
+  return dict(lo=P['lo'].astype(np.float16), hi=P['hi'].astype(np.float16), rc=P['rc'].astype(np.float16), edge=P['edge'],
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/mem54.py:119: RuntimeWarning: invalid value encountered in cast
+  x = np.rint(u).astype(np.int32); y = np.rint(v).astype(np.int32)
+t42v_l_s233 1900 (200/373) 112s pts 9186 conf 3277
+DONE t42v_l_s233 1300-2372 373 frames 201s (540 ms/frame)

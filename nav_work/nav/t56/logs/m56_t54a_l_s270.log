@@ -1,0 +1,4 @@
+t54a_l_s270 5746 (0/11) 4s (4500 ms/frame)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t56/m56.py:110: RuntimeWarning: overflow encountered in cast
+  for k_, a in vals.items(): out[k_][li] = a.astype(np.float16)
+DONE t54a_l_s270 11 frames 11s (1017 ms/frame)

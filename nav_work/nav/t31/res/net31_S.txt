@@ -1,0 +1,8 @@
+net Be7f raw mask (before F1 gate), setting S: per frame recall mean / flagged (>2%) / bg FP %
+seq039bTF          frames   876  recall  95.1  flagged 100.0  bgFP 0.31
+held039bTF         frames  1040  recall  88.1  flagged  99.7  bgFP 0.37
+spd_realU          frames  1585  recall  90.1  flagged  99.2  bgFP 0.24
+photo_old(9000s)   frames   694  recall  67.2  flagged  95.8  bgFP 0.36
+photo_gen(9100s)   frames   605  recall  50.8  flagged  85.5  bgFP 0.68
+datagen_t7t        frames  2331  recall  40.1  flagged  73.3  bgFP 1.40
+datagen_t13c       frames  4579  recall  47.2  flagged  77.1  bgFP 1.15

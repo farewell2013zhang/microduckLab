@@ -1,0 +1,1 @@
+{"seq": "style/datagen_t7t/s5080", "setting": "E", "suf": "bs40", "n": 188, "unk": 0, "trk": 58, "tv": 58, "vw": 0, "aw": 0, "vis": 123, "onvis": 58, "vis3": 123, "onvis3": 58, "visstill": 3, "onvisstill": 0, "births": {"chain": {"n": 2, "wrong": 0, "W": 0}, "mem": {"n": 2, "wrong": 0, "W": 0}, "net": {"n": 2, "wrong": 0, "W": 0}}, "ms_trk_per_frame": 3.1291489361702127}

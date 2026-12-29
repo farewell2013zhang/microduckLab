@@ -1,0 +1,10 @@
+### E6 vs c3m3 (twin 12 recs; per-rec mean, diff [95% CI] n better)
+| | kept3 | kept | AW/trk | vw |
+|---|---|---|---|---|
+| twin12 | 46.7/43.7 | -3.02 [-4.97,-1.12] 1/12 | 40.8/38.0 | -2.82 [-4.69,-1.08] 1/12 | 50.4/48.1 | -2.26 [-3.70,-0.63] 10/12 | 14.0/13.5 | -0.50 [-1.44,+0.40] 8/12 |
+
+### behaviour proxies: tracking % | first lock s med/p90 (none) | first ON-target lock s med/p90 | relock s med/p90 (n, cens)
+| set | arm | trk % | first lock | first on-target | relock |
+|---|---|---|---|---|---|
+| twin12 | c3c | 15.1 | 3.84/30.52 (none 0) | 15.33/56.85 | 3.60/19.68 (n 848, cens 9) |
+| twin12 | E6 | 13.4 | 3.84/30.52 (none 0) | 15.33/56.85 | 3.36/19.12 (n 898, cens 9) |

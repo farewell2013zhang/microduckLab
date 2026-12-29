@@ -1,0 +1,3 @@
+t59d_l_s283 {'reads': 8096, 'hy_match': 0.939352766798419, 'r_step_deg_p50_p99': [0.0, 4.582], 'pos_off_step_mm_p50_p99': [0.1, 13.45], 'r_abs_deg_p50': 0.0, 'gaps': 2438, 'filled_states': 1547}
+t59d_l_s283 setup check: frames differing from stored 0 / 30
+t59d_l_s283 frames 10674 re-rendered 3094 mask changed 317 {'reads': 8096, 'hy_match': 0.939352766798419, 'r_step_deg_p50_p99': [0.0, 4.582], 'pos_off_step_mm_p50_p99': [0.1, 13.45], 'r_abs_deg_p50': 0.0, 'gaps': 2438, 'filled_states': 1547, 'st_reads': array([ 21.96,  22.02,  22.14, ..., 654.18, 654.24, 654.36], shape=(8096,))}

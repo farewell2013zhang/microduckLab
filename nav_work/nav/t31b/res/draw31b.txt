@@ -1,0 +1,10 @@
+newwrong: total frames 6124 runs 592
+lostkept: total frames 1010 runs 207
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t31b/draw/f60_newwrong_776fr_t9f2_l_s42_f5762.jpg | f60: track mem@194,271 tr [194, 2, 1] | c3m3: acquire net@70,126 tr None
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t31b/draw/f60_newwrong_250fr_t9f2_l_s42_f6988.jpg | f60: track mem@194,271 tr [676, 2, 1] | c3m3: acquire net@162,85 tr None
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t31b/draw/f60_newwrong_244fr_t9f2_l_s42_f6740.jpg | f60: track mem@194,271 tr [550, 2, 1] | c3m3: acquire net@162,83 tr None
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t31b/draw/f60_newwrong_194fr_t9f2_l_s42_f6542.jpg | f60: track mem@194,271 tr [439, 2, 1] | c3m3: acquire net@162,84 tr None
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t31b/draw/f60_lostkept_58fr_t9f1_l_s37_f9707.jpg | f60: track net@210,119 tr [44, 12, 1] | c3m3: track net@243,121 tr [20, 4, 1]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t31b/draw/f60_lostkept_49fr_t9f2_l_s42_f7814.jpg | f60: acquire mem@238,477 tr None | c3m3: track net@259,84 tr ['hold']
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t31b/draw/f60_lostkept_43fr_t9f2_l_s39_f8866.jpg | f60: acquire net@236,124 tr None | c3m3: track mem@265,145 tr ['hold']
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t31b/draw/f60_lostkept_42fr_t9f1_l_s42_f9482.jpg | f60: acquire switch@311,140 tr None | c3m3: track mem@319,165 tr ['hold']

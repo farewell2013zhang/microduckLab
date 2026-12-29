@@ -1,0 +1,2 @@
+hold64 51.5 s over 37677 frames = 1.37 ms/frame (7410 match steps, template 36.2 s, colour 1.8 s = 5.13 ms/step)
+hold ends {'joined': 134, 'left': 77, 'colour': 72, 'mismatch': 114, 'unstable': 275, 'chunk': 103, 'border': 51, 'reanchor': 189, 'ambiguous': 60, 'still': 1} held frames by end {'joined': 238, 'left': 168, 'colour': 1208, 'mismatch': 613, 'unstable': 0, 'chunk': 855, 'border': 184, 'reanchor': 1966, 'ambiguous': 184, 'still': 17}

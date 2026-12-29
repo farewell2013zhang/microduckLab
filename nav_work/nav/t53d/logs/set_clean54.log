@@ -1,0 +1,18 @@
+/dev/disk3s1s1   460Gi    10Gi    21Gi    33%    426k  224M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  208M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    21Gi    33%    426k  224M    0%   /
+# clean54: T47 | T53n
+
+| metric | T47 | T53n |
+|---|---|---|
+| false-free windows | 735/735 (100.0 %) | 735/735 (100.0 %) |
+| leak-free frames | 8141/8154 (99.8 %) | 8125/8154 (99.6 %) |
+| spill events / blob-frames | 3 / 13 | 14 / 30 |
+| segments found | 9/69 (13.0 %) | 31/69 (44.9 %) |
+| end <= 2 missed | 8/9 (88.9 %) | 26/31 (83.9 %) |
+| no middle miss | 9/9 (100.0 %) | 31/31 (100.0 %) |
+| IoU median | 0.923 | 0.878 |
+| scored frames with false | 0 | 0 |
+| scored frames with spill | 13 | 29 |
+| scored frames with miss | 882 | 584 |
+| ms/frame (chunk min-max) | 493-712 | 662-1178 |

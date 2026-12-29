@@ -1,0 +1,328 @@
+t9nb_l_s37 pass2 11.0 s states [5777, 585, 160, 1188, 2470]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9nb_l_s39 t=1279 500 frames 0.093 s/f
+t9nb_l_s39 t=2511 1000 frames 0.084 s/f
+t9nb_l_s39 t=3995 1500 frames 0.101 s/f
+t9nb_l_s39 t=4760 2000 frames 0.106 s/f
+t9nb_l_s39 t=5417 2500 frames 0.101 s/f
+t9nb_l_s39 t=6253 3000 frames 0.089 s/f
+t9nb_l_s39 t=7863 3500 frames 0.075 s/f
+t9nb_l_s39 t=9166 4000 frames 0.073 s/f
+t9nb_l_s39 t=9741 4500 frames 0.117 s/f
+t9nb_l_s39 pass1 466.4 s
+t9nb_l_s39 pass2 5.1 s states [3323, 160, 31, 1400, 5421]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9nb_l_s42 t=790 500 frames 0.102 s/f
+t9nb_l_s42 t=1364 1000 frames 0.101 s/f
+t9nb_l_s42 t=2589 1500 frames 0.082 s/f
+t9nb_l_s42 t=4780 2000 frames 0.074 s/f
+t9nb_l_s42 t=6207 2500 frames 0.086 s/f
+t9nb_l_s42 t=7125 3000 frames 0.084 s/f
+t9nb_l_s42 t=8145 3500 frames 0.086 s/f
+t9nb_l_s42 t=9428 4000 frames 0.083 s/f
+t9nb_l_s42 pass1 368.5 s
+t9nb_l_s42 pass2 6.3 s states [2716, 133, 21, 1369, 6131]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9nf1_l_s37 t=1011 500 frames 0.090 s/f
+t9nf1_l_s37 t=1511 1000 frames 0.120 s/f
+t9nf1_l_s37 t=2064 1500 frames 0.113 s/f
+t9nf1_l_s37 t=2638 2000 frames 0.095 s/f
+t9nf1_l_s37 t=3255 2500 frames 0.085 s/f
+t9nf1_l_s37 t=3864 3000 frames 0.091 s/f
+t9nf1_l_s37 t=4449 3500 frames 0.096 s/f
+t9nf1_l_s37 t=4995 4000 frames 0.095 s/f
+t9nf1_l_s37 t=5548 4500 frames 0.093 s/f
+t9nf1_l_s37 t=6077 5000 frames 0.116 s/f
+t9nf1_l_s37 t=6630 5500 frames 0.114 s/f
+t9nf1_l_s37 t=7193 6000 frames 0.119 s/f
+t9nf1_l_s37 t=7744 6500 frames 0.121 s/f
+t9nf1_l_s37 t=8398 7000 frames 0.118 s/f
+t9nf1_l_s37 t=8924 7500 frames 0.126 s/f
+t9nf1_l_s37 t=9859 8000 frames 0.110 s/f
+t9nf1_l_s37 pass1 867.3 s
+t9nf1_l_s37 pass2 20.4 s states [5907, 896, 296, 1080, 2136]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9nf1_l_s39 t=1573 500 frames 0.092 s/f
+t9nf1_l_s39 t=2678 1000 frames 0.096 s/f
+t9nf1_l_s39 t=3439 1500 frames 0.118 s/f
+t9nf1_l_s39 t=4382 2000 frames 0.104 s/f
+t9nf1_l_s39 t=5447 2500 frames 0.094 s/f
+t9nf1_l_s39 t=6654 3000 frames 0.088 s/f
+t9nf1_l_s39 t=7531 3500 frames 0.098 s/f
+t9nf1_l_s39 t=8031 4000 frames 0.126 s/f
+t9nf1_l_s39 t=8864 4500 frames 0.106 s/f
+t9nf1_l_s39 t=10136 5000 frames 0.088 s/f
+t9nf1_l_s39 pass1 508.7 s
+t9nf1_l_s39 pass2 10.1 s states [3476, 89, 23, 1443, 5170]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9nf1_l_s42 t=991 500 frames 0.095 s/f
+t9nf1_l_s42 t=2116 1000 frames 0.082 s/f
+t9nf1_l_s42 t=2828 1500 frames 0.112 s/f
+t9nf1_l_s42 t=3687 2000 frames 0.099 s/f
+t9nf1_l_s42 t=4338 2500 frames 0.103 s/f
+t9nf1_l_s42 t=4860 3000 frames 0.120 s/f
+t9nf1_l_s42 t=5625 3500 frames 0.109 s/f
+t9nf1_l_s42 t=6157 4000 frames 0.118 s/f
+t9nf1_l_s42 t=6988 4500 frames 0.104 s/f
+t9nf1_l_s42 t=7983 5000 frames 0.079 s/f
+t9nf1_l_s42 t=8700 5500 frames 0.085 s/f
+t9nf1_l_s42 t=9497 6000 frames 0.084 s/f
+t9nf1_l_s42 t=10004 6500 frames 0.118 s/f
+t9nf1_l_s42 pass1 671.7 s
+t9nf1_l_s42 pass2 13.1 s states [4704, 458, 94, 1401, 3720]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9nf2_l_s37 t=984 500 frames 0.099 s/f
+t9nf2_l_s37 t=1523 1000 frames 0.125 s/f
+t9nf2_l_s37 t=2082 1500 frames 0.104 s/f
+t9nf2_l_s37 t=2668 2000 frames 0.098 s/f
+t9nf2_l_s37 t=3229 2500 frames 0.106 s/f
+t9nf2_l_s37 t=3767 3000 frames 0.119 s/f
+t9nf2_l_s37 t=4267 3500 frames 0.127 s/f
+t9nf2_l_s37 t=4811 4000 frames 0.117 s/f
+t9nf2_l_s37 t=5380 4500 frames 0.112 s/f
+t9nf2_l_s37 t=5979 5000 frames 0.101 s/f
+t9nf2_l_s37 t=6596 5500 frames 0.093 s/f
+t9nf2_l_s37 t=7138 6000 frames 0.102 s/f
+t9nf2_l_s37 t=7646 6500 frames 0.105 s/f
+t9nf2_l_s37 t=8170 7000 frames 0.114 s/f
+t9nf2_l_s37 t=8684 7500 frames 0.114 s/f
+t9nf2_l_s37 t=9273 8000 frames 0.094 s/f
+t9nf2_l_s37 t=9781 8500 frames 0.114 s/f
+t9nf2_l_s37 pass1 969.2 s
+t9nf2_l_s37 pass2 21.3 s states [6969, 898, 151, 865, 1345]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9nf2_l_s39 t=1161 500 frames 0.097 s/f
+t9nf2_l_s39 t=2345 1000 frames 0.087 s/f
+t9nf2_l_s39 t=3545 1500 frames 0.085 s/f
+t9nf2_l_s39 t=4351 2000 frames 0.107 s/f
+t9nf2_l_s39 t=5191 2500 frames 0.112 s/f
+t9nf2_l_s39 t=5937 3000 frames 0.106 s/f
+t9nf2_l_s39 t=6921 3500 frames 0.102 s/f
+t9nf2_l_s39 t=7645 4000 frames 0.091 s/f
+t9nf2_l_s39 t=9092 4500 frames 0.075 s/f
+t9nf2_l_s39 t=10082 5000 frames 0.080 s/f
+t9nf2_l_s39 pass1 475.1 s
+t9nf2_l_s39 pass2 7.3 s states [3252, 143, 50, 1601, 5128]
+t9nf2_l_s42 pass2 9.5 s states [4829, 407, 296, 1209, 3608]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9nf12_l_s37 t=961 500 frames 0.103 s/f
+t9nf12_l_s37 t=2649 1000 frames 0.081 s/f
+t9nf12_l_s37 t=3900 1500 frames 0.073 s/f
+t9nf12_l_s37 t=4972 2000 frames 0.085 s/f
+t9nf12_l_s37 t=5535 2500 frames 0.115 s/f
+t9nf12_l_s37 t=6388 3000 frames 0.089 s/f
+t9nf12_l_s37 t=7005 3500 frames 0.117 s/f
+t9nf12_l_s37 t=7533 4000 frames 0.127 s/f
+t9nf12_l_s37 t=8171 4500 frames 0.118 s/f
+t9nf12_l_s37 t=9120 5000 frames 0.094 s/f
+t9nf12_l_s37 t=10038 5500 frames 0.102 s/f
+t9nf12_l_s37 pass1 561.9 s
+t9nf12_l_s37 pass2 12.9 s states [3837, 219, 53, 1484, 4842]
+t9nf12_l_s39 pass2 4.3 s states [3213, 101, 21, 1558, 5395]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9nf12_l_s42 t=1163 500 frames 0.079 s/f
+t9nf12_l_s42 t=2038 1000 frames 0.093 s/f
+t9nf12_l_s42 t=2896 1500 frames 0.086 s/f
+t9nf12_l_s42 t=4050 2000 frames 0.078 s/f
+t9nf12_l_s42 t=4874 2500 frames 0.086 s/f
+t9nf12_l_s42 t=6114 3000 frames 0.087 s/f
+t9nf12_l_s42 t=7178 3500 frames 0.085 s/f
+t9nf12_l_s42 t=8298 4000 frames 0.096 s/f
+t9nf12_l_s42 t=8798 4500 frames 0.125 s/f
+t9nf12_l_s42 t=9298 5000 frames 0.114 s/f
+t9nf12_l_s42 t=9994 5500 frames 0.110 s/f
+t9nf12_l_s42 pass1 529.6 s
+t9nf12_l_s42 pass2 9.4 s states [3905, 131, 46, 1509, 4679]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9b_l_s37 t=1411 500 frames 0.084 s/f
+t9b_l_s37 t=2698 1000 frames 0.077 s/f
+t9b_l_s37 t=3662 1500 frames 0.092 s/f
+t9b_l_s37 t=5515 2000 frames 0.084 s/f
+t9b_l_s37 t=6093 2500 frames 0.119 s/f
+t9b_l_s37 t=7309 3000 frames 0.095 s/f
+t9b_l_s37 t=7824 3500 frames 0.118 s/f
+t9b_l_s37 t=8723 4000 frames 0.087 s/f
+t9b_l_s37 t=9551 4500 frames 0.091 s/f
+t9b_l_s37 pass1 468.5 s
+t9b_l_s37 pass2 7.3 s states [3363, 230, 21, 1374, 5609]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9b_l_s39 t=1061 500 frames 0.099 s/f
+t9b_l_s39 t=1636 1000 frames 0.121 s/f
+t9b_l_s39 t=2374 1500 frames 0.109 s/f
+t9b_l_s39 t=3733 2000 frames 0.121 s/f
+t9b_l_s39 t=4678 2500 frames 0.094 s/f
+t9b_l_s39 t=5965 3000 frames 0.081 s/f
+t9b_l_s39 t=7236 3500 frames 0.083 s/f
+t9b_l_s39 t=8612 4000 frames 0.089 s/f
+t9b_l_s39 t=9216 4500 frames 0.109 s/f
+t9b_l_s39 pass1 482.4 s
+t9b_l_s39 pass2 8.8 s states [3267, 120, 14, 1451, 5374]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9b_l_s42 t=1062 500 frames 0.106 s/f
+t9b_l_s42 t=2620 1000 frames 0.098 s/f
+t9b_l_s42 t=3120 1500 frames 0.123 s/f
+t9b_l_s42 t=3729 2000 frames 0.110 s/f
+t9b_l_s42 t=4496 2500 frames 0.100 s/f
+t9b_l_s42 t=5339 3000 frames 0.089 s/f
+t9b_l_s42 t=6120 3500 frames 0.103 s/f
+t9b_l_s42 t=7362 4000 frames 0.086 s/f
+t9b_l_s42 t=8732 4500 frames 0.085 s/f
+t9b_l_s42 t=9887 5000 frames 0.105 s/f
+t9b_l_s42 pass1 519.8 s
+t9b_l_s42 pass2 11.4 s states [3562, 250, 68, 1266, 4986]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9f1_l_s37 t=1112 500 frames 0.082 s/f
+t9f1_l_s37 t=1721 1000 frames 0.112 s/f
+t9f1_l_s37 t=2221 1500 frames 0.121 s/f
+t9f1_l_s37 t=2721 2000 frames 0.121 s/f
+t9f1_l_s37 t=3242 2500 frames 0.120 s/f
+t9f1_l_s37 t=3987 3000 frames 0.102 s/f
+t9f1_l_s37 t=4916 3500 frames 0.084 s/f
+t9f1_l_s37 t=5783 4000 frames 0.103 s/f
+t9f1_l_s37 t=6382 4500 frames 0.109 s/f
+t9f1_l_s37 t=7508 5000 frames 0.080 s/f
+t9f1_l_s37 t=8794 5500 frames 0.076 s/f
+t9f1_l_s37 t=9680 6000 frames 0.091 s/f
+t9f1_l_s37 pass1 635.2 s
+t9f1_l_s37 pass2 13.1 s states [4571, 330, 86, 1361, 3865]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9f1_l_s39 t=1424 500 frames 0.107 s/f
+t9f1_l_s39 t=2544 1000 frames 0.083 s/f
+t9f1_l_s39 t=4014 1500 frames 0.080 s/f
+t9f1_l_s39 t=5132 2000 frames 0.089 s/f
+t9f1_l_s39 t=6560 2500 frames 0.083 s/f
+t9f1_l_s39 t=7718 3000 frames 0.085 s/f
+t9f1_l_s39 t=8998 3500 frames 0.087 s/f
+t9f1_l_s39 pass1 335.6 s
+t9f1_l_s39 pass2 4.9 s states [1975, 128, 16, 1720, 6696]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9f1_l_s42 t=991 500 frames 0.103 s/f
+t9f1_l_s42 t=1555 1000 frames 0.112 s/f
+t9f1_l_s42 t=2458 1500 frames 0.091 s/f
+t9f1_l_s42 t=3261 2000 frames 0.113 s/f
+t9f1_l_s42 t=4071 2500 frames 0.092 s/f
+t9f1_l_s42 t=4801 3000 frames 0.090 s/f
+t9f1_l_s42 t=5918 3500 frames 0.090 s/f
+t9f1_l_s42 t=6743 4000 frames 0.106 s/f
+t9f1_l_s42 t=7583 4500 frames 0.101 s/f
+t9f1_l_s42 t=8304 5000 frames 0.107 s/f
+t9f1_l_s42 t=8898 5500 frames 0.100 s/f
+t9f1_l_s42 t=9459 6000 frames 0.108 s/f
+t9f1_l_s42 t=10010 6500 frames 0.112 s/f
+t9f1_l_s42 pass1 679.7 s
+t9f1_l_s42 pass2 14.1 s states [4803, 447, 71, 1318, 3552]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9f2_l_s37 t=2252 500 frames 0.091 s/f
+t9f2_l_s37 t=2832 1000 frames 0.107 s/f
+t9f2_l_s37 t=3350 1500 frames 0.121 s/f
+t9f2_l_s37 t=3870 2000 frames 0.124 s/f
+t9f2_l_s37 t=4443 2500 frames 0.094 s/f
+t9f2_l_s37 t=5026 3000 frames 0.092 s/f
+t9f2_l_s37 t=5552 3500 frames 0.106 s/f
+t9f2_l_s37 t=6086 4000 frames 0.107 s/f
+t9f2_l_s37 t=6622 4500 frames 0.098 s/f
+t9f2_l_s37 t=7186 5000 frames 0.087 s/f
+t9f2_l_s37 t=7708 5500 frames 0.096 s/f
+t9f2_l_s37 t=8299 6000 frames 0.086 s/f
+t9f2_l_s37 t=8891 6500 frames 0.081 s/f
+t9f2_l_s37 t=9434 7000 frames 0.087 s/f
+t9f2_l_s37 t=9974 7500 frames 0.093 s/f
+t9f2_l_s37 pass1 749.5 s
+t9f2_l_s37 pass2 12.5 s states [6026, 619, 61, 973, 2579]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9f2_l_s39 t=1187 500 frames 0.084 s/f
+t9f2_l_s39 t=2131 1000 frames 0.080 s/f
+t9f2_l_s39 t=3060 1500 frames 0.082 s/f
+t9f2_l_s39 t=3983 2000 frames 0.082 s/f
+t9f2_l_s39 t=4973 2500 frames 0.074 s/f
+t9f2_l_s39 t=6701 3000 frames 0.063 s/f
+t9f2_l_s39 t=8240 3500 frames 0.063 s/f
+t9f2_l_s39 t=8971 4000 frames 0.086 s/f
+t9f2_l_s39 t=9767 4500 frames 0.076 s/f
+t9f2_l_s39 pass1 360.6 s
+t9f2_l_s39 pass2 5.1 s states [2811, 194, 40, 1667, 5544]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9f2_l_s42 t=2356 500 frames 0.065 s/f
+t9f2_l_s42 t=3144 1000 frames 0.083 s/f
+t9f2_l_s42 t=3743 1500 frames 0.097 s/f
+t9f2_l_s42 t=4695 2000 frames 0.071 s/f
+t9f2_l_s42 t=5520 2500 frames 0.087 s/f
+t9f2_l_s42 t=6167 3000 frames 0.095 s/f
+t9f2_l_s42 t=6667 3500 frames 0.096 s/f
+t9f2_l_s42 t=7167 4000 frames 0.096 s/f
+t9f2_l_s42 t=7681 4500 frames 0.098 s/f
+t9f2_l_s42 t=8275 5000 frames 0.096 s/f
+t9f2_l_s42 t=8834 5500 frames 0.090 s/f
+t9f2_l_s42 t=9399 6000 frames 0.088 s/f
+t9f2_l_s42 t=9961 6500 frames 0.090 s/f
+t9f2_l_s42 pass1 591.2 s
+t9f2_l_s42 pass2 8.6 s states [5318, 424, 63, 878, 3589]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9f12_l_s37 t=1696 500 frames 0.069 s/f
+t9f12_l_s37 t=2287 1000 frames 0.077 s/f
+t9f12_l_s37 t=2822 1500 frames 0.081 s/f
+t9f12_l_s37 t=3396 2000 frames 0.080 s/f
+t9f12_l_s37 t=3968 2500 frames 0.075 s/f
+t9f12_l_s37 t=4503 3000 frames 0.084 s/f
+t9f12_l_s37 t=5029 3500 frames 0.093 s/f
+t9f12_l_s37 t=5576 4000 frames 0.089 s/f
+t9f12_l_s37 t=6090 4500 frames 0.093 s/f
+t9f12_l_s37 t=6601 5000 frames 0.098 s/f
+t9f12_l_s37 t=7145 5500 frames 0.082 s/f
+t9f12_l_s37 t=7720 6000 frames 0.075 s/f
+t9f12_l_s37 t=8309 6500 frames 0.074 s/f
+t9f12_l_s37 t=8857 7000 frames 0.080 s/f
+t9f12_l_s37 t=9448 7500 frames 0.079 s/f
+t9f12_l_s37 t=10027 8000 frames 0.082 s/f
+t9f12_l_s37 pass1 665.7 s
+t9f12_l_s37 pass2 10.4 s states [6638, 375, 60, 1045, 2091]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9f12_l_s39 t=866 500 frames 0.098 s/f
+t9f12_l_s39 t=1758 1000 frames 0.083 s/f
+t9f12_l_s39 t=3075 1500 frames 0.074 s/f
+t9f12_l_s39 t=3790 2000 frames 0.094 s/f
+t9f12_l_s39 t=4809 2500 frames 0.076 s/f
+t9f12_l_s39 t=6188 3000 frames 0.065 s/f
+t9f12_l_s39 t=7213 3500 frames 0.079 s/f
+t9f12_l_s39 t=8082 4000 frames 0.077 s/f
+t9f12_l_s39 t=9447 4500 frames 0.064 s/f
+t9f12_l_s39 pass1 371.7 s
+t9f12_l_s39 pass2 5.1 s states [3059, 228, 23, 1457, 5470]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:160: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9f12_l_s42 t=1355 500 frames 0.067 s/f
+t9f12_l_s42 t=2619 1000 frames 0.077 s/f
+t9f12_l_s42 t=3441 1500 frames 0.088 s/f
+t9f12_l_s42 t=4548 2000 frames 0.074 s/f
+t9f12_l_s42 t=5200 2500 frames 0.083 s/f
+t9f12_l_s42 t=5755 3000 frames 0.084 s/f
+t9f12_l_s42 t=6316 3500 frames 0.081 s/f
+t9f12_l_s42 t=6868 4000 frames 0.083 s/f
+t9f12_l_s42 t=7434 4500 frames 0.082 s/f
+t9f12_l_s42 t=7990 5000 frames 0.086 s/f
+t9f12_l_s42 t=8587 5500 frames 0.089 s/f
+t9f12_l_s42 t=9105 6000 frames 0.094 s/f
+t9f12_l_s42 t=9605 6500 frames 0.097 s/f
+t9f12_l_s42 t=10105 7000 frames 0.097 s/f
+t9f12_l_s42 pass1 595.8 s
+t9f12_l_s42 pass2 7.9 s states [5468, 415, 65, 1107, 3293]

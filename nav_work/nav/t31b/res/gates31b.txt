@@ -1,0 +1,7 @@
+t9b_l_s37.trk_rp_goff.jsonl vs t9b_l_s37.trk_rp_c3c.jsonl rows 10597/10597 diffs 0 first None
+t9b_l_s37.trk_rp_gtof.jsonl vs t9b_l_s37.trk_rp_tof.jsonl rows 10597/10597 diffs 0 first None
+t9b_l_s37.trk_rp_gnt4.jsonl vs t9b_l_s37.trk_rp_nt4.jsonl rows 10597/10597 diffs 0 first None
+t9b_l_s37.trk_rp_gb4.jsonl vs t9b_l_s37.trk_rp_b4.jsonl rows 10597/10597 diffs 0 first None
+t9b_l_s37.trk_rp_gm5a3.jsonl vs t9b_l_s37.trk_rp_m5a3.jsonl rows 10597/10597 diffs 0 first None
+t9b_l_s37.trk_rp_gtm5a3.jsonl vs t9b_l_s37.trk_rp_tm5a3.jsonl rows 10597/10597 diffs 0 first None
+gd4 score arrays vs t30 d4 n 10597 diffs 0 

@@ -1,0 +1,3 @@
+fresh59 pf61c 365.2 s total (main 38.3 s) over 41513 frames = 8.80 ms/frame
+sim pf61c 699.2 s total (main 156.2 s) over 11505 frames = 60.77 ms/frame
+yard61 pf61c 191.1 s total (main 0.6 s) over 12000 frames = 15.93 ms/frame

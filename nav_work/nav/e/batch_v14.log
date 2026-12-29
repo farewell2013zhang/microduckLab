@@ -1,0 +1,10 @@
+start -0.79,-1.40,-77
+/dev/disk3s1s1   460Gi    10Gi    49Gi    18%    426k  513M    0%   /
+/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Resources/Python.app/Contents/MacOS/Python: can't open file '/private/tmp/claude-502/-Users-samsung-pc-MicroduckLab/f76b1733-92d5-450d-b524-2eb5435ad915/scratchpad/nav/truth.py': [Errno 2] No such file or directory
+slam: 64 nodes, 39 loop edges of 55 matches, slam us median Some(10.125) max Some(42887.334)
+== explore seed 9 level 3 v14
+start -0.00,1.15,175
+/dev/disk3s1s1   460Gi    10Gi    49Gi    18%    426k  513M    0%   /
+/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Resources/Python.app/Contents/MacOS/Python: can't open file '/private/tmp/claude-502/-Users-samsung-pc-MicroduckLab/f76b1733-92d5-450d-b524-2eb5435ad915/scratchpad/nav/truth.py': [Errno 2] No such file or directory
+slam: 52 nodes, 32 loop edges of 40 matches, slam us median Some(10.083) max Some(56465.292)
+== explore seed 8 level 3 v14

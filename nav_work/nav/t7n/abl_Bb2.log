@@ -1,0 +1,8 @@
+Bb t7r_l_s8 base moving {'n': 200, 'recall_mean': 0.0316, 'recall_p50': 0.0, 'flagged_pct': 15.0, 'bg_fp_pct': 0.401, 'fp_frames_pct': 11.0}
+Bb t7r_l_s8 base still {'n': 162, 'recall_mean': 0.0186, 'recall_p50': 0.0, 'flagged_pct': 14.2, 'bg_fp_pct': 0.22, 'fp_frames_pct': 4.9}
+Bb t7r_l_s9 base moving {'n': 200, 'recall_mean': 0.0997, 'recall_p50': 0.0, 'flagged_pct': 27.5, 'bg_fp_pct': 0.474, 'fp_frames_pct': 22.5}
+Bb t7r_l_s9 base still {'n': 200, 'recall_mean': 0.0378, 'recall_p50': 0.0, 'flagged_pct': 21.5, 'bg_fp_pct': 0.417, 'fp_frames_pct': 15.5}
+Bb t7t_l_s8 base moving {'n': 200, 'recall_mean': 0.1218, 'recall_p50': 0.0083, 'flagged_pct': 45.5, 'bg_fp_pct': 0.343, 'fp_frames_pct': 9.5}
+Bb t7t_l_s8 base still {'n': 97, 'recall_mean': 0.0638, 'recall_p50': 0.0, 'flagged_pct': 24.7, 'bg_fp_pct': 0.44, 'fp_frames_pct': 12.4}
+Bb t7t_l_s9 base moving {'n': 200, 'recall_mean': 0.1476, 'recall_p50': 0.0375, 'flagged_pct': 55.0, 'bg_fp_pct': 0.504, 'fp_frames_pct': 21.0}
+Bb t7t_l_s9 base still {'n': 200, 'recall_mean': 0.0828, 'recall_p50': 0.0032, 'flagged_pct': 43.0, 'bg_fp_pct': 0.244, 'fp_frames_pct': 12.0}

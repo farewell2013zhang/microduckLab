@@ -1,0 +1,2 @@
+{"ref": "Be7f", "ref_fp": 0.006426313426345587, "ref_rec": 0.8267509937286377, "net": "Bf33raw", "fp": 0.0029376717284321785, "rec": 0.7679287791252136, "shift": 0.6675559589639306, "fp_shifted": 0.006426313426345587, "rec_shifted": 0.8679158687591553}
+/Users/samsung-pc/MicroduckLab/vision-sim/models/motion_net/Bf33/last.pt

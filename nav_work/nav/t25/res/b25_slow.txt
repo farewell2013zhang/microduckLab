@@ -1,0 +1,12 @@
+visible frames by speed bin: n_vis  lost%  (stopped-class lost)   [slow movers are in the err class "stopped" (speed<=0.1)]
+  (0,0.01]   8155  71.5%  lost 5827  far>=3m lost 355
+  (0.01,0.03]    202  43.1%  lost 87  far>=3m lost 0
+  (0.03,0.06]    149  46.3%  lost 69  far>=3m lost 0
+  (0.06,0.1]    134  53.7%  lost 72  far>=3m lost 2
+  (0.1,0.2]    226  52.2%  lost 118  far>=3m lost 3
+  (0.2,9]  11235  49.4%  lost 5546  far>=3m lost 843
+slow movers 0.01..0.1 m/s: visible 485 lost 228  of them still_s<3s 205
+  still 0-1.5s visible 3133 lost 1774
+  still 1.5-3s visible 1867 lost 1343
+  still 3-10s visible 2668 lost 2283
+  still 10-1000000000.0s visible 487 lost 427

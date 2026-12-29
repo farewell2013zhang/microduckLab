@@ -1,0 +1,12 @@
+Be7f none {'twinval': 0.242}
+Be7f dim {'twinval': 0.2023}
+Be7f gam {'twinval': 0.1919}
+Be7f desat {'twinval': 0.2323}
+Be7f wb {'twinval': 0.2272}
+Be7f blur {'twinval': 0.2276}
+Be7f none {'genval': 0.7464, 'simval': 0.8749}
+Be7f bright {'genval': 0.657, 'simval': 0.8636}
+Be7f clip {'genval': 0.6929, 'simval': 0.8803}
+Be7f satup {'genval': 0.7169, 'simval': 0.8576}
+Be7f blur {'genval': 0.738, 'simval': 0.8681}
+DIAG DONE

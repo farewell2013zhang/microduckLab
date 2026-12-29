@@ -1,0 +1,9 @@
+Be7t seq {'n': 1762, 'recall_mean': 0.9707, 'recall_p50': 1.0, 'flagged_pct': 99.9, 'bg_fp_pct': 0.309, 'bg_fp_nolight_pct': 0.273, 'ap': 0.8955}
+Be7t held {'n': 2092, 'recall_mean': 0.8883, 'recall_p50': 0.9812, 'flagged_pct': 98.7, 'bg_fp_pct': 0.292, 'bg_fp_nolight_pct': 0.269, 'ap': 0.8953}
+Be7t real {'n': 3182, 'recall_mean': 0.9417, 'recall_p50': 0.9901, 'flagged_pct': 98.8, 'bg_fp_pct': 0.282, 'bg_fp_nolight_pct': 0.265, 'ap': 0.9596}
+Be7t photo_old {'n': 1391, 'recall_mean': 0.6295, 'recall_p50': 0.75, 'flagged_pct': 92.7, 'bg_fp_pct': 0.145, 'bg_fp_nolight_pct': 0.101, 'ap': 0.8707}
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t7t/sim_eval7t.py:98: RuntimeWarning: Mean of empty slice
+  fp.append(pred[bg].mean()); fpl.append(pred[bg & ~light].mean())
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Be7t photo_gen {'n': 1209, 'recall_mean': 0.4891, 'recall_p50': 0.5417, 'flagged_pct': 80.4, 'bg_fp_pct': 0.318, 'bg_fp_nolight_pct': nan, 'ap': 0.7896}

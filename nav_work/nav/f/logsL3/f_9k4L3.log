@@ -1,0 +1,22 @@
+trial 9k4 start -2.98,1.59,-154
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  452M    0%   /
+restarted
+slam: 1 nodes, 0 loop edges of 0 matches, slam us median Some(20.667) max Some(143.708)
+frames       68
+{"map": "9", "q": "9k4", "qspin": null, "spin_frames": [0, 67], "landmarks": 45, "tof_pts": 4188, "n_cands": 11, "t_map_s": 0.0, "t_match_s": 6.6, "truth_map": [-2.528, 2.707, 41.8], "nearest_stored_m": 0.27, "fsp_rejected": [], "result": "known", "mcl_init": "-2.544,2.587,44.46", "stored": 14, "cam": 6, "second": 3, "f": 0.855, "err_m": 0.121, "err_deg": 2.7, "rivals": [[0.87, 4, 15]]}
+route grid: 142 obstacle cells in clusters of <= 3 cells -> kind 5 (small_k 20)
+route grid: 13 drop cells in clusters of < 4 cells -> SMALL
+robot said reached: 1
+  static: min clearance -1.3 cm, deepest 1.3 cm, frames closer than 1 cm 23; movable (start footprint, maybe): contact events 0
+  event t=131.1-131.2 TurnAway depth 1.3 cm on wG, passage 41 cm -> narrow, light: not penalised
+  event t=189.1-189.1 TurnAway depth 0.0 cm on wG, passage 50 cm -> PENALISED
+  event t=189.5-189.7 TurnAway depth 0.9 cm on wG, passage 48 cm -> PENALISED
+  penalised collision events 2 (open space or deep), narrow-passage light contacts 1 (not penalised; <= 41 cm, <= 2 cm deep)
+  MCL            position error mean  17.4 cm  p95  34.0  max  38.9 cm;  heading mean  6.5 p95 16.9 max 25.6 deg
+  MCL time over 10 cm 58.2%, over 20 cm 41.9%
+  honest spread: truth within 2x reported position spread 54% of frames, heading within 2x 73%; spread median 5.3 cm / 4.9 deg
+  lost episodes (> 30 cm for > 5 s): 3; longest stretch over 30 cm 22.8 s
+  stretches over 10 cm: 35
+  /Users/samsung-pc/MicroduckLab/vision-sim/samples/design_054/f_9k4L3_g00.png
+  /Users/samsung-pc/MicroduckLab/vision-sim/samples/design_054/f_9k4L3_g01.png
+== step F L3 trial 9k4L3 done

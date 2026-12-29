@@ -1,0 +1,12 @@
+t42v_l_s217 {'reads': 8399, 'hy_match': 0.8671270389332063, 'r_step_deg_p50_p99': [0.0, 4.957], 'pos_off_step_mm_p50_p99': [0.22, 13.81], 'r_abs_deg_p50': 1.7075472925031877e-06, 'gaps': 1796, 'filled_states': 665}
+t42v_l_s217 setup check: frames differing from stored 0 / 30
+t42v_l_s217 frames 10586 re-rendered 1319 mask changed 162 {'reads': 8399, 'hy_match': 0.8671270389332063, 'r_step_deg_p50_p99': [0.0, 4.957], 'pos_off_step_mm_p50_p99': [0.22, 13.81], 'r_abs_deg_p50': 1.7075472925031877e-06, 'gaps': 1796, 'filled_states': 665, 'st_reads': array([ 21.06,  21.12,  21.18, ..., 648.12, 648.18, 648.24], shape=(8399,))}
+t42v_l_s218 {'reads': 8362, 'hy_match': 0.9067208801722076, 'r_step_deg_p50_p99': [0.0, 4.985], 'pos_off_step_mm_p50_p99': [0.34, 13.17], 'r_abs_deg_p50': 1.7075472925031877e-06, 'gaps': 1949, 'filled_states': 933}
+t42v_l_s218 setup check: frames differing from stored 0 / 30
+t42v_l_s218 frames 10607 re-rendered 1847 mask changed 321 {'reads': 8362, 'hy_match': 0.9067208801722076, 'r_step_deg_p50_p99': [0.0, 4.985], 'pos_off_step_mm_p50_p99': [0.34, 13.17], 'r_abs_deg_p50': 1.7075472925031877e-06, 'gaps': 1949, 'filled_states': 933, 'st_reads': array([ 21.36,  21.42,  21.48, ..., 649.56, 649.62, 649.72], shape=(8362,))}
+t42v_l_s233 {'reads': 8422, 'hy_match': 0.9880075991450962, 'r_step_deg_p50_p99': [0.0, 0.033], 'pos_off_step_mm_p50_p99': [0.03, 10.37], 'r_abs_deg_p50': 0.0, 'gaps': 1945, 'filled_states': 1684}
+t42v_l_s233 setup check: frames differing from stored 0 / 30
+t42v_l_s233 frames 10516 re-rendered 3368 mask changed 785 {'reads': 8422, 'hy_match': 0.9880075991450962, 'r_step_deg_p50_p99': [0.0, 0.033], 'pos_off_step_mm_p50_p99': [0.03, 10.37], 'r_abs_deg_p50': 0.0, 'gaps': 1945, 'filled_states': 1684, 'st_reads': array([ 21.18,  21.3 ,  21.36, ..., 643.92, 643.98, 644.16], shape=(8422,))}
+t54c_l_s272 {'reads': 8117, 'hy_match': 0.9507207096217815, 'r_step_deg_p50_p99': [0.0, 3.83], 'pos_off_step_mm_p50_p99': [0.19, 13.72], 'r_abs_deg_p50': 0.0, 'gaps': 2205, 'filled_states': 1309}
+t54c_l_s272 setup check: frames differing from stored 0 / 30
+t54c_l_s272 frames 10533 re-rendered 2614 mask changed 249 {'reads': 8117, 'hy_match': 0.9507207096217815, 'r_step_deg_p50_p99': [0.0, 3.83], 'pos_off_step_mm_p50_p99': [0.19, 13.72], 'r_abs_deg_p50': 0.0, 'gaps': 2205, 'filled_states': 1309, 'st_reads': array([ 21.42,  21.48,  21.54, ..., 645.24, 645.3 , 645.36], shape=(8117,))}

@@ -1,0 +1,14 @@
+Bf33 sim E: net frames 18716, false blobs/frame 0.810, blob-frames in chains>=23 /frame 0.0217, chains>=23 8
+  simrec   netfr   1958 fb/fr 0.552 inlong/fr 0.0169 chains>=23 1
+  simreal  netfr   1602 fb/fr 0.376 inlong/fr 0.0000 chains>=23 0
+  photo    netfr   2131 fb/fr 0.406 inlong/fr 0.0000 chains>=23 0
+  style    netfr   4324 fb/fr 1.420 inlong/fr 0.0435 chains>=23 3
+  t13c     netfr   8701 fb/fr 0.743 inlong/fr 0.0214 chains>=23 4
+  t13c/datagen_t13c/s6051            n  53 f48-152 area   1914 uv (269,358) e 2.72 q99 0.89 e>q99 0.56 q 0.98
+  t13c/datagen_t13c/s6006            n  37 f98-170 area   7286 uv (105,400) e 0.03 q99 0.38 e>q99 0.03 q 0.98
+  style/datagen_t7t/s5073            n  34 f56-122 area    948 uv (245,370) e 0.07 q99 2.49 e>q99 0.00 q 0.97
+  style/datagen_t7t/s5055            n  29 f118-174 area   1448 uv (291,209) e 12.04 q99 30.64 e>q99 0.01 q 0.98
+  t13c/datagen_t13c/s6036            n  27 f46-98 area    362 uv (186,381) e 0.00 q99 0.05 e>q99 0.00 q 0.98
+  style/datagen_t7t/s5044            n  25 f24-72 area    774 uv (115,410) e 0.01 q99 4.45 e>q99 0.00 q 0.97
+  simrec/seq039bTF/wood_circle_s300  n  24 f126-172 area    976 uv (69,331) e 0.00 q99 0.56 e>q99 0.00 q 0.97
+  t13c/datagen_t13c/s6041            n  23 f120-164 area   1264 uv (306,498) e 17.51 q99 50.12 e>q99 0.34 q 0.97

@@ -1,0 +1,25 @@
+trk_live9: started Be7f epi:mean:0.1 touch None False aim bbox 0.5 vpy /Users/samsung-pc/MicroduckLab/nav_work/nav/t9/vpy_t9/vpy.so FAST_FIX 2 FAST_NET 1 threads 2 port 7911
+300 frames, skipped 0 acquire
+600 frames, skipped 0 acquire
+900 frames, skipped 0 acquire
+1200 frames, skipped 96 track
+1500 frames, skipped 258 track
+1800 frames, skipped 409 acquire
+2100 frames, skipped 565 acquire
+2400 frames, skipped 725 track
+2700 frames, skipped 881 track
+3000 frames, skipped 1042 track
+3300 frames, skipped 1189 track
+3600 frames, skipped 1344 acquire
+3900 frames, skipped 1504 acquire
+4200 frames, skipped 1659 track
+4500 frames, skipped 1811 acquire
+4800 frames, skipped 1972 acquire
+5100 frames, skipped 2131 track
+5400 frames, skipped 2290 track
+5700 frames, skipped 2444 acquire
+6000 frames, skipped 2599 acquire
+6300 frames, skipped 2760 track
+6600 frames, skipped 2921 track
+6900 frames, skipped 3083 track
+trk_live done: processed 7040 skipped 3156 drop requests 0

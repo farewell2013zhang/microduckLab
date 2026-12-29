@@ -1,0 +1,32 @@
+t34s: 24 seeds, valid k3 frames 16481
+   on                                        45.3 %
+   wrong lock                                12.4 %
+   fixating, cand ON target                   0.0 %
+   fixating, cand elsewhere                   0.0 %
+   other no lock                             42.2 %
+   (sum no lock <3s after fix)                0.0 %
+t42f: 24 seeds, valid k3 frames 18433
+   on                                        38.1 %
+   wrong lock                                 5.8 %
+   fixating, cand ON target                   3.7 %
+   fixating, cand elsewhere                   2.1 %
+   no lock <3s after fix: banned              2.7 %
+   no lock <3s after fix: died/timeout        0.2 %
+   no lock <3s after fix: ok                  1.5 %
+   no lock <3s after fix: rej                 2.2 %
+   no lock <3s after fix: unk                 5.0 %
+   other no lock                             38.7 %
+   (sum no lock <3s after fix)               11.5 %
+t42g: 24 seeds, valid k3 frames 16042
+   on                                        36.7 %
+   wrong lock                                 8.9 %
+   fixating, cand ON target                   3.8 %
+   fixating, cand elsewhere                   3.0 %
+   no lock <3s after fix: banned              0.5 %
+   no lock <3s after fix: bpass               0.0 %
+   no lock <3s after fix: died/timeout        0.4 %
+   no lock <3s after fix: ok                  1.1 %
+   no lock <3s after fix: rej                 2.4 %
+   no lock <3s after fix: unk                 5.7 %
+   other no lock                             37.3 %
+   (sum no lock <3s after fix)               10.3 %

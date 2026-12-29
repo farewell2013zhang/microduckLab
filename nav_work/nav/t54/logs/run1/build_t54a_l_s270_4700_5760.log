@@ -1,0 +1,15 @@
+t54a_l_s270 4700 (0/368) 1s pts 1063 conf 0
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/mem54.py:119: RuntimeWarning: invalid value encountered in cast
+  x = np.rint(u).astype(np.int32); y = np.rint(v).astype(np.int32)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/mem54.py:250: RuntimeWarning: overflow encountered in multiply
+  edge = known & (rmax > MP['EDGER'] * np.maximum(rmin, 0.05)) & (rmax - rmin > 0.1)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/mem54.py:250: RuntimeWarning: overflow encountered in subtract
+  edge = known & (rmax > MP['EDGER'] * np.maximum(rmin, 0.05)) & (rmax - rmin > 0.1)
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t54/build54.py:39: RuntimeWarning: overflow encountered in cast
+  return dict(lo=P['lo'].astype(np.float16), hi=P['hi'].astype(np.float16), rc=P['rc'].astype(np.float16), edge=P['edge'],
+t54a_l_s270 5300 (200/368) 136s pts 23634 conf 14404
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+DONE t54a_l_s270 4700-5760 368 frames 227s (616 ms/frame)

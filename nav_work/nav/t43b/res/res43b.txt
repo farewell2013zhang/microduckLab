@@ -1,0 +1,21 @@
+all                          n  670 | ang 1.12 deg tn 1.1 mm | med px: true 0.27 sensor 1.70 best-common-tau 0.18 best-frame-tau 0.16 free-rot 0.10 (|drot| 0.081 deg) focal 0.21 (s 0.98) | p90 true 6.31
+slow<30                      n  419 | ang 0.12 deg tn 0.2 mm | med px: true 0.16 sensor 1.32 best-common-tau 0.11 best-frame-tau 0.10 free-rot 0.07 (|drot| 0.031 deg) focal 0.13 (s 0.99) | p90 true 0.58
+slow both exact              n  243 | ang 0.14 deg tn 0.2 mm | med px: true 0.14 sensor 1.43 best-common-tau 0.11 best-frame-tau 0.10 free-rot 0.08 (|drot| 0.028 deg) focal 0.11 (s 1.00) | p90 true 0.63
+slow not both exact          n  176 | ang 0.10 deg tn 0.2 mm | med px: true 0.19 sensor 1.27 best-common-tau 0.12 best-frame-tau 0.10 free-rot 0.07 (|drot| 0.034 deg) focal 0.15 (s 0.96) | p90 true 0.49
+ang 0-1 exact                n  183 | ang 0.07 deg tn 0.1 mm | med px: true 0.13 sensor 1.43 best-common-tau 0.10 best-frame-tau 0.09 free-rot 0.07 (|drot| 0.020 deg) focal 0.11 (s 1.01) | p90 true 0.62
+ang 0-1 not exact            n  142 | ang 0.06 deg tn 0.1 mm | med px: true 0.17 sensor 1.21 best-common-tau 0.11 best-frame-tau 0.09 free-rot 0.06 (|drot| 0.029 deg) focal 0.14 (s 0.96) | p90 true 0.38
+ang 1-2 exact                n   43 | ang 1.47 deg tn 1.5 mm | med px: true 0.23 sensor 1.50 best-common-tau 0.12 best-frame-tau 0.15 free-rot 0.09 (|drot| 0.101 deg) focal 0.17 (s 0.98) | p90 true 1.55
+ang 1-2 not exact            n   18 | ang 1.35 deg tn 1.2 mm | med px: true 0.43 sensor 2.58 best-common-tau 0.17 best-frame-tau 0.13 free-rot 0.04 (|drot| 0.162 deg) focal 0.19 (s 0.93) | p90 true 4.31
+ang 2-4 exact                n   35 | ang 3.21 deg tn 3.3 mm | med px: true 0.64 sensor 1.69 best-common-tau 0.30 best-frame-tau 0.36 free-rot 0.12 (|drot| 0.269 deg) focal 0.39 (s 1.01) | p90 true 2.70
+ang 2-4 not exact            n   39 | ang 2.99 deg tn 3.2 mm | med px: true 1.67 sensor 2.05 best-common-tau 0.64 best-frame-tau 0.36 free-rot 0.16 (|drot| 0.373 deg) focal 0.86 (s 0.96) | p90 true 6.68
+ang 4-8 exact                n   55 | ang 5.66 deg tn 6.8 mm | med px: true 0.78 sensor 1.33 best-common-tau 0.28 best-frame-tau 0.38 free-rot 0.16 (|drot| 0.339 deg) focal 0.29 (s 0.99) | p90 true 4.04
+ang 4-8 not exact            n   36 | ang 5.85 deg tn 7.6 mm | med px: true 2.35 sensor 2.59 best-common-tau 0.72 best-frame-tau 0.72 free-rot 0.27 (|drot| 0.515 deg) focal 1.07 (s 0.97) | p90 true 8.85
+ang 8-30 exact               n   48 | ang 10.72 deg tn 16.3 mm | med px: true 0.77 sensor 2.03 best-common-tau 0.43 best-frame-tau 0.50 free-rot 0.21 (|drot| 0.410 deg) focal 0.47 (s 0.99) | p90 true 3.73
+ang 8-30 not exact           n   22 | ang 11.02 deg tn 19.6 mm | med px: true 1.95 sensor 3.06 best-common-tau 0.97 best-frame-tau 0.60 free-rot 0.25 (|drot| 0.393 deg) focal 0.88 (s 0.98) | p90 true 7.32
+L=1                          n  190 | ang 1.30 deg tn 1.3 mm | med px: true 0.35 sensor 1.12 best-common-tau 0.21 best-frame-tau 0.19 free-rot 0.10 (|drot| 0.087 deg) focal 0.25 (s 0.98) | p90 true 6.09
+L=2                          n  163 | ang 1.21 deg tn 1.2 mm | med px: true 0.28 sensor 1.29 best-common-tau 0.18 best-frame-tau 0.15 free-rot 0.10 (|drot| 0.104 deg) focal 0.24 (s 0.99) | p90 true 5.42
+L=5                          n  127 | ang 1.04 deg tn 1.2 mm | med px: true 0.26 sensor 1.72 best-common-tau 0.16 best-frame-tau 0.16 free-rot 0.10 (|drot| 0.097 deg) focal 0.19 (s 0.97) | p90 true 6.24
+L=10                         n   97 | ang 0.92 deg tn 0.9 mm | med px: true 0.21 sensor 2.53 best-common-tau 0.16 best-frame-tau 0.14 free-rot 0.10 (|drot| 0.051 deg) focal 0.17 (s 0.98) | p90 true 11.70
+L=15                         n   93 | ang 1.10 deg tn 1.1 mm | med px: true 0.25 sensor 2.56 best-common-tau 0.19 best-frame-tau 0.16 free-rot 0.11 (|drot| 0.065 deg) focal 0.17 (s 0.97) | p90 true 7.30
+common tau hist (frames): [27, 11, 23, 51, 246, 193, 36, 20, 11, 19]
+per-frame tau_i - tau_j hist: [24, 9, 39, 53, 136, 263, 64, 44, 26, 7]

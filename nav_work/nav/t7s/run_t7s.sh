@@ -1,0 +1,42 @@
+#!/bin/zsh
+# t7s/run_t7s.sh SEED: design 055 T7s (copy of t6s/run_t6s.sh): binary target_t7s, output t7s/runs; FOLLOW_HALF / FOLLOW_STRAT / FOLLOW_ST_* / FOLLOW_HUB pass through the environment.
+# t6s/run_t6s.sh SEED: design 055 T6s (copy of t5b/run_t5b.sh): binary BIN (default target_t7s), output t6s/runs; DS=1 (default) -> FOLLOW_DROPSAFE=1. Other FOLLOW_DS_* / FOLLOW_GLANCE / FOLLOW_HEADSAFE / TOFDBG pass through the environment.
+# t5b/run_t5b.sh SEED: design 055 T5b (copy of t5/run_t5.sh): binary BIN (default target_t7s), output t5b/runs. Same flags as t5d with T5REV=1
+# default here, FOLLOW_SCAN off by default (review: it never ran), REV2=1 -> FOLLOW_REV2=1 (review fixes); T5b flags: PV=1 -> FOLLOW_PV=1 (predictive viewpoints, follow.rs) with its sub-flags passed through env.
+# t5/run_t5.sh SEED: design 055 T5 (copy of t4/run_t4.sh): binary target_t5, output t5/runs; MV=l/u as T4 (t4/mover_MV_sSEED.json),
+# MV=g = the lingering mover t5/mover_g_sSEED.json (t5/mover_linger.py). T5 flags on by default (T5=0: T4d behaviour =
+# T4 flags + FOLLOW_RETREAT_TRACK=1 on the T5 binary): FOLLOW_SEARCH FOLLOW_SCAN FOLLOW_STAY FOLLOW_TOFCUE, with T5REV=1 the T4-review fix FOLLOW_HOLDPRES=1; FOLLOW_HEAD_CL (FHC=1) and FOLLOW_HEAD_FF 0.2 were tried (t5c) and are NOT default: worse, and one fall (t5c_l_s13).
+# --- t4/run_t4.sh header: - run_g21S.sh (same flags) with binary target_t4, the scripted mover
+# (DUCK_SIM_MOVER=t4/mover_MV_sSEED.json, MV=u unleashed T3 path / l leashed 5 m; unless MOVER=0) and FOLLOW (default 1; FOLLOW=0 = control, behaviour as before).
+# No stress by default (STL=0 SG=0,0 SLAG=0 STI=0,0). EXPLORE_S default 600. Output t4/runs/TAG_MV_sSEED.*
+N=/Users/samsung-pc/MicroduckLab/nav_work/nav
+PY=$HOME/MicroduckLab/.venvs/vision-sim/bin/python
+s=$1; MV=${MV:-u}; tag=${TAG:-t5a}_${MV}_s${s}
+D=$N/t7s/runs; mkdir -p $D
+export DUCK_SIM_START=$($PY $N/e/start.py $s)
+if [ "${MOVER:-1}" = "1" ]; then if [ "$MV" = "g" ]; then export DUCK_SIM_MOVER=$N/t5/mover_g_s$s.json; else export DUCK_SIM_MOVER=$N/t4/mover_${MV}_s$s.json; fi; else unset DUCK_SIM_MOVER; fi
+echo "start $DUCK_SIM_START mover ${DUCK_SIM_MOVER:-none} FOLLOW=${FOLLOW:-1}"; df -h / | tail -1
+[ -f $D/$tag.jsonl ] && { echo "$tag exists, not overwriting"; exit 1; }
+pgrep -f "^[^ ]*/target_t[0-9a-z]*/release/vnav-twin" >/dev/null && { echo "a vnav-twin is running, not starting a second twin"; exit 1; }
+export CAM_STAMP_LOG=$D/stamps_${tag}.txt; rm -f $CAM_STAMP_LOG $D/$tag.cam.txt $D/$tag.floor.txt
+$N/restart_cam.sh 2>&1 | tail -1
+FLOOR_THING=1 FLOOR_OUT=$D/$tag.floor.txt $PY $N/g11/vmh_live.py $D/$tag.jsonl $CAM_STAMP_LOG $D/$tag.cam.txt 0.72 > $D/$tag.vmh.log 2>&1 &
+echo '{"explore": true}' > $D/g_explore.json
+FOLLOW_ENV=()
+[ "${FOLLOW:-1}" = "1" ] && FOLLOW_ENV=(FOLLOW=1)
+# T4 behaviour flags (T4=0: all off = T3 behaviour on the T4 binary; single flags can be overridden)
+if [ "${FOLLOW:-1}" = "1" ] && [ "${T4:-1}" = "1" ]; then
+  FOLLOW_ENV+=(FOLLOW_HEAD=${FH:-1} FOLLOW_HOLDREL=${FHR:-1} FOLLOW_LEAK=${FLK:-1} FOLLOW_CLOSE=${FCL:-1} FOLLOW_VP2=${FV2:-1} FOLLOW_ROAD=${FRD:-1} FOLLOW_HEAD_BRG=${FHB:-1} FOLLOW_HEAD_FF=${FFF:-0.3} FOLLOW_LEAK_PERSIST=${FLP:-10} FOLLOW_RETREAT_TRACK=${FRT:-1})
+  [ "${T5:-1}" = "1" ] && FOLLOW_ENV+=(FOLLOW_SEARCH=${FS:-1} FOLLOW_SCAN=${FSC:-0} FOLLOW_STAY=${FST:-1} FOLLOW_TOFCUE=${FTC:-1} FOLLOW_HOLDPRES=${FHP:-${T5REV:-1}} FOLLOW_HEAD_CL=${FHC:-0})
+fi
+[ "${PV:-0}" = "1" ] && FOLLOW_ENV+=(FOLLOW_PV=1)
+[ "${FOLLOW:-1}" = "1" ] && [ "${DS:-1}" = "1" ] && FOLLOW_ENV+=(FOLLOW_DROPSAFE=1)
+[ "${FOLLOW:-1}" = "1" ] && [ "${REV2:-1}" = "1" ] && FOLLOW_ENV+=(FOLLOW_REV2=1)
+BINP=$HOME/MicroduckLab/nav_work/${BIN:-target_t7s}/release/vnav-twin; echo "binary $BINP mtime $(stat -f %Sm $BINP)"
+echo "follow env: $FOLLOW_ENV"; env | grep -E "^(FOLLOW_PV_|FOLLOW_HALF|FOLLOW_STRAT|FOLLOW_ST_|FOLLOW_HUB|FOLLOW_DS_|FOLLOW_GLANCE|FOLLOW_HEADSAFE|TOF_|MAP_DROP|TOFDBG)" 
+env $FOLLOW_ENV EXPLORE_S=${EXPLORE_S:-600} ODO_ERR=0.05,2,1,0.02 TOF_ERR=0.03,0.05,0.03 SLAM_MH=1 SLAM_SCALE=1 SLAM_MH_CAM=1 CAM_MH_LIVE=$D/$tag.cam.txt EXPLORE_LOOK=1 EXPLORE_TRY=1 EXPLORE_TRY_GAP=${TRY_GAP:-0} SLAM_CAM_FLOOR=${CAMF:-1,3} CAM_FLOOR_LIVE=$D/$tag.floor.txt CAM_THING_KEEP=${KEEP:-2} EXPLORE_SMALL_UNREACH=${SU:-0} EXPLORE_LOOK_LAST=${LL:-1} EXPLORE_TIGHT_PREFER=${TP:-1} EXPLORE_TRY_CENTRE=${TC:-2} CAM_THING_RATIO=${CR:-0} EXPLORE_TRY_THING=${TT:-2} EXPLORE_TRY_CENTRE_FIX=${CF:-1} EXPLORE_REACH_FAR=${RF:-0.4} NAV_THING_LOCAL=${TL:-1} MAP_HIT_KEEP=${HK:-1} ESCAPE_SWEEP=${ES:-1} EXPLORE_TRY_MOVE=${TM:-0.3} EXPLORE_LOOK_OK=${LO:-1} EXPLORE_TRY_SIDE=${TS:-1} TURN_FREE=${TF:-1} STRESS_TOF_LOCAL=${STL:-0} MAP_HIT_CONFIRM=${HC:-0.5} EXPLORE_TRY_EXIT=${TE:-1} YAW_SCALE_EST=${YE:-1} YAW_EST_RETRO=${YR:-1} LOOP_RETURN_MAX=${LRX:-12} TILT_EST=${TIE:-0.02} EXPLORE_TRY_TURN=${TTN:-1} MAP_HIT_EVID=${HE:-0} STRESS_GYRO=${SG:-0,0} STRESS_LAG_MS=${SLAG:-0} STRESS_TILT=${STI:-0,0} LOG_TOF=1 EXPLORE=1 $HOME/MicroduckLab/nav_work/${BIN:-target_t7s}/release/vnav-twin $D/g_explore.json $D/$tag.jsonl 2>$D/$tag.err | grep -v "^goal" | tail -4
+cd $HOME/MicroduckLab/repos/microduck && PATH=$HOME/.cargo/bin:$PATH scripts/duck-sim down >/dev/null 2>&1
+wait
+echo "== $tag: $(wc -l < $D/$tag.cam.txt) camera rows"
+$PY /Users/samsung-pc/MicroduckLab/vision-sim/debug/design_054/eval_explore.py $D/$tag.jsonl $D/${tag}_cov.png 2>&1 | tail -15
+[ "${FOLLOW:-1}" = "1" ] && $PY $N/t7s/score_follow.py $D/$tag.jsonl 2>&1 | tail -200

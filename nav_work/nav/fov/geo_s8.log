@@ -1,0 +1,22 @@
+28324 model points, 452 occluder edges
+150 frames selected
+0 8381 rot [0.25 0.25 0.25] cost 0.45
+10 7217 rot [ 0.   -0.25  0.25] cost 0.5
+20 5960 rot [-0.5  -1.    1.25] cost 0.88
+30 2385 rot [ 0.   -0.25 -1.5 ] cost 1.29
+40 4642 rot [ 0.25 -0.5  -0.25] cost 0.59
+50 7780 rot [ 3.  -3.  -0.5] cost 0.94
+60 5830 rot [ 0.   -0.25  0.  ] cost 1.44
+70 6503 rot [3.25 0.25 1.75] cost 0.12
+80 880 rot [ 0.25 -0.5   0.25] cost 0.89
+90 4394 rot [ 0.25 -0.75  0.5 ] cost 0.95
+100 7505 rot [ 0.   -0.25  0.  ] cost 0.55
+110 5002 rot [ 0.   -0.75  0.25] cost 1.46
+120 5055 rot [ 0.   -0.5  -0.75] cost 0.71
+130 6853 rot [ 0.5  -0.25  0.5 ] cost 0.88
+140 7021 rot [ 2.    0.25 -0.5 ] cost 0.7
+truth pose fixed: best F_h 430  F_v 420  (mean chamfer 2.46 px; at 434.6-ish 2.94)
+   per-frame best F_h median 430.0  F_v median 420.0
+per-frame rotation refined: best F_h 430  F_v 430  (mean chamfer 1.36 px; at 434.6-ish 1.36)
+   per-frame best F_h median 440.0  F_v median 440.0
+mean refined rotation offsets yaw/pitch/roll deg [ 0.05 -0.66 -0.04] sd [1.13 0.67 0.8 ]

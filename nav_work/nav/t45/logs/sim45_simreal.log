@@ -1,0 +1,20 @@
+simreal simreal__spd_realU__bedroom_carpet_walker_s310 40
+simreal simreal__spd_realU__bedroom_carpet_walker_s320 80
+simreal simreal__spd_realU__bedroom_carpet_walker_s321 120
+simreal simreal__spd_realU__boxes_tile_cardboard_s310 160
+simreal simreal__spd_realU__boxes_tile_cardboard_s320 200
+simreal simreal__spd_realU__boxes_tile_cardboard_s321 240
+simreal simreal__spd_realU__hall_wood_window_s310 280
+simreal simreal__spd_realU__hall_wood_window_s320 320
+simreal simreal__spd_realU__hall_wood_window_s321 360
+simreal simreal__spd_realU__kitchen_tile_exposure_s310 400
+simreal simreal__spd_realU__kitchen_tile_exposure_s320 440
+simreal simreal__spd_realU__kitchen_tile_exposure_s321 480
+simreal simreal__spd_realU__office_grey_clutter_s310 520
+simreal simreal__spd_realU__office_grey_clutter_s320 560
+simreal simreal__spd_realU__office_grey_clutter_s321 600
+simreal simreal__spd_realU__room_wood_ball_s310 640
+simreal simreal__spd_realU__room_wood_ball_s320 680
+simreal simreal__spd_realU__room_wood_ball_s321 720
+simreal all slow right n=720 rel move 88.5 grow move 27.2 grow still 0.0
+simreal standing right n=720 rel move 88.5 grow move 27.2 grow still 0.0

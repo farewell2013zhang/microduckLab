@@ -1,0 +1,26 @@
+t9b_l_s37 {'n': 506, 'cov': 468, 'hit': 272, 'moved': 108, 'still': 87, 'floor_only': 196, 'kept_n': 188, 'kept_moved': 36}
+t9b_l_s39 {'n': 1016, 'cov': 943, 'hit': 493, 'moved': 184, 'still': 153, 'floor_only': 450, 'kept_n': 492, 'kept_moved': 73}
+t9b_l_s42 {'n': 1189, 'cov': 1106, 'hit': 594, 'moved': 197, 'still': 196, 'floor_only': 512, 'kept_n': 764, 'kept_moved': 84}
+t9f1_l_s37 {'n': 1745, 'cov': 1643, 'hit': 840, 'moved': 250, 'still': 320, 'floor_only': 803, 'kept_n': 1079, 'kept_moved': 105}
+t9f1_l_s39 {'n': 2245, 'cov': 2115, 'hit': 1115, 'moved': 332, 'still': 417, 'floor_only': 1000, 'kept_n': 1321, 'kept_moved': 129}
+t9f1_l_s42 {'n': 2574, 'cov': 2434, 'hit': 1345, 'moved': 374, 'still': 573, 'floor_only': 1089, 'kept_n': 1613, 'kept_moved': 151}
+t9f2_l_s37 {'n': 3382, 'cov': 3225, 'hit': 1708, 'moved': 475, 'still': 729, 'floor_only': 1517, 'kept_n': 1839, 'kept_moved': 170}
+t9f2_l_s39 {'n': 3884, 'cov': 3712, 'hit': 1880, 'moved': 559, 'still': 771, 'floor_only': 1832, 'kept_n': 2174, 'kept_moved': 211}
+t9f2_l_s42 {'n': 4116, 'cov': 3938, 'hit': 2059, 'moved': 586, 'still': 904, 'floor_only': 1879, 'kept_n': 2307, 'kept_moved': 216}
+t9f12_l_s37 {'n': 4369, 'cov': 4184, 'hit': 2268, 'moved': 642, 'still': 1007, 'floor_only': 1916, 'kept_n': 2486, 'kept_moved': 246}
+t9f12_l_s39 {'n': 4821, 'cov': 4610, 'hit': 2508, 'moved': 718, 'still': 1073, 'floor_only': 2102, 'kept_n': 2727, 'kept_moved': 280}
+t9f12_l_s42 {'n': 5065, 'cov': 4842, 'hit': 2587, 'moved': 735, 'still': 1118, 'floor_only': 2255, 'kept_n': 3171, 'kept_moved': 313}
+C near<0.8m area>=0.15: lost-kept frames 5065; ToF covers target 95.6%, hit cells on it 51.1%, 'moving surface' (free before) 14.5%, still-only 22.1%, floor-only 44.5% | kept near-large frames 3171 with moving surface 9.9%
+t9b_l_s37 {'n': 583, 'cov': 539, 'hit': 325, 'moved': 115, 'still': 122, 'floor_only': 214, 'kept_n': 285, 'kept_moved': 51}
+t9b_l_s39 {'n': 1180, 'cov': 1083, 'hit': 575, 'moved': 202, 'still': 191, 'floor_only': 508, 'kept_n': 619, 'kept_moved': 107}
+t9b_l_s42 {'n': 1430, 'cov': 1317, 'hit': 731, 'moved': 243, 'still': 250, 'floor_only': 586, 'kept_n': 1030, 'kept_moved': 137}
+t9f1_l_s37 {'n': 2127, 'cov': 1972, 'hit': 1030, 'moved': 309, 'still': 392, 'floor_only': 942, 'kept_n': 1515, 'kept_moved': 161}
+t9f1_l_s39 {'n': 2734, 'cov': 2541, 'hit': 1370, 'moved': 404, 'still': 510, 'floor_only': 1171, 'kept_n': 1779, 'kept_moved': 187}
+t9f1_l_s42 {'n': 3142, 'cov': 2927, 'hit': 1630, 'moved': 451, 'still': 679, 'floor_only': 1297, 'kept_n': 2239, 'kept_moved': 245}
+t9f2_l_s37 {'n': 4025, 'cov': 3773, 'hit': 2030, 'moved': 561, 'still': 848, 'floor_only': 1743, 'kept_n': 2602, 'kept_moved': 298}
+t9f2_l_s39 {'n': 4608, 'cov': 4324, 'hit': 2227, 'moved': 649, 'still': 895, 'floor_only': 2097, 'kept_n': 3002, 'kept_moved': 340}
+t9f2_l_s42 {'n': 5093, 'cov': 4781, 'hit': 2493, 'moved': 681, 'still': 1081, 'floor_only': 2288, 'kept_n': 3275, 'kept_moved': 349}
+t9f12_l_s37 {'n': 5514, 'cov': 5163, 'hit': 2794, 'moved': 780, 'still': 1209, 'floor_only': 2369, 'kept_n': 3561, 'kept_moved': 403}
+t9f12_l_s39 {'n': 6061, 'cov': 5672, 'hit': 3081, 'moved': 875, 'still': 1290, 'floor_only': 2591, 'kept_n': 3847, 'kept_moved': 439}
+t9f12_l_s42 {'n': 6401, 'cov': 5989, 'hit': 3221, 'moved': 917, 'still': 1343, 'floor_only': 2768, 'kept_n': 4428, 'kept_moved': 481}
+C near<1.2m area>=0.08: lost-kept frames 6401; ToF covers target 93.6%, hit cells on it 50.3%, 'moving surface' (free before) 14.3%, still-only 21.0%, floor-only 43.2% | kept near-large frames 4428 with moving surface 10.9%

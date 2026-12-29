@@ -1,0 +1,12 @@
+t9b_l_s37 rows 8390 cells matched 466032 unmatched 1 per row 55.5 floor 0.60 hit 0.22 nofloor 0.05 res p99 0.0101
+t9b_l_s39 rows 8233 cells matched 446384 unmatched 0 per row 54.2 floor 0.61 hit 0.18 nofloor 0.05 res p99 0.0101
+t9b_l_s42 rows 7968 cells matched 452010 unmatched 0 per row 56.7 floor 0.62 hit 0.21 nofloor 0.06 res p99 0.0100
+t9f1_l_s37 rows 8037 cells matched 448371 unmatched 0 per row 55.8 floor 0.66 hit 0.15 nofloor 0.06 res p99 0.0100
+t9f1_l_s39 rows 8318 cells matched 460127 unmatched 0 per row 55.3 floor 0.59 hit 0.22 nofloor 0.05 res p99 0.0101
+t9f1_l_s42 rows 8122 cells matched 446948 unmatched 0 per row 55.0 floor 0.57 hit 0.19 nofloor 0.10 res p99 0.0098
+t9f2_l_s37 rows 8431 cells matched 457756 unmatched 0 per row 54.3 floor 0.54 hit 0.18 nofloor 0.13 res p99 0.0098
+t9f2_l_s39 rows 8264 cells matched 461795 unmatched 0 per row 55.9 floor 0.61 hit 0.22 nofloor 0.05 res p99 0.0101
+t9f2_l_s42 rows 8322 cells matched 477405 unmatched 0 per row 57.4 floor 0.66 hit 0.14 nofloor 0.09 res p99 0.0100
+t9f12_l_s37 rows 8047 cells matched 383694 unmatched 12 per row 47.7 floor 0.42 hit 0.27 nofloor 0.06 res p99 0.0097
+t9f12_l_s39 rows 8098 cells matched 453635 unmatched 0 per row 56.0 floor 0.63 hit 0.19 nofloor 0.05 res p99 0.0101
+t9f12_l_s42 rows 8285 cells matched 465364 unmatched 0 per row 56.2 floor 0.66 hit 0.16 nofloor 0.07 res p99 0.0099

@@ -1,0 +1,44 @@
+x3_s8L3: in-place-turn episodes 237, walk frames 8382
+  SWAY : fires in 75 episodes/runs (1181 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 75  needed at t=[]
+  SLAM : fires in 47 episodes/runs (554 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 47  needed at t=[]
+  SLAMW: fires in 56 episodes/runs (840 frames); min truth clr <1 cm: 0, 1-3 cm: 1, >=3 cm: 55  needed at t=[]
+x3_s9L3: in-place-turn episodes 312, walk frames 9529
+  SWAY : fires in 93 episodes/runs (1583 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 93  needed at t=[]
+  SLAM : fires in 40 episodes/runs (676 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 40  needed at t=[]
+  SLAMW: fires in 53 episodes/runs (753 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 53  needed at t=[]
+x3_s10L3: in-place-turn episodes 241, walk frames 8557
+  SWAY : fires in 76 episodes/runs (977 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 76  needed at t=[]
+  SLAM : fires in 57 episodes/runs (878 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 57  needed at t=[]
+  SLAMW: fires in 66 episodes/runs (965 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 66  needed at t=[]
+x3_s11L3: in-place-turn episodes 277, walk frames 10314
+  SWAY : fires in 63 episodes/runs (1122 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 63  needed at t=[]
+  SLAM : fires in 43 episodes/runs (998 frames); min truth clr <1 cm: 0, 1-3 cm: 1, >=3 cm: 42  needed at t=[]
+  SLAMW: fires in 55 episodes/runs (1545 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 55  needed at t=[]
+x3_s13L3: in-place-turn episodes 355, walk frames 10400
+  SWAY : fires in 97 episodes/runs (1116 frames); min truth clr <1 cm: 0, 1-3 cm: 2, >=3 cm: 95  needed at t=[]
+  SLAM : fires in 31 episodes/runs (208 frames); min truth clr <1 cm: 0, 1-3 cm: 2, >=3 cm: 29  needed at t=[]
+  SLAMW: fires in 64 episodes/runs (661 frames); min truth clr <1 cm: 1, 1-3 cm: 4, >=3 cm: 59  needed at t=[811.1]
+v3_s8L3: in-place-turn episodes 360, walk frames 11549
+  SWAY : fires in 77 episodes/runs (1016 frames); min truth clr <1 cm: 0, 1-3 cm: 1, >=3 cm: 76  needed at t=[]
+  SLAM : fires in 42 episodes/runs (637 frames); min truth clr <1 cm: 2, 1-3 cm: 1, >=3 cm: 39  needed at t=[1009.3, 1010.5]
+  SLAMW: fires in 56 episodes/runs (962 frames); min truth clr <1 cm: 0, 1-3 cm: 1, >=3 cm: 55  needed at t=[]
+v3_s9L3: in-place-turn episodes 355, walk frames 10858
+  SWAY : fires in 95 episodes/runs (1528 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 95  needed at t=[]
+  SLAM : fires in 63 episodes/runs (866 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 63  needed at t=[]
+  SLAMW: fires in 83 episodes/runs (1313 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 83  needed at t=[]
+v3_s10L3: in-place-turn episodes 430, walk frames 12394
+  SWAY : fires in 108 episodes/runs (1127 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 108  needed at t=[]
+  SLAM : fires in 59 episodes/runs (740 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 59  needed at t=[]
+  SLAMW: fires in 76 episodes/runs (1347 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 76  needed at t=[]
+v3_s11L3: in-place-turn episodes 336, walk frames 12600
+  SWAY : fires in 90 episodes/runs (1062 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 90  needed at t=[]
+  SLAM : fires in 68 episodes/runs (1143 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 68  needed at t=[]
+  SLAMW: fires in 84 episodes/runs (1628 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 84  needed at t=[]
+v3_s12L3: in-place-turn episodes 250, walk frames 9462
+  SWAY : fires in 69 episodes/runs (1164 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 69  needed at t=[]
+  SLAM : fires in 53 episodes/runs (860 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 53  needed at t=[]
+  SLAMW: fires in 64 episodes/runs (1232 frames); min truth clr <1 cm: 0, 1-3 cm: 1, >=3 cm: 63  needed at t=[]
+v3_s13L3: in-place-turn episodes 232, walk frames 8261
+  SWAY : fires in 70 episodes/runs (723 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 70  needed at t=[]
+  SLAM : fires in 42 episodes/runs (516 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 42  needed at t=[]
+  SLAMW: fires in 48 episodes/runs (679 frames); min truth clr <1 cm: 0, 1-3 cm: 0, >=3 cm: 48  needed at t=[]

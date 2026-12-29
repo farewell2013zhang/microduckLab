@@ -1,0 +1,40 @@
+r2_w233 t42v_l_s233 6540-6600 1720 ms/frame []
+contra veto 6559/0 area 615: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 6560/0 area 658: too few own px fcon 0.00 (shared edges excluded)
+contra veto 6565/1 area 838: contradicting px 0.50 (10) < 0.15 fcon 0.50 (shared edges excluded)
+contra veto 6566/0 area 812: contradicting px 0.30 (3) < 0.15 fcon 0.30 (shared edges excluded)
+contra veto 6566/1 area 1358: contradicting px 0.04 (4) < 0.15 fcon 0.04 (shared edges excluded)
+contra veto 6566/2 area 533: too few own px fcon 0.00 (shared edges excluded)
+contra veto 6567/0 area 836: contradicting px 0.31 (9) < 0.15 fcon 0.31 (shared edges excluded)
+contra veto 6567/1 area 833: too few own px fcon 0.00 (shared edges excluded)
+contra veto 6568/1 area 919: contradicting px 0.21 (3) < 0.15 fcon 0.21 (shared edges excluded)
+contra veto 6569/0 area 939: contradicting px 0.67 (10) < 0.15 fcon 0.67 (shared edges excluded)
+contra veto 6569/1 area 994: too few own px fcon 0.00 (shared edges excluded)
+contra veto 6571/1 area 1936: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 6571/2 area 921: too few own px fcon 0.00 (shared edges excluded)
+contra veto 6572/1 area 2050: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 6572/2 area 1007: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 6573/1 area 1100: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 6574/1 area 286: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 6578/0 area 6809: contradicting px 0.10 (21) < 0.15 fcon 0.10 (shared edges excluded)
+strict bodies 36, objects 2: [(6549, 6594, 31), (6579, 6586, 5)]
+track lost at 6590: lost ar0.37 cd6.3 ci1.00 a711 (unknown tail 0 dropped)
+object 0: seeds 6549-6594 anchor 6561 track 6540-6589 onset 406.05 (10 estimates [405.96, 406.02, 406.02, 406.02, 406.02, 406.08, 406.14, 407.16, 407.4, 407.46]) stop None -> segment 6547-6589
+track lost at 6559: lost ar0.03 cd26.3 ci1.00 a14 (unknown tail 1 dropped)
+object 1: seeds 6579-6586 anchor 6585 track 6561-6600 onset 407.94 (7 estimates [407.58, 407.76, 407.82, 407.94, 408.0, 408.06, 408.36]) stop 408.59000000000003 -> segment 6578-6589
+ownseg object 0 seed 6561/1 area 386 borders a mover: own-edge test PASS win8 z5.5 g8.4 grel8.6
+ownseg object 0 seed 6567/2 area 612 borders a mover: own-edge test PASS win8 z9.3 g19.8 grel20.4
+ownseg object 0 seed 6569/2 area 754 borders a mover: own-edge test PASS win16 z9.7 g38.9 grel40.7
+ownseg object 0 seed 6570/1 area 818 borders a mover: own-edge test PASS win16 z11.1 g45.0 grel45.8
+ownseg object 0 seed 6578/1 area 1581 borders a mover: own-edge test PASS win16 z15.5 g445.0 grel440.3
+ownseg object 0 seed 6579/1 area 1950 borders a mover: own-edge test FAIL win16 z2.8 g27.2 grel28.0
+ownseg object 0 seed 6588/0 area 8196 borders a mover: own-edge test PASS win8 z9.7 g26.1 grel27.1
+ownseg object 0 seed 6589/0 area 9028 borders a mover: own-edge test PASS win8 z15.7 g48.2 grel48.7
+ownseg object 1 seed 6579/0 area 7223 borders a mover: own-edge test FAIL win8 z2.5 g156.7 grel162.5
+ownseg object 1 seed 6580/0 area 7479 borders a mover: own-edge test FAIL win8 z1.9 g90.1 grel94.1
+ownseg object 1 seed 6584/0 area 8294 borders a mover: own-edge test FAIL win30 z11.8 g6.6 grel3.4
+ownseg object 1 seed 6585/0 area 8360 borders a mover: own-edge test FAIL win30 z13.8 g5.7 grel4.7
+ownseg object 1 seed 6586/0 area 8329 borders a mover: own-edge test FAIL win30 z11.0 g7.8 grel7.3
+track lost at 6590: lost ar0.37 cd6.3 ci1.00 a711 (unknown tail 0 dropped)
+object 0: seeds 6549-6594 anchor 6561 track 6540-6589 onset 406.05 (10 estimates [405.96, 406.02, 406.02, 406.02, 406.02, 406.08, 406.14, 407.16, 407.4, 407.46]) stop None -> segment 6547-6589
+ownseg: object 1 dropped (no own evidence left)

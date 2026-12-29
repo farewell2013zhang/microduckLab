@@ -1,0 +1,4 @@
+STOPKEPT c3r    pooled  41.1% (frames 5060) rec-mean  41.2
+STOPKEPT m1     pooled  41.4% rec-mean  41.5  d +0.34 [-0.28,+1.29] better 1/12
+STOPKEPT m2     pooled  41.2% rec-mean  41.3  d +0.18 [-0.57,+1.29] better 1/12
+STOPKEPT m3     pooled  41.8% rec-mean  41.9  d +0.71 [-0.19,+1.90] better 2/12

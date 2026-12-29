@@ -1,0 +1,7 @@
+NEW = V1w+W1+W2b PS3 {'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'V1': 1, 'V1U': 0, 'V1A': 1, 'W1': 1, 'W1DBG': 0} CP {'W2': 2, 'W1MIN': 0, 'V2': 0, 'V3': 0}
+DET NEW ROOT /Users/samsung-pc/MicroduckLab/nav_work/nav/t60/root tags ['y60a_l_s601', 'y60b_l_s602', 'y60c_l_s603', 'y60d_l_s604', 'y60e_l_s605', 'y60f_l_s606', 'y60g_l_s607', 'y60h_l_s608']
+chunk y60b_l_s602 1-1485 frames 1485 objects 0 ms/frame 948
+chunk y60d_l_s604 1-1485 frames 1485 objects 0 ms/frame 935
+chunk y60f_l_s606 1-1485 frames 1485 objects 0 ms/frame 1067
+chunk y60h_l_s608 1-1485 frames 1485 objects 0 ms/frame 894
+WORKER DONE 1

@@ -1,0 +1,9 @@
+Et13e2e2 seq {'n': 1762, 'recall_mean': 0.9467, 'recall_p50': 0.9945, 'flagged_pct': 99.6, 'bg_fp_pct': 0.26, 'bg_fp_nolight_pct': 0.228, 'ap': 0.8968}
+Et13e2e2 held {'n': 2092, 'recall_mean': 0.8309, 'recall_p50': 0.9485, 'flagged_pct': 96.1, 'bg_fp_pct': 0.241, 'bg_fp_nolight_pct': 0.225, 'ap': 0.8835}
+Et13e2e2 real {'n': 3182, 'recall_mean': 0.8932, 'recall_p50': 0.9848, 'flagged_pct': 98.2, 'bg_fp_pct': 0.243, 'bg_fp_nolight_pct': 0.227, 'ap': 0.9553}
+Et13e2e2 photo_old {'n': 1391, 'recall_mean': 0.5579, 'recall_p50': 0.6453, 'flagged_pct': 88.6, 'bg_fp_pct': 0.099, 'bg_fp_nolight_pct': 0.061, 'ap': 0.8588}
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t13e/sim_eval13c.py:98: RuntimeWarning: Mean of empty slice
+  fp.append(pred[bg].mean()); fpl.append(pred[bg & ~light].mean())
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Et13e2e2 photo_gen {'n': 1209, 'recall_mean': 0.3911, 'recall_p50': 0.3103, 'flagged_pct': 73.7, 'bg_fp_pct': 0.254, 'bg_fp_nolight_pct': nan, 'ap': 0.7251}

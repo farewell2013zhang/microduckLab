@@ -1,0 +1,9 @@
+Bt13a_b10 seq {'n': 1762, 'recall_mean': 0.9937, 'recall_p50': 1.0, 'flagged_pct': 100.0, 'bg_fp_pct': 0.436, 'bg_fp_nolight_pct': 0.41, 'ap': 0.9306}
+Bt13a_b10 held {'n': 2092, 'recall_mean': 0.9691, 'recall_p50': 0.9973, 'flagged_pct': 100.0, 'bg_fp_pct': 0.483, 'bg_fp_nolight_pct': 0.484, 'ap': 0.9291}
+Bt13a_b10 real {'n': 3182, 'recall_mean': 0.9583, 'recall_p50': 0.9946, 'flagged_pct': 99.3, 'bg_fp_pct': 0.464, 'bg_fp_nolight_pct': 0.456, 'ap': 0.9531}
+Bt13a_b10 photo_old {'n': 1391, 'recall_mean': 0.6841, 'recall_p50': 0.7788, 'flagged_pct': 96.0, 'bg_fp_pct': 0.428, 'bg_fp_nolight_pct': 0.397, 'ap': 0.8296}
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t13b/../t7t/sim_eval7t.py:98: RuntimeWarning: Mean of empty slice
+  fp.append(pred[bg].mean()); fpl.append(pred[bg & ~light].mean())
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Bt13a_b10 photo_gen {'n': 1209, 'recall_mean': 0.4635, 'recall_p50': 0.4966, 'flagged_pct': 80.2, 'bg_fp_pct': 0.284, 'bg_fp_nolight_pct': nan, 'ap': 0.6665}

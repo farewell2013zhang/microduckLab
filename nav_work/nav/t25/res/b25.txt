@@ -1,0 +1,88 @@
+visible moving frames 11461, lost moving (missed/sparse/notlocked) 5146: missed 2277 sparse 1319 notlocked 1550
+
+== dist (m): bin  n_vis_moving  lost% (missed / sparse / notlocked frames)
+  [0,1)    3978   42.4%  367 / 500 / 819
+  [1,2)    4351   37.2%  598 / 449 / 570
+  [2,3)    1903   52.7%  653 / 229 / 120
+  [3,5)    1229   68.4%  659 / 141 / 41
+
+== area (px): bin  n_vis_moving  lost% (missed / sparse / notlocked frames)
+  [0,100)     112   85.7%  72 / 14 / 10
+  [100,400)     357   75.9%  213 / 39 / 19
+  [400,1600)    1289   70.8%  654 / 192 / 67
+  [1600,6400)    3043   53.6%  897 / 433 / 302
+  [6400,1e+09)    6660   33.5%  441 / 641 / 1152
+
+== rawv (px/fr): bin  n_vis_moving  lost% (missed / sparse / notlocked frames)
+  [0,1)     607   49.4%  210 / 42 / 48
+  [1,3)    1254   37.6%  280 / 97 / 95
+  [3,10)    2973   30.9%  452 / 227 / 239
+  [10,30)    3741   42.5%  551 / 455 / 583
+  [30,1e+09)    2886   64.7%  784 / 498 / 585
+
+== ownv (px/fr): bin  n_vis_moving  lost% (missed / sparse / notlocked frames)
+  [0.5,1)       2  100.0%  2 / 0 / 0
+  [1,2)      11   54.5%  4 / 2 / 0
+  [2,5)    1583   64.4%  759 / 181 / 80
+  [5,1e+09)    9865   41.7%  1512 / 1136 / 1470
+
+== turn (deg/fr): bin  n_vis_moving  lost% (missed / sparse / notlocked frames)
+  [0,0.5)    3253   42.0%  690 / 354 / 321
+  [0.5,1)     971   27.1%  149 / 47 / 67
+  [1,2)    1430   26.1%  183 / 74 / 116
+  [2,4)    1989   37.2%  278 / 203 / 258
+  [4,1e+09)    3818   63.0%  977 / 641 / 788
+
+== contr (dLab): bin  n_vis_moving  lost% (missed / sparse / notlocked frames)
+  [0,10)       8  100.0%  6 / 2 / 0
+  [10,20)     106   72.6%  48 / 10 / 19
+  [20,40)    3469   45.0%  634 / 413 / 515
+  [40,1e+09)    7878   44.4%  1589 / 894 / 1016
+
+== border (cut): bin  n_vis_moving  lost% (missed / sparse / notlocked frames)
+  [0,0.5)    5298   37.6%  1049 / 444 / 501
+  [0.5,1.5)    6163   51.1%  1228 / 875 / 1049
+
+== candidate directions: lost-moving frames in the region, visible-moving frames, ref loss rate, EXCESS (recoverable if the region reached the ref rate)
+  longer baseline (own image speed < 1 px/fr, ref >= 2)                          all3   lost     2 of     2 (100.0%), ref 44.9%, excess      1
+  longer baseline (own image speed < 1 px/fr, ref >= 2)                          recall lost     2 of     2 (100.0%), ref 31.3%, excess      1
+  longer baseline, far (dist >= 3 m & own < 2 px/fr, ref dist < 3 & own >= 2)    all3   lost     7 of    11 (63.6%), ref 42.1%, excess      2
+  longer baseline, far (dist >= 3 m & own < 2 px/fr, ref dist < 3 & own >= 2)    recall lost     7 of    11 (63.6%), ref 27.3%, excess      4
+  resolution / crop (area < 400 px, ref 1600..6400)                              all3   lost   367 of   469 (78.3%), ref 53.6%, excess    115
+  resolution / crop (area < 400 px, ref 1600..6400)                              recall lost   338 of   469 (72.1%), ref 43.7%, excess    133
+  resolution / crop (area < 1600 px, ref 1600..6400)                             all3   lost  1280 of  1758 (72.8%), ref 53.6%, excess    337
+  resolution / crop (area < 1600 px, ref 1600..6400)                             recall lost  1184 of  1758 (67.3%), ref 43.7%, excess    416
+  ego/turn robustness (turn >= 2 deg/fr, ref < 1)                                all3   lost  3145 of  5807 (54.2%), ref 38.5%, excess    907
+  ego/turn robustness (turn >= 2 deg/fr, ref < 1)                                recall lost  2099 of  5807 (36.1%), ref 29.4%, excess    394
+  border cut (ref not cut)                                                       all3   lost  3152 of  6163 (51.1%), ref 37.6%, excess    832
+  border cut (ref not cut)                                                       recall lost  2103 of  6163 (34.1%), ref 28.2%, excess    366
+  low contrast (dLab < 20, ref >= 40)                                            all3   lost    85 of   114 (74.6%), ref 44.4%, excess     34
+  low contrast (dLab < 20, ref >= 40)                                            recall lost    66 of   114 (57.9%), ref 31.5%, excess     30
+  fast image motion (raw >= 30 px/fr, ref 3..30)                                 all3   lost  1867 of  2886 (64.7%), ref 37.3%, excess    789
+  fast image motion (raw >= 30 px/fr, ref 3..30)                                 recall lost  1282 of  2886 (44.4%), ref 25.1%, excess    558
+
+== lost-moving frames per region and overlaps (rows x cols, frames)
+   slow_own<1      far>=3   small<400     turn>=2      border     lowc<20
+ slow_own<1           2           2           1           2           1           0
+     far>=3           2         841         143         422         219          22
+  small<400           1         143         367         204         260          34
+    turn>=2           2         422         204        3145        1908          52
+     border           1         219         260        1908        3152          70
+    lowc<20           0          22          34          52          70          85
+  lost-moving in none of these regions: 426 of 5146
+
+== false-blob-born wrong locks (c3r): frames = falseblob wrong-lock frames of locks born off the target
+  locks 570, frames 7269 (err class falseblob 7269)
+  by turn at birth (deg/fr): bin  locks  frames  tracked-frames-in-bin  births per 1000 frames in bin
+   [0,0.5)    81    1957   44639  1.81
+   [0.5,1)    17     212    5305  3.20
+   [1,2)    25     349    7472  3.35
+   [2,4)    64     958   14483  4.42
+   [4,1e+09)   383    3793   51575  7.43
+  falseblob wrong-lock frames by CURRENT turn: [0,0.5) 2643 (38.1% of tracked)  [0.5,1) 336 (20.9% of tracked)  [1,2) 363 (16.9% of tracked)  [2,4) 839 (27.2% of tracked)  [4,1e+09) 3088 (48.8% of tracked)
+  by birth path: mem 244 locks / 4839 fr  net 326 locks / 2430 fr
+  by near target (<=40 px of bbox): far 535 locks / 6808 fr  near 35 locks / 461 fr
+  by birth-blob net light: light<0.5 569 locks / 7265 fr  nan 1 locks / 4 fr
+  by blob touches border: inside 545 locks / 6936 fr  border 25 locks / 333 fr
+  ego excess: births at turn >= 2: 447 in 66058 frames vs slow rate 1.96/1000 -> excess births 317.4 x mean 11 fr = 3373 wrong frames
+  ego excess 1..2 deg/fr: births 25 in 7472 frames -> excess 10.3 x mean 14 fr = 144 wrong frames

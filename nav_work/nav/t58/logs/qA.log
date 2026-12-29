@@ -1,0 +1,10 @@
+/dev/disk3s1s1   460Gi    10Gi    21Gi    34%    426k  216M    0%   /
+Thu Dec 24 13:00:43 PST 2026
+rescore T47 done Thu Dec 24 13:02:05 PST 2026
+rescore T53n done Thu Dec 24 13:03:27 PST 2026
+tune V1w run done Thu Dec 24 14:34:10 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    19Gi    36%    426k  204M    0%   /
+seen233 V1w run done Thu Dec 24 15:26:10 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  207M    0%   /
+clean54 V1w run done Thu Dec 24 18:44:00 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    20Gi    34%    426k  214M    0%   /

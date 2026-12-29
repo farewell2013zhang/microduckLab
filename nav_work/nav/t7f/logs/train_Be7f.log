@@ -1,0 +1,9 @@
+{"name": "Be7f", "width": 16, "h": 160, "w": 90, "boundary": true, "class_weights": [1.9130655624617567, 27.024406417045395, 0.4845999755269534, 0.7263654328519364, 0.25], "light_pos_weight": 374.1098954771906, "kind_weights": [122.69241692700938, 274.1986670898128, 0.33464933668550745], "gmac": 0.80381952, "train_scenes": 490, "old_scenes": 400, "extra_dirs": "data/datagen_t7f", "gen_per_epoch": 45, "frame_step": 2, "extra_scenes": 90, "old_per_epoch": 45, "aug2": true, "init": "Bb", "flow": false, "epi": true, "epi_doc": "epi_cue.epi_channels: log1p(max(z1, min(z_long, z_mid)))/4, log1p(conf1)/4; computed after AUG2"}
+{"epoch": 0, "loss": 6.0353, "val_outline_ap": 0.5412, "val_moving_ap": 0.7737, "minutes": 16.8, "data_minutes": 2.7, "new_ch_w": 0.00892, "old_ch_w": 0.13849}
+{"epoch": 1, "loss": 2.6856, "val_outline_ap": 0.5241, "val_moving_ap": 0.766, "minutes": 17.0, "data_minutes": 2.9, "new_ch_w": 0.01671, "old_ch_w": 0.1384}
+{"epoch": 2, "loss": 2.1209, "val_outline_ap": 0.6203, "val_moving_ap": 0.863, "minutes": 17.0, "data_minutes": 2.9, "new_ch_w": 0.02141, "old_ch_w": 0.13834}
+{"epoch": 3, "loss": 1.9904, "val_outline_ap": 0.5807, "val_moving_ap": 0.8221, "minutes": 17.0, "data_minutes": 2.9, "new_ch_w": 0.02611, "old_ch_w": 0.13851}
+{"epoch": 4, "loss": 1.8629, "val_outline_ap": 0.6238, "val_moving_ap": 0.861, "minutes": 16.9, "data_minutes": 2.9, "new_ch_w": 0.03005, "old_ch_w": 0.13808}
+{"epoch": 5, "loss": 1.8102, "val_outline_ap": 0.6311, "val_moving_ap": 0.873, "minutes": 16.5, "data_minutes": 2.8, "new_ch_w": 0.03174, "old_ch_w": 0.138}
+{"epoch": 6, "loss": 1.7765, "val_outline_ap": 0.6619, "val_moving_ap": 0.8784, "minutes": 16.5, "data_minutes": 2.8, "new_ch_w": 0.03267, "old_ch_w": 0.13774}
+{"epoch": 7, "loss": 1.8024, "val_outline_ap": 0.6443, "val_moving_ap": 0.8674, "minutes": 16.6, "data_minutes": 2.8, "new_ch_w": 0.0331, "old_ch_w": 0.13774}

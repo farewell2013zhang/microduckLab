@@ -1,0 +1,32 @@
+trk_live13: started Be7f epi:mean:0.1:touch=0.03 APP llr:0.5:0.1:3:c TRUST 0 ACQ 0 SHOLD 0 touch 0.03 False aim point 0.5 vpy /Users/samsung-pc/MicroduckLab/nav_work/nav/t13a/vpy_t13a/vpy.so FAST_FIX 2 FAST_NET 1 threads 2 port 7911
+300 frames, skipped 1 acquire
+600 frames, skipped 1 acquire
+900 frames, skipped 1 acquire
+1200 frames, skipped 1 track
+1500 frames, skipped 1 acquire
+1800 frames, skipped 1 acquire
+2100 frames, skipped 1 acquire
+2400 frames, skipped 1 acquire
+2700 frames, skipped 2 acquire
+3000 frames, skipped 2 acquire
+3300 frames, skipped 2 acquire
+3600 frames, skipped 2 acquire
+3900 frames, skipped 2 acquire
+4200 frames, skipped 2 track
+4500 frames, skipped 2 acquire
+4800 frames, skipped 2 track
+5100 frames, skipped 2 acquire
+5400 frames, skipped 2 acquire
+5700 frames, skipped 2 acquire
+6000 frames, skipped 2 acquire
+6300 frames, skipped 2 acquire
+6600 frames, skipped 2 acquire
+6900 frames, skipped 2 acquire
+7200 frames, skipped 4 track
+7500 frames, skipped 16 acquire
+7800 frames, skipped 17 track
+8100 frames, skipped 34 track
+8400 frames, skipped 43 acquire
+8700 frames, skipped 52 acquire
+9000 frames, skipped 55 acquire
+trk_live done: processed 9218 skipped 62 drop requests 0

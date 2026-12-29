@@ -1,0 +1,17 @@
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  211M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  209M    0%   /
+# clean54: T53p
+
+| metric | T53p |
+|---|---|
+| false-free windows | 735/735 (100.0 %) |
+| leak-free frames | 8129/8154 (99.7 %) |
+| spill events / blob-frames | 10 / 28 |
+| segments found | 31/69 (44.9 %) |
+| end <= 2 missed | 26/31 (83.9 %) |
+| no middle miss | 31/31 (100.0 %) |
+| IoU median | 0.866 |
+| scored frames with false | 0 |
+| scored frames with spill | 25 |
+| scored frames with miss | 579 |
+| ms/frame (chunk min-max) | 655-1200 |

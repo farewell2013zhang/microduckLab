@@ -1,0 +1,18 @@
+D 10 cm: right pairs v quantiles 50/90/95/98/max [0.004 0.017 0.027 0.036 0.045] | wrong (>= 1.5 m) v [0.056 0.102 0.214 0.242 0.625 0.658]
+D 15 cm: right pairs v quantiles 50/90/95/98/max [0.001 0.006 0.007 0.009 0.016] | wrong (>= 1.5 m) v [0.045 0.048 0.174 0.191 0.536 0.556]
+D 20 cm: right pairs v quantiles 50/90/95/98/max [0.    0.004 0.005 0.006 0.006] | wrong (>= 1.5 m) v [0.02  0.041 0.137 0.141 0.442 0.473]
+D 10 V 0.02: right 27 near 3 WRONG 0 [] missed 14
+D 10 V 0.05: right 28 near 3 WRONG 0 [] missed 13
+D 10 V 0.08: right 28 near 3 WRONG 0 [] missed 13
+D 10 V 0.12: right 28 near 3 WRONG 1 [(8, 5, 17)] missed 12
+D 10 V 1.0: right 28 near 3 WRONG 3 [(8, 5, 19), (8, 7, 21), (9, 11, 9)] missed 10
+D 15 V 0.02: right 28 near 2 WRONG 0 [] missed 14
+D 15 V 0.05: right 28 near 3 WRONG 1 [(8, 5, 17)] missed 12
+D 15 V 0.08: right 28 near 3 WRONG 1 [(8, 5, 17)] missed 12
+D 15 V 0.12: right 28 near 3 WRONG 1 [(8, 5, 17)] missed 12
+D 15 V 1.0: right 28 near 3 WRONG 3 [(8, 5, 19), (8, 7, 21), (9, 11, 9)] missed 10
+D 20 V 0.02: right 28 near 3 WRONG 0 [] missed 13
+D 20 V 0.05: right 28 near 3 WRONG 1 [(8, 5, 17)] missed 12
+D 20 V 0.08: right 28 near 3 WRONG 1 [(8, 5, 17)] missed 12
+D 20 V 0.12: right 28 near 3 WRONG 1 [(8, 5, 17)] missed 12
+D 20 V 1.0: right 28 near 3 WRONG 3 [(8, 5, 19), (8, 7, 21), (9, 11, 9)] missed 10

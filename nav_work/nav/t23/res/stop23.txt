@@ -1,0 +1,28 @@
+c3r: visible frames 20101
+  still 3-10s  lockedAtStop     visible   1555  on-target  21.3%  lost   1224 ( 6.1% of all visible)
+  still 3-10s  notLockedAtStop  visible   1292  on-target   8.5%  lost   1182 ( 5.9% of all visible)
+  still <3s    lockedAtStop     visible   2726  on-target  68.8%  lost    851 ( 4.2% of all visible)
+  still <3s    notLockedAtStop  visible   2334  on-target   8.7%  lost   2131 (10.6% of all visible)
+  still >10s   lockedAtStop     visible    163  on-target   1.2%  lost    161 ( 0.8% of all visible)
+  still >10s   notLockedAtStop  visible    570  on-target  11.2%  lost    506 ( 2.5% of all visible)
+e3: visible frames 20101
+  still 3-10s  lockedAtStop     visible   1342  on-target  29.5%  lost    946 ( 4.7% of all visible)
+  still 3-10s  notLockedAtStop  visible   1505  on-target   2.7%  lost   1464 ( 7.3% of all visible)
+  still <3s    lockedAtStop     visible   2567  on-target  64.6%  lost    908 ( 4.5% of all visible)
+  still <3s    notLockedAtStop  visible   2493  on-target   6.2%  lost   2339 (11.6% of all visible)
+  still >10s   lockedAtStop     visible    159  on-target   0.0%  lost    159 ( 0.8% of all visible)
+  still >10s   notLockedAtStop  visible    574  on-target   6.1%  lost    539 ( 2.7% of all visible)
+pe: visible frames 20101
+  still 3-10s  lockedAtStop     visible   1210  on-target  24.2%  lost    917 ( 4.6% of all visible)
+  still 3-10s  notLockedAtStop  visible   1637  on-target   2.4%  lost   1598 ( 7.9% of all visible)
+  still <3s    lockedAtStop     visible   2221  on-target  61.8%  lost    848 ( 4.2% of all visible)
+  still <3s    notLockedAtStop  visible   2839  on-target   4.6%  lost   2708 (13.5% of all visible)
+  still >10s   lockedAtStop     visible    150  on-target   0.0%  lost    150 ( 0.7% of all visible)
+  still >10s   notLockedAtStop  visible    583  on-target   6.0%  lost    548 ( 2.7% of all visible)
+pb: visible frames 20101
+  still 3-10s  lockedAtStop     visible   1395  on-target  25.2%  lost   1044 ( 5.2% of all visible)
+  still 3-10s  notLockedAtStop  visible   1452  on-target   1.7%  lost   1428 ( 7.1% of all visible)
+  still <3s    lockedAtStop     visible   2587  on-target  59.3%  lost   1052 ( 5.2% of all visible)
+  still <3s    notLockedAtStop  visible   2473  on-target   7.0%  lost   2300 (11.4% of all visible)
+  still >10s   lockedAtStop     visible    159  on-target   0.0%  lost    159 ( 0.8% of all visible)
+  still >10s   notLockedAtStop  visible    574  on-target   7.5%  lost    531 ( 2.6% of all visible)

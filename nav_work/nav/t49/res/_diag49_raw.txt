@@ -1,0 +1,73 @@
+
+## MISS tune segments (n=38): per-frame sub-tests of the best target body (T48 frozen)
+| seg | n | dist | body frames | strict frames | max consec strict | per-frame pattern (S strict, letters = failed tests: w=some window, a=all-windows, t=trajectory, v=edge vote, . = no body) |
+|---|---|---|---|---|---|---|
+| s217 10143-10151 | 9 | 2.60 | 4 | 1 | 1 | av . . . a S . . a |
+| s217 3053-3057 | 5 | 0.40 | 0 | 0 | 0 | . . . . . |
+| s217 332-349 | 18 | 1.27 | 10 | 3 | 2 | . S S . at a atv S t . . tv . av atv . . . |
+| s217 3945-3964 | 20 | 0.88 | 11 | 4 | 2 | atv . . S S at t t . at t . . . S S t . . . |
+| s217 4169-4179 | 11 | 0.48 | 0 | 0 | 0 | . . . . . . . . . . . |
+| s217 5296-5300 | 5 | 0.53 | 2 | 0 | 0 | t t . . . |
+| s217 5883-5888 | 6 | 1.49 | 0 | 0 | 0 | . . . . . . |
+| s217 6345-6353 | 9 | 0.48 | 0 | 0 | 0 | . . . . . . . . . |
+| s217 7299-7316 | 18 | 1.05 | 14 | 0 | 0 | . . atv . at atv av . t t t t a a a at av atv |
+| s217 7333-7337 | 5 | 2.01 | 0 | 0 | 0 | . . . . . |
+| s217 7525-7533 | 9 | 0.43 | 7 | 0 | 0 | atv atv atv atv atv atv at . . |
+| s217 7581-7585 | 5 | 0.32 | 2 | 0 | 0 | atv at . . . |
+| s217 7809-7816 | 8 | 0.44 | 3 | 0 | 0 | at at . . . a . . |
+| s217 7992-8008 | 17 | 0.54 | 2 | 0 | 0 | atv . . . . . . . . . atv . . . . . . |
+| s217 8147-8159 | 13 | 0.52 | 5 | 0 | 0 | av . . . . . . at tw tw tw . . |
+| s217 8193-8205 | 13 | 0.46 | 6 | 0 | 0 | . . . . . atv at atv at atv at . . |
+| s217 8229-8233 | 5 | 0.47 | 0 | 0 | 0 | . . . . . |
+| s217 8761-8778 | 18 | 1.09 | 16 | 3 | 2 | S a S S at at a at . at at at atv t at atv . t |
+| s217 8868-8883 | 16 | 2.94 | 6 | 2 | 2 | t at at . a S S . . . . . . . . . |
+| s217 9462-9479 | 18 | 2.33 | 4 | 1 | 1 | . . . . . . . S . . . a . v atv . . . |
+| s217 9498-9504 | 7 | 2.36 | 5 | 1 | 1 | . S . a a atv av |
+| s217 9745-9754 | 10 | 0.44 | 7 | 1 | 1 | . S t . at t at at atv . |
+| s217 9781-9790 | 10 | 0.41 | 6 | 0 | 0 | . atv a at . atv . . atv tv |
+| s217 9837-9847 | 11 | 0.23 | 3 | 0 | 0 | . atv . . at . . . . . at |
+| s218 1856-1874 | 19 | 2.15 | 1 | 0 | 0 | . . . . . . . . . . . . . . . . . . atv |
+| s218 1887-1893 | 7 | 2.50 | 6 | 2 | 2 | av av a S S . atv |
+| s218 3045-3062 | 18 | 1.42 | 0 | 0 | 0 | . . . . . . . . . . . . . . . . . . |
+| s218 4378-4395 | 18 | 1.36 | 6 | 0 | 0 | at . at . . . . . t t . atv . . at . . . |
+| s218 4460-4477 | 18 | 1.04 | 2 | 0 | 0 | . . . . . . . . . at . a . . . . . . |
+| s218 456-473 | 18 | 1.50 | 0 | 0 | 0 | . . . . . . . . . . . . . . . . . . |
+| s218 4964-4981 | 18 | 1.55 | 1 | 0 | 0 | . . . . . . . . . . . . . . . at . . |
+| s218 4999-5006 | 8 | 2.46 | 0 | 0 | 0 | . . . . . . . . |
+| s218 6243-6252 | 10 | 0.54 | 0 | 0 | 0 | . . . . . . . . . . |
+| s218 6269-6274 | 6 | 0.49 | 3 | 0 | 0 | . atv atv atv . . |
+| s218 8529-8546 | 18 | 0.56 | 11 | 4 | 3 | . . . at . . . at S . atv a at tvw t S S S |
+| s218 8818-8822 | 5 | 1.18 | 0 | 0 | 0 | . . . . . |
+| s218 9532-9543 | 12 | 1.63 | 0 | 0 | 0 | . . . . . . . . . . . . |
+| s218 9579-9596 | 18 | 0.70 | 4 | 2 | 2 | . . . . . S S . . . . atv . . . at . . |
+frames with a target body 147; failed-test counts {'a': 97, 'v': 47, 't': 99, 'w': 4}; frames failing exactly one test {'a': 17, 't': 21, 'v': 1}
+
+## FOUND tune segments (n=16): per-frame sub-tests of the best target body (T48 frozen)
+| seg | n | dist | body frames | strict frames | max consec strict | per-frame pattern (S strict, letters = failed tests: w=some window, a=all-windows, t=trajectory, v=edge vote, . = no body) |
+|---|---|---|---|---|---|---|
+| s217 159-176 | 18 | 0.68 | 4 | 1 | 1 | . t S . . . . atv tv . . . . . . . . . |
+| s217 366-383 | 18 | 2.57 | 12 | 2 | 1 | t a . . . a S t t S a a a a a . . . |
+| s217 386-403 | 18 | 3.06 | 5 | 1 | 1 | . . . . at . at S . . a . . atv . . . . |
+| s217 7438-7455 | 18 | 2.01 | 10 | 6 | 6 | . . . . . . a S S S S S S atv a atv . . |
+| s217 7472-7489 | 18 | 1.08 | 18 | 8 | 3 | at at at at tw w S S t t S S t S t S S S |
+| s217 8795-8812 | 18 | 1.77 | 17 | 8 | 3 | S t S S S w w w w S a S . S atv t S t |
+| s217 8829-8846 | 18 | 2.93 | 9 | 2 | 1 | . at S . av av a S a a . . . atv . . . . |
+| s218 1925-1942 | 18 | 1.59 | 18 | 11 | 8 | S S S S S S S S t t a S S t S a at a |
+| s218 1959-1972 | 14 | 0.52 | 5 | 3 | 2 | S t S S tvw . . . . . . . . . |
+| s218 2639-2666 | 28 | 1.76 | 19 | 6 | 3 | atv at at . . tvw S t S S S t S tv S at tv . v tvw . . . . . . av v |
+| s218 5253-5270 | 18 | 2.48 | 18 | 14 | 14 | a a a S S S S S S S S S S S S S S t |
+| s218 5287-5304 | 18 | 1.21 | 16 | 4 | 2 | S S t t t S t S tw tw tw tw t t t . w . |
+| s218 6801-6818 | 18 | 1.19 | 10 | 5 | 3 | . . atv S S atv S S S t av av . . . . . . |
+| s218 7429-7449 | 21 | 1.57 | 9 | 5 | 3 | atv . . . . . . . . . . t S . S t S S S t . |
+| s218 8563-8580 | 18 | 1.47 | 12 | 5 | 3 | w atv atv S atv S t S S S t t . . . . . . |
+| s218 8764-8781 | 18 | 1.34 | 14 | 8 | 3 | S a S S t S S S t t S S t t . . . . |
+frames with a target body 196; failed-test counts {'t': 72, 'a': 50, 'v': 26, 'w': 15}; frames failing exactly one test {'t': 37, 'a': 21, 'w': 7, 'v': 2}
+
+## trajectory test: T48 verdict vs measurement quality (bodies on the target, tune)
+bodies with a series: 428; T48 trajectory pass 217, fail 211
+T48 fail: median r2 0.42, max |r| 22.71 px, se 1.19 px, lags 17; residual energy share from: lags with < 50 % valid body px 0.34 (share of lags 0.19), |tau| >= 0.9 s 0.23 (0.22), sensor-vs-truth rotation error > 0.5 deg 0.03 (0.07), fitted rotation residual > 0.5 deg 0.82, body flow > 8 px 0.81 (0.44)
+   noise-aware smooth fit (TRAJ3): chi2r median 1.66 p90 3.65; pass 153/211; fail reasons {'z': 42, 'jit': 13, 'g+z': 2, 'z+jit': 1}
+T48 pass: median r2 0.74, max |r| 19.93 px, se 0.70 px, lags 16; residual energy share from: lags with < 50 % valid body px 0.21 (share of lags 0.12), |tau| >= 0.9 s 0.22 (0.18), sensor-vs-truth rotation error > 0.5 deg 0.03 (0.06), fitted rotation residual > 0.5 deg 0.61, body flow > 8 px 0.68 (0.35)
+   noise-aware smooth fit (TRAJ3): chi2r median 1.54 p90 3.17; pass 194/217; fail reasons {'z': 13, 'jit': 9, 'g+z': 1}
+calibration: strict bodies of T47-found segments n=111: chi2r median 1.54 p90 3.45, smooth z median 24.6
+T48 fails: signal/noise (max |r| / se) median 18.4; fails with r2 < 0.5 although the smooth fit is within noise (chi2r <= 4): 137/151

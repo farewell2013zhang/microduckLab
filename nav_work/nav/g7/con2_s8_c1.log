@@ -1,0 +1,58 @@
+/Users/samsung-pc/MicroduckLab/nav_work/nav/g7/con2.py:189: RuntimeWarning: All-NaN slice encountered
+  cons[ys[lowv & ~(high_fit & low_fit & (np.nanmax(D, 0) <= EPS))], xs[lowv & ~(high_fit & low_fit & (np.nanmax(D, 0) <= EPS))]] = 1
+  skip f22: no partner (turn/baseline)
+  skip f172: no partner (turn/baseline)
+  skip f322: no partner (turn/baseline)
+  skip f472: no partner (turn/baseline)
+  skip f622: no partner (turn/baseline)
+  skip f772: no partner (turn/baseline)
+  skip f922: no partner (turn/baseline)
+  skip f1072: no partner (turn/baseline)
+  skip f1222: no partner (turn/baseline)
+  skip f1372: no partner (turn/baseline)
+  skip f1522: no partner (turn/baseline)
+  skip f1672: chamfer 3.34 coarse -3.0/0.0/2.0
+  skip f1822: no partner (turn/baseline)
+  skip f1972: no partner (turn/baseline)
+  skip f2122: chamfer 1000000000.00 coarse 2.0/0.0/-1.0
+  skip f2272: chamfer 2.77 coarse -5.0/-4.0/1.0
+  skip f2422: no partner (turn/baseline)
+  skip f2572: chamfer 2.95 coarse -1.0/-2.0/-1.0
+  skip f2722: no partner (turn/baseline)
+  skip f2872: no partner (turn/baseline)
+  skip f3022: no partner (turn/baseline)
+  skip f3172: no partner (turn/baseline)
+f3322: shift 0.0/0.0 cm base 0.11 rot 1.25/1.75 chamfer 0.66; feet 45/45, rel err median 11%, within 15% 80%
+f3472: shift 0.0/0.0 cm base 0.11 rot 1.50/-1.25 chamfer 1.22; feet 45/45, rel err median 41%, within 15% 40%
+  skip f3622: no partner (turn/baseline)
+f3772: shift 0.0/0.0 cm base 0.11 rot -1.75/-1.00 chamfer 0.64; feet 45/45, rel err median 67%, within 15% 0%
+f3922: shift 0.0/0.0 cm base 0.10 rot 1.00/0.00 chamfer 1.05; feet 45/45, rel err median 11%, within 15% 73%
+  skip f4072: no partner (turn/baseline)
+  skip f4222: no partner (turn/baseline)
+f4372: shift 0.0/0.0 cm base 0.11 rot 1.25/-0.50 chamfer 0.45; feet 45/45, rel err median 95%, within 15% 0%
+f4522: shift 0.0/0.0 cm base 0.11 rot 1.50/-1.50 chamfer 0.52; feet 45/45, rel err median 3%, within 15% 87%
+f4672: shift 0.0/0.0 cm base 0.10 rot -3.75/-2.25 chamfer 0.75; feet 45/45, rel err median 65%, within 15% 11%
+  skip f4822: no partner (turn/baseline)
+  skip f4972: no partner (turn/baseline)
+  skip f5122: no partner (turn/baseline)
+  skip f5272: no partner (turn/baseline)
+  skip f5422: no partner (turn/baseline)
+f5572: shift 0.0/0.0 cm base 0.11 rot -0.50/0.50 chamfer 2.39; feet 45/45, rel err median 79%, within 15% 0%
+  skip f5722: no partner (turn/baseline)
+  skip f5872: no partner (turn/baseline)
+  skip f6022: no partner (turn/baseline)
+f6172: shift 0.0/0.0 cm base 0.12 rot 0.00/-0.75 chamfer 1.21; feet 45/45, rel err median 10%, within 15% 64%
+  skip f6322: no partner (turn/baseline)
+  skip f6472: no partner (turn/baseline)
+  skip f6622: no partner (turn/baseline)
+  skip f6772: no partner (turn/baseline)
+  skip f6922: no partner (turn/baseline)
+  skip f7072: no partner (turn/baseline)
+  skip f7222: no partner (turn/baseline)
+  skip f7372: no partner (turn/baseline)
+  skip f7522: no partner (turn/baseline)
+f7672: shift 0.0/0.0 cm base 0.10 rot -6.25/-1.25 chamfer 1.53; feet 45/45, rel err median 17%, within 15% 33%
+f7822: shift 0.0/0.0 cm base 0.11 rot 1.50/-0.25 chamfer 0.44; feet 45/45, rel err median 44%, within 15% 0%
+  skip f7972: no partner (turn/baseline)
+  skip f8122: no partner (turn/baseline)
+ALL: columns 495, foot found 100%, rel err median 38%, within 10% 17%, within 20% 41%; ratio found/true pct [0.16, 0.35, 0.83, 0.92, 1.26]

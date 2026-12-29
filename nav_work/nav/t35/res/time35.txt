@@ -1,0 +1,2 @@
+off E-core t9f2_l_s42 10272 frames: tracker+trust+eh ms/frame mean 13.64 | eh mean 0.000 p95 0.000 | eh in hold frames (n 0) mean 0.00 p95 0.00 max 0.00
+EVd E-core t9f2_l_s42 10272 frames: tracker+trust+eh ms/frame mean 14.62 | eh mean 0.395 p95 2.770 | eh in hold frames (n 46) mean 8.32 p95 13.94 max 18.18

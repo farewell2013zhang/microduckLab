@@ -1,0 +1,27 @@
+queue start Sun Dec 27 01:17:44 PST 2026 PF=default SBNB=old
+B post-filter done Sun Dec 27 01:36:09 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    34Gi    24%    426k  361M    0%   /
+combo self S3 -> out/final/fresh59/main1/C12_S3 80 chunks
+combo self S4 -> out/final/fresh59/main1/C12_S4 80 chunks
+combo self S3+S4 -> out/final/fresh59/main1/C12_S3+S4 80 chunks
+combo self S3 -> out/final/sim/main1/C12_S3 64 chunks
+combo self S4 -> out/final/sim/main1/C12_S4 64 chunks
+combo self S3+S4 -> out/final/sim/main1/C12_S3+S4 64 chunks
+combo self S3 -> out/final/yard61/main1/C12_S3 8 chunks
+combo self S4 -> out/final/yard61/main1/C12_S4 8 chunks
+combo self S3+S4 -> out/final/yard61/main1/C12_S3+S4 8 chunks
+combo self S3 -> out/final/dP/main1/C12_S3 11 chunks
+combo self S4 -> out/final/dP/main1/C12_S4 11 chunks
+combo self S3+S4 -> out/final/dP/main1/C12_S3+S4 11 chunks
+D T61d_C12_S3 done Sun Dec 27 01:37:21 PST 2026
+D T61d_C12_S4 done Sun Dec 27 01:37:24 PST 2026
+D T61c_C12_S3_m1 done Sun Dec 27 01:37:59 PST 2026
+D T61d_C12_S3+S4 done Sun Dec 27 01:38:16 PST 2026
+D T61b_C12_S3_pf done Sun Dec 27 01:38:32 PST 2026
+s233 2280-2380 lines (C12_S3):        5, false/spill: 0
+('draw/videos/twin_s282_6250_carpet_shadow_edge_T61c_vs_T61d.mp4', 'h264,avc1,31', 'decode ok')
+('draw/videos/twin_s282_9955_cylinder_staircase_T61c_vs_T61d.mp4', 'h264,avc1,26', 'decode ok')
+('draw/videos/sim_rival_on_wood_s303_own_shadow_T61c_vs_T61d.mp4', 'h264,avc1,21', 'decode ok')
+('draw/videos/yard_y61a_610_animal_T61c_vs_T61d.mp4', 'h264,avc1,31', 'decode ok')
+/dev/disk3s1s1   460Gi    10Gi    33Gi    24%    426k  350M    0%   /
+DONE Sun Dec 27 01:38:58 PST 2026

@@ -1,0 +1,18 @@
+r1_b217 t42v_l_s217 7440-7500 1197 ms/frame []
+contra veto 7453/0 area 2520: contradicting px 0.03 (16) < 0.15 fcon 0.03
+contra veto 7454/0 area 2668: see-through (static interior texture) fcon 0.16
+contra veto 7468/0 area 527: contradicting px 0.01 (2) < 0.15 fcon 0.01
+contra veto 7469/0 area 528: contradicting px 0.00 (0) < 0.15 fcon 0.00
+contra veto 7470/0 area 597: contradicting px 0.00 (0) < 0.15 fcon 0.00
+contra veto 7472/1 area 524: contradicting px 0.00 (0) < 0.15 fcon 0.00
+contra veto 7475/1 area 461: contradicting px 0.00 (0) < 0.15 fcon 0.00
+contra veto 7485/0 area 12958: see-through (static interior texture) fcon 0.00
+contra veto 7486/0 area 12113: see-through (static interior texture) fcon 0.00
+contra veto 7489/0 area 1495: contradicting px 0.00 (0) < 0.15 fcon 0.00
+contra veto 7489/1 area 2527: contradicting px 0.07 (48) < 0.15 fcon 0.07
+contra veto 7491/0 area 660: see-through (static interior texture) fcon 0.00
+contra veto 7492/0 area 647: contradicting px 0.00 (0) < 0.15 fcon 0.00
+contra veto 7493/0 area 777: see-through (static interior texture) fcon 0.00
+strict bodies 31, objects 1: [(7468, 7499, 29)]
+object 0: seeds 7468-7499 anchor 7486 track 7459-7497 onset 461.61 (6 estimates [461.58, 461.58, 461.58, 461.64, 461.64, 461.7]) stop None -> segment 7468-7497
+ownseg object 0 seed 7494/1 area 16489 borders a mover: own-edge test PASS win30 z24.8 g29.0 grel28.2

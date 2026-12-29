@@ -1,0 +1,96 @@
+| set/det | false | false2 | spill_major | spill_minor | spill2 | refl | miss | hit | mov | seg_found | seg | iou |
+| fresh59_a_C12_S3+S4_m0 | 0 | 0 | 0 | 0 | 0 | 0 | 340 | 205 | 564 | 18 | 42 | 0.557 | s4g={}
+| fresh59_a_C12_S3+S4_m1 | 0 | 0 | 0 | 0 | 0 | 0 | 340 | 205 | 564 | 18 | 42 | 0.557 | s4g={}
+| fresh59_a_C12_S3_m0 | 0 | 0 | 0 | 0 | 0 | 0 | 340 | 205 | 564 | 18 | 42 | 0.557 | s4g={}
+| fresh59_a_C12_S3_m1 | 0 | 0 | 0 | 0 | 0 | 0 | 340 | 205 | 564 | 18 | 42 | 0.557 | s4g={}
+| fresh59_a_C12_S4_m0 | 0 | 0 | 0 | 0 | 0 | 0 | 343 | 202 | 564 | 17 | 42 | 0.565 | s4g={}
+| fresh59_a_C12_S4_m1 | 0 | 0 | 0 | 0 | 0 | 0 | 343 | 202 | 564 | 17 | 42 | 0.565 | s4g={}
+| fresh59_ab_C12_S3+S4_m0 | 9 | 9 | 19 | 0 | 19 | 0 | 565 | 324 | 926 | 32 | 69 | 0.451 | s4g={'disocclusion_sliver': 1}
+| fresh59_ab_C12_S3+S4_m1 | 4 | 4 | 14 | 0 | 14 | 0 | 575 | 314 | 926 | 32 | 69 | 0.454 | s4g={'disocclusion_sliver': 1}
+| fresh59_ab_C12_S3_m0 | 9 | 9 | 19 | 0 | 19 | 0 | 565 | 324 | 926 | 32 | 69 | 0.451 | s4g={'disocclusion_sliver': 1}
+| fresh59_ab_C12_S3_m1 | 4 | 4 | 14 | 0 | 14 | 0 | 575 | 314 | 926 | 32 | 69 | 0.454 | s4g={'disocclusion_sliver': 1}
+| fresh59_ab_C12_S4_m0 | 8 | 8 | 8 | 0 | 8 | 0 | 632 | 257 | 926 | 23 | 69 | 0.502 | s4g={}
+| fresh59_ab_C12_S4_m1 | 3 | 3 | 3 | 0 | 3 | 0 | 643 | 246 | 926 | 22 | 69 | 0.509 | s4g={}
+| fresh59_b_C12_S3+S4_m0 | 9 | 9 | 19 | 0 | 19 | 0 | 225 | 119 | 362 | 14 | 27 | 0.269 | s4g={'disocclusion_sliver': 1}
+| fresh59_b_C12_S3+S4_m1 | 4 | 4 | 14 | 0 | 14 | 0 | 235 | 109 | 362 | 14 | 27 | 0.26 | s4g={'disocclusion_sliver': 1}
+| fresh59_b_C12_S3_m0 | 9 | 9 | 19 | 0 | 19 | 0 | 225 | 119 | 362 | 14 | 27 | 0.269 | s4g={'disocclusion_sliver': 1}
+| fresh59_b_C12_S3_m1 | 4 | 4 | 14 | 0 | 14 | 0 | 235 | 109 | 362 | 14 | 27 | 0.26 | s4g={'disocclusion_sliver': 1}
+| fresh59_b_C12_S4_m0 | 8 | 8 | 8 | 0 | 8 | 0 | 289 | 55 | 362 | 6 | 27 | 0.27 | s4g={}
+| fresh59_b_C12_S4_m1 | 3 | 3 | 3 | 0 | 3 | 0 | 300 | 44 | 362 | 5 | 27 | 0.252 | s4g={}
+| fresh59_c_C12_S3+S4_m0 | 56 | 55 | 110 | 0 | 110 | 6 | 185 | 233 | 434 | 21 | 31 | 0.601 | s4g={'light_highlight': 30, 'disocclusion_sliver': 12}
+| fresh59_c_C12_S3+S4_m1 | 52 | 51 | 104 | 0 | 104 | 6 | 189 | 229 | 434 | 21 | 31 | 0.606 | s4g={'light_highlight': 30, 'disocclusion_sliver': 12}
+| fresh59_c_C12_S3_m0 | 38 | 37 | 92 | 0 | 92 | 6 | 190 | 228 | 434 | 20 | 31 | 0.608 | s4g={'light_highlight': 12, 'disocclusion_sliver': 12}
+| fresh59_c_C12_S3_m1 | 34 | 33 | 86 | 0 | 86 | 6 | 194 | 224 | 434 | 20 | 31 | 0.614 | s4g={'light_highlight': 12, 'disocclusion_sliver': 12}
+| fresh59_c_C12_S4_m0 | 32 | 31 | 89 | 0 | 89 | 6 | 201 | 217 | 434 | 21 | 31 | 0.636 | s4g={'light_highlight': 18}
+| fresh59_c_C12_S4_m1 | 28 | 27 | 83 | 0 | 83 | 6 | 205 | 213 | 434 | 21 | 31 | 0.642 | s4g={'light_highlight': 18}
+| fresh59_cd_C12_S3+S4_m0 | 56 | 55 | 144 | 0 | 144 | 6 | 409 | 325 | 755 | 29 | 55 | 0.511 | s4g={'light_highlight': 30, 'disocclusion_sliver': 12}
+| fresh59_cd_C12_S3+S4_m1 | 52 | 51 | 124 | 0 | 124 | 6 | 432 | 302 | 755 | 28 | 55 | 0.529 | s4g={'light_highlight': 30, 'disocclusion_sliver': 12}
+| fresh59_cd_C12_S3_m0 | 38 | 37 | 126 | 0 | 126 | 6 | 414 | 320 | 755 | 28 | 55 | 0.515 | s4g={'light_highlight': 12, 'disocclusion_sliver': 12}
+| fresh59_cd_C12_S3_m1 | 34 | 33 | 106 | 0 | 106 | 6 | 437 | 297 | 755 | 27 | 55 | 0.533 | s4g={'light_highlight': 12, 'disocclusion_sliver': 12}
+| fresh59_cd_C12_S4_m0 | 32 | 31 | 123 | 0 | 123 | 6 | 428 | 306 | 755 | 29 | 55 | 0.535 | s4g={'light_highlight': 18}
+| fresh59_cd_C12_S4_m1 | 28 | 27 | 103 | 0 | 103 | 6 | 451 | 283 | 755 | 28 | 55 | 0.557 | s4g={'light_highlight': 18}
+| fresh59_d_C12_S3+S4_m0 | 0 | 0 | 34 | 0 | 34 | 0 | 224 | 92 | 321 | 8 | 24 | 0.282 | s4g={}
+| fresh59_d_C12_S3+S4_m1 | 0 | 0 | 20 | 0 | 20 | 0 | 243 | 73 | 321 | 7 | 24 | 0.286 | s4g={}
+| fresh59_d_C12_S3_m0 | 0 | 0 | 34 | 0 | 34 | 0 | 224 | 92 | 321 | 8 | 24 | 0.282 | s4g={}
+| fresh59_d_C12_S3_m1 | 0 | 0 | 20 | 0 | 20 | 0 | 243 | 73 | 321 | 7 | 24 | 0.286 | s4g={}
+| fresh59_d_C12_S4_m0 | 0 | 0 | 34 | 0 | 34 | 0 | 227 | 89 | 321 | 8 | 24 | 0.291 | s4g={}
+| fresh59_d_C12_S4_m1 | 0 | 0 | 20 | 0 | 20 | 0 | 246 | 70 | 321 | 7 | 24 | 0.297 | s4g={}
+| sim_held_C12_S3+S4_m0 | 10 | 4 | 15 | 0 | 15 | 256 | 299 | 880 | 1178 | 18 | 18 | 0.428 | s4g={'disocclusion_sliver': 3, 'beside_mover': 6, 'light_highlight': 1}
+| sim_held_C12_S3+S4_m1 | 10 | 4 | 15 | 0 | 15 | 256 | 318 | 861 | 1178 | 18 | 18 | 0.429 | s4g={'disocclusion_sliver': 3, 'beside_mover': 6, 'light_highlight': 1}
+| sim_held_C12_S3_m0 | 10 | 4 | 15 | 0 | 15 | 256 | 299 | 880 | 1178 | 18 | 18 | 0.428 | s4g={'disocclusion_sliver': 3, 'beside_mover': 6, 'light_highlight': 1}
+| sim_held_C12_S3_m1 | 10 | 4 | 15 | 0 | 15 | 256 | 318 | 861 | 1178 | 18 | 18 | 0.429 | s4g={'disocclusion_sliver': 3, 'beside_mover': 6, 'light_highlight': 1}
+| sim_held_C12_S4_m0 | 0 | 0 | 1 | 0 | 1 | 161 | 636 | 543 | 1178 | 9 | 18 | 0.513 | s4g={}
+| sim_held_C12_S4_m1 | 0 | 0 | 1 | 0 | 1 | 161 | 657 | 522 | 1178 | 8 | 18 | 0.519 | s4g={}
+| sim_photo_gen_C12_S3+S4_m0 | 6 | 4 | 28 | 0 | 28 | 0 | 428 | 239 | 669 | 9 | 22 | 0.486 | s4g={'light_highlight': 1, 'disocclusion_sliver': 3}
+| sim_photo_gen_C12_S3+S4_m1 | 6 | 4 | 28 | 0 | 28 | 0 | 433 | 234 | 669 | 9 | 22 | 0.48 | s4g={'light_highlight': 1, 'disocclusion_sliver': 3}
+| sim_photo_gen_C12_S3_m0 | 6 | 4 | 28 | 0 | 28 | 0 | 428 | 239 | 669 | 9 | 22 | 0.486 | s4g={'light_highlight': 1, 'disocclusion_sliver': 3}
+| sim_photo_gen_C12_S3_m1 | 6 | 4 | 28 | 0 | 28 | 0 | 433 | 234 | 669 | 9 | 22 | 0.48 | s4g={'light_highlight': 1, 'disocclusion_sliver': 3}
+| sim_photo_gen_C12_S4_m0 | 2 | 0 | 24 | 0 | 24 | 0 | 463 | 204 | 669 | 8 | 22 | 0.535 | s4g={}
+| sim_photo_gen_C12_S4_m1 | 2 | 0 | 24 | 0 | 24 | 0 | 468 | 199 | 669 | 8 | 22 | 0.529 | s4g={}
+| sim_photo_old_C12_S3+S4_m0 | 0 | 0 | 5 | 0 | 5 | 0 | 528 | 261 | 794 | 16 | 27 | 0.516 | s4g={}
+| sim_photo_old_C12_S3+S4_m1 | 0 | 0 | 5 | 0 | 5 | 0 | 535 | 254 | 794 | 16 | 27 | 0.519 | s4g={}
+| sim_photo_old_C12_S3_m0 | 0 | 0 | 5 | 0 | 5 | 0 | 528 | 261 | 794 | 16 | 27 | 0.516 | s4g={}
+| sim_photo_old_C12_S3_m1 | 0 | 0 | 5 | 0 | 5 | 0 | 535 | 254 | 794 | 16 | 27 | 0.519 | s4g={}
+| sim_photo_old_C12_S4_m0 | 0 | 0 | 0 | 0 | 0 | 0 | 587 | 190 | 794 | 14 | 27 | 0.543 | s4g={}
+| sim_photo_old_C12_S4_m1 | 0 | 0 | 0 | 0 | 0 | 0 | 598 | 179 | 794 | 13 | 27 | 0.555 | s4g={}
+| sim_real_C12_S3+S4_m0 | 0 | 0 | 168 | 5 | 173 | 5 | 628 | 1275 | 1836 | 21 | 21 | 0.581 | s4g={}
+| sim_real_C12_S3+S4_m1 | 0 | 0 | 166 | 4 | 170 | 5 | 633 | 1270 | 1836 | 21 | 21 | 0.581 | s4g={}
+| sim_real_C12_S3_m0 | 0 | 0 | 168 | 5 | 173 | 5 | 628 | 1275 | 1836 | 21 | 21 | 0.581 | s4g={}
+| sim_real_C12_S3_m1 | 0 | 0 | 166 | 4 | 170 | 5 | 633 | 1270 | 1836 | 21 | 21 | 0.581 | s4g={}
+| sim_real_C12_S4_m0 | 0 | 0 | 168 | 5 | 173 | 5 | 664 | 1239 | 1836 | 21 | 21 | 0.597 | s4g={}
+| sim_real_C12_S4_m1 | 0 | 0 | 166 | 4 | 170 | 5 | 669 | 1234 | 1836 | 21 | 21 | 0.597 | s4g={}
+| sim_realnodev_C12_S3+S4_m0 | 0 | 0 | 145 | 5 | 150 | 5 | 550 | 1140 | 1623 | 19 | 19 | 0.583 | s4g={}
+| sim_realnodev_C12_S3+S4_m1 | 0 | 0 | 143 | 4 | 147 | 5 | 553 | 1137 | 1623 | 19 | 19 | 0.583 | s4g={}
+| sim_realnodev_C12_S3_m0 | 0 | 0 | 145 | 5 | 150 | 5 | 550 | 1140 | 1623 | 19 | 19 | 0.583 | s4g={}
+| sim_realnodev_C12_S3_m1 | 0 | 0 | 143 | 4 | 147 | 5 | 553 | 1137 | 1623 | 19 | 19 | 0.583 | s4g={}
+| sim_realnodev_C12_S4_m0 | 0 | 0 | 145 | 5 | 150 | 5 | 569 | 1121 | 1623 | 19 | 19 | 0.592 | s4g={}
+| sim_realnodev_C12_S4_m1 | 0 | 0 | 143 | 4 | 147 | 5 | 572 | 1118 | 1623 | 19 | 19 | 0.592 | s4g={}
+| sim_seq_C12_S3+S4_m0 | 4 | 4 | 9 | 0 | 9 | 185 | 273 | 735 | 989 | 15 | 15 | 0.511 | s4g={'light_highlight': 4}
+| sim_seq_C12_S3+S4_m1 | 4 | 4 | 9 | 0 | 9 | 185 | 290 | 718 | 989 | 15 | 15 | 0.512 | s4g={'light_highlight': 4}
+| sim_seq_C12_S3_m0 | 4 | 4 | 9 | 0 | 9 | 185 | 273 | 735 | 989 | 15 | 15 | 0.511 | s4g={'light_highlight': 4}
+| sim_seq_C12_S3_m1 | 4 | 4 | 9 | 0 | 9 | 185 | 290 | 718 | 989 | 15 | 15 | 0.512 | s4g={'light_highlight': 4}
+| sim_seq_C12_S4_m0 | 0 | 0 | 0 | 0 | 0 | 102 | 598 | 410 | 989 | 9 | 15 | 0.562 | s4g={}
+| sim_seq_C12_S4_m1 | 0 | 0 | 0 | 0 | 0 | 102 | 615 | 393 | 989 | 9 | 15 | 0.566 | s4g={}
+| score61_devY_devr1_main0_C12_S3+S4.json | {"set": "devY", "det": "devr1_main0_C12_S3+S4", "fails": 0, "frames": 2836, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 28, "seg_found": 5, "visits": 6, "visits_found": 5, "vm_frames": 335, "vm_hit": 38, "iou_med": 0.5569521690767519, "iou_p10": 0.23314855875831486, "neu_only_frames": 50, "neu_frames": 2836}
+| score61_devY_devr1_main0_C12_S3.json | {"set": "devY", "det": "devr1_main0_C12_S3", "fails": 0, "frames": 2836, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 28, "seg_found": 5, "visits": 6, "visits_found": 5, "vm_frames": 335, "vm_hit": 38, "iou_med": 0.5569521690767519, "iou_p10": 0.23314855875831486, "neu_only_frames": 50, "neu_frames": 2836}
+| score61_devY_devr1_main0_C12_S4.json | {"set": "devY", "det": "devr1_main0_C12_S4", "fails": 0, "frames": 2836, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 28, "seg_found": 0, "visits": 6, "visits_found": 0, "vm_frames": 335, "vm_hit": 0, "iou_med": null, "iou_p10": null, "neu_only_frames": 0, "neu_frames": 2836}
+| score61_devY_devr1_main1_C12_S3+S4.json | {"set": "devY", "det": "devr1_main1_C12_S3+S4", "fails": 0, "frames": 2836, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 28, "seg_found": 5, "visits": 6, "visits_found": 5, "vm_frames": 335, "vm_hit": 38, "iou_med": 0.5569521690767519, "iou_p10": 0.23314855875831486, "neu_only_frames": 50, "neu_frames": 2836}
+| score61_devY_devr1_main1_C12_S3.json | {"set": "devY", "det": "devr1_main1_C12_S3", "fails": 0, "frames": 2836, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 28, "seg_found": 5, "visits": 6, "visits_found": 5, "vm_frames": 335, "vm_hit": 38, "iou_med": 0.5569521690767519, "iou_p10": 0.23314855875831486, "neu_only_frames": 50, "neu_frames": 2836}
+| score61_devY_devr1_main1_C12_S4.json | {"set": "devY", "det": "devr1_main1_C12_S4", "fails": 0, "frames": 2836, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 28, "seg_found": 0, "visits": 6, "visits_found": 0, "vm_frames": 335, "vm_hit": 0, "iou_med": null, "iou_p10": null, "neu_only_frames": 0, "neu_frames": 2836}
+| score61_devY_devr2_main0_C12_S3+S4.json | {"set": "devY", "det": "devr2_main0_C12_S3+S4", "fails": 0, "frames": 2836, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 28, "seg_found": 5, "visits": 6, "visits_found": 5, "vm_frames": 335, "vm_hit": 38, "iou_med": 0.5569521690767519, "iou_p10": 0.23314855875831486, "neu_only_frames": 50, "neu_frames": 2836}
+| score61_devY_devr2_main0_C12_S3.json | {"set": "devY", "det": "devr2_main0_C12_S3", "fails": 0, "frames": 2836, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 28, "seg_found": 5, "visits": 6, "visits_found": 5, "vm_frames": 335, "vm_hit": 38, "iou_med": 0.5569521690767519, "iou_p10": 0.23314855875831486, "neu_only_frames": 50, "neu_frames": 2836}
+| score61_devY_devr2_main0_C12_S4.json | {"set": "devY", "det": "devr2_main0_C12_S4", "fails": 0, "frames": 2836, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 28, "seg_found": 0, "visits": 6, "visits_found": 0, "vm_frames": 335, "vm_hit": 0, "iou_med": null, "iou_p10": null, "neu_only_frames": 0, "neu_frames": 2836}
+| score61_devY_devr2_main1_C12_S3+S4.json | {"set": "devY", "det": "devr2_main1_C12_S3+S4", "fails": 0, "frames": 2836, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 28, "seg_found": 5, "visits": 6, "visits_found": 5, "vm_frames": 335, "vm_hit": 38, "iou_med": 0.5569521690767519, "iou_p10": 0.23314855875831486, "neu_only_frames": 50, "neu_frames": 2836}
+| score61_devY_devr2_main1_C12_S3.json | {"set": "devY", "det": "devr2_main1_C12_S3", "fails": 0, "frames": 2836, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 28, "seg_found": 5, "visits": 6, "visits_found": 5, "vm_frames": 335, "vm_hit": 38, "iou_med": 0.5569521690767519, "iou_p10": 0.23314855875831486, "neu_only_frames": 50, "neu_frames": 2836}
+| score61_devY_devr2_main1_C12_S4.json | {"set": "devY", "det": "devr2_main1_C12_S4", "fails": 0, "frames": 2836, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 28, "seg_found": 0, "visits": 6, "visits_found": 0, "vm_frames": 335, "vm_hit": 0, "iou_med": null, "iou_p10": null, "neu_only_frames": 0, "neu_frames": 2836}
+| score61_yard61_C12_S3+S4_m0.json | {"set": "yard61", "det": "C12_S3+S4_m0", "fails": 0, "frames": 11344, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 77, "seg_found": 28, "visits": 16, "visits_found": 12, "vm_frames": 837, "vm_hit": 151, "iou_med": 0.3299319727891156, "iou_p10": 0.1289260658391797, "neu_only_frames": 2537, "neu_frames": 11344}
+| score61_yard61_C12_S3+S4_m1.json | {"set": "yard61", "det": "C12_S3+S4_m1", "fails": 0, "frames": 11344, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 77, "seg_found": 28, "visits": 16, "visits_found": 12, "vm_frames": 837, "vm_hit": 151, "iou_med": 0.3299319727891156, "iou_p10": 0.1289260658391797, "neu_only_frames": 2537, "neu_frames": 11344}
+| score61_yard61_C12_S3_m0.json | {"set": "yard61", "det": "C12_S3_m0", "fails": 0, "frames": 11344, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 77, "seg_found": 25, "visits": 16, "visits_found": 12, "vm_frames": 837, "vm_hit": 145, "iou_med": 0.42857142857142855, "iou_p10": 0.16900142944659996, "neu_only_frames": 2504, "neu_frames": 11344}
+| score61_yard61_C12_S3_m1.json | {"set": "yard61", "det": "C12_S3_m1", "fails": 0, "frames": 11344, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 77, "seg_found": 25, "visits": 16, "visits_found": 12, "vm_frames": 837, "vm_hit": 145, "iou_med": 0.42857142857142855, "iou_p10": 0.16900142944659996, "neu_only_frames": 2504, "neu_frames": 11344}
+| score61_yard61_C12_S4_m0.json | {"set": "yard61", "det": "C12_S4_m0", "fails": 0, "frames": 11344, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 77, "seg_found": 4, "visits": 16, "visits_found": 2, "vm_frames": 837, "vm_hit": 13, "iou_med": 0.22662889518413598, "iou_p10": 0.11983359757551948, "neu_only_frames": 33, "neu_frames": 11344}
+| score61_yard61_C12_S4_m1.json | {"set": "yard61", "det": "C12_S4_m1", "fails": 0, "frames": 11344, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 77, "seg_found": 4, "visits": 16, "visits_found": 2, "vm_frames": 837, "vm_hit": 13, "iou_med": 0.22662889518413598, "iou_p10": 0.11983359757551948, "neu_only_frames": 33, "neu_frames": 11344}
+| score61_yard61_C12.json | {"set": "yard61", "det": "C12", "fails": 0, "frames": 11344, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 77, "seg_found": 1, "visits": 16, "visits_found": 1, "vm_frames": 837, "vm_hit": 7, "iou_med": 0.2647936834946796, "iou_p10": 0.23831095866106808, "neu_only_frames": 0, "neu_frames": 11344}
+| score61_yard61_C12_S3+S4.json | {"set": "yard61", "det": "C12_S3+S4", "fails": 0, "frames": 11344, "refl_frames": 0, "false2": 52, "spill2": 5, "false_frames": 52, "false_events": 3, "spill_major": 5, "spill_minor": 0, "seg": 77, "seg_found": 36, "visits": 16, "visits_found": 13, "vm_frames": 837, "vm_hit": 212, "iou_med": 0.2538293216630197, "iou_p10": 0.072992700729927, "neu_only_frames": 3235, "neu_frames": 11344}
+| score61_yard61_C12_S3.json | {"set": "yard61", "det": "C12_S3", "fails": 0, "frames": 11344, "refl_frames": 0, "false2": 5, "spill2": 0, "false_frames": 5, "false_events": 2, "spill_major": 0, "spill_minor": 0, "seg": 77, "seg_found": 30, "visits": 16, "visits_found": 13, "vm_frames": 837, "vm_hit": 199, "iou_med": 0.375, "iou_p10": 0.09022222222222222, "neu_only_frames": 3109, "neu_frames": 11344}
+| score61_yard61_C12_S4.json | {"set": "yard61", "det": "C12_S4", "fails": 0, "frames": 11344, "refl_frames": 0, "false2": 47, "spill2": 5, "false_frames": 47, "false_events": 1, "spill_major": 5, "spill_minor": 0, "seg": 77, "seg_found": 10, "visits": 16, "visits_found": 4, "vm_frames": 837, "vm_hit": 22, "iou_med": 0.2142924472722988, "iou_p10": 0.06548922642175908, "neu_only_frames": 138, "neu_frames": 11344}
+| score61_yard61_NEW.json | {"set": "yard61", "det": "NEW", "fails": 0, "frames": 11344, "refl_frames": 0, "false2": 0, "spill2": 0, "false_frames": 0, "false_events": 0, "spill_major": 0, "spill_minor": 0, "seg": 77, "seg_found": 0, "visits": 16, "visits_found": 0, "vm_frames": 837, "vm_hit": 0, "iou_med": null, "iou_p10": null, "neu_only_frames": 0, "neu_frames": 11344}

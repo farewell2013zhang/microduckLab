@@ -1,0 +1,22 @@
+gate cfg {'STILLW': True, 'STILLW_S': 3.3, 'STILLW_DEG': 2.0, 'STILLW_M': 0.2, 'STILLW_MOVE': 0.25, 'STILLW_SIZE': 1.3, 'STILLW_SIZE_PX': 6.0, 'STILLW_BAN_S': 10.0, 'STILLW_BAN_DEG': 5.0, 'SACC': True, 'SACC_DPS': 75.0, 'SACC_HOLD': 0.3, 'NM': True, 'NM_N': 4, 'NM_M': 6, 'NM_DEG': 6.0, 'NM_EPI': 0.1, 'NM_EK': 2}
+0 acquire
+500 acquire
+1000 track
+1500 acquire
+2000 acquire
+2500 acquire
+3000 acquire
+3500 acquire
+4000 acquire
+4500 track
+5000 acquire
+5500 acquire
+6000 acquire
+6500 acquire
+7000 acquire
+7500 acquire
+8000 acquire
+8500 track
+9000 acquire
+9500 acquire
+10000 acquire

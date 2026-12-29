@@ -1,0 +1,30 @@
+== c3c
+chain    locks   357 wrong-born   211  W(wrong-born)   3559  W(all)   4194  ON   3235
+net      locks   522 wrong-born   341  W(wrong-born)   2762  W(all)   3564  ON   3938
+mem      locks    73 wrong-born    38  W(wrong-born)    667  W(all)    817  ON    564
+coast    locks    49 wrong-born     8  W(wrong-born)    112  W(all)    422  ON    891
+switch   locks    33 wrong-born     3  W(wrong-born)     18  W(all)    244  ON    775
+== s3
+net      locks   543 wrong-born   356  W(wrong-born)   2855  W(all)   3742  ON   4044
+chain    locks   224 wrong-born   100  W(wrong-born)   1596  W(all)   2091  ON   3061
+mem      locks    65 wrong-born    31  W(wrong-born)    612  W(all)    750  ON    520
+coast    locks    47 wrong-born     6  W(wrong-born)     34  W(all)    345  ON    878
+switch   locks    31 wrong-born     3  W(wrong-born)     18  W(all)    204  ON    723
+== s4
+net      locks   556 wrong-born   359  W(wrong-born)   2865  W(all)   3761  ON   4163
+chain    locks   168 wrong-born    59  W(wrong-born)   1033  W(all)   1622  ON   2710
+mem      locks    63 wrong-born    28  W(wrong-born)    587  W(all)    727  ON    560
+coast    locks    46 wrong-born     6  W(wrong-born)     34  W(all)    345  ON    870
+switch   locks    31 wrong-born     3  W(wrong-born)     18  W(all)    203  ON    722
+== nt
+net      locks   546 wrong-born   350  W(wrong-born)   2804  W(all)   3688  ON   4171
+chain    locks   397 wrong-born   233  W(wrong-born)   1568  W(all)   2079  ON   2523
+mem      locks    52 wrong-born    22  W(wrong-born)    520  W(all)    646  ON    502
+coast    locks    46 wrong-born     8  W(wrong-born)    112  W(all)    436  ON    971
+switch   locks    30 wrong-born     3  W(wrong-born)     18  W(all)    202  ON    703
+== s3t
+net      locks   563 wrong-born   364  W(wrong-born)   2888  W(all)   3805  ON   4136
+chain    locks   236 wrong-born   103  W(wrong-born)    791  W(all)   1428  ON   2421
+mem      locks    53 wrong-born    23  W(wrong-born)    527  W(all)    653  ON    502
+coast    locks    46 wrong-born     6  W(wrong-born)     34  W(all)    362  ON    991
+switch   locks    29 wrong-born     3  W(wrong-born)     18  W(all)    202  ON    697

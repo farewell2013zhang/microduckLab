@@ -1,0 +1,4 @@
+v6old <30 lab   wrong   6.0% (rec-mean   8.0, mask-rule   8.8) of 3106 | k3  36.1 fk  42.7 mov  48.4 stop<3   6.3 (n k3 8030) | IoU right 0.40 elig 0.15 | cannot 11.3%
+v6old <30 c3m3  wrong  42.9% (rec-mean  43.7) of 8607 | k3  56.8 fk  70.3 mov  61.7 stop<3  45.0 (n k3 8030)
+v6old <60 lab   wrong   6.7% (rec-mean   8.0, mask-rule   9.6) of 3835 | k3  32.8 fk  39.2 mov  43.5 stop<3   6.4 (n k3 10757) | IoU right 0.40 elig 0.13 | cannot 22.3%
+v6old <60 c3m3  wrong  42.7% (rec-mean  43.2) of 11368 | k3  56.3 fk  69.7 mov  60.5 stop<3  45.7 (n k3 10757)

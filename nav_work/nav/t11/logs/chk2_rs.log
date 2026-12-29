@@ -1,0 +1,6 @@
+vpy /Users/samsung-pc/MicroduckLab/nav_work/nav/t11/vpy_t11/vpy.so COAST_H 1
+FAST_FIX 2 FAST_NET 1 FIX epi:mean:0.1:touch=0.03 0.03 False
+0 acquire
+1000 acquire
+2000 acquire
+done

@@ -1,0 +1,181 @@
+CASE vheld_still_t42v_l_s233_f6843 still
+  f6823 t422.64 sp0.55 npx1528 [(0, True, False, {'area': 124, 'cx': 110, 'cy': 111, 'on_truth': 1.0, 'border': False})]
+  f6824 t422.70 sp0.58 npx1526 [(0, True, False, {'area': 116, 'cx': 108, 'cy': 112, 'on_truth': 1.0, 'border': False})]
+  f6825 t422.76 sp0.63 npx1497 [(0, True, False, {'area': 112, 'cx': 104, 'cy': 113, 'on_truth': 1.0, 'border': False})]
+  f6826 t422.82 sp0.68 npx1479 [(0, True, False, {'area': 105, 'cx': 102, 'cy': 114, 'on_truth': 1.0, 'border': False})]
+  f6827 t422.88 sp0.74 npx1438 [(0, True, False, {'area': 108, 'cx': 100, 'cy': 115, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 292, 'cx': 93, 'cy': 119, 'on_truth': 1.0, 'border': False})]
+  f6828 t422.94 sp0.79 npx1402 [(0, True, False, {'area': 103, 'cx': 98, 'cy': 116, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 285, 'cx': 92, 'cy': 120, 'on_truth': 1.0, 'border': False})]
+  f6829 t423.00 sp0.79 npx1370 [(0, True, False, {'area': 102, 'cx': 96, 'cy': 117, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 286, 'cx': 90, 'cy': 121, 'on_truth': 1.0, 'border': False})]
+  f6830 t423.06 sp0.78 npx1341 [(0, True, False, {'area': 90, 'cx': 95, 'cy': 118, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 270, 'cx': 89, 'cy': 122, 'on_truth': 1.0, 'border': False})]
+  f6831 t423.12 sp0.66 npx1294 [(0, True, False, {'area': 103, 'cx': 94, 'cy': 118, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 269, 'cx': 89, 'cy': 122, 'on_truth': 1.0, 'border': False})]
+  f6832 t423.18 sp0.54 npx1245 [(0, True, False, {'area': 96, 'cx': 94, 'cy': 118, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 261, 'cx': 88, 'cy': 122, 'on_truth': 0.98, 'border': False})]
+  f6833 t423.24 sp0.41 npx1205 [(0, True, False, {'area': 90, 'cx': 94, 'cy': 119, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 245, 'cx': 88, 'cy': 122, 'on_truth': 0.98, 'border': False})]
+  f6834 t423.30 sp0.33 npx1170 [(0, True, False, {'area': 89, 'cx': 95, 'cy': 119, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 234, 'cx': 89, 'cy': 122, 'on_truth': 0.99, 'border': False})]
+  f6835 t423.36 sp0.26 npx1150 [(0, True, False, {'area': 96, 'cx': 95, 'cy': 119, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 238, 'cx': 90, 'cy': 122, 'on_truth': 0.99, 'border': False})]
+  f6836 t423.42 sp0.19 npx1140 [(0, True, False, {'area': 95, 'cx': 96, 'cy': 119, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 232, 'cx': 91, 'cy': 122, 'on_truth': 0.99, 'border': False})]
+  f6837 t423.48 sp0.12 npx1136 [(0, True, False, {'area': 96, 'cx': 96, 'cy': 119, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 236, 'cx': 91, 'cy': 122, 'on_truth': 0.98, 'border': False})]
+  f6838 t423.54 sp0.07 npx1130 [(0, True, False, {'area': 91, 'cx': 94, 'cy': 119, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 227, 'cx': 89, 'cy': 123, 'on_truth': 0.99, 'border': False})]
+  f6839 t423.60 sp0.04 npx1131 [(0, True, False, {'area': 92, 'cx': 87, 'cy': 120, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 232, 'cx': 82, 'cy': 123, 'on_truth': 0.98, 'border': False})]
+  f6840 t423.66 sp0.02 npx1140 [(0, True, False, {'area': 97, 'cx': 79, 'cy': 120, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 239, 'cx': 74, 'cy': 123, 'on_truth': 0.99, 'border': False})]
+  f6841 t423.72 sp0.01 npx1151 [(0, True, False, {'area': 103, 'cx': 72, 'cy': 121, 'on_truth': 1.0, 'border': False}), (1, True, False, {'area': 239, 'cx': 67, 'cy': 124, 'on_truth': 1.0, 'border': False})]
+  f6842 t423.78 sp0.01 npx1161 [(0, True, False, {'area': 106, 'cx': 67, 'cy': 121, 'on_truth': 1.0, 'border': False})]
+  f6843 t423.84 sp0.00 npx1170 [(0, True, False, {'area': 105, 'cx': 64, 'cy': 121, 'on_truth': 1.0, 'border': False})]
+  f6844 t423.90 sp0.00 npx1171 [(0, True, False, {'area': 108, 'cx': 62, 'cy': 121, 'on_truth': 1.0, 'border': False})]
+  f6845 t423.96 sp0.00 npx1174 [(0, True, False, {'area': 108, 'cx': 61, 'cy': 121, 'on_truth': 1.0, 'border': False})]
+  f6846 t424.02 sp0.00 npx1174 [(0, True, False, {'area': 108, 'cx': 61, 'cy': 121, 'on_truth': 1.0, 'border': False})]
+  f6847 t424.08 sp0.00 npx1175 [(0, True, False, {'area': 113, 'cx': 61, 'cy': 121, 'on_truth': 1.0, 'border': False})]
+  f6848 t424.14 sp0.00 npx1176 []
+  f6849 t424.20 sp0.00 npx1176 []
+  f6850 t424.26 sp0.00 npx1175 []
+  f6851 t424.32 sp0.00 npx1176 []
+  SEED (0, 6803) {'t': 421.44, 'sp': 0.6951570858846037, 'where': {'area': 334, 'cx': 107, 'cy': 109, 'on_truth': 1.0, 'border': False}, 'tests': {'strict': True, 'ok': True, 'wins': {8: {'z': 16.5, 'g': 5.9, 'grel': 5.6, 'agree': 1.0, 'dirr': 0.28, 'ok': True}, 16: {'z': 20.9, 'g': 10.8, 'grel': 10.3, 'agree': 1.0, 'dirr': 0.28, 'ok': True}, 30: {'z': 20.9, 'g': 20.2, 'grel': 19.7, 'agree': 1.0, 'dirr': 0.28, 'ok': True}}, 'vote': {'w': 140, 'a': 0}, 'traj': {'g': 8.7, 'r2': 0.98, 'cos': -0.05, 'ok': True}}, 'tmask': 438}
+  SEED (0, 6804) {'t': 421.5, 'sp': 0.6951570858851844, 'where': {'area': 306, 'cx': 113, 'cy': 108, 'on_truth': 1.0, 'border': False}, 'tests': {'strict': True, 'ok': True, 'wins': {8: {'z': 18.3, 'g': 5.8, 'grel': 5.3, 'agree': 1.0, 'dirr': 0.54, 'ok': True}, 16: {'z': 22.2, 'g': 10.5, 'grel': 9.8, 'agree': 1.0, 'dirr': 0.54, 'ok': True}, 30: {'z': 22.2, 'g': 19.7, 'grel': 19.0, 'agree': 1.0, 'dirr': 0.54, 'ok': True}}, 'vote': {'w': 100, 'a': 0}, 'traj': {'g': 8.2, 'r2': 0.96, 'cos': 0.88, 'ok': True}}, 'tmask': 429}
+  SEED (0, 6805) {'t': 421.56, 'sp': 0.6951570858855036, 'where': {'area': 263, 'cx': 117, 'cy': 108, 'on_truth': 1.0, 'border': False}, 'tests': {'strict': True, 'ok': True, 'wins': {8: {'z': 17.2, 'g': 5.9, 'grel': 5.1, 'agree': 0.99, 'dirr': 0.58, 'ok': True}, 16: {'z': 20.3, 'g': 10.5, 'grel': 9.4, 'agree': 0.99, 'dirr': 0.58, 'ok': True}, 30: {'z': 20.3, 'g': 19.7, 'grel': 18.7, 'agree': 0.99, 'dirr': 0.58, 'ok': True}}, 'vote': {'w': 77, 'a': 0}, 'traj': {'g': 7.0, 'r2': 0.96, 'cos': 0.94, 'ok': True}}, 'tmask': 417}
+  SEED (0, 6806) {'t': 421.62, 'sp': 0.6951570858858925, 'where': {'area': 296, 'cx': 120, 'cy': 106, 'on_truth': 0.75, 'border': False}, 'tests': {'strict': True, 'ok': True, 'wins': {8: {'z': 18.3, 'g': 4.7, 'grel': 3.7, 'agree': 0.98, 'dirr': 0.21, 'ok': True}, 16: {'z': 20.6, 'g': 7.9, 'grel': 6.5, 'agree': 0.98, 'dirr': 0.21, 'ok': True}, 30: {'z': 13.3, 'g': 12.5, 'grel': 10.8, 'agree': 0.97, 'dirr': 0.21, 'ok': True}}, 'vote': {'w': 109, 'a': 11}, 'traj': {'g': 4.5, 'r2': 0.53, 'cos': 0.88, 'ok': True}}, 'tmask': 403}
+  SEED (0, 6807) {'t': 421.68, 'sp': 0.6951570858858915, 'where': {'area': 226, 'cx': 118, 'cy': 108, 'on_truth': 1.0, 'border': False}, 'tests': {'strict': True, 'ok': True, 'wins': {8: {'z': 17.4, 'g': 5.9, 'grel': 4.8, 'agree': 1.0, 'dirr': 0.71, 'ok': True}, 16: {'z': 19.5, 'g': 10.4, 'grel': 8.8, 'agree': 1.0, 'dirr': 0.71, 'ok': True}, 30: {'z': 19.5, 'g': 19.6, 'grel': 17.7, 'agree': 1.0, 'dirr': 0.71, 'ok': True}}, 'vote': {'w': 69, 'a': 0}, 'traj': {'g': 6.6, 'r2': 0.96, 'cos': 0.91, 'ok': True}}, 'tmask': 393}
+  SEED (0, 6808) {'t': 421.74, 'sp': 0.6951570858861624, 'where': {'area': 222, 'cx': 117, 'cy': 108, 'on_truth': 1.0, 'border': False}, 'tests': {'strict': True, 'ok': True, 'wins': {8: {'z': 18.6, 'g': 5.6, 'grel': 4.5, 'agree': 1.0, 'dirr': 0.68, 'ok': True}, 16: {'z': 20.6, 'g': 10.1, 'grel': 8.5, 'agree': 1.0, 'dirr': 0.68, 'ok': True}, 30: {'z': 20.6, 'g': 19.0, 'grel': 17.1, 'agree': 1.0, 'dirr': 0.68, 'ok': True}}, 'vote': {'w': 60, 'a': 0}, 'traj': {'g': 6.6, 'r2': 0.97, 'cos': 0.96, 'ok': True}}, 'tmask': 382}
+  SEED (0, 6809) {'t': 421.8, 'sp': 0.6951570858861897, 'where': {'area': 207, 'cx': 117, 'cy': 108, 'on_truth': 1.0, 'border': False}, 'tests': {'strict': True, 'ok': True, 'wins': {8: {'z': 17.9, 'g': 5.2, 'grel': 4.2, 'agree': 1.0, 'dirr': 0.73, 'ok': True}, 16: {'z': 19.4, 'g': 9.7, 'grel': 8.2, 'agree': 1.0, 'dirr': 0.73, 'ok': True}, 30: {'z': 19.4, 'g': 18.2, 'grel': 16.2, 'agree': 1.0, 'dirr': 0.73, 'ok': True}}, 'vote': {'w': 54, 'a': 0}, 'traj': {'g': 6.7, 'r2': 0.89, 'cos': 0.98, 'ok': True}}, 'tmask': 370}
+  SEED (0, 6810) {'t': 421.86, 'sp': 0.6951570858863337, 'where': {'area': 204, 'cx': 116, 'cy': 109, 'on_truth': 1.0, 'border': False}, 'tests': {'strict': True, 'ok': True, 'wins': {8: {'z': 16.3, 'g': 5.2, 'grel': 4.2, 'agree': 1.0, 'dirr': 0.69, 'ok': True}, 16: {'z': 19.3, 'g': 9.1, 'grel': 7.4, 'agree': 1.0, 'dirr': 0.69, 'ok': True}, 30: {'z': 19.3, 'g': 17.1, 'grel': 14.6, 'agree': 1.0, 'dirr': 0.69, 'ok': True}}, 'vote': {'w': 55, 'a': 0}, 'traj': {'g': 6.8, 'r2': 0.9, 'cos': 0.95, 'ok': True}}, 'tmask': 360}
+  SEED (0, 6811) {'t': 421.92, 'sp': 0.6951566632325168, 'where': {'area': 200, 'cx': 116, 'cy': 109, 'on_truth': 1.0, 'border': False}, 'tests': {'strict': True, 'ok': True, 'wins': {8: {'z': 11.2, 'g': 5.3, 'grel': 4.2, 'agree': 1.0, 'dirr': 0.69, 'ok': True}, 16: {'z': 18.4, 'g': 8.8, 'grel': 7.5, 'agree': 1.0, 'dirr': 0.69, 'ok': True}, 30: {'z': 18.4, 'g': 16.5, 'grel': 14.7, 'agree': 1.0, 'dirr': 0.69, 'ok': True}}, 'vote': {'w': 63, 'a': 0}, 'traj': {'g': 7.3, 'r2': 0.87, 'cos': 0.95, 'ok': True}}, 'tmask': 345}
+  SEED (0, 6812) {'t': 421.98, 'sp': 0.6951562458908025, 'where': {'area': 194, 'cx': 115, 'cy': 109, 'on_truth': 1.0, 'border': False}, 'tests': {'strict': True, 'ok': True, 'wins': {8: {'z': 5.9, 'g': 4.7, 'grel': 3.2, 'agree': 1.0, 'dirr': 0.66, 'ok': True}, 16: {'z': 16.6, 'g': 8.5, 'grel': 6.9, 'agree': 1.0, 'dirr': 0.66, 'ok': True}, 30: {'z': 16.6, 'g': 15.9, 'grel': 13.4, 'agree': 1.0, 'dirr': 0.66, 'ok': True}}, 'vote': {'w': 54, 'a': 0}, 'traj': {'g': 6.6, 'r2': 0.82, 'cos': 0.96, 'ok': True}}, 'tmask': 340}
+  STOP (0, 6837) {'g': 4.88, 'gse': 1.13, 'grel': 4.45, 'sp': 0.12189658973824462, 'still': False}
+  STOP (0, 6838) {'g': 3.75, 'gse': 1.17, 'grel': 3.14, 'sp': 0.06746104067706132, 'still': False}
+  STOP (0, 6839) {'g': 2.87, 'gse': 1.15, 'grel': 2.37, 'sp': 0.03645325385122958, 'still': False}
+  STOP (0, 6840) {'g': 1.68, 'gse': 1.03, 'grel': 1.36, 'sp': 0.019158191764318624, 'still': False}
+  STOP (0, 6841) {'g': 0.97, 'gse': 0.84, 'grel': 0.77, 'sp': 0.010643950026797286, 'still': False}
+  STOP (0, 6842) {'g': 0.64, 'gse': 0.84, 'grel': 0.41, 'sp': 0.005751565769559539, 'still': False}
+  STOP (0, 6843) {'g': 0.49, 'gse': 0.8, 'grel': 0.32, 'sp': 0.003467711044009139, 'still': False}
+CASE vheld_miss1_t42v_l_s233_f2001 miss
+  f1984 d0.55 npx225 touch1 tex67 vS0.29 vL0.11 mv0 seeds0 bodies0 
+  f1985 d0.53 npx752 touch1 tex186 vS0.29 vL0.04 mv16 seeds1 bodies0 
+  f1986 d0.51 npx1512 touch1 tex262 vS0.29 vL0.01 mv0 seeds0 bodies0 
+  f1987 d0.50 npx1768 touch1 tex524 vS0.35 vL0.06 mv0 seeds0 bodies0 
+  f1988 d0.50 npx2332 touch1 tex684 vS0.41 vL0.08 mv132 seeds1 bodies0 
+  f1989 d0.49 npx3025 touch1 tex634 vS0.34 vL0.13 mv0 seeds0 bodies0 
+  f1990 d0.48 npx4213 touch1 tex453 vS0.45 vL0.23 mv2 seeds0 bodies0 
+  f1991 d0.48 npx5683 touch1 tex515 vS0.65 vL0.21 mv66 seeds1 bodies1 iou0.00 win8:z+g+agree+grel,win16:g+grel,win30:z+g+grel,votew v4/0 tj(0.52, 0.04) w[(8, 1.7, 0.2, 0.1), (16, 5.6, 1.7, 1.7), (30, 4.4, 1.6, 1.7)]
+  f1992 d0.47 npx7354 touch1 tex549 vS0.73 vL0.22 mv75 seeds2 bodies0 
+  f1993 d0.47 npx9805 touch1 tex577 vS0.70 vL0.22 mv3 seeds0 bodies0 
+  f1994 d0.46 npx12955 touch1 tex684 vS0.72 vL0.19 mv45 seeds1 bodies0 
+  f1995 d0.46 npx15543 touch1 tex612 vS0.78 vL0.16 mv131 seeds1 bodies0 
+  f1996 d0.46 npx16899 touch1 tex748 vS0.71 vL0.16 mv119 seeds1 bodies0 
+  f1997 d0.46 npx16685 touch1 tex710 vS0.73 vL0.22 mv103 seeds3 bodies0 
+  f1998 d0.46 npx15281 touch1 tex748 vS0.85 vL0.22 mv130 seeds2 bodies0 
+  f1999 d0.47 npx14311 touch1 tex691 vS0.81 vL0.21 mv142 seeds1 bodies1 iou0.99 traj:rev v60/5 tj(0.57, -0.31) w[(8, 9.5, 5.9, 5.9), (16, 12.3, 10.2, 10.2), (30, 9.3, 11.4, 11.3)]
+  f2000 d0.47 npx12935 touch1 tex613 vS0.85 vL0.20 mv193 seeds2 bodies1 iou0.00 win8:g+grel,win16:grel,traj:rev v59/1 tj(0.61, -0.79) w[(8, 7.9, 1.8, 1.2), (16, 11.7, 3.0, 1.8), (30, 13.1, 4.3, 2.6)]
+  f2001 d0.48 npx12455 touch1 tex632 vS0.90 vL0.16 mv269 seeds2 bodies1 iou0.99 traj:rev v96/7 tj(0.57, -0.12) w[(8, 9.9, 7.5, 7.7), (16, 12.0, 10.0, 9.9), (30, 9.5, 11.9, 11.8)]
+  f2002 d0.49 npx12235 touch1 tex510 vS0.97 vL0.11 mv197 seeds1 bodies1 iou0.99 STRICT v103/5 tj(0.54, 0.01) w[(8, 8.1, 7.7, 7.9), (16, 9.6, 8.8, 8.7), (30, 8.9, 11.0, 10.9)]
+  f2003 d0.49 npx11950 touch1 tex604 vS0.90 vL0.13 mv310 seeds1 bodies1 iou0.99 traj:r2 v159/15 tj(0.23, 0.52) w[(8, 20.3, 15.2, 15.5), (16, 16.7, 17.6, 17.5), (30, 9.7, 18.3, 18.1)]
+  f2004 d0.50 npx12177 touch1 tex622 vS0.97 vL0.12 mv296 seeds1 bodies1 iou0.99 traj:r2 v178/2 tj(0.26, 0.97) w[(8, 19.9, 11.1, 10.8), (16, 19.4, 19.8, 19.4), (30, 10.3, 19.5, 19.0)]
+  f2005 d0.51 npx12023 touch1 tex630 vS0.94 vL0.06 mv298 seeds1 bodies1 iou0.99 traj:r2 v170/9 tj(0.37, -0.5) w[(8, 27.1, 14.9, 14.3), (16, 25.0, 25.1, 24.4), (30, 14.8, 29.8, 29.3)]
+  f2006 d0.53 npx12240 touch1 tex639 vS0.92 vL0.08 mv354 seeds1 bodies0 
+  f2007 d0.54 npx12271 touch1 tex616 vS0.89 vL0.09 mv329 seeds1 bodies0 
+  f2008 d0.55 npx12391 touch1 tex706 vS0.81 vL0.10 mv376 seeds2 bodies0 
+  f2009 d0.57 npx12512 touch1 tex789 vS0.73 vL0.06 mv349 seeds1 bodies0 
+  f2010 d0.59 npx12473 touch1 tex970 vS0.76 vL0.10 mv432 seeds3 bodies1 iou0.16 win8:z,win30:z,traj:r2 v78/0 tj(0.13, 0.83) w[(8, 4.9, 7.6, 9.9), (16, 5.1, 11.5, 11.2), (30, 3.3, 8.3, 9.7)]
+  f2011 d0.60 npx12567 touch1 tex1036 vS0.80 vL0.10 mv469 seeds6 bodies2 iou0.00 win8:z+g+grel,win16:z+g+grel,win30:z+g+agree+grel,votew,traj:r2 v0/0 tj(0.23, -0.71) w[(8, 3.0, 0.6, 0.6), (16, 3.7, 1.0, 1.0), (30, 2.8, 0.4, 0.5)] | iou0.75 win8:agree,vote20,traj:r2 v232/71 tj(0.12, -0.5) w[(8, 12.3, 7.0, 7.1), (16, 11.7, 10.8, 10.7), (30, 10.7, 17.8, 17.5)]
+  f2012 d0.62 npx12556 touch1 tex1177 vS0.85 vL0.12 mv645 seeds4 bodies2 iou0.37 win16:z,win30:z,traj:r2 v106/0 tj(0.28, 0.87) w[(8, 26.5, 85.3, 85.2), (16, 4.9, 42.3, 42.7), (30, 4.8, 15.3, 14.8)] | iou0.50 win8:z+g+grel,win16:z+g+agree+grel,win30:z+g+agree+grel,votew,traj:r2 v0/0 tj(0.22, -0.96) w[(8, 4.7, 0.6, 0.4), (16, 3.7, 0.6, 0.4), (30, 3.0, 0.6, 0.2)]
+  f2013 d0.64 npx12612 touch1 tex1234 vS0.82 vL0.14 mv530 seeds4 bodies3 iou0.00 win8:grel,win30:z+g+agree,traj:rev v20/0 tj(0.5, -0.99) w[(8, 10.7, 4.9, 2.0), (16, 6.9, 2.1, 25.6), (30, 2.3, 0.5, 8.5)] | iou0.44 win30:z,traj:r2 v85/2 tj(0.35, 0.75) w[(8, 27.8, 71.4, 72.1), (16, 5.8, 73.5, 76.5), (30, 4.5, 13.1, 14.6)]
+  f2014 d0.66 npx12430 touch1 tex1202 vS0.86 vL0.16 mv459 seeds4 bodies0 
+  f2015 d0.68 npx12082 touch1 tex1298 vS0.80 vL0.13 mv561 seeds4 bodies1 iou0.33 vote20,traj:rev v123/62 tj(0.51, -0.99) w[(8, 8.7, 2.4, 2.3), (16, 7.8, 3.3, 3.2), (30, 5.7, 3.6, 3.5)]
+  f2016 d0.70 npx11726 touch1 tex1300 vS0.81 vL0.14 mv263 seeds2 bodies2 iou0.65 traj:rev v121/9 tj(0.52, -0.8) w[(8, 8.7, 18.3, 19.0), (16, 7.9, 10.1, 9.7), (30, 8.5, 7.1, 6.9)] | iou0.33 win16:z,win30:z,vote20,traj:r2 v15/10 tj(0.38, 0.64) w[(8, 5.1, 2.8, 2.4), (16, 3.4, 2.8, 2.8), (30, 3.3, 5.0, 5.4)]
+  f2017 d0.72 npx10695 touch0 tex1308 vS0.79 vL0.14 mv165 seeds3 bodies1 iou0.00 win8:dirr,win16:dirr,win30:dirr,traj:r2 v49/6 tj(0.43, -0.91) w[(8, 5.2, 3.3, 2.7), (16, 6.5, 3.7, 4.1), (30, 8.1, 4.9, 3.1)]
+  f2018 d0.75 npx9683 touch1 tex1180 vS0.86 vL0.20 mv254 seeds2 bodies1 iou0.65 win16:agree,win30:z v167/37 tj(0.74, 0.17) w[(8, 8.4, 9.4, 10.0), (16, 9.1, 13.8, 15.0), (30, 4.8, 4.8, 6.5)]
+  f2019 d0.77 npx8725 touch1 tex987 vS0.85 vL0.21 mv506 seeds2 bodies2 iou0.76 win30:z,traj:r2 v292/9 tj(0.13, 0.65) w[(8, 19.9, 23.5, 22.9), (16, 15.4, 32.3, 31.4), (30, 4.7, 6.3, 5.8)] | iou0.98 beforeafter,traj:rev v336/54 tj(0.54, -0.88) w[(8, 18.2, 19.0, 18.9), (16, 13.9, 22.8, 22.4), (30, 5.9, 8.1, 8.1)]
+CASE vheld_miss2_t42v_l_s233_f8926 miss
+  f8911 d2.38 npx96 touch0 tex96 vS0.50 vL0.12 mv8 seeds0 bodies0 
+  f8912 d2.36 npx182 touch0 tex130 vS0.54 vL0.10 mv15 seeds1 bodies0 
+  f8913 d2.35 npx271 touch0 tex191 vS0.60 vL0.04 mv3 seeds0 bodies0 
+  f8914 d2.33 npx365 touch0 tex286 vS0.62 vL0.02 mv21 seeds1 bodies0 
+  f8915 d2.32 npx460 touch0 tex300 vS0.74 vL0.03 mv36 seeds1 bodies1 iou0.39 win8:z,win16:z,win30:z,vote20 v22/6 tj(0.75, 0.91) w[(8, 1.9, 9.6, 9.4), (16, 4.5, 4.5, 3.7), (30, 4.5, 8.4, 7.1)]
+  f8916 d2.30 npx563 touch0 tex328 vS0.80 vL0.03 mv7 seeds0 bodies0 
+  f8917 d2.28 npx662 touch0 tex343 vS0.85 vL0.03 mv37 seeds1 bodies0 
+  f8918 d2.27 npx759 touch0 tex359 vS0.88 vL0.04 mv10 seeds0 bodies0 
+  f8919 d2.25 npx863 touch0 tex375 vS0.88 vL0.04 mv13 seeds1 bodies0 
+  f8920 d2.23 npx976 touch0 tex423 vS0.83 vL0.05 mv17 seeds1 bodies0 
+  f8921 d2.22 npx1080 touch0 tex444 vS0.84 vL0.06 mv36 seeds1 bodies0 
+  f8922 d2.21 npx1176 touch0 tex469 vS0.82 vL0.04 mv111 seeds1 bodies0 
+  f8923 d2.19 npx1263 touch0 tex469 vS0.71 vL0.02 mv1 seeds0 bodies0 
+  f8924 d2.19 npx1327 touch0 tex444 vS0.78 vL0.04 mv38 seeds2 bodies0 
+  f8925 d2.18 npx1348 touch0 tex397 vS0.83 vL0.05 mv37 seeds1 bodies0 
+  f8926 d2.18 npx1382 touch0 tex389 vS0.87 vL0.05 mv2 seeds0 bodies0 
+  f8927 d2.18 npx1403 touch0 tex389 vS0.87 vL0.03 mv54 seeds1 bodies1 iou0.92 STRICT v48/4 tj(0.86, 0.96) w[(8, 8.1, 8.0, 7.9), (16, 7.7, 10.8, 10.5), (30, 7.7, 20.3, 19.8)]
+  f8928 d2.18 npx1404 touch0 tex392 vS0.90 vL0.00 mv65 seeds1 bodies1 iou0.92 vote20 v51/49 tj(0.81, 0.96) w[(8, 10.6, 10.6, 10.3), (16, 9.5, 14.4, 14.2), (30, 9.5, 27.0, 26.6)]
+  f8929 d2.18 npx1398 touch0 tex387 vS0.93 vL0.01 mv64 seeds1 bodies0 
+  f8930 d2.18 npx1394 touch0 tex385 vS0.95 vL0.01 mv12 seeds1 bodies0 
+  f8931 d2.18 npx1384 touch0 tex382 vS0.94 vL0.06 mv1 seeds0 bodies0 
+  f8932 d2.18 npx1387 touch0 tex401 vS0.92 vL0.01 mv13 seeds0 bodies0 
+  f8933 d2.19 npx1390 touch0 tex415 vS0.90 vL0.01 mv108 seeds1 bodies1 iou0.90 vote20 v49/50 tj(0.6, 0.18) w[(8, 9.3, 8.8, 8.7), (16, 8.5, 12.5, 12.6), (30, 8.5, 23.5, 23.7)]
+  f8934 d2.19 npx1398 touch0 tex432 vS0.84 vL0.03 mv94 seeds1 bodies0 
+  f8935 d2.20 npx1400 touch0 tex442 vS0.83 vL0.02 mv96 seeds1 bodies0 
+  f8936 d2.21 npx1386 touch0 tex445 vS0.81 vL0.04 mv64 seeds1 bodies0 
+  f8937 d2.22 npx1388 touch0 tex470 vS0.74 vL0.04 mv74 seeds2 bodies0 
+  f8938 d2.23 npx1369 touch0 tex451 vS0.82 vL0.04 mv127 seeds2 bodies0 
+  f8939 d2.24 npx1344 touch0 tex455 vS0.77 vL0.04 mv32 seeds1 bodies0 
+  f8940 d2.25 npx1316 touch0 tex441 vS0.77 vL0.05 mv67 seeds1 bodies0 
+  f8941 d2.27 npx1294 touch0 tex450 vS0.77 vL0.05 mv58 seeds1 bodies0 
+  f8942 d2.28 npx1260 touch0 tex431 vS0.76 vL0.04 mv28 seeds2 bodies0 
+CASE vheld_miss3_t42v_l_s233_f2320 miss
+  f2309 d2.35 npx448 touch0 tex192 vS0.76 vL0.04 mv64 seeds1 bodies0 
+  f2310 d2.34 npx483 touch0 tex199 vS0.86 vL0.05 mv60 seeds1 bodies1 iou0.84 traj:r2 v59/0 tj(0.34, 0.55) w[(8, 9.3, 3.2, 3.0), (16, 9.6, 6.1, 5.8), (30, 9.4, 11.1, 10.8)]
+  f2311 d2.32 npx518 touch0 tex208 vS0.89 vL0.06 mv69 seeds1 bodies1 iou0.89 traj:r2 v63/2 tj(0.48, 0.64) w[(8, 9.5, 2.8, 2.6), (16, 8.9, 4.8, 4.5), (30, 7.5, 8.2, 8.0)]
+  f2312 d2.31 npx541 touch0 tex210 vS0.93 vL0.05 mv53 seeds1 bodies1 iou0.87 STRICT v49/0 tj(0.62, -0.7) w[(8, 8.2, 2.4, 2.2), (16, 7.9, 4.3, 4.1), (30, 7.7, 7.8, 7.5)]
+  f2313 d2.29 npx573 touch0 tex217 vS0.93 vL0.07 mv34 seeds1 bodies0 
+  f2314 d2.28 npx606 touch0 tex222 vS0.90 vL0.06 mv38 seeds1 bodies0 
+  f2315 d2.26 npx633 touch0 tex229 vS0.85 vL0.07 mv27 seeds1 bodies0 
+  f2316 d2.25 npx656 touch0 tex284 vS0.83 vL0.18 mv36 seeds1 bodies0 
+  f2317 d2.23 npx676 touch0 tex323 vS0.85 vL0.22 mv31 seeds1 bodies0 
+  f2318 d2.21 npx696 touch0 tex339 vS0.76 vL0.22 mv62 seeds2 bodies0 
+  f2319 d2.18 npx723 touch0 tex345 vS0.82 vL0.23 mv28 seeds1 bodies1 iou0.00 win8:z+g+dirr+grel,win16:dirr,win30:dirr,traj:rev v32/0 tj(0.64, -0.85) w[(8, 2.3, 1.5, 1.6), (16, 6.4, 4.9, 5.5), (30, 6.4, 8.0, 9.5)]
+  f2320 d2.15 npx749 touch0 tex358 vS0.88 vL0.26 mv71 seeds1 bodies0 
+  f2321 d2.12 npx779 touch0 tex363 vS0.91 vL0.21 mv74 seeds1 bodies1 iou0.75 win8:g+grel,win16:grel,traj:r2 v44/0 tj(0.4, -0.7) w[(8, 5.4, 1.1, 0.9), (16, 6.1, 2.3, 1.6), (30, 6.7, 4.7, 3.3)]
+  f2322 d2.07 npx810 touch0 tex361 vS0.89 vL0.18 mv67 seeds1 bodies1 iou0.77 win8:g+grel,traj:r2 v77/0 tj(0.47, 0.88) w[(8, 7.6, 1.9, 1.9), (16, 8.2, 3.7, 3.0), (30, 7.9, 7.3, 6.1)]
+  f2323 d2.02 npx848 touch0 tex356 vS0.83 vL0.23 mv78 seeds1 bodies1 iou0.78 win8:g+grel v121/3 tj(0.64, 0.96) w[(8, 6.7, 1.7, 1.6), (16, 9.2, 3.6, 3.0), (30, 7.5, 6.2, 5.1)]
+  f2324 d1.95 npx874 touch0 tex322 vS0.81 vL0.26 mv109 seeds1 bodies1 iou0.83 win8:g+grel,win16:g+grel,traj:r2 v86/3 tj(0.19, -0.33) w[(8, 5.5, 1.3, 1.3), (16, 6.2, 1.8, 1.9), (30, 7.2, 4.2, 3.9)]
+  f2325 d1.89 npx925 touch0 tex316 vS0.81 vL0.27 mv65 seeds1 bodies1 iou0.86 win8:g+grel,traj:r2 v88/2 tj(0.23, 0.16) w[(8, 5.2, 1.5, 1.2), (16, 6.7, 3.0, 2.6), (30, 8.8, 5.8, 5.3)]
+  f2326 d1.81 npx972 touch0 tex295 vS0.81 vL0.29 mv133 seeds1 bodies1 iou0.89 STRICT v94/6 tj(0.53, 0.56) w[(8, 7.6, 2.5, 3.1), (16, 6.2, 4.0, 3.9), (30, 10.3, 7.9, 7.4)]
+  f2327 d1.73 npx1025 touch0 tex268 vS0.91 vL0.34 mv216 seeds1 bodies1 iou0.93 STRICT v97/12 tj(0.61, 0.38) w[(8, 6.9, 3.0, 2.5), (16, 6.1, 3.7, 3.6), (30, 10.5, 8.3, 7.7)]
+  f2328 d1.67 npx1123 touch0 tex275 vS0.90 vL0.36 mv208 seeds1 bodies1 iou0.93 beforeafter,traj:r2 v66/12 tj(0.3, -0.69) w[(8, 11.4, 4.7, 3.9), (16, 5.3, 4.3, 3.7), (30, 9.4, 6.5, 6.1)]
+  f2329 d1.60 npx1236 touch0 tex295 vS0.88 vL0.34 mv242 seeds1 bodies1 iou0.94 beforeafter,vote20 v111/28 tj(0.62, 0.63) w[(8, 12.9, 5.8, 4.9), (16, 6.8, 9.1, 8.0), (30, 8.2, 5.1, 5.0)]
+  f2330 d1.53 npx1379 touch0 tex327 vS0.86 vL0.33 mv284 seeds1 bodies1 iou0.93 traj:r2 v164/19 tj(0.41, 0.79) w[(8, 16.2, 6.2, 5.4), (16, 9.8, 8.6, 8.0), (30, 11.2, 8.7, 8.4)]
+  f2331 d1.46 npx1537 touch0 tex357 vS0.86 vL0.30 mv406 seeds1 bodies1 iou0.93 traj:r2 v170/6 tj(0.36, 0.21) w[(8, 20.2, 8.5, 7.2), (16, 11.5, 10.6, 9.5), (30, 11.8, 12.0, 11.5)]
+CASE vheld_miss4_t42v_l_s233_f9718 miss
+  f9709 d3.14 npx75 touch0 tex75 vS0.86 vL0.26 mv0 seeds0 bodies0 
+  f9710 d3.12 npx86 touch0 tex86 vS0.90 vL0.38 mv0 seeds0 bodies0 
+  f9711 d3.10 npx99 touch0 tex99 vS0.92 vL0.35 mv0 seeds0 bodies0 
+  f9712 d3.08 npx108 touch0 tex106 vS0.92 vL0.44 mv0 seeds0 bodies0 
+  f9713 d3.07 npx120 touch0 tex107 vS0.94 vL0.43 mv42 seeds1 bodies0 
+  f9714 d3.05 npx132 touch0 tex113 vS0.96 vL0.44 mv75 seeds1 bodies1 iou0.19 win8:z+grel,win16:z,win30:z v14/0 tj(0.63, 0.72) w[(8, 2.8, 2.8, 1.8), (16, 3.6, 5.6, 3.6), (30, 4.4, 10.8, 6.9)]
+  f9715 d3.03 npx144 touch0 tex113 vS0.96 vL0.44 mv76 seeds1 bodies1 iou0.72 STRICT v61/1 tj(0.85, 0.87) w[(8, 6.3, 2.8, 2.6), (16, 7.8, 6.1, 5.7), (30, 10.7, 13.2, 12.3)]
+  f9716 d3.01 npx156 touch0 tex115 vS0.97 vL0.36 mv43 seeds1 bodies0 
+  f9717 d2.99 npx170 touch0 tex122 vS0.96 vL0.48 mv59 seeds1 bodies0 
+  f9718 d2.97 npx185 touch0 tex126 vS0.96 vL0.48 mv66 seeds1 bodies0 
+  f9719 d2.95 npx202 touch0 tex132 vS0.97 vL0.44 mv50 seeds1 bodies0 
+  f9720 d2.93 npx215 touch0 tex134 vS0.98 vL0.46 mv69 seeds1 bodies0 
+  f9721 d2.92 npx232 touch0 tex140 vS0.98 vL0.49 mv69 seeds1 bodies0 
+  f9722 d2.90 npx246 touch0 tex143 vS0.97 vL0.51 mv44 seeds1 bodies1 iou0.73 win8:z,win16:z v17/3 tj(0.65, 0.93) w[(8, 2.9, 3.4, 3.3), (16, 3.0, 6.6, 6.0), (30, 10.3, 17.2, 17.2)]
+  f9723 d2.88 npx262 touch0 tex148 vS0.97 vL0.50 mv57 seeds1 bodies1 iou0.83 win8:z+g+grel,win16:z,votew v7/0 tj(0.6, 0.96) w[(8, 2.5, 1.3, 1.2), (16, 3.0, 4.3, 3.4), (30, 8.9, 11.5, 11.0)]
+  f9724 d2.86 npx277 touch0 tex152 vS0.97 vL0.49 mv52 seeds1 bodies1 iou0.83 win8:z+g+agree+grel,win16:z,votew v3/0 tj(0.69, 0.96) w[(8, 1.6, 0.4, 0.5), (16, 2.1, 3.4, 2.7), (30, 8.9, 11.3, 11.1)]
+  f9725 d2.85 npx292 touch0 tex155 vS0.98 vL0.51 mv43 seeds1 bodies1 iou0.84 win8:z+g+agree+grel,win16:z+g+grel,votew v4/0 tj(0.69, 0.95) w[(8, 1.4, 1.4, 1.5), (16, 2.0, 1.8, 1.6), (30, 8.5, 11.6, 11.7)]
+  f9726 d2.83 npx305 touch0 tex156 vS0.97 vL0.56 mv58 seeds1 bodies1 iou0.83 win8:z+agree,win16:z+g+grel,votew v2/0 tj(0.71, 0.85) w[(8, 1.3, 2.0, 2.1), (16, 2.1, 0.8, 0.8), (30, 6.9, 9.3, 9.6)]
+  f9727 d2.82 npx315 touch0 tex161 vS0.97 vL0.50 mv26 seeds1 bodies1 iou0.84 win8:z+agree,win16:z+g+grel,traj:r2 v42/0 tj(0.42, 0.68) w[(8, 2.5, 4.3, 4.1), (16, 3.5, 1.2, 1.3), (30, 6.6, 8.6, 9.3)]
+  f9728 d2.81 npx325 touch0 tex165 vS0.97 vL0.53 mv34 seeds1 bodies1 iou0.83 win8:z+agree,win16:z+g+grel,traj:r2 v42/0 tj(0.35, 0.95) w[(8, 2.3, 4.8, 4.1), (16, 4.2, 2.0, 2.0), (30, 7.3, 9.1, 9.9)]
+CASE vheld_miss5_t42v_l_s233_f2029 miss
+  f2021 d0.81 npx6957 touch1 tex734 vS0.74 vL0.21 mv298 seeds2 bodies1 iou0.96 traj:rev v197/15 tj(0.53, -0.93) w[(8, 17.1, 22.5, 22.8), (16, 11.9, 31.5, 30.8), (30, 9.6, 28.4, 29.4)]
+  f2022 d0.83 npx7106 touch1 tex843 vS0.83 vL0.25 mv607 seeds2 bodies2 iou0.95 beforeafter,traj:r2 v504/14 tj(0.36, -0.73) w[(8, 24.1, 23.0, 21.7), (16, 18.8, 29.2, 27.3), (30, 13.6, 32.8, 32.4)] | iou0.00 win8:z+g+agree+grel,win16:z+grel,win30:z,votew,traj:rev v0/0 tj(0.72, -0.7) w[(8, 0.6, 0.6, 1.8), (16, 1.3, 2.1, 1.5), (30, 1.4, 2.5, 3.1)]
+  f2023 d0.85 npx6473 touch1 tex1043 vS0.87 vL0.21 mv300 seeds4 bodies1 iou0.95 traj:r2 v423/12 tj(0.23, -0.18) w[(8, 15.4, 12.0, 10.3), (16, 15.9, 14.9, 14.0), (30, 11.5, 12.0, 11.4)]
+  f2024 d0.87 npx6011 touch0 tex1045 vS0.84 vL0.26 mv341 seeds2 bodies2 iou0.82 traj:r2 v263/4 tj(0.28, 0.57) w[(8, 11.7, 8.1, 7.2), (16, 11.3, 12.7, 12.4), (30, 10.0, 8.1, 8.3)] | iou0.97 traj:r2 v474/67 tj(0.4, 0.11) w[(8, 13.2, 7.2, 6.7), (16, 16.0, 12.1, 11.8), (30, 10.1, 6.4, 6.2)]
+  f2025 d0.89 npx5638 touch0 tex1025 vS0.88 vL0.22 mv536 seeds3 bodies1 iou0.82 beforeafter,traj:r2 v258/2 tj(0.23, 0.59) w[(8, 13.9, 10.3, 9.9), (16, 15.1, 14.7, 14.1), (30, 7.1, 5.3, 4.7)]
+  f2026 d0.91 npx5305 touch0 tex1004 vS0.92 vL0.23 mv434 seeds3 bodies2 iou0.83 traj:r2 v265/2 tj(0.46, 0.08) w[(8, 15.0, 10.7, 10.8), (16, 16.2, 16.8, 16.2), (30, 5.5, 3.8, 3.4)] | iou0.11 win8:agree,win16:g+grel,win30:z+g+grel,votew,vote20 v7/4 tj(0.35, -0.52) w[(8, 6.9, 2.6, 2.4), (16, 6.3, 1.5, 1.7), (30, 4.5, 1.4, 1.6)]
+  f2027 d0.95 npx4699 touch0 tex964 vS0.89 vL0.23 mv527 seeds1 bodies0 
+  f2028 d0.96 npx4451 touch0 tex923 vS0.88 vL0.18 mv537 seeds2 bodies1 iou0.90 traj:rev v413/3 tj(0.74, -0.43) w[(8, 34.3, 11.4, 10.9), (16, 32.3, 19.5, 18.5), (30, 12.5, 13.5, 12.3)]
+  f2029 d0.98 npx4223 touch0 tex898 vS0.84 vL0.20 mv539 seeds3 bodies0 
+  f2030 d1.00 npx3992 touch0 tex853 vS0.80 vL0.16 mv479 seeds1 bodies0 
+  f2031 d1.02 npx3572 touch0 tex493 vS0.97 vL0.37 mv483 seeds1 bodies1 iou0.95 traj:r2 v241/10 tj(0.44, 0.76) w[(8, 26.3, 9.7, 9.4), (16, 25.3, 16.5, 16.1), (30, 18.5, 22.2, 21.8)]
+  f2032 d1.04 npx3403 touch0 tex479 vS0.98 vL0.37 mv447 seeds1 bodies1 iou0.95 traj:r2 v262/5 tj(0.27, -0.89) w[(8, 33.8, 10.1, 9.8), (16, 25.2, 16.1, 15.7), (30, 19.7, 23.6, 23.2)]
+  f2033 d1.06 npx3235 touch0 tex463 vS0.98 vL0.39 mv431 seeds1 bodies1 iou0.97 traj:r2 v384/7 tj(0.49, -0.38) w[(8, 37.9, 9.4, 8.9), (16, 30.7, 14.6, 13.9), (30, 22.6, 19.7, 19.0)]
+  f2034 d1.08 npx3075 touch0 tex444 vS0.99 vL0.36 mv397 seeds2 bodies1 iou0.95 STRICT v258/15 tj(0.54, 0.0) w[(8, 29.5, 10.1, 9.5), (16, 29.0, 15.7, 15.0), (30, 18.5, 20.6, 19.9)]
+  f2035 d1.10 npx2951 touch0 tex440 vS0.96 vL0.34 mv349 seeds1 bodies1 iou0.95 traj:r2 v250/12 tj(0.41, -0.91) w[(8, 10.7, 5.6, 5.3), (16, 22.0, 11.1, 10.7), (30, 17.0, 14.3, 13.8)]
+  f2036 d1.12 npx2825 touch0 tex421 vS0.96 vL0.30 mv313 seeds1 bodies1 iou0.95 beforeafter,traj:r2 v244/12 tj(0.31, 0.84) w[(8, 10.9, 6.9, 6.2), (16, 23.9, 11.7, 11.5), (30, 15.2, 13.7, 13.4)]
+  f2037 d1.14 npx2703 touch0 tex420 vS0.96 vL0.39 mv296 seeds1 bodies1 iou0.95 beforeafter,traj:r2 v203/8 tj(0.27, 0.96) w[(8, 12.8, 6.0, 5.3), (16, 19.9, 11.1, 10.7), (30, 11.6, 11.4, 10.9)]
+  f2038 d1.17 npx2575 touch0 tex405 vS0.97 vL0.38 mv173 seeds1 bodies1 iou0.97 beforeafter,traj:r2 v245/5 tj(0.33, -0.12) w[(8, 6.6, 3.6, 3.0), (16, 19.0, 9.1, 8.9), (30, 14.6, 12.7, 12.5)]

@@ -1,0 +1,19 @@
+vpy /Users/samsung-pc/MicroduckLab/nav_work/nav/t19/vpy_t19/vpy.so cache True TRUST ev:4:1:3:30 SHOLD mem:150:0:1:0.5 ACQ gap:2:22:4:2
+0 acquire
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/trk_r35.py", line 347, in <module>
+    _te = time.perf_counter(); st, u, v, half, trs = EH.post(st, u, v, half, trs, trk, no, rgb, Hm, fr, i); T['eh'] = (time.perf_counter() - _te) * 1000
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/eh35.py", line 91, in post
+    out = self._post(st, u, v, half, trs, trk, no, rgb, Hm, fr, i); self._dprev = dict(trk.drops); return out
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/eh35.py", line 130, in _post
+    res = self._step(H, rgb, no, i, gray)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/eh35.py", line 178, in _step
+    if int(sm.sum()) >= app_g.MINPX and app_score(h['L'], rgb, sm) < TR.hs:
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t13a/trust13.py", line 62, in app_score
+    cnt = np.bincount(app_g.bins(rgb)[sel_even], minlength=app_g.NB)
+                      ~~~~~~~~~~~~~~~^^^^^^^^^^
+IndexError: boolean index did not match indexed array along axis 0; size of axis is 320 but size of corresponding boolean axis is 180

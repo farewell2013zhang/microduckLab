@@ -1,0 +1,16 @@
+{"name": "Bg", "width": 16, "h": 160, "w": 90, "boundary": true, "class_weights": [1.9130655624617567, 27.024406417045395, 0.4845999755269534, 0.7263654328519364, 0.25], "light_pos_weight": 374.1098954771906, "kind_weights": [122.69241692700938, 274.1986670898128, 0.33464933668550745], "gmac": 0.80381952, "train_scenes": 140, "flow": true, "init": null}
+{"epoch": 0, "loss": 2.5043, "val_outline_ap": 0.1069, "val_own_acc": 0.8774, "val_fill_iou": 0.1001, "minutes": 6.3}
+{"epoch": 1, "loss": 1.255, "val_outline_ap": 0.0441, "val_own_acc": 0.7023, "val_fill_iou": 0.08, "minutes": 6.3}
+{"epoch": 2, "loss": 1.0226, "val_outline_ap": 0.3559, "val_own_acc": 0.8875, "val_fill_iou": 0.1651, "minutes": 6.3}
+{"epoch": 3, "loss": 1.0441, "val_outline_ap": 0.0928, "val_own_acc": 0.7512, "val_fill_iou": 0.0928, "minutes": 6.4}
+{"epoch": 4, "loss": 0.9205, "val_outline_ap": 0.0112, "val_own_acc": 0.3005, "val_fill_iou": 0.0203, "minutes": 6.4}
+{"epoch": 5, "loss": 0.9636, "val_outline_ap": 0.4537, "val_own_acc": 0.9449, "val_fill_iou": 0.2861, "minutes": 6.4}
+{"epoch": 6, "loss": 0.8056, "val_outline_ap": 0.4762, "val_own_acc": 0.9574, "val_fill_iou": 0.3557, "minutes": 6.3}
+{"epoch": 7, "loss": 0.7432, "val_outline_ap": 0.472, "val_own_acc": 0.9415, "val_fill_iou": 0.4441, "minutes": 6.3}
+{"epoch": 8, "loss": 0.6827, "val_outline_ap": 0.4369, "val_own_acc": 0.9358, "val_fill_iou": 0.2774, "minutes": 6.3}
+{"epoch": 9, "loss": 0.613, "val_outline_ap": 0.5097, "val_own_acc": 0.9372, "val_fill_iou": 0.4744, "minutes": 6.3}
+{"epoch": 10, "loss": 0.6018, "val_outline_ap": 0.5376, "val_own_acc": 0.9642, "val_fill_iou": 0.4669, "minutes": 6.4}
+{"epoch": 11, "loss": 0.56, "val_outline_ap": 0.5695, "val_own_acc": 0.9541, "val_fill_iou": 0.5965, "minutes": 6.4}
+{"epoch": 12, "loss": 0.5136, "val_outline_ap": 0.6385, "val_own_acc": 0.966, "val_fill_iou": 0.3729, "minutes": 6.4}
+{"epoch": 13, "loss": 0.4964, "val_outline_ap": 0.6159, "val_own_acc": 0.9646, "val_fill_iou": 0.3255, "minutes": 6.3}
+{"epoch": 14, "loss": 0.4708, "val_outline_ap": 0.6139, "val_own_acc": 0.9666, "val_fill_iou": 0.4434, "minutes": 6.3}

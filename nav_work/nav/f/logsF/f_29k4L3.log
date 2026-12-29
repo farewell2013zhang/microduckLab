@@ -1,0 +1,22 @@
+trial 29k4 start 1.52,-0.38,-139
+/dev/disk3s1s1   460Gi    10Gi    48Gi    19%    426k  499M    0%   /
+restarted
+slam: 1 nodes, 0 loop edges of 0 matches, slam us median Some(21.834) max Some(87.0)
+frames       68
+{"map": "29", "q": "29k4", "qspin": null, "spin_frames": [0, 67], "landmarks": 31, "tof_pts": 4167, "n_cands": 18, "t_map_s": 0.0, "t_match_s": 9.0, "truth_map": [3.788, -2.335, 70.9], "nearest_stored_m": 1.33, "fsp_rejected": [], "result": "known", "mcl_init": "3.669,1.418,75.40", "stored": 30, "cam": 2, "second": 0, "f": 0.897, "err_m": 3.755, "err_deg": 4.5, "rivals": []}
+route grid: 200 obstacle cells in clusters of <= 3 cells -> kind 5 (small_k 20)
+route grid: 42 drop cells in clusters of < 4 cells -> SMALL
+robot said reached: 0
+    goal 2: NOT reached, robot said not, true distance 566 cm, 90 s, spins 7, no-route frames 1202
+   3603 (269 s), walked 38.1 m, goals reached 0/3, collision events 0 (0 frames) at t=[], vnav time per frame median 716 us max 6400 us
+  static: min clearance 2.7 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+  MCL            position error mean 428.7 cm  p95 489.7  max 503.6 cm;  heading mean 38.0 p95 84.3 max 92.0 deg
+  MCL time over 10 cm 100.0%, over 20 cm 100.0%
+  honest spread: truth within 2x reported position spread 0% of frames, heading within 2x 34%; spread median 10.6 cm / 9.8 deg
+  lost episodes (> 30 cm for > 5 s): 1; longest stretch over 30 cm 269.4 s
+  stretches over 10 cm: 1
+  /Users/samsung-pc/MicroduckLab/vision-sim/samples/design_054/f_29k4L3_g00.png
+  /Users/samsung-pc/MicroduckLab/vision-sim/samples/design_054/f_29k4L3_g01.png
+  /Users/samsung-pc/MicroduckLab/vision-sim/samples/design_054/f_29k4L3_g02.png
+== step F L3 trial 29k4L3 done

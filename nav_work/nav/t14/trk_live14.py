@@ -1,0 +1,340 @@
+"""t14/trk_live14.py = t13d/trk_live13d.py with t14/trust14 (HLD from env; TRUST_IMPL=py needed for HLD).
+t13d/trk_live13d.py OUT_JSONL: = t13a/trk_live13.py + T13d flags SHW / TRX (t13d/trust13d.py; camera pose to the module),
+TRUST_IMPL=py|rs (rs = vcore trust.rs via vpy.TrustRs, same decisions), VPY_DIR default t13d/vpy_t13d, row field 'x' (T13d events).
+t13a/trk_live13.py OUT_JSONL: = t11/trk_live11.py + T13a flags TRUST / ACQ / SHOLD (t13a/trust13.py, default off = trk_live11;
+VPY_DIR default t13a/vpy_t13a, which has set_force). Rows add 'tr' (trust info) and 'tr_ms'.
+t11/trk_live11.py OUT_JSONL: design 055 T11 = t9/trk_live9.py + appearance cue A1 APP=llr:TAU[:ALPHA:KMIN] (default 0 = off;
+Rust vpy.AppModel = vcore::appear, same decisions as t11/app_g.py): net blobs within the tracker's reach that look like the rest
+of the scene and not like the locked target are removed before the tracker, unless they lie where the target should be.
+VPY_DIR default t11/vpy_t11 (APP off = output-identical to vpy_t9). Original doc follows.
+t9/trk_live9.py OUT_JSONL: design 055 T9 = t8/trk_live8.py (h2, T7s speed path) with two flags, both off by default:
+  F1  FIX=epi:mean:0.1:touch=T[b]  - the epi gate also on blobs touching the lock (tau T; 'b' = only while the lock's box
+       touches the image border), never on the target's own blob (vpy_t9 epi_gate touch / border; vcore epi_gate_t).
+  F2  REAL_AIM=bbox                - the bearing sent to vnav-twin (b_r, what the head centres) is the ray through the centre
+       of the tracker's object-mask box instead of its lock point; when the box touches the left / right image border
+       (x0 <= 1 / x1 >= 358, only one side) the aim column moves REAL_AIM_PULL (0.5) x half the box width further toward
+       that border, so the head turns to pull the box inward. No box -> the lock point as before.
+VPY_DIR default t9/vpy_t9 (flag off = output-identical to vpy_t7s3).
+Original doc of t8/trk_live8.py follows.
+t8/trk_live8.py OUT_JSONL: design 055 T8 = t7o/trk_live.py with the T7s speed path (vpy_t7s3, Rust epi_score on
+the 90x160 history, FAST_NET=1 fast_s.net_call, FAST_FIX=2 vcore epi_gate; output-identical to h2 offline per T7s).
+Original doc: t7o/trk_live.py OUT_JSONL: design 055 T7o - the real tracker LIVE in the twin (sidecar to vnav-twin FOLLOW_REAL=1).
+Per frame the same pipeline as t7h/trk_h.py (net Be7f every 2nd frame with the epi cue history, fix_g FIX, vcore
+NetTracker from t7h/vpy_t7h with the COAST_H env), but on the live head camera (port 7901, own reader) instead of a
+recording. Render time of each frame from the twin's CAM_STAMP_LOG (env, "port sent render sim_t wall"; wall ->
+CLOCK_MONOTONIC with this process's realtime-monotonic offset); the head attitude / odometry from robotd (own
+robot.subscribe, 50 Hz) interpolated at render time + HEAD_LAG_MS (0; T7 sync: -2..+2 ms). Frames are processed in
+order; when more than MAXQ (2) are waiting the older ones are skipped (logged).
+Out per processed frame: UDP datagram to 127.0.0.1:REAL_PORT (7911) for vnav-twin (see follow.rs Real) and a row in
+OUT_JSONL (trk_h fields + timing: recv/out - render ms, skipped, queue). Drop requests from vnav-twin (UDP REAL_BACK
+7912, {"drop": id}) restart the tracker (new vpy.Tracker; the net / epi history kept).
+Hint: the floor point under the bottom of the tracker's object mask (column = its point) when that bottom is > 12 px
+above the image bottom and the ray hits the floor within HINT_MAX (4 m): [d, 0.15 d] (REAL_HINT=0: none)."""
+import sys, os, json, time, math, socket, struct, threading, zlib
+from collections import deque
+import numpy as np, cv2
+sys.path.insert(0, '/Users/samsung-pc/MicroduckLab/nav_work/nav/t7g')
+sys.path.insert(0, '/Users/samsung-pc/MicroduckLab/nav_work/nav/g7')
+sys.path.insert(0, '/Users/samsung-pc/MicroduckLab/vision-sim')
+VD = os.environ.get('VPY_DIR', '/Users/samsung-pc/MicroduckLab/nav_work/nav/t13d/vpy_t13d')
+sys.path.insert(0, VD)
+sys.path.insert(0, '/Users/samsung-pc/MicroduckLab/nav_work/nav/t7s')
+from cam import cam_pose, pix_dir, F as FPX, CX, CY
+import vpy
+assert vpy.__file__.startswith(VD), vpy.__file__
+import torch
+from motion_net import Runner
+import epi_cue as EC
+import fix_g, fast_s
+CH = [None]
+EC.epi_channels = lambda *a, **k: CH[0]
+FAST_FIX = int(os.environ.get('FAST_FIX', '2')); FAST_NET = int(os.environ.get('FAST_NET', '1'))
+NW, NH = 90, 160
+f64 = lambda a: np.ascontiguousarray(a, np.float64)
+torch.set_num_threads(1); cv2.setNumThreads(1)
+vpy.set_threads(int(os.environ.get('VPY_THREADS', '1')))
+
+OUT = sys.argv[1]
+STAMPS = os.environ['CAM_STAMP_LOG']
+FIX = os.environ.get('FIX', 'epi:mean:0.1'); NETN = os.environ.get('NET', 'Be7f')
+REAL_PORT = int(os.environ.get('REAL_PORT', '7911')); REAL_BACK = int(os.environ.get('REAL_BACK', '7912'))
+HEAD_LAG = float(os.environ.get('HEAD_LAG_MS', '0')) * 1e6
+MAXQ = int(os.environ.get('MAXQ', '2')); HINT = os.environ.get('REAL_HINT', '1') == '1'; HINT_MAX = float(os.environ.get('HINT_MAX', '4'))
+W, H = 640, 360
+DUCK = os.path.expanduser('~/.cache/duck-sim')
+mono = lambda: time.clock_gettime_ns(time.CLOCK_MONOTONIC)
+OFF = time.time_ns() - mono()
+
+
+# ---- robotd states
+RS = deque(maxlen=300); RS_lock = threading.Lock()
+def robotd():
+    while True:
+        try:
+            s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM); s.connect(f'{DUCK}/duck-a.sock'); break
+        except OSError:
+            time.sleep(1)
+    s.sendall((json.dumps({"jsonrpc": "2.0", "id": 1, "method": "robot.subscribe", "params": {"hz": 50}}) + '\n').encode())
+    f = s.makefile('rb')
+    for l in f:
+        try: v = json.loads(l)
+        except ValueError: continue
+        if v.get('method') != 'robot.state': continue
+        p = v['params']
+        try:
+            o = p['odom']['position']
+            row = (int(p['t_ns']), float(o[0]), float(o[1]), float(p['odom']['yaw']), float(o[2]), np.array(p['safety']['gravity'], float),
+                   np.array(p['frames']['tof']['pos'], float), np.array(p['frames']['tof']['quat'], float))
+        except (KeyError, TypeError):
+            continue
+        with RS_lock: RS.append(row)
+
+
+def state_at(t):
+    """robotd state interpolated at CLOCK_MONOTONIC t (ns) -> (head dict for cam.py, odom (x, y, yaw), age ms of the newest state)"""
+    with RS_lock: L = list(RS)
+    ts = [r[0] for r in L]
+    k = int(np.searchsorted(ts, t, side='right')) - 1
+    if k < 0: a = b = L[0]; f = 0.0
+    elif k >= len(L) - 1: a = b = L[-1]; f = 0.0
+    else:
+        a, b = L[k], L[k + 1]; f = (t - a[0]) / max(b[0] - a[0], 1)
+    li = lambda x, y: x + f * (y - x)
+    dy = (b[3] - a[3] + math.pi) % (2 * math.pi) - math.pi
+    qb = b[7] if a[7] @ b[7] >= 0 else -b[7]
+    q = li(a[7], qb); q /= np.linalg.norm(q)
+    hd = {'now_quat': q, 'now_grav': li(a[5], b[5]), 'now_h': li(a[4], b[4]), 'tof_pos': li(a[6], b[6])}
+    return hd, (li(a[1], b[1]), li(a[2], b[2]), a[3] + f * dy), (L[-1][0] - t) / 1e6
+
+
+# ---- camera frames
+Q = deque(); Q_cv = threading.Condition(); PORT = [None]
+def recv(sk, k):
+    b = bytearray()
+    while len(b) < k:
+        c = sk.recv(k - len(b))
+        if not c: raise EOFError
+        b += c
+    return bytes(b)
+def camera():
+    sk = None
+    for _ in range(300):
+        try: sk = socket.create_connection(("127.0.0.1", 7901), timeout=30); break
+        except OSError: time.sleep(1)
+    PORT[0] = sk.getsockname()[1]
+    sent = -1; last = None
+    try:
+        while True:
+            fr = recv(sk, struct.unpack("<I", recv(sk, 4))[0]); sent += 1; tm = mono()
+            c = zlib.crc32(fr)
+            if c == last: continue
+            last = c
+            with Q_cv: Q.append((sent, tm, fr)); Q_cv.notify()
+    except (EOFError, OSError, socket.timeout):
+        with Q_cv: Q.append(None); Q_cv.notify()
+
+
+# ---- stamps (render sim time, wall) for this reader's port
+STP = {}; _sf = [None, b'']
+def stamps_poll():
+    if _sf[0] is None:
+        if not os.path.exists(STAMPS): return
+        _sf[0] = open(STAMPS, 'rb')
+    _sf[1] += _sf[0].read()
+    *done, _sf[1] = _sf[1].split(b'\n')
+    for l in done:
+        a = l.split()
+        if len(a) >= 5 and int(a[0]) == PORT[0]:
+            STP[int(a[1])] = (float(a[3]), float(a[4]))
+
+
+threading.Thread(target=robotd, daemon=True).start()
+threading.Thread(target=camera, daemon=True).start()
+tx = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+rx = socket.socket(socket.AF_INET, socket.SOCK_DGRAM); rx.bind(('127.0.0.1', REAL_BACK)); rx.setblocking(False)
+while not RS: time.sleep(0.05)
+
+K = np.array([[FPX, 0, CX], [0, FPX, CY], [0, 0, 1.0]])
+P = np.array([[0, 0, 1.0], [-1, 0, 0], [0, -1, 0]])
+_fa = FIX.split(':'); assert _fa[:3] == ['epi', 'mean', '0.1'], FIX
+TOUCH = float(_fa[3][6:].rstrip('b')) if len(_fa) > 3 else None; BORDER = len(_fa) > 3 and _fa[3].endswith('b')
+AIM = os.environ.get('REAL_AIM', 'point'); PULL = float(os.environ.get('REAL_AIM_PULL', '0.5')); assert AIM in ('point', 'bbox')
+assert FAST_FIX == 2 or TOUCH is None or FAST_FIX == 0
+APPS = os.environ.get('APP', '0'); APP = None if APPS == '0' else vpy.AppModel(APPS)
+sys.path.insert(0, '/Users/samsung-pc/MicroduckLab/nav_work/nav/t13a'); sys.path.insert(0, '/Users/samsung-pc/MicroduckLab/nav_work/nav/t11')
+sys.path.insert(0, '/Users/samsung-pc/MicroduckLab/nav_work/nav/t13d')
+sys.path.insert(0, '/Users/samsung-pc/MicroduckLab/nav_work/nav/t14')
+import trust14 as trust13
+TRS = os.environ.get('TRUST', '0'); SHS = os.environ.get('SHOLD', '0'); ACQS = os.environ.get('ACQ', '0')
+SHW = os.environ.get('SHW', '0'); TRX = os.environ.get('TRX', '0'); TRI = os.environ.get('TRUST_IMPL', 'py')
+KD = (float(K[0, 0]), float(K[0, 2]), float(K[1, 2]))
+
+
+class TrustRsLive:
+    """vpy.TrustRs (vcore trust.rs) behind the trust13d.Trust call shape (APP = the Rust vpy.AppModel)"""
+    def __init__(self):
+        self.r = vpy.TrustRs(TRS, SHS, ACQS, APPS, SHW, TRX, KD); self.xlog = None
+
+    def set_pose(self, Rc, C):
+        self.r.set_pose(np.ascontiguousarray(Rc, np.float64), (float(C[0]), float(C[1]), float(C[2])))
+
+    def pre(self, trk, no, scs, rgb, Hm, fr):
+        self.r.pre(trk, None if no is None else np.ascontiguousarray(no['mask'], np.uint8), None if scs is None else np.ascontiguousarray(scs, np.float32), np.ascontiguousarray(rgb), np.ascontiguousarray(Hm, np.float64))
+        return no
+
+    def post(self, trk, st, u, v, half, no, scs, rgb, fr):
+        st, u, v, half, info = self.r.post(trk, st, u, v, half, None if no is None else np.ascontiguousarray(no['mask'], np.uint8), None if scs is None else np.ascontiguousarray(scs, np.float32), np.ascontiguousarray(rgb), APP)
+        if self.xlog is not None:
+            for e in self.r.events(): self.xlog[e] = self.xlog.get(e, 0) + 1
+        return st, u, v, half, [int(x) if x.isdigit() else x for x in info]
+
+    def learn_ok(self, trk):
+        return self.r.learn_ok()
+
+
+def mk_tr():
+    if TRS == '0' and SHS == '0' and ACQS == '0': return None
+    return trust13.Trust(TRS, SHS, ACQS, APP, APPS, SHW, TRX, KD) if TRI == 'py' else TrustRsLive()
+TR = mk_tr()
+was_track_a = False; prev_path = ''
+net = Runner(NETN); trk = vpy.Tracker(np.ascontiguousarray(K)); FX = fast_s.FixFast(FIX) if FAST_FIX == 1 else fix_g.Fix(FIX)
+assert net.epi
+Kn = K.astype(float).copy(); Kn[:2] *= NW / 360.0
+out = open(OUT, 'w')
+prev = None; nn = 0; pose_prev = None; floor_prev = None; simt_prev = None
+HF, HS, HL = deque(maxlen=EC.LONG_CAP + 1), deque(maxlen=EC.LONG_CAP + 1), deque(maxlen=EC.LONG_CAP + 1)
+seq = 0; lock_id = 0; was_track = False; still_base = 0; nproc = 0; nskip = 0; ndrop = 0
+print('trk_live13d: started', NETN, FIX, 'APP', APPS, 'TRUST', TRS, 'ACQ', ACQS, 'SHOLD', SHS, 'SHW', SHW, 'TRX', TRX, 'impl', TRI, 'touch', TOUCH, BORDER, 'aim', AIM, PULL, 'vpy', vpy.__file__, 'FAST_FIX', FAST_FIX, 'FAST_NET', FAST_NET, 'threads', os.environ.get('VPY_THREADS'), 'port', REAL_PORT, flush=True)
+while True:
+    # drop requests
+    try:
+        while True:
+            m, _ = rx.recvfrom(4096); d = json.loads(m)
+            if d.get('drop') == lock_id and was_track:
+                still_base += trk.drops.get('net_still', 0)
+                trk = vpy.Tracker(np.ascontiguousarray(K)); was_track = False; ndrop += 1; TR = mk_tr()
+                print('drop request: tracker restarted, lock', lock_id, flush=True)
+    except (BlockingIOError, ValueError):
+        pass
+    with Q_cv:
+        while not Q: Q_cv.wait(1.0)
+        skipped = 0
+        while len(Q) > MAXQ and Q[0] is not None:
+            Q.popleft(); skipped += 1
+        item = Q.popleft(); qlen = len(Q)
+    if item is None: break
+    nskip += skipped
+    sent, recv_ns, fr = item
+    t_wait = mono()
+    while sent not in STP and mono() - t_wait < 150e6:
+        stamps_poll()
+        if sent not in STP: time.sleep(0.003)
+    if sent in STP:
+        sim_t, wall = STP.pop(sent); render_ns = int(wall * 1e9 - OFF); stamped = True
+    else:
+        sim_t, render_ns, stamped = None, recv_ns - 50_000_000, False
+    tq = render_ns + HEAD_LAG
+    t_wait = mono()
+    while RS[-1][0] < tq and mono() - t_wait < 60e6: time.sleep(0.002)
+    hd, od, age = state_at(tq)
+    C, Rwc = cam_pose(hd, od[0], od[1], od[2], now=True)
+    Rc = Rwc @ P
+    gap = pose_prev is None or simt_prev is None or sim_t is None or sim_t - simt_prev > 0.2
+    if gap: rel, stp = np.eye(3), np.zeros(3)
+    else:
+        R0, C0 = pose_prev; rel = Rc.T @ R0; stp = Rc.T @ (C0 - C)
+    normal = Rc.T @ np.array([0, 0, -1.0]); height = float(C[2])
+    rgb = cv2.rotate(cv2.cvtColor(np.frombuffer(fr, np.uint8).reshape(H, W, 2), cv2.COLOR_YUV2RGB_UYVY), cv2.ROTATE_90_CLOCKWISE)
+    t_proc = mono()
+    small = cv2.resize(rgb, (NW, NH), interpolation=cv2.INTER_AREA)
+    HF.append(small); HS.append(None if gap else (rel, stp)); HL.append((normal, height))
+    no = None; tn = 0.0; scs = None
+    if prev is not None and nn % 2 == 0:
+        t0 = time.perf_counter(); past = mid = None
+        if len(HF) >= 3 and HS[-1] is not None:
+            _pv, _R1, _t1, _n1, _h1, past, mid = EC.history_pairs(list(HF), list(HS), list(HL))
+        cvq = lambda q: None if q is None else (q[0], f64(q[1]), f64(q[2]), f64(q[3]), float(q[4]))
+        s_, c1_ = vpy.epi_score(HF[-1], HF[-2], f64(rel), f64(stp), f64(floor_prev[0]), float(floor_prev[1]), f64(Kn), cvq(past), cvq(mid))
+        ep = np.stack([np.log1p(s_) / 4, np.log1p(c1_) / 4], -1).astype(np.float32); CH[0] = ep
+        if FAST_NET:
+            no = fast_s.net_call(net, vpy, rgb, prev, HF[-1], HF[-2], rel, stp, floor_prev[0], floor_prev[1], K, ep)
+        else:
+            no = net(rgb, prev, rel, stp, floor_prev[0], floor_prev[1], K, None, None)
+        tn = (time.perf_counter() - t0) * 1000
+        if FAST_FIX == 2:
+            scs = (np.expm1(ep[..., 0] * 4.0) * np.minimum(np.expm1(ep[..., 1] * 4.0), 1.0)).astype(np.float32)
+            mm, _nb, _nd = (trk.epi_gate(np.ascontiguousarray(no['mask'], np.uint8), np.ascontiguousarray(scs), 0.1) if TOUCH is None else trk.epi_gate(np.ascontiguousarray(no['mask'], np.uint8), np.ascontiguousarray(scs), 0.1, TOUCH, BORDER))
+            no = dict(no); no['mask'] = mm
+        else:
+            no = FX(no, ep, trk)
+    nn += 1
+    Hm = K @ (rel + np.outer(stp, normal) / max(height, 1e-6)) @ np.linalg.inv(K)
+    app_info = None; app_learn = None; t_a = time.perf_counter()
+    if APP is not None and no is not None and trk.tracking:
+        mm, nj, nd = APP.gate(np.ascontiguousarray(no['mask'], np.uint8), np.ascontiguousarray(rgb), trk.object_mask, np.ascontiguousarray(Hm), float(trk.half), trk.vel)
+        no = dict(no); no['mask'] = mm; app_info = [nj, nd]
+    ta = (time.perf_counter() - t_a) * 1000
+    t_t = time.perf_counter(); trs = None
+    if TR is not None:
+        TR.set_pose(Rc, C); TR.xlog = {}
+        no = TR.pre(trk, no, scs, rgb, Hm, None)
+    ttr = (time.perf_counter() - t_t) * 1000
+    rn = None
+    if no is not None:
+        rn = {'mask': np.ascontiguousarray(no['mask'], np.uint8), 'light': np.ascontiguousarray(no['light'], np.float32),
+              'q_lo': np.ascontiguousarray(no['q_lo'], np.float32), 'light_lo': np.ascontiguousarray(no['light_lo'], np.float32)}
+    t0 = time.perf_counter()
+    st, u, v, sc, half = trk.update(np.ascontiguousarray(rgb), np.ascontiguousarray(Hm), (float(-normal[0]), float(-normal[1])), rn)
+    tr = (time.perf_counter() - t0) * 1000
+    if TR is not None:
+        t_t = time.perf_counter()
+        st, u, v, half, trs = TR.post(trk, st, u, v, half, no, scs, rgb, None)
+        ttr += (time.perf_counter() - t_t) * 1000
+    track = st == 'track'
+    if track and not was_track: lock_id += 1
+    was_track = track
+    om = trk.object_mask; bb = None
+    if APP is not None and no is not None:
+        t_a = time.perf_counter()
+        nl_ = track and (not was_track_a or trk.lock_path != prev_path)
+        if TR is not None and track and not TR.learn_ok(trk):
+            app_learn = 'untrusted'
+            if nl_: APP.learn(np.ascontiguousarray(rgb), None, False, False)
+        else:
+            app_learn = APP.learn(np.ascontiguousarray(rgb), om if track else None, nl_, int(trk.misses) == 0)
+        ta += (time.perf_counter() - t_a) * 1000
+    was_track_a = track; prev_path = trk.lock_path if track else ''
+    if track and om is not None and om.any():
+        ys, xs = np.nonzero(om); bb = [int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())]
+    b_r = None; hint = None; inimg = False; ua = None
+    if track:
+        C0_, R0_ = cam_pose(hd, 0.0, 0.0, 0.0, now=True)
+        ua, va = u, v
+        if AIM == 'bbox' and bb is not None:
+            ua, va = 0.5 * (bb[0] + bb[2]), 0.5 * (bb[1] + bb[3]); hw = 0.5 * (bb[2] - bb[0])
+            cl, cr = bb[0] <= 1, bb[2] >= 358
+            if cl and not cr: ua -= PULL * hw
+            elif cr and not cl: ua += PULL * hw
+        d = pix_dir(R0_, np.array([ua]), np.array([va]))[0]; b_r = float(math.atan2(d[1], d[0]))
+        inimg = bool(0 <= u < 360 and 0 <= v < 640)
+        if HINT and bb is not None and bb[3] < 640 - 12:
+            db = pix_dir(R0_, np.array([float(np.clip(u, bb[0], bb[2]))]), np.array([float(bb[3])]))[0]
+            if db[2] < -0.02:
+                Pf = C0_ + db * (C0_[2] / -db[2]); dd = float(np.hypot(Pf[0], Pf[1]))
+                if dd < HINT_MAX: hint = [round(dd, 3), round(0.15 * dd, 3)]
+    out_ns = mono(); seq += 1
+    still_n = still_base + trk.drops.get('net_still', 0)
+    msg = {'seq': seq, 'render_ns': render_ns, 'recv_ns': recv_ns, 'out_ns': out_ns, 'track': track, 'b_r': b_r, 'yaw_r': float(od[2]),
+           'hint': hint, 'id': lock_id, 'still_n': still_n, 'inimg': inimg}
+    tx.sendto(json.dumps(msg).encode(), ('127.0.0.1', REAL_PORT))
+    out.write(json.dumps({'seq': seq, 'sent': sent, 'sim_t': sim_t, 'stamped': stamped, 'st': st, 'u': u, 'v': v, 'half': half, 'score': sc,
+                          'misses': int(trk.misses), 'still': int(trk.still_frames), 'ntg': int(len(trk.tg_pts)), 'bb': bb, 'net': no is not None,
+                          'rs_ms': round(tr + ta + ttr, 2), 'app_ms': round(ta, 2), 'tr_ms': round(ttr, 2), 'tr': trs, 'x': (TR.xlog or None) if TR is not None else None, 'app': app_info, 'al': app_learn, 'net_ms': round(tn, 1), 'path': trk.lock_path, 'fx': None if FAST_FIX == 2 else FX.last, 'id': lock_id, 'b_r': b_r, 'hint': hint,
+                          'yaw_r': float(od[2]), 'aim_u': ua, 'recv_ms': round((recv_ns - render_ns) / 1e6, 1), 'start_ms': round((t_proc - render_ns) / 1e6, 1),
+                          'out_ms': round((out_ns - render_ns) / 1e6, 1), 'state_age_ms': round(age, 1), 'skipped': skipped, 'q': qlen,
+                          'drops': trk.drops}) + '\n')
+    prev = rgb; pose_prev = (Rc, C); floor_prev = (normal, height); simt_prev = sim_t
+    nproc += 1
+    if nproc % 300 == 0: out.flush(); print(nproc, 'frames, skipped', nskip, st, flush=True)
+out.close()
+print('trk_live done: processed', nproc, 'skipped', nskip, 'drop requests', ndrop)

@@ -1,0 +1,82 @@
+== round t
+t7t_l_s9.trk_aligned_H_tA1.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 19.0/18.2/28.4 h 24.3/18.4/53.4 fix 2.7/2.6/5.8 netpre 1.0/0.9/1.5 netpost 5.5/4.5/10.9 small 0.1/0.1/0.2 total 52.5/45.7/91.7
+t7t_l_s9.trk_aligned_H_tA2.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 18.8/18.2/30.1 h 23.9/18.2/54.2 fix 2.9/2.5/5.9 netpre 1.0/1.0/1.5 netpost 5.6/4.6/11.8 small 0.2/0.1/0.2 total 52.3/45.7/89.4
+t7t_l_s9.trk_aligned_H_tB1.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 14.2/12.7/24.2 h 23.0/17.0/53.1 fix 3.0/2.7/6.5 netpre 1.1/1.0/1.6 netpost 6.2/4.9/11.8 small 0.2/0.1/0.2 total 47.5/39.7/87.8
+   h stages per frame mean (pre, camera, cands, target, refill): [0.86 4.3  2.36 3.01 0.46]
+t7t_l_s9.trk_aligned_H_tB2.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 13.3/12.8/21.0 h 22.0/16.6/52.0 fix 3.0/2.8/6.4 netpre 1.0/0.9/1.5 netpost 5.9/4.8/11.9 small 0.2/0.1/0.2 total 45.2/38.7/85.2
+   h stages per frame mean (pre, camera, cands, target, refill): [0.8  4.29 2.23 2.78 0.39]
+t7t_l_s9.trk_aligned_H_tC1.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 14.6/12.6/23.6 h 25.2/16.7/54.2 fix 3.1/2.7/7.0 netpre 0.8/0.7/1.3 netpost 3.9/2.8/6.5 small 0.2/0.1/0.3 total 47.6/36.9/80.9
+   h stages per frame mean (pre, camera, cands, target, refill): [0.92 4.43 2.64 3.25 0.79]
+t7t_l_s9.trk_aligned_H_tC2.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 12.6/12.1/18.5 h 21.4/15.4/54.3 fix 2.6/2.6/5.9 netpre 0.7/0.6/0.8 netpost 2.9/2.4/5.3 small 0.2/0.1/0.2 total 40.3/33.4/77.3
+   h stages per frame mean (pre, camera, cands, target, refill): [0.78 4.19 2.17 2.74 0.38]
+t7t_l_s9.trk_aligned_H_tC3.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 23.9/20.0/38.9 h 34.5/28.7/87.2 fix 4.8/3.9/11.2 netpre 1.2/0.9/2.6 netpost 5.4/4.2/11.9 small 0.3/0.2/0.7 total 69.8/62.4/134.8
+   h stages per frame mean (pre, camera, cands, target, refill): [1.4  6.71 3.31 4.39 0.68]
+t7t_l_s9.trk_aligned_H_tD3.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 21.0/18.9/35.8 h 34.1/26.9/76.1 fix 6.3/3.8/12.5 netpre 1.2/0.9/2.8 netpost 5.2/3.9/12.5 small 0.3/0.2/0.7 total 67.9/58.2/130.8
+   h stages per frame mean (pre, camera, cands, target, refill): [1.34 6.35 3.5  4.33 0.74]
+== round f
+t7r_l_s8.trk_aligned_H_fA1_t7r_l_s8.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 32.8/32.6/46.2 h 35.9/33.5/64.5 fix 2.5/1.3/6.9 netpre 1.5/1.5/2.2 netpost 6.4/5.4/12.6 small 0.2/0.2/0.3 total 79.1/76.9/121.5
+t7r_l_s8.trk_aligned_H_fA2_t7r_l_s8.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 22.6/19.7/38.3 h 27.5/22.0/47.9 fix 1.8/1.1/5.0 netpre 1.5/1.1/2.2 netpost 5.1/3.8/9.0 small 0.3/0.1/0.3 total 58.5/51.1/93.3
+t7r_l_s8.trk_aligned_H_fC1_t7r_l_s8.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 19.6/13.7/31.2 h 29.0/20.0/58.4 fix 4.1/0.8/5.9 netpre 1.3/0.7/1.8 netpost 3.2/2.3/7.0 small 0.2/0.1/0.4 total 57.2/39.2/108.0
+   h stages per frame mean (pre, camera, cands, target, refill): [1.32 7.81 1.32 2.4  0.69]
+t7r_l_s8.trk_aligned_H_fC2_t7r_l_s8.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 14.1/12.7/18.9 h 23.6/18.5/40.0 fix 1.9/0.7/4.7 netpre 0.8/0.7/1.1 netpost 3.4/2.1/5.0 small 0.2/0.1/0.2 total 43.7/35.5/62.6
+   h stages per frame mean (pre, camera, cands, target, refill): [0.95 6.95 0.72 2.04 0.59]
+t7t_l_s9.trk_aligned_H_fA1_t7t_l_s9.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 26.7/22.6/44.8 h 42.5/26.9/76.0 fix 4.5/3.6/11.1 netpre 6.8/1.2/3.3 netpost 8.8/6.5/20.4 small 0.2/0.2/0.4 total 89.2/65.5/140.6
+t7t_l_s9.trk_aligned_H_fA2_t7t_l_s9.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 27.8/20.9/41.4 h 33.8/24.0/70.3 fix 4.1/3.4/10.0 netpre 1.6/1.1/2.3 netpost 8.4/6.1/18.1 small 0.2/0.1/0.3 total 75.7/59.9/132.6
+t7t_l_s9.trk_aligned_H_fC1_t7t_l_s9.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 21.8/22.4/29.5 h 35.8/27.9/82.5 fix 4.5/4.9/10.2 netpre 1.1/1.1/1.4 netpost 4.7/4.2/8.5 small 0.3/0.3/0.3 total 67.8/61.2/121.6
+   h stages per frame mean (pre, camera, cands, target, refill): [1.34 6.75 3.83 4.61 0.65]
+t7t_l_s9.trk_aligned_H_fC2_t7t_l_s9.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 19.4/18.2/30.7 h 32.6/25.2/76.3 fix 4.4/4.2/10.5 netpre 1.1/0.8/1.6 netpost 4.7/4.0/9.1 small 0.2/0.2/0.4 total 62.2/56.8/111.4
+   h stages per frame mean (pre, camera, cands, target, refill): [1.23 6.04 3.7  4.11 0.56]
+== round g
+   CPU time (thread_time): epi 31.2/32.7/39.2 h 34.6/32.3/56.1 fix 2.2/1.1/6.2 epi+h+fix 67.9/66.8/92.0
+t7r_l_s8.trk_aligned_H_gA1_t7r_l_s8.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 32.0/33.0/39.5 h 35.8/33.0/59.3 fix 2.3/1.1/6.2 netpre 1.4/1.4/1.8 netpost 5.7/5.0/10.2 small 0.2/0.2/0.3 total 77.2/74.1/106.9
+   CPU time (thread_time): epi 31.4/32.7/38.9 h 34.8/32.6/55.5 fix 2.3/1.1/6.4 epi+h+fix 68.5/67.3/93.6
+t7r_l_s8.trk_aligned_H_gA2_t7r_l_s8.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 31.9/32.9/39.2 h 35.7/32.7/57.8 fix 2.3/1.1/6.5 netpre 1.5/1.5/1.8 netpost 5.8/5.1/11.0 small 0.2/0.2/0.3 total 77.2/74.5/106.7
+   CPU time (thread_time): epi 21.0/21.9/26.5 h 29.5/27.3/51.7 fix 1.4/1.1/2.6 epi+h+fix 51.9/50.6/73.5
+t7r_l_s8.trk_aligned_H_gE1_t7r_l_s8.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 21.2/22.0/26.6 h 29.7/27.5/51.7 fix 1.4/1.1/2.6 netpre 1.0/1.1/1.2 netpost 3.2/3.0/5.3 small 0.2/0.2/0.3 total 56.5/54.9/80.0
+   h stages per frame mean (pre, camera, cands, target, refill): [1.21 8.38 1.03 2.95 0.87]
+   CPU time (thread_time): epi 20.9/22.0/27.0 h 29.1/26.9/51.2 fix 1.4/1.1/2.6 epi+h+fix 51.3/50.1/73.0
+t7r_l_s8.trk_aligned_H_gE2_t7r_l_s8.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 21.0/22.1/27.0 h 29.6/27.2/53.2 fix 1.4/1.1/2.6 netpre 1.0/1.1/1.2 netpost 3.1/3.0/4.8 small 0.2/0.2/0.3 total 56.1/54.2/79.9
+   h stages per frame mean (pre, camera, cands, target, refill): [1.23 8.36 1.03 2.93 0.84]
+   CPU time (thread_time): epi 20.3/18.9/37.6 h 25.6/19.5/57.6 fix 2.9/2.8/6.3 epi+h+fix 48.8/40.5/87.2
+t7t_l_s9.trk_aligned_H_gA1_t7t_l_s9.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 25.9/20.0/42.3 h 30.8/21.9/66.4 fix 3.5/2.9/7.8 netpre 1.3/1.1/2.3 netpost 7.1/5.7/13.4 small 0.2/0.1/0.3 total 68.6/56.2/122.3
+   CPU time (thread_time): epi 32.0/33.4/39.6 h 38.7/31.4/87.3 fix 4.2/4.4/8.9 epi+h+fix 74.9/69.7/125.4
+t7t_l_s9.trk_aligned_H_gA2_t7t_l_s9.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 32.4/33.5/39.9 h 39.9/31.5/87.7 fix 4.2/4.4/9.2 netpre 1.5/1.4/1.8 netpost 8.6/7.5/17.5 small 0.2/0.2/0.3 total 86.7/78.6/145.4
+   CPU time (thread_time): epi 18.8/19.8/26.8 h 29.2/24.5/62.7 fix 1.7/1.5/3.2 epi+h+fix 49.8/48.0/86.0
+t7t_l_s9.trk_aligned_H_gE1_t7t_l_s9.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 21.6/22.0/28.7 h 33.3/26.3/75.3 fix 1.9/1.6/3.6 netpre 1.1/1.1/1.5 netpost 5.3/3.8/8.6 small 0.3/0.2/0.4 total 63.3/57.0/110.9
+   h stages per frame mean (pre, camera, cands, target, refill): [1.24 6.58 3.38 4.31 0.6 ]
+   CPU time (thread_time): epi 21.5/22.3/27.5 h 33.5/26.0/84.3 fix 1.9/1.9/3.6 epi+h+fix 56.9/51.3/104.2
+t7t_l_s9.trk_aligned_H_gE2_t7t_l_s9.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 22.1/22.6/27.8 h 34.7/26.3/87.7 fix 2.0/1.9/3.6 netpre 1.1/1.1/1.3 netpost 4.5/4.0/8.4 small 0.2/0.2/0.3 total 64.3/56.5/120.6
+   h stages per frame mean (pre, camera, cands, target, refill): [1.27 6.81 3.58 4.52 0.63]
+== round h
+   CPU time (thread_time): epi 26.4/23.9/39.8 h 29.3/28.1/48.6 fix 2.0/1.1/5.6 epi+h+fix 57.7/60.1/84.6
+t7r_l_s8.trk_aligned_H_hA1_t7r_l_s8.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 29.5/26.4/40.7 h 32.6/29.1/53.1 fix 2.1/1.1/6.0 netpre 1.3/1.4/1.9 netpost 5.2/4.8/10.4 small 0.2/0.2/0.3 total 70.7/68.6/101.7
+   CPU time (thread_time): epi 23.4/20.1/38.3 h 26.9/24.3/44.6 fix 1.9/1.1/5.2 epi+h+fix 52.2/49.8/76.4
+t7r_l_s8.trk_aligned_H_hA2_t7r_l_s8.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 25.8/22.6/41.6 h 30.8/26.9/53.9 fix 2.3/1.1/6.1 netpre 1.3/1.2/1.9 netpost 5.3/4.5/11.1 small 0.2/0.2/0.3 total 65.5/62.6/101.2
+   CPU time (thread_time): epi 18.8/18.9/27.4 h 25.3/23.9/43.7 fix 1.3/1.1/2.5 epi+h+fix 45.4/46.1/64.4
+t7r_l_s8.trk_aligned_H_hF1_t7r_l_s8.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 20.5/20.3/29.1 h 28.0/25.0/50.0 fix 1.5/1.1/2.8 netpre 1.1/1.1/1.4 netpost 3.2/3.0/5.4 small 0.2/0.2/0.3 total 54.3/53.1/83.2
+   h stages per frame mean (pre, camera, cands, target, refill): [1.27 7.35 1.04 2.95 0.83]
+   CPU time (thread_time): epi 14.5/13.2/24.4 h 20.6/17.4/40.0 fix 1.1/1.0/2.4 epi+h+fix 36.2/30.6/58.2
+t7r_l_s8.trk_aligned_H_hF2_t7r_l_s8.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 17.5/14.3/30.9 h 23.8/19.9/45.4 fix 1.2/1.0/2.6 netpre 1.7/0.7/1.4 netpost 3.0/2.5/6.5 small 0.2/0.1/0.3 total 47.2/41.8/77.5
+   h stages per frame mean (pre, camera, cands, target, refill): [1.06 6.29 0.88 2.44 0.7 ]
+   CPU time (thread_time): epi 10.0/9.1/18.1 h 12.7/10.5/25.5 fix 1.0/0.9/2.1 epi+h+fix 23.7/20.4/40.0
+t7r_l_s8.trk_aligned_H_hT1_t7r_l_s8.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 12.3/9.7/22.9 h 19.7/15.0/37.0 fix 1.5/0.9/2.3 netpre 0.8/0.7/1.3 netpost 3.1/2.4/6.0 small 0.2/0.1/0.3 total 37.4/29.9/66.2
+   h stages per frame mean (pre, camera, cands, target, refill): [0.99 4.77 0.87 2.04 0.66]
+   CPU time (thread_time): epi 8.5/8.8/10.5 h 11.2/9.5/21.9 fix 0.9/0.8/1.8 epi+h+fix 20.6/18.9/34.7
+t7r_l_s8.trk_aligned_H_hT2_t7r_l_s8.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 11.0/9.1/20.9 h 19.9/13.3/37.8 fix 1.1/0.8/2.1 netpre 0.7/0.6/1.1 netpost 3.3/2.1/4.9 small 0.2/0.1/0.3 total 35.9/26.2/63.5
+   h stages per frame mean (pre, camera, cands, target, refill): [0.93 4.13 0.95 2.6  0.78]
+   CPU time (thread_time): epi 20.8/19.4/36.7 h 25.9/21.5/56.6 fix 3.1/3.0/6.8 epi+h+fix 49.8/42.7/82.7
+t7t_l_s9.trk_aligned_H_hA1_t7t_l_s9.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 27.3/20.6/39.6 h 35.3/24.5/69.3 fix 4.9/3.2/8.6 netpre 1.3/1.1/1.9 netpost 7.4/6.0/16.6 small 0.2/0.1/0.3 total 76.2/58.6/124.9
+   CPU time (thread_time): epi 21.8/18.6/40.3 h 27.4/23.5/53.4 fix 3.0/2.9/6.5 epi+h+fix 52.2/44.5/81.5
+t7t_l_s9.trk_aligned_H_hA2_t7t_l_s9.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 29.1/20.5/44.6 h 34.5/27.4/80.2 fix 3.6/2.9/8.4 netpre 1.3/1.1/2.2 netpost 7.2/5.6/15.7 small 0.2/0.1/0.3 total 75.6/62.4/131.8
+   CPU time (thread_time): epi 16.9/14.8/27.5 h 24.9/20.8/60.3 fix 1.5/1.2/3.1 epi+h+fix 43.4/40.9/78.9
+t7t_l_s9.trk_aligned_H_hF1_t7t_l_s9.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 19.4/17.9/29.6 h 28.6/22.2/69.3 fix 1.7/1.4/3.5 netpre 1.0/0.8/1.4 netpost 4.1/3.3/8.8 small 0.2/0.2/0.3 total 54.8/50.1/103.3
+   h stages per frame mean (pre, camera, cands, target, refill): [1.12 5.16 2.97 3.95 0.56]
+   CPU time (thread_time): epi 17.0/14.9/26.8 h 26.2/20.0/63.4 fix 1.7/1.4/3.4 epi+h+fix 44.9/40.1/81.6
+t7t_l_s9.trk_aligned_H_hF2_t7t_l_s9.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 21.7/17.7/31.1 h 32.3/22.7/88.1 fix 2.0/1.6/4.3 netpre 1.0/0.9/1.6 netpost 4.6/3.7/9.7 small 2.0/0.2/0.4 total 61.7/51.2/127.1
+   h stages per frame mean (pre, camera, cands, target, refill): [1.38 5.48 3.7  4.2  0.62]
+   CPU time (thread_time): epi 8.6/8.9/10.7 h 14.4/9.3/41.5 fix 1.2/1.1/2.3 epi+h+fix 24.3/19.4/51.4
+t7t_l_s9.trk_aligned_H_hT1_t7t_l_s9.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 10.9/9.1/17.1 h 19.4/12.9/50.3 fix 1.3/1.1/2.7 netpre 1.3/0.6/1.2 netpost 3.1/2.7/6.0 small 0.2/0.1/0.3 total 36.0/26.8/72.6
+   h stages per frame mean (pre, camera, cands, target, refill): [0.87 2.9  2.61 2.37 0.44]
+   CPU time (thread_time): epi 8.6/9.0/10.5 h 14.3/9.7/40.7 fix 1.2/1.1/2.4 epi+h+fix 24.1/20.2/50.1
+t7t_l_s9.trk_aligned_H_hT2_t7t_l_s9.jsonl pairs 599 (mean/p50/p95 ms per 2 frames) epi 12.3/10.2/23.3 h 23.6/15.7/60.4 fix 1.6/1.2/3.7 netpre 0.8/0.7/1.4 netpost 5.3/3.1/8.3 small 0.2/0.1/0.3 total 43.5/33.4/84.8
+   h stages per frame mean (pre, camera, cands, target, refill): [1.01 3.88 3.02 2.84 0.45]

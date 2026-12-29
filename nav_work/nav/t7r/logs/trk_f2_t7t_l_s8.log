@@ -1,0 +1,13 @@
+Q {'S_HI': 6.0, 'C_MIN': 2.0, 'NPIX': 6, 'PROB_PX': 8.0, 'PROB_ROT': 0.15, 'TENT': 1} FU {'MAXM': 6, 'VRES_SAME': 1, 'VMAX': 20.0, 'SWAP_N': 2} COAST_H 1
+0 search None mism 0
+1000 search None mism 0
+2000 search None mism 0
+3000 search None mism 0
+4000 search None mism 0
+5000 search None mism 0
+6000 track h mism 0
+7000 track p mism 0
+8000 search None mism 0
+9000 search None mism 0
+10000 search None mism 0
+done mism 0

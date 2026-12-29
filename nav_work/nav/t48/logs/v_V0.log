@@ -1,0 +1,7 @@
+== V0   (279 ms/frame)
+MISS: detected 0/38; false-frame windows 0; still-target frames 0
+FOUND: detected 10/16; false-frame windows 0; still-target frames 0
+NEG: windows with false frames 0/55; still-target frames 0; bad: []
+CLIP 2612-2678: labelled [2639]..[2674] n36 hits 36 false [] still [] iou_med 0.789
+CLIP 7278-7353: labelled []..[] n0 hits 0 false [] still [] iou_med 0.000
+IoU median (MISS+FOUND hit frames) 0.803 n 147

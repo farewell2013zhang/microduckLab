@@ -1,0 +1,10 @@
+VAR V1+V3 PS3 {'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'V1': 1, 'V1U': 1, 'V1A': 1} CP flags {'V2': 0, 'V2TS': 0.01, 'V2ROT': 0.45, 'V3': 1, 'V3F': 0.12, 'V3ROT': 0.145, 'V3REL': 0.12, 'V3LOW': 1, 'EB': 7, 'OWNT': 20, 'OWNC': 6, 'OWNW': 0.5}
+chunk t42v_l_s233 9553-9926 frames 374 objects 4 ms/frame 1006
+chunk t54b_l_s271 5215-5581 frames 367 objects 5 ms/frame 963
+chunk t42v_l_s217 8641-8936 frames 296 objects 2 ms/frame 938
+chunk t54b_l_s271 8742-8949 frames 208 objects 2 ms/frame 966
+chunk t54a_l_s270 6821-7016 frames 196 objects 2 ms/frame 1041
+chunk t54b_l_s271 1439-1623 frames 185 objects 1 ms/frame 903
+chunk t42v_l_s233 7158-7276 frames 119 objects 1 ms/frame 926
+chunk t42v_l_s233 10302-10388 frames 87 objects 2 ms/frame 1043
+WORKER DONE 0

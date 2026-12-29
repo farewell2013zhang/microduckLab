@@ -1,0 +1,10 @@
+strict bodies 7, objects 1: [(2645, 2653, 7)]
+object 0: seeds 2645-2653 anchor 2649 track 2635-2674 onset 171.21999999999989  stop None -> segment 2635-2674
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t47/dev47b.py", line 7, in <module>
+    res,B=SG.run(clip,fr,'dev/Fc'); out[name]=(fr,res)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t47/seg47.py", line 99, in run
+    hinge={r: (h['t0'], round(h['dstill'], 1), round(h['z'], 1)) for r, h in hl.items()}, still=stl)
+                                                                             ^^
+NameError: name 'hl' is not defined. Did you mean: 'bl'?

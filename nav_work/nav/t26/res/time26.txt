@@ -1,0 +1,3 @@
+BENCH sf06  ms/frame mean 6.87 p50 7.50 p90 8.76
+BENCH pc    ms/frame mean 7.57 p50 6.12 p90 10.68
+BENCH tile  ms/frame mean 5.51 p50 5.72 p90 7.41

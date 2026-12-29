@@ -1,0 +1,16 @@
+trial 9k4 start -2.98,1.59,-154
+/dev/disk3s1s1   460Gi    10Gi    41Gi    21%    426k  428M    0%   /
+restarted
+slam: 1 nodes, 0 loop edges of 0 matches, slam us median Some(17.916) max Some(109.291)
+frames       68
+{"map": "9", "q": "9k4", "qspin": null, "spin_frames": [0, 67], "landmarks": 50, "tof_pts": 4303, "n_cands": 19, "t_map_s": 0.0, "t_match_s": 9.7, "truth_map": [-2.265, 2.875, 71.7], "nearest_stored_m": 0.63, "result": "known", "mcl_init": "-2.216,2.833,67.05", "stored": 29, "cam": 3, "second": 1, "f": 0.92, "err_m": 0.064, "err_deg": -4.7, "rivals": []}
+route grid: 72 obstacle cells in clusters of <= 3 cells -> kind 5 (small_k 20)
+route grid: 0 drop cells in clusters of < 4 cells -> SMALL
+robot said reached: 2
+  MCL            position error mean   6.1 cm  p95   9.9  max  14.7 cm;  heading mean  1.7 p95  4.5 max 15.4 deg
+  MCL time over 10 cm 4.6%, over 20 cm 0.0%
+  honest spread: truth within 2x reported position spread 98% of frames, heading within 2x 99%; spread median 4.8 cm / 3.4 deg
+  lost episodes (> 30 cm for > 5 s): 0; longest stretch over 30 cm 0.0 s
+  stretches over 10 cm: 13
+  /Users/samsung-pc/MicroduckLab/vision-sim/samples/design_054/f_9k4_g00.png
+== step F trial 9k4 done

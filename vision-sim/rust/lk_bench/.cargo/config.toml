@@ -1,0 +1,4 @@
+# the robot (RK3566: 4x Cortex-A55, aarch64 Linux): a static binary, linked by Rust's own lld (no cross toolchain)
+[target.aarch64-unknown-linux-musl]
+linker = "rust-lld"
+rustflags = ["-C", "target-cpu=cortex-a55"]

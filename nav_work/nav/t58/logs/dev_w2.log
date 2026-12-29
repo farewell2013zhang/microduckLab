@@ -1,0 +1,8 @@
+VAR V1w+W2 PS3 {'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'V1': 1, 'V1U': 0, 'V1A': 1, 'W1': 0, 'W1DBG': 0} CP flags {'W2': 1, 'W1MIN': 0, 'V2': 0, 'V2TS': 0.01, 'V2ROT': 0.45, 'V3': 0, 'V3F': 0.12, 'V3ROT': 0.145, 'V3REL': 0.12, 'V3LOW': 1, 'EB': 7, 'OWNT': 20, 'OWNC': 6, 'OWNW': 0.5}
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+chunk t54a_l_s270 5567-5902 frames 336 objects 0 ms/frame 759
+WORKER DONE 0
+WORKER DONE 1

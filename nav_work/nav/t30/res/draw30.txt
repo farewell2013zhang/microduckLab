@@ -1,0 +1,4 @@
+total loss frames 63 runs 20
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t30/draw/m5a3_kept3loss_6fr_t9b_l_s42_f7030.jpg m5a3: acquire net@36,513 tr None dr None | c3m3: track net@36,513 tr [4, 2, 1]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t30/draw/m5a3_kept3loss_6fr_t9b_l_s37_f674.jpg m5a3: acquire net@100,221 tr None dr None | c3m3: track net@100,221 tr [4, 2, 1]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t30/draw/m5a3_kept3loss_5fr_t9b_l_s39_f7282.jpg m5a3: acquire net@155,325 tr None dr None | c3m3: track net@155,325 tr [13, 4, 1]

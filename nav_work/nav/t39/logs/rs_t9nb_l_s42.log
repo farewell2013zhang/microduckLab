@@ -1,0 +1,7 @@
+t9nb_l_s42 frames 10370 exact 7976 reads 8244
+t9nb_l_s42 frames 10370 exact 0 reads 8244
+t9nb_l_s42 M vs diag(1,-1,-1) deg 179.79
+  truth: step err vs truth deg fast med 0.000 p90 0.000 rel 0.000 | resid px fast: exact med 0.46 p90 1.13, between reads med 0.95 p90 3.03
+  real : step err vs truth deg fast med 0.314 p90 0.623 rel 0.071 | resid px fast: exact med 0.58 p90 1.47, between reads med 1.03 p90 3.07
+  rb   : step err vs truth deg fast med 0.771 p90 2.314 rel 0.190 | resid px fast: exact med 0.95 p90 3.77, between reads med 1.06 p90 3.91
+  pairs 1706 fast 1364

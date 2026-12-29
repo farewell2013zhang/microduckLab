@@ -1,0 +1,4 @@
+WARNING: ARB_clip_control unavailable while mjDEPTH_ZEROFAR requested, depth accuracy will be limited
+
+t54a_l_s270 0/11 1s
+DONE t54a_l_s270 11 frames 4s -> scr/tr_t54a_l_s270.npz

@@ -1,0 +1,12 @@
+t54a_l_s270 {'reads': 8447, 'hy_match': 0.9738368651592282, 'r_step_deg_p50_p99': [0.0, 3.898], 'pos_off_step_mm_p50_p99': [0.71, 15.24], 'r_abs_deg_p50': 0.0, 'gaps': 2057, 'filled_states': 1330}
+t54a_l_s270 setup check: frames differing from stored 0 / 30
+t54a_l_s270 frames 10633 re-rendered 2656 mask changed 568 {'reads': 8447, 'hy_match': 0.9738368651592282, 'r_step_deg_p50_p99': [0.0, 3.898], 'pos_off_step_mm_p50_p99': [0.71, 15.24], 'r_abs_deg_p50': 0.0, 'gaps': 2057, 'filled_states': 1330, 'st_reads': array([ 21.18,  21.24,  21.3 , ..., 651.66, 651.72, 651.78], shape=(8447,))}
+t54b_l_s271 {'reads': 8758, 'hy_match': 0.9779630052523407, 'r_step_deg_p50_p99': [0.0, 3.365], 'pos_off_step_mm_p50_p99': [0.8, 14.72], 'r_abs_deg_p50': 0.0, 'gaps': 2285, 'filled_states': 1481}
+t54b_l_s271 setup check: frames differing from stored 0 / 30
+t54b_l_s271 frames 11195 re-rendered 2962 mask changed 601 {'reads': 8758, 'hy_match': 0.9779630052523407, 'r_step_deg_p50_p99': [0.0, 3.365], 'pos_off_step_mm_p50_p99': [0.8, 14.72], 'r_abs_deg_p50': 0.0, 'gaps': 2285, 'filled_states': 1481, 'st_reads': array([ 21.3 ,  21.36,  21.42, ..., 684.84, 684.9 , 684.96], shape=(8758,))}
+t54d_l_s275 {'reads': 7936, 'hy_match': 0.9590473790322581, 'r_step_deg_p50_p99': [0.0, 0.033], 'pos_off_step_mm_p50_p99': [0.01, 0.05], 'r_abs_deg_p50': 0.0, 'gaps': 2120, 'filled_states': 1250}
+t54d_l_s275 setup check: frames differing from stored 0 / 30
+t54d_l_s275 frames 10159 re-rendered 2493 mask changed 12 {'reads': 7936, 'hy_match': 0.9590473790322581, 'r_step_deg_p50_p99': [0.0, 0.033], 'pos_off_step_mm_p50_p99': [0.01, 0.05], 'r_abs_deg_p50': 0.0, 'gaps': 2120, 'filled_states': 1250, 'st_reads': array([ 13.5 ,  13.56,  13.62, ..., 622.92, 623.04, 623.1 ], shape=(7936,))}
+t54e_l_s276 {'reads': 8021, 'hy_match': 0.9839172173045755, 'r_step_deg_p50_p99': [0.0, 0.033], 'pos_off_step_mm_p50_p99': [0.02, 0.1], 'r_abs_deg_p50': 0.0, 'gaps': 2289, 'filled_states': 2017}
+t54e_l_s276 setup check: frames differing from stored 0 / 30
+t54e_l_s276 frames 10314 re-rendered 4034 mask changed 162 {'reads': 8021, 'hy_match': 0.9839172173045755, 'r_step_deg_p50_p99': [0.0, 0.033], 'pos_off_step_mm_p50_p99': [0.02, 0.1], 'r_abs_deg_p50': 0.0, 'gaps': 2289, 'filled_states': 2017, 'st_reads': array([ 13.26,  13.32,  13.38, ..., 631.92, 631.98, 632.04], shape=(8021,))}

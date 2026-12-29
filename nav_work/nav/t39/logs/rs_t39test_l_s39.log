@@ -1,0 +1,13 @@
+t39test_l_s39 frames 2365 exact 1763 reads 1837
+t39test_l_s39 frames 2365 exact 0 reads 1837
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t19/realstep19.py", line 16, in <module>
+    F, Z, pose_tw, ok = twinio.setup(tag)
+                        ^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t13b/twinio.py", line 24, in setup
+    D = load(tag, runs); R, F, T = D['R'], D['F'], D['T']; sy = json.load(open(f'{runs}/{tag}.sync.json'))
+        ^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t7/load.py", line 23, in load
+    for l in open(f'{runs}/{tag}.jsonl'):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t7/runs/t39test_l_s39.jsonl'

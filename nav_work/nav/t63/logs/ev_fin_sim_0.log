@@ -1,0 +1,41 @@
+CFG NEW+S1+S2+S3+S4+OVX=0+CVR+BC PS3 {'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'V1': 1, 'V1U': 0, 'V1A': 1, 'W1': 1, 'W1DBG': 0, 'S1': 1, 'S1BV': 1, 'S3': 1, 'S4': 1, 'CPOS': 0, 'CPF': 0.35, 'CPA': 20, 'CVR': 1, 'CVN': 40, 'CVF': 0.05, 'BC': 1, 'BCS3': 1} CP W2 2 SP {'SBMAX': 12.5, 'S2MIN': 20, 'S2CORE': 10, 'S1OV': 0.5, 'S3PRE': 10.0, 'S3MIN': 10, 'S3MAXA': 2500, 'S3FAR': (4, 8, 16, 30), 'S3NSEED': 3, 'S3SPAN': 6, 'S3LINK': 12, 'S3HOLD': 0, 'S4MIN': 13, 'S4PREV': (4, 8), 'S4TMAX': 0.03, 'S4EDGE': 0.5, 'S4MOV': 15, 'S4THICK': 0.3, 'S4BEFORE': (4, 8), 'S3THICK': 0.5, 'S4N': 8, 'S4HOLD': 3.0, 'S4HOLDM': 0.6, 'EB': 5, 'SEEC': 0.12, 'SEEK': 0.5, 'SEEN': 25, 'OVX': 0.0, 'BANS': 3.0, 'BANK': 0.3} CR {'RHOMAX': 12.5, 'JK': 2.5, 'JMIN': 1, 'JMAX': 3, 'JNOOM': 1, 'TOL': 12.0, 'BM': 3, 'SMEARDEG': 6.0, 'MAXS': 48}
+ROOT t59 /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/root tags ['vs59seq_carpet_rolling_s300', 'vs59seq_plain_crossing_s300', 'vs59seq_pulsing_light_circle_s300', 'vs59seq_pulsing_light_wood_s300', 'vs59seq_stop_and_go_s300', 'vs59seq_tile_approach_s301', 'vs59seq_tile_fast_s301', 'vs59seq_walker_on_wood_s300', 'vs59seq_wood_circle_s300', 'vs59seq_wood_fast_s300', 'vs59hld_camo_wood_s303', 'vs59hld_camo_wood_s304', 'vs59hld_capsule_carpet_s303', 'vs59hld_capsule_carpet_s304', 'vs59hld_cylinder_tile_pulsing_s303', 'vs59hld_cylinder_tile_pulsing_s304', 'vs59hld_rival_on_wood_s303', 'vs59hld_rival_on_wood_s304', 'vs59hld_stop_and_go_wood_s303', 'vs59hld_stop_and_go_wood_s304', 'vs59hld_walker_on_tile_s303', 'vs59hld_walker_on_tile_s304', 'vs59rea_bedroom_carpet_walker_s310', 'vs59rea_bedroom_carpet_walker_s320', 'vs59rea_bedroom_carpet_walker_s321', 'vs59rea_boxes_tile_cardboard_s310', 'vs59rea_boxes_tile_cardboard_s320', 'vs59rea_boxes_tile_cardboard_s321', 'vs59rea_hall_wood_window_s310', 'vs59rea_hall_wood_window_s320', 'vs59rea_hall_wood_window_s321', 'vs59rea_kitchen_tile_exposure_s310', 'vs59rea_kitchen_tile_exposure_s320', 'vs59rea_kitchen_tile_exposure_s321', 'vs59rea_office_grey_clutter_s310', 'vs59rea_office_grey_clutter_s320', 'vs59rea_office_grey_clutter_s321', 'vs59rea_room_wood_ball_s310', 'vs59rea_room_wood_ball_s320', 'vs59rea_room_wood_ball_s321', 'vs59pho_s9000', 'vs59pho_s9001', 'vs59pho_s9002', 'vs59pho_s9003', 'vs59pho_s9004', 'vs59pho_s9005', 'vs59pho_s9006', 'vs59pho_s9007', 'vs59pho_s9008', 'vs59pho_s9009', 'vs59pho_s9010', 'vs59pho_s9011', 'vs59phg_s9100', 'vs59phg_s9101', 'vs59phg_s9102', 'vs59phg_s9103', 'vs59phg_s9104', 'vs59phg_s9105', 'vs59phg_s9106', 'vs59phg_s9107', 'vs59phg_s9108', 'vs59phg_s9109', 'vs59phg_s9110', 'vs59phg_s9111']
+chunk vs59phg_s9101 1-181 frames 181 objects 9 ms/frame 1079
+chunk vs59phg_s9108 1-175 frames 175 objects 3 ms/frame 1253
+chunk vs59phg_s9110 1-174 frames 174 objects 2 ms/frame 1209
+chunk vs59phg_s9102 1-168 frames 168 objects 1 ms/frame 1138
+chunk vs59seq_plain_crossing_s300 0-166 frames 167 objects 8 ms/frame 1783
+chunk vs59seq_pulsing_light_wood_s300 0-166 frames 167 objects 9 ms/frame 2218
+chunk vs59seq_tile_approach_s301 0-166 frames 167 objects 13 ms/frame 3338
+chunk vs59seq_walker_on_wood_s300 0-166 frames 167 objects 13 ms/frame 1732
+chunk vs59seq_wood_fast_s300 0-166 frames 167 objects 17 ms/frame 1567
+chunk vs59hld_camo_wood_s304 0-166 frames 167 objects 4 ms/frame 1573
+chunk vs59hld_capsule_carpet_s304 0-166 frames 167 objects 9 ms/frame 3352
+chunk vs59hld_cylinder_tile_pulsing_s304 0-166 frames 167 objects 13 ms/frame 2588
+chunk vs59hld_rival_on_wood_s304 0-166 frames 167 objects 22 ms/frame 1277
+chunk vs59hld_stop_and_go_wood_s304 0-166 frames 167 objects 5 ms/frame 1544
+chunk vs59hld_walker_on_tile_s304 0-166 frames 167 objects 17 ms/frame 2701
+chunk vs59rea_bedroom_carpet_walker_s320 0-166 frames 167 objects 12 ms/frame 1213
+chunk vs59rea_boxes_tile_cardboard_s310 0-166 frames 167 objects 17 ms/frame 2512
+chunk vs59rea_boxes_tile_cardboard_s321 0-166 frames 167 objects 16 ms/frame 2614
+chunk vs59rea_hall_wood_window_s320 0-166 frames 167 objects 6 ms/frame 1471
+chunk vs59rea_kitchen_tile_exposure_s310 0-166 frames 167 objects 6 ms/frame 1816
+chunk vs59rea_kitchen_tile_exposure_s321 0-166 frames 167 objects 6 ms/frame 1660
+chunk vs59rea_office_grey_clutter_s320 0-166 frames 167 objects 8 ms/frame 2409
+chunk vs59rea_room_wood_ball_s310 0-166 frames 167 objects 4 ms/frame 1338
+chunk vs59rea_room_wood_ball_s321 0-166 frames 167 objects 3 ms/frame 1471
+chunk vs59pho_s9001 0-166 frames 167 objects 13 ms/frame 2043
+chunk vs59pho_s9003 0-166 frames 167 objects 3 ms/frame 1505
+chunk vs59pho_s9005 0-166 frames 167 objects 7 ms/frame 1160
+chunk vs59pho_s9007 0-166 frames 167 objects 7 ms/frame 1302
+chunk vs59pho_s9009 0-166 frames 167 objects 12 ms/frame 1349
+chunk vs59pho_s9011 0-166 frames 167 objects 11 ms/frame 3401
+chunk vs59phg_s9105 1-157 frames 157 objects 5 ms/frame 1133
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t58/con53.py:143: RuntimeWarning: overflow encountered in cast
+  out.update(rho=rho, con=con, cons=cons, glitch=glitch, e=e.astype(np.float16), tau=tau.astype(np.float16),
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t58/con53.py:144: RuntimeWarning: overflow encountered in cast
+  V=Vp, D=D.astype(np.float16), nx=F['nx'][ys, xs].astype(np.float32), ny=F['ny'][ys, xs].astype(np.float32))
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t58/con53.py:236: RuntimeWarning: invalid value encountered in matmul
+  uu = np.linalg.solve(A, (Gm[v] * w[:, None]).T @ D[j, v])
+chunk vs59phg_s9111 1-151 frames 151 objects 3 ms/frame 1786
+WORKER DONE 0

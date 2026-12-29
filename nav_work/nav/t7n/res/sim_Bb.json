@@ -1,0 +1,121 @@
+{
+ "seq": {
+  "n": 1762,
+  "recall_mean": 0.9452,
+  "recall_p50": 1.0,
+  "flagged_pct": 99.0,
+  "bg_fp_pct": 0.501,
+  "bg_fp_nolight_pct": 0.474,
+  "ap": 0.7606,
+  "per_scene": {
+   "carpet_rolling_s300": 1.0,
+   "plain_crossing_s300": 0.991,
+   "pulsing_light_circle_s300": 0.973,
+   "pulsing_light_wood_s300": 0.975,
+   "stop_and_go_s300": 0.979,
+   "tile_approach_s301": 0.906,
+   "tile_fast_s301": 0.995,
+   "walker_on_wood_s300": 0.668,
+   "wood_circle_s300": 0.989,
+   "wood_fast_s300": 0.983
+  }
+ },
+ "held": {
+  "n": 2092,
+  "recall_mean": 0.7846,
+  "recall_p50": 0.9906,
+  "flagged_pct": 93.4,
+  "bg_fp_pct": 0.472,
+  "bg_fp_nolight_pct": 0.465,
+  "ap": 0.6806,
+  "per_scene": {
+   "camo_wood_s303": 0.78,
+   "camo_wood_s304": 0.79,
+   "capsule_carpet_s303": 0.967,
+   "capsule_carpet_s304": 0.962,
+   "cylinder_tile_pulsing_s303": 0.869,
+   "cylinder_tile_pulsing_s304": 0.868,
+   "rival_on_wood_s303": 0.927,
+   "rival_on_wood_s304": 0.926,
+   "stop_and_go_wood_s303": 0.98,
+   "stop_and_go_wood_s304": 0.98,
+   "walker_on_tile_s303": 0.152,
+   "walker_on_tile_s304": 0.141
+  }
+ },
+ "real": {
+  "n": 3182,
+  "recall_mean": 0.9179,
+  "recall_p50": 0.9935,
+  "flagged_pct": 98.8,
+  "bg_fp_pct": 0.447,
+  "bg_fp_nolight_pct": 0.434,
+  "ap": 0.9073,
+  "per_scene": {
+   "bedroom_carpet_walker_s310": 0.626,
+   "bedroom_carpet_walker_s320": 0.681,
+   "bedroom_carpet_walker_s321": 0.658,
+   "boxes_tile_cardboard_s310": 0.979,
+   "boxes_tile_cardboard_s320": 0.962,
+   "boxes_tile_cardboard_s321": 0.978,
+   "hall_wood_window_s310": 0.991,
+   "hall_wood_window_s320": 0.991,
+   "hall_wood_window_s321": 0.991,
+   "kitchen_tile_exposure_s310": 0.927,
+   "kitchen_tile_exposure_s320": 0.914,
+   "kitchen_tile_exposure_s321": 0.933,
+   "office_grey_clutter_s310": 0.944,
+   "office_grey_clutter_s320": 0.948,
+   "office_grey_clutter_s321": 0.95,
+   "room_wood_ball_s310": 0.997,
+   "room_wood_ball_s320": 0.996,
+   "room_wood_ball_s321": 0.996
+  }
+ },
+ "photo_old": {
+  "n": 1391,
+  "recall_mean": 0.7131,
+  "recall_p50": 0.8509,
+  "flagged_pct": 95.9,
+  "bg_fp_pct": 0.494,
+  "bg_fp_nolight_pct": 0.46,
+  "ap": 0.7631,
+  "per_scene": {
+   "s9000": 0.942,
+   "s9001": 0.712,
+   "s9002": 0.811,
+   "s9003": 0.86,
+   "s9004": 0.208,
+   "s9005": 0.724,
+   "s9006": 0.617,
+   "s9007": 0.865,
+   "s9008": 0.623,
+   "s9009": 0.919,
+   "s9010": 0.609,
+   "s9011": 0.498
+  }
+ },
+ "photo_gen": {
+  "n": 1209,
+  "recall_mean": 0.4274,
+  "recall_p50": 0.3708,
+  "flagged_pct": 70.2,
+  "bg_fp_pct": 0.501,
+  "bg_fp_nolight_pct": NaN,
+  "ap": 0.347,
+  "per_scene": {
+   "s9100": 0.364,
+   "s9101": 0.491,
+   "s9102": 0.849,
+   "s9103": 0.249,
+   "s9104": 0.353,
+   "s9105": 0.93,
+   "s9106": 0.839,
+   "s9107": 0.88,
+   "s9108": 0.255,
+   "s9109": 0.037,
+   "s9110": 0.035,
+   "s9111": 0.571
+  }
+ }
+}

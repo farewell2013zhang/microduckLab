@@ -1,0 +1,283 @@
+"""t53p/seg53.py = t53c/seg53.py + T53p switches OWNE (seed own-evidence veto) and ZPRUNE (zone pruning of every output frame), design 055 §99.
+t49/seg51.py (seg48 + core51 chained flows + ref51 bodies; t48 notes:) t48/seg48.py (copy of t47/seg47.py; F from the core48 raw cache, bodies from ref48): SEGMENT logic on top of ref47 (no frame-by-frame decisions).
+1. seeds = strict one-body movers (ref47.verify strict: one body, all windows, whole-window trajectory) per frame;
+2. object = strict bodies linked over >= NSEED frames (rotation-warped overlap, gaps <= 2 frames);
+3. anchor body (typical area, best edge vote) carried frame by frame forward and backward with appearance continuity;
+4. segment START = onset estimated from the hinge test (motion starting at t0 on the forward lags) of the carried body in frames
+   before the first seed (median of T[r] + t0 over frames with significant motion); END = stop estimated likewise on the backward lags
+   after the last seed, or the end of the track (lost / out of view);
+5. output = carried filled body on every tracked frame inside [START, END]."""
+import os, sys
+sys.path.insert(0, '/Users/samsung-pc/MicroduckLab/nav_work/nav/t53/e51'); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import numpy as np, cv2
+import ref46 as M, ref47 as Q, ref48 as R8, ref51 as R9, core51 as C, con53 as CN
+PS3 = dict(CONTRA=1, TRIM=1, CSTOP=1, OWNX=1, CEXT=1, CEAR=(0.4, 2.5), CECI=0.2, CEN=4, OWNE=0, ZPRUNE=0)   # t53: contradiction seed veto, spill trim
+PS = dict(OKN=0, NSEED=3, LINKGAP=2, AR=(0.6, 1.6), LABD=18.0, CIOU=0.4, HSIG=9.0, NONSET=6, MINPX=40, NSTILL=3, NDIR=6, OWIN=4, TSTART=0.0, STOPF=0, SZ=3.0, NSTOPF=2, LINKGAP2=0, LCOS=0.5, LDIR=0, BANC=0, BANS=3.0, BANK=0.3, BANIOU=0.5, OWNSEG=0, OWNSM=7, OWNSB=5, OWNSI=0.3, ANCH=0, ANCHF=0.5)
+
+
+def warp_mask(clip, m, f, g):
+    R, _ = clip.rel(f, g); Hm = M.KH @ R @ np.linalg.inv(M.KH)
+    return cv2.warpPerspective(m.astype(np.uint8), Hm, (M.W, M.H), flags=cv2.INTER_NEAREST) > 0
+
+
+def strong_main(clip, B, ob):
+    """t51: nodes of the largest strongly linked chain (gap <= 3 frames, rotation-warped body dilated 7 px covers >= ANCHF of the
+    smaller body); thin adjacency bands do not count as the same body"""
+    par = {n: n for n in ob}
+    def find(a):
+        while par[a] != a: par[a] = par[par[a]]; a = par[a]
+        return a
+    K7 = np.ones((7, 7), np.uint8)
+    for (f, i) in ob:
+        for (g, j) in ob:
+            if 0 < g - f <= 3:
+                w = cv2.dilate(warp_mask(clip, B[f][i]['body'], f, g).astype(np.uint8), K7) > 0
+                if (w & B[g][j]['body']).sum() >= PS['ANCHF'] * min(B[f][i]['area'], B[g][j]['area']): par[find((f, i))] = find((g, j))
+    gr = {}
+    for n in ob: gr.setdefault(find(n), []).append(n)
+    return max(gr.values(), key=lambda v: (len(set(f for f, _ in v)), len(v)))
+
+
+def own_motion(F, body, Rd):
+    """t51: motion test of a body on its own pixels only: band near the bordering mover (Rd) and the image border removed, ring
+    without the mover; same window test as ref47.verify; returns (ok, info)"""
+    bb = np.zeros_like(body); m = PS['OWNSB']; bb[m:-m, m:-m] = True
+    own = body & ~Rd & bb
+    if (own & F['tex']).sum() < PS['MINPX']: return False, 'no own textured px'
+    rg = Q.ring_of(F, own) & ~Rd
+    best = None
+    for (lo, hi) in [(-8, 8), (-16, 16), (-30, 30)]:
+        js = Q.js_of(F, lo, hi)
+        if len(js) < 3: continue
+        f = Q.gfit(F, own & F['tex'], js)
+        if f is None: continue
+        fr = Q.gfit(F, rg, js) if rg.sum() >= 15 else None
+        if fr is None: grel = f['g']
+        else:
+            dv = np.array(f['v'] + [f['zoom']]) - np.array(fr['v'] + [fr['zoom']])
+            span = f['g'] / max(np.hypot(*f['v']), abs(f['zoom']), 1e-9) if f['g'] > 0 else 0
+            grel = float(max(np.hypot(dv[0], dv[1]), abs(dv[2])) * span)
+        ok = bool(f['z'] >= Q.P2['VZ'] and f['g'] >= M.P['D0'] and f['agree'] >= Q.P2['VAGREE'] and f['dirr'] >= M.P['DIRR'] and grel >= max(M.P['D0'], M.P['RFRAC'] * f['g']))
+        if best is None or (ok, f['z']) > best[:2]: best = (ok, f['z'], f'win{hi} z{f["z"]:.1f} g{f["g"]:.1f} grel{grel:.1f}')
+    return (best[0], best[2]) if best else (False, 'no fit')
+
+
+def run(clip, frames, cache, log=print, store=True):
+    frames = sorted(frames); Fs = {}; B = {}; LZ = {}; CMs = {}
+    def F_(f):
+        if f not in Fs:
+            Fs[f] = C.build_F(clip, f, cache, store)
+            if len(Fs) > 12: Fs.pop(next(iter(Fs)))
+        return Fs[f]
+    if C.CX['CHAIN'] and cache:
+        for f in frames: C.raw(clip, f, cache, store)   # all raws first: chains of later frames read them
+    for f in frames:
+        bl, lab, edge = R9.frame_bodies(F_(f)); B[f] = bl; LZ[f] = (lab, edge)
+        if PS3['CONTRA'] or PS3['TRIM']: CMs[f] = CN.maps(clip, F_(f))
+        if PS3['CONTRA']:
+            # t53: every region is background unless it OBVIOUSLY contradicts parallax (con53.body_test); a strict seed that does not
+            # contradict is no evidence
+            pre = {i: CN.body_test(None, CMs[f], b['body'])[0] for i, b in enumerate(bl) if b['strict'] or PS3['OWNX']}
+            K5 = np.ones((5, 5), np.uint8)
+            for i, b in enumerate(bl):
+                if not b['strict']: continue
+                ex = None
+                if PS3['OWNX']:
+                    # t53 dev 1, ownership of a shared edge: pixels in the band shared with ANOTHER contradicting body of this frame
+                    # are not evidence; each body is judged on its exclusive (other) edges
+                    bd = cv2.dilate(b['body'].astype(np.uint8), K5) > 0
+                    for j, b2 in enumerate(bl):
+                        if j == i or not pre.get(j): continue
+                        ov = bd & (cv2.dilate(b2['body'].astype(np.uint8), K5) > 0)
+                        if ov.any(): ex = ov if ex is None else (ex | ov)
+                mv, inf_ = CN.body_test(None, CMs[f], b['body'], excl=ex)
+                b['contra'] = mv
+                if not mv: b['strict'] = False; log(f"contra veto {f}/{i} area {b['area']}: {inf_.get('why')} fcon {inf_.get('fcon', 0):.2f}" + (' (shared edges excluded)' if ex is not None else ''))
+                elif PS3['OWNE']:
+                    # T53p: the seed must contradict on its OWN tested px (image border band, untested px, edges shared with a moving
+                    # neighbour zone and with another contradicting body removed); unknown is no evidence
+                    st, oi_ = CN.own_test(CMs[f], LZ[f][0], b['body'], excl=ex)
+                    if st != 'moving': b['strict'] = False; b['contra'] = False; log(f"own veto {f}/{i} area {b['area']}: {st} {oi_}")
+    # 2. link strict bodies
+    nodes = [(f, i) for f in frames for i, b in enumerate(B[f]) if b['strict'] or (PS['OKN'] > 0 and b['ok'])]   # t48 OKN: ok bodies on >= OKN linked frames seed too
+    par = {n: n for n in nodes}
+    def find(a):
+        while par[a] != a: par[a] = par[par[a]]; a = par[a]
+        return a
+    K = np.ones((15, 15), np.uint8)
+    for (f, i) in nodes:
+        for (g, j) in nodes:
+            if 0 < g - f <= PS['LINKGAP'] + 1:
+                if PS['LDIR']:
+                    # t50 one-object rule: adjacent strict bodies moving in clearly opposite directions are different objects
+                    a1, a2 = B[f][i]['dv'][:2], B[g][j]['dv'][:2]
+                    if a1 @ a2 < -0.3 * np.linalg.norm(a1) * np.linalg.norm(a2): continue
+                w = cv2.dilate(warp_mask(clip, B[f][i]['body'], f, g).astype(np.uint8), K) > 0
+                if (w & B[g][j]['body']).sum() >= 10: par[find((f, i))] = find((g, j))
+            elif PS['LINKGAP2'] and PS['LINKGAP'] + 1 < g - f <= PS['LINKGAP2'] + 1:
+                # t49 rule 1: weak but steady motion adds up. Sparse strict frames of a small / far mover are linked across longer gaps
+                # when they lie on the same path (warped overlap, kernel growing with the gap) AND their motion relative to the
+                # background points the same way (cos >= LCOS): one consistent motion over many frames is evidence
+                a1, a2 = B[f][i]['dv'][:2], B[g][j]['dv'][:2]
+                if a1 @ a2 < PS['LCOS'] * np.linalg.norm(a1) * np.linalg.norm(a2) or not a1.any(): continue
+                kk = 15 + 4 * (g - f); w = cv2.dilate(warp_mask(clip, B[f][i]['body'], f, g).astype(np.uint8), np.ones((kk, kk), np.uint8)) > 0
+                if (w & B[g][j]['body']).sum() >= 10: par[find((f, i))] = find((g, j))
+    groups = {}
+    for n in nodes: groups.setdefault(find(n), []).append(n)
+    objs = [sorted(v) for v in groups.values() if len(set(f for f, i in v if B[f][i]['strict'])) >= PS['NSEED'] or (PS['OKN'] > 0 and len(set(f for f, _ in v)) >= PS['OKN'])]
+    log(f"strict bodies {len(nodes)}, objects {len(objs)}: " + str([(o[0][0], o[-1][0], len(o)) for o in objs]))
+    def track_obj(oi, ob):
+        if PS['ANCH']:
+            # t51: the anchor comes from the largest STRONGLY linked chain of the object (a body linked only by adjacency
+            # to the mover - its dilated warp overlaps it by a thin band - is not the same body and cannot anchor the object)
+            obm = strong_main(clip, B, ob)
+        else: obm = ob
+        areas = np.array([B[f][i]['area'] for f, i in obm]); med = np.median(areas)
+        cand = [(B[f][i]['vw'] / max(B[f][i]['vw'] + B[f][i]['va'], 1), f, i) for f, i in obm if 0.5 * med <= B[f][i]['area'] <= 2 * med]
+        _, fa, ia = max(cand)
+        track = {fa: B[fa][ia]['body']}; info = {fa: 'anchor'}
+        for step in (1, -1):
+            f = fa; prev = track[fa]; col = Q.mean_lab(clip.img(fa), prev); unk = []
+            while True:
+                g = f + step
+                if g < frames[0] or g > frames[-1]:
+                    for u_ in unk: track.pop(u_, None)
+                    break
+                lab, edge = LZ[g]
+                m, wm, cinfo = (R9.carry50 if R9.X9['CARRYZ'] else Q.carry)(clip, f, g, prev, lab, edge)
+                # a strict / ok seed body that overlaps strongly refines the outline (union of same-object bodies)
+                for b in B[g]:
+                    if (b['strict'] or (PS['OKN'] > 0 and b['ok'])) and Q.iou(b['body'], m) >= 0.5 and (m | b['body']).sum() <= 1.25 * m.sum(): m = R9.zfill(m | b['body'], lab) if R9.X9['CARRYZ'] else Q.closed_fill(m | b['body'])
+                a0, a1 = prev.sum(), m.sum(); c1 = Q.mean_lab(clip.img(g), m)
+                ar = a1 / max(a0, 1); cd = float(np.linalg.norm(c1 - col)); ci = Q.iou(m, wm)
+                if a1 < PS['MINPX'] or not (PS['AR'][0] <= ar <= PS['AR'][1]) or cd > PS['LABD'] or ci < PS['CIOU']:
+                    ext = False
+                    if PS3['CEXT'] and g in CMs and a1 >= PS['MINPX'] and PS3['CEAR'][0] <= ar <= PS3['CEAR'][1] and cd <= 2 * PS['LABD'] and ci >= PS3['CECI']:
+                        # t53 dev 1: a carried outline that still OBVIOUSLY contradicts parallax keeps the track (a near box spinning /
+                        # growing fast breaks the area / colour continuity limits, not the evidence)
+                        m2, _nr = CN.trim(CMs[g], m, lab) if PS3['TRIM'] else (m, 0)
+                        ext, _ci2 = CN.body_test(None, CMs[g], m2)
+                        if ext: m = m2
+                    if not ext and PS3['CEN'] and len(unk) < PS3['CEN'] and a1 >= PS['MINPX'] and PS3['CEAR'][0] <= ar <= PS3['CEAR'][1] and cd <= 2 * PS['LABD'] and ci >= PS3['CECI']:
+                        # cannot tell (no contradiction, continuity kept): carried provisionally, kept only if a later frame contradicts
+                        unk.append(g); track[g] = m; info[g] = f'unknown ar{ar:.2f} cd{cd:.1f}'; prev = m; f = g; continue
+                    if not ext:
+                        for u_ in unk: track.pop(u_, None); info[u_] = 'unknown tail dropped'
+                        info[g] = f'lost ar{ar:.2f} cd{cd:.1f} ci{ci:.2f} a{a1}'; log(f'track lost at {g}: {info[g]} (unknown tail {len(unk)} dropped)'); break
+                    info[g] = f'cext ar{ar:.2f} cd{cd:.1f} ci{ci:.2f}'; log(f'track kept by contradiction at {g}: {info[g]}' + (f' (unknown {unk} kept)' if unk else '')); unk = []
+                else: unk = []
+                track[g] = m; info[g] = f'ar{ar:.2f} cd{cd:.1f} ci{ci:.2f}'
+                prev = m; f = g; col = 0.8 * col + 0.2 * c1
+        seeds = sorted(set(f for f, _ in ob)); s0, s1 = seeds[0], seeds[-1]
+        # 4. onset from evidence: every carried frame before the first seed estimates the onset time from its own forward lags
+        # (hinge: still until t0, then moving; t0 scanned; kept if the hinge beats 'still' clearly); onset = median estimate
+        ons = []; hl = {}
+        for r in [f for f in sorted(track) if f <= s0][::-1]:
+            h = Q.hinge(F_(r), track[r], 1)
+            if h is None: continue
+            hl[r] = (h['t0'], round(h['dstill'], 1))
+            if h['dstill'] >= PS['HSIG']: ons.append(clip.T[r] + h['t0'])
+            if len(ons) >= PS['NONSET'] and h['t0'] > 0.6: break
+        t_on = float(np.median(ons)) if ons else None
+        # stop from evidence: the carried body confidently still (growth upper bound < D0 over the centred window) for NSTILL frames
+        offs = []; stl = {}; run_ = []
+        for r in [f for f in sorted(track) if f >= s1]:
+            if PS['STOPF']:
+                # t49: stop = the carried body shows no motion evidence on its FORWARD lags (the centred window still contains the
+                # motion before the stop); unknown motion cannot extend a segment
+                bm = Q.body_motion(F_(r), track[r], 1, 16)
+                still = bm is None or bm['grel'] < M.P['D0'] or bm['z'] < PS['SZ']
+                if still and PS3['CSTOP'] and r in CMs:
+                    # t53: a stop needs the outline to stop contradicting parallax too (motion beyond parallax = still moving)
+                    cmv, _ci = CN.body_test(None, CMs[r], track[r])
+                    if cmv: still = False
+                if bm is None: bm = dict(g=0, gse=0, grel=0)
+                stl[r] = (round(bm['g'], 1), round(bm['gse'], 1), round(bm['grel'], 1), still)
+                run_ = run_ + [r] if still else []
+                if len(run_) >= PS['NSTOPF']: offs = [clip.T[run_[0]]]; break
+                continue
+            bm = Q.body_motion(F_(r), track[r], -16, 16)
+            if bm is None: continue
+            still = bm['g'] + 2 * bm['gse'] < M.P['D0'] and bm['grel'] + 2 * bm['gse'] < M.P['D0']
+            stl[r] = (round(bm['g'], 1), round(bm['gse'], 1), round(bm['grel'], 1), still)
+            run_ = run_ + [r] if still else []
+            if len(run_) >= PS['NSTILL']: offs = [clip.T[run_[0]]]; break
+        t_off = offs[0] - 0.01 if offs else None
+        start = min([f for f in track if t_on is not None and clip.T[f] >= t_on - 0.03] + [s0])
+        end = max([f for f in track if t_off is None or clip.T[f] <= t_off + 0.03])
+        log(f"object {oi}: seeds {s0}-{s1} anchor {fa} track {min(track)}-{max(track)} onset {t_on} ({len(ons)} estimates {np.round(sorted(ons), 2).tolist()}) stop {t_off} -> "
+            f"segment {start}-{end}")
+        ban = None
+        if PS['BANC']:
+            # t50 user rule (c): the outline has not translated for BANS s (rotation-compensated centroid stays within BANK x size of
+            # the same spot) while the segment keeps reporting motion (spin in place) -> ban that spot, stop reporting from there
+            fs = [f for f in sorted(track) if start <= f <= end]
+            for f in fs:
+                if clip.T[f] - clip.T[fs[0]] < PS['BANS'] - 0.03: continue
+                gs = [g for g in fs if clip.T[f] - PS['BANS'] - 0.03 <= clip.T[g] <= clip.T[f]]
+                sz = np.sqrt(np.median([track[g].sum() for g in gs])); ok = True
+                for g in gs:
+                    w_ = warp_mask(clip, track[g], g, f); yy, xx = np.nonzero(w_); y2, x2 = np.nonzero(track[f])
+                    if not len(yy) or np.hypot(xx.mean() - x2.mean(), yy.mean() - y2.mean()) > PS['BANK'] * sz: ok = False; break
+                if ok:
+                    ban = dict(f=f, spot=track[f].copy(), col=Q.mean_lab(clip.img(f), track[f])); end = f
+                    log(f"object {oi}: BAN spot at {f} (no translation {PS['BANS']} s, spin in place) -> segment end {end}"); break
+        if PS3['TRIM']:
+            # t53 spill trim: border zones whose own edges stay static where the object's motion would move them -> background
+            ntr = 0
+            for f in sorted(track):
+                if f in CMs and start - 2 <= f <= end + 2:
+                    m2, nr = CN.trim(CMs[f], track[f], LZ[f][0], log=lambda s, f=f: log(f"{f} " + s))
+                    if nr: track[f] = m2; ntr += 1
+            if ntr: log(f"object {oi}: trimmed {ntr} frames")
+        if PS3['ZPRUNE']:
+            # T53p: zones joined to the object stay only on their own tested contradicting edges (unknown / static -> removed)
+            npr = 0
+            for f in sorted(track):
+                if f in CMs and start - 2 <= f <= end + 2:
+                    m2, nr = CN.zone_prune(CMs[f], track[f], LZ[f][0], log=lambda s, f=f: log(f"{f} " + s))
+                    if nr: track[f] = m2; npr += 1
+            if npr: log(f"object {oi}: pruned {npr} frames")
+        return dict(nodes=ob, track=track, ban=ban, info=info, seeds=seeds, start=start, end=end, t_on=t_on, t_off=t_off, ons=ons, offs=offs,
+                       hinge=hl, still=stl)
+    res = {oi: track_obj(oi, ob) for oi, ob in enumerate(objs)}
+    if PS['OWNSEG']:
+        # t51 object-level ownership (user principle): motion seen on a shared / occlusion edge belongs to the body whose OTHER edges
+        # move; a seed body that borders a mover (another object's carried outline, or this object's own outline when the seed is
+        # not that outline) is re-tested on its OWN edges only (band near the mover and the image border removed, ring without the
+        # mover); no own motion -> no evidence: the seed is dropped (it can neither be a mover nor join one). Objects re-tracked.
+        drop = set()
+        for oi, o in res.items():
+            for (f, i) in o['nodes']:
+                b = B[f][i]['body']; R = np.zeros_like(b)
+                for oj, o2 in res.items():
+                    # another object's outline counts as a mover only inside its own segment
+                    if oj != oi and f in o2['track'] and o2['start'] <= f <= o2['end']: R |= o2['track'][f]
+                if Q.iou(b, R) >= PS['OWNSI'] or (b & R).sum() >= 0.5 * b.sum(): continue   # same body as that outline, not a neighbour
+                if f in o['track'] and Q.iou(b, o['track'][f]) < PS['OWNSI']: R |= o['track'][f] & ~b
+                if not R.any(): continue
+                Rd = cv2.dilate(R.astype(np.uint8), np.ones((2 * PS['OWNSM'] + 1,) * 2, np.uint8)) > 0
+                if not (Rd & b).any(): continue
+                ok, why = own_motion(F_(f), b, Rd)
+                log(f"ownseg object {oi} seed {f}/{i} area {int(b.sum())} borders a mover: own-edge test {'PASS' if ok else 'FAIL'} {why}")
+                if not ok: drop.add((f, i))
+        if drop:
+            new = {}
+            for oi, o in res.items():
+                ob = [n for n in o['nodes'] if n not in drop]
+                if len(set(f for f, _ in ob)) < PS['NSEED']: log(f"ownseg: object {oi} dropped (no own evidence left)"); continue
+                new[oi] = o if len(ob) == len(o['nodes']) else track_obj(oi, ob)
+            res = new
+    if PS['BANC']:
+        # a banned spot stays banned while it shows no change (same place, same colour): other segments on it are cut there
+        bans = [(oi, o['ban']) for oi, o in res.items() if o.get('ban')]
+        for oi, o in res.items():
+            for bj, bn in bans:
+                if bj == oi: continue
+                for f in [f for f in sorted(o['track']) if o['start'] <= f <= o['end'] and f > bn['f']]:
+                    sp = warp_mask(clip, bn['spot'], bn['f'], f)
+                    if Q.iou(o['track'][f], sp) >= PS['BANIOU'] and np.linalg.norm(Q.mean_lab(clip.img(f), o['track'][f]) - bn['col']) <= PS['LABD']:
+                        if f <= o['start']: o['end'] = o['start'] - 1
+                        else: o['end'] = f - 1
+                        log(f"object {oi}: on banned spot of object {bj} at {f} -> end {o['end']}"); break
+    return res, B

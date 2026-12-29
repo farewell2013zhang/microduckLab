@@ -1,0 +1,13 @@
+p1_b218 t42v_l_s218 5255-5320 895 ms/frame T53p PS3={'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'OWNE': 1, 'ZPRUNE': 1} CP={'RHOMAX': 12.5, 'NG': 56, 'KAP': 0.3, 'ZC': 3.0, 'DMIN': 2.0, 'NCON': 3, 'LMINC': 4, 'NBR': 4, 'NBF': 1.5, 'MINV': 4, 'TRUNC': 3.0, 'BZ': 5.0, 'BCORR': 16.0, 'BCOS': 0.5, 'BFRAC': 0.15, 'SEEI': 3, 'SEEN': 25, 'SEEC': 0.12, 'SEEK': 0.5, 'OWNR': 5, 'NCMIN': 12, 'BVEL': 0, 'TZ': 3.0, 'TINF': 20, 'TST': 0.6, 'TWITH': 0.2, 'TCORE': 10, 'OWNV': 6, 'OWNF': 0.5, 'OWNT': 20, 'EB': 7, 'ONB': 7, 'OZB': 5}
+contra veto 5302/0 area 4358: contradicting px 0.01 (2) < 0.15 fcon 0.01 (shared edges excluded)
+contra veto 5302/1 area 4343: contradicting px 0.11 (4) < 0.15 fcon 0.11 (shared edges excluded)
+contra veto 5303/0 area 9218: see-through (static interior texture) fcon 0.01 (shared edges excluded)
+contra veto 5305/0 area 4243: contradicting px 0.00 (0) < 0.15 fcon 0.00 (shared edges excluded)
+contra veto 5307/0 area 10931: contradicting px 0.06 (26) < 0.15 fcon 0.06 (shared edges excluded)
+contra veto 5307/1 area 7318: contradicting px 0.04 (1) < 0.15 fcon 0.04 (shared edges excluded)
+contra veto 5308/0 area 8092: contradicting px 0.06 (9) < 0.15 fcon 0.06 (shared edges excluded)
+contra veto 5308/1 area 8184: contradicting px 0.03 (1) < 0.15 fcon 0.03 (shared edges excluded)
+contra veto 5311/0 area 11413: contradicting px 0.05 (11) < 0.15 fcon 0.05 (shared edges excluded)
+strict bodies 58, objects 1: [(5255, 5315, 58)]
+object 0: seeds 5255-5315 anchor 5273 track 5255-5320 onset 328.74 (1 estimates [328.74]) stop None -> segment 5255-5320
+ownseg object 0 seed 5296/0 area 1050 borders a mover: own-edge test PASS win30 z29.9 g21.1 grel20.0

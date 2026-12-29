@@ -1,0 +1,4 @@
+net4b {"world": "figure_plain", "seed": 309, "locked_pct": 81.1, "well_outlined_pct": 1.1}
+net4b {"world": "figure_tile", "seed": 309, "locked_pct": 62.2, "well_outlined_pct": 0.0}
+nettrim {"world": "figure_plain", "seed": 309, "locked_pct": 75.6, "well_outlined_pct": 0.0}
+nettrim {"world": "figure_tile", "seed": 309, "locked_pct": 67.8, "well_outlined_pct": 0.0}

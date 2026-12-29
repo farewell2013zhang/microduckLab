@@ -1,0 +1,26 @@
+photo photo__photo_test__s9000 41
+photo photo__photo_test__s9001 85
+photo photo__photo_test__s9002 128
+photo photo__photo_test__s9003 168
+photo photo__photo_test__s9004 208
+photo photo__photo_test__s9005 248
+photo photo__photo_test__s9006 290
+photo photo__photo_test__s9007 324
+photo photo__photo_test__s9008 365
+photo photo__photo_test__s9009 411
+photo photo__photo_test__s9010 416
+photo photo__photo_test__s9011 475
+photo photo__photo_test__s9100 515
+photo photo__photo_test__s9101 552
+photo photo__photo_test__s9104 552
+photo photo__photo_test__s9105 553
+photo photo__photo_test__s9106 576
+photo photo__photo_test__s9107 577
+photo photo__photo_test__s9108 579
+photo photo__photo_test__s9109 579
+photo photo__photo_test__s9110 589
+photo photo__photo_test__s9111 593
+photo all slow right n=537 rel move 61.3 grow move 6.3 grow still 0.0
+photo all slow wrong n=56 rel move 32.1 grow move 0.0 grow still 0.0
+photo standing right n=254 rel move 66.1 grow move 11.4 grow still 0.0
+photo standing wrong n=35 rel move 34.3 grow move 0.0 grow still 0.0

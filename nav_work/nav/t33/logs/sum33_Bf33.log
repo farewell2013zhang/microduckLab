@@ -1,0 +1,14 @@
+T33 net level, 12 twin tuning recs: Be7f -> Bf33 (pooled; paired per-rec diff mean, 95% CI, n better/12)
+false blobs/frame (raw)              Be7f    1.266  Bf33    2.119  n  61728  diff  +0.852 [+0.627, +1.121]  better 0/12
+false blobs/frame (net22 nf0)        Be7f    1.266  Bf33    2.119  n  61728  diff  +0.852 [+0.615, +1.129]  better 0/12
+blob-frames in chains>=23 /frame     Be7f    0.269  Bf33    0.585  n  61728  diff  +0.316 [+0.133, +0.531]  better 1/12
+mover recall % (moving >0.1)         Be7f   63.572  Bf33   68.388  n   5751  diff  +5.227 [+3.018, +7.391]  better 10/12
+stopped det % (all)                  Be7f   38.638  Bf33   47.788  n   4317  diff +10.050 [+6.662, +13.796]  better 12/12
+stopped det % (<3 s)                 Be7f   38.339  Bf33   48.908  n   2564  diff +10.628 [+7.770, +13.531]  better 12/12
+stopped det % (>=3 s)                Be7f   39.076  Bf33   46.149  n   1753  diff  +9.661 [+3.435, +16.600]  better 9/12
+close-big recall % (moving, <1 m)    Be7f   80.804  Bf33   87.136  n   1990  diff  +6.076 [+4.325, +7.915]  better 12/12
+recall % moving 1-2 m                Be7f   71.252  Bf33   75.928  n   2181  diff  +6.041 [+2.925, +9.324]  better 10/12
+recall % moving >=2 m                Be7f   31.266  Bf33   34.367  n   1580  diff  +3.514 [+0.322, +6.664]  better 8/12
+Be7f: chains>=23 147, longest 877, aw on long-chain 1124 / aw 9241
+Bf33: chains>=23 303, longest 877, aw on long-chain 2589 / aw 13441
+HANDOFF condition (2nd training): long-chain rate change +117.4 % (need <= -30), mover recall diff +5.23 (need >= -2) -> NOT MET

@@ -1,0 +1,17 @@
+twin12 kept3 +2.77 [-1.17,+7.12] (need lo > -0.5), AW/trk +6.62 [+1.63,+12.24] (need hi < 0) -> FAIL
+sim E simrec   kept3 +1.06 [-0.41,+3.27] AW/trk -1.09 [-3.27,+0.24] -> PASS
+sim E simreal  kept3 +2.25 [-0.13,+5.41] AW/trk +1.03 [-0.00,+2.37] -> FAIL
+sim E photo    kept3 -1.75 [-4.82,+0.57] AW/trk +0.59 [-1.42,+2.46] -> FAIL
+sim E style    kept3 +1.20 [-3.20,+4.87] AW/trk +3.87 [-1.61,+9.80] -> FAIL
+sim E t13c     kept3 -0.07 [-2.24,+1.81] AW/trk +2.17 [-0.71,+5.15] -> FAIL
+sim S simrec   kept3 -2.56 [-8.23,+1.08] AW/trk +2.96 [-0.77,+8.95] -> FAIL
+sim S simreal  kept3 +2.19 [+0.56,+4.59] AW/trk +1.92 [+0.00,+4.07] -> FAIL
+sim S photo    kept3 -0.11 [-2.10,+1.79] AW/trk +1.36 [-0.83,+3.65] -> FAIL
+sim S style    kept3 +2.72 [-0.70,+6.07] AW/trk +1.59 [-3.31,+6.88] -> FAIL
+sim S t13c     kept3 +2.84 [+0.79,+5.42] AW/trk +1.57 [-1.36,+4.40] -> FAIL
+photo_old recall Be7f 68.7 -> Bf33 71.8 (+3.1; need >= -2) bgFP 0.385 -> 0.333 -> PASS
+photo_gen recall Be7f 51.1 -> Bf33 58.3 (+7.2; need >= -2) bgFP 0.675 -> 0.825 -> PASS
+(info) seq recall 98.5 -> 98.8, bgFP 0.459 -> 0.482, AP 0.897 -> 0.878
+(info) held recall 92.0 -> 93.2, bgFP 0.519 -> 0.559, AP 0.869 -> 0.857
+(info) real recall 94.9 -> 96.2, bgFP 0.377 -> 0.414, AP 0.958 -> 0.954
+ADOPT-CANDIDATE RULE (bf33 / Bf33): FAIL

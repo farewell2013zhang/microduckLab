@@ -1,0 +1,36 @@
+t42v_l_s218 cases 121 90s
+t42v_l_s217 cases 115 102s
+t42v_l_s218 cases 121 50s
+t42v_l_s217 cases 115 53s
+t42v_l_s218 cases 121 90s
+t42v_l_s217 cases 115 103s
+t42v_l_s218 cases 121 88s
+t42v_l_s217 cases 115 99s
+t42v_l_s218 cases 121 88s
+t42v_l_s217 cases 115 99s
+t42v_l_s218 cases 121 88s
+t42v_l_s217 cases 115 99s
+t42v_l_s218 cases 121 87s
+t42v_l_s217 cases 115 99s
+t42v_l_s218 cases 121 88s
+t42v_l_s217 cases 115 99s
+nm g1 W G5 ok 65.3 still 0.0 wm 4.3 sm 23.0 nm6 28.3 rec 67.3 fpw 1.8 exc 46.7
+nm g1 W G10 ok 79.6 still 0.0 wm 8.7 sm 32.0 nm6 35.0 rec 81.4 fpw 2.7 exc 66.7
+nm g2 W G5 ok 55.1 still 2.0 wm 2.2 sm 8.0 nm6 11.7 rec 45.5 fpw 0.2 exc 13.7
+nm g2 W G10 ok 63.3 still 0.0 wm 0.0 sm 10.0 nm6 15.0 rec 55.8 fpw 0.3 exc 19.0
+nm g3 W G5 ok 69.4 still 2.0 wm 6.5 sm 26.0 nm6 26.7 rec 67.3 fpw 1.8 exc 50.2
+nm g3 W G10 ok 79.6 still 0.0 wm 10.9 sm 36.0 nm6 35.0 rec 81.4 fpw 2.7 exc 72.9
+nm g4 W G5 ok 63.3 still 0.0 wm 2.2 sm 23.0 nm6 28.3 rec 67.3 fpw 1.8 exc 45.3
+nm g4 W G10 ok 79.6 still 0.0 wm 8.7 sm 32.0 nm6 35.0 rec 81.4 fpw 2.7 exc 66.7
+nm g5 W G5 ok 65.3 still 0.0 wm 2.2 sm 23.0 nm6 23.3 rec 67.3 fpw 1.7 exc 40.3
+nm g5 W G10 ok 81.6 still 0.0 wm 6.5 sm 30.0 nm6 28.3 rec 81.4 fpw 2.6 exc 55.9
+nm g6 W G5 ok 63.3 still 0.0 wm 2.2 sm 22.0 nm6 26.7 rec 58.2 fpw 1.4 exc 42.7
+nm g6 W G10 ok 73.5 still 0.0 wm 6.5 sm 31.0 nm6 33.3 rec 72.1 fpw 2.3 exc 61.9
+nm g7 W G5 ok 57.1 still 0.0 wm 0.0 sm 16.0 nm6 20.0 rec 47.3 fpw 1.1 exc 30.0
+nm g7 W G10 ok 67.3 still 0.0 wm 4.3 sm 26.0 nm6 28.3 rec 62.8 fpw 1.8 exc 49.7
+nm g8 W G5 ok 67.3 still 0.0 wm 4.3 sm 26.0 nm6 28.3 rec 67.3 fpw 1.9 exc 49.7
+nm g8 W G10 ok 81.6 still 0.0 wm 8.7 sm 34.0 nm6 35.0 rec 83.7 fpw 3.0 exc 68.7
+CHOSEN {'nm': 'g2', 'W': 'G5', 'ok': 55.10204081632653, 'still': 2.0408163265306123, 'wm': 2.1739130434782608, 'sm': 8.0, 'nm6': 11.666666666666666, 'rec': 45.45454545454545, 'fpw': 0.22897196261682243, 'exc': 13.666666666666666}
+t42v_l_s218 cases 121 48s
+t42v_l_s217 cases 115 51s
+t42v_l_s233 cases 122 71s

@@ -1,0 +1,1 @@
+{"seq": "t13c/datagen_t13c/s6092", "setting": "E", "suf": "td4520", "n": 192, "unk": 0, "trk": 124, "tv": 110, "vw": 2, "aw": 16, "vis": 137, "onvis": 108, "vis3": 137, "onvis3": 108, "visstill": 1, "onvisstill": 1, "births": {"net": {"n": 3, "wrong": 0, "W": 0}, "chain": {"n": 1, "wrong": 1, "W": 4}}, "ms_trk_per_frame": 7.850416666666667}

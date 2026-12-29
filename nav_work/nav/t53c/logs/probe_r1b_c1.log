@@ -1,0 +1,63 @@
+r1b_c1 t42v_l_s218 2612-2678 552 ms/frame []
+contra veto 2625/1 area 562: contradicting px 0.08 (9) < 0.15 fcon 0.08
+contra veto 2634/0 area 902: contradicting px 0.03 (10) < 0.15 fcon 0.03
+contra veto 2635/0 area 1869: contradicting px 0.01 (6) < 0.15 fcon 0.01
+strict bodies 32, objects 1: [(2638, 2671, 31)]
+object 0: seeds 2638-2671 anchor 2659 track 2635-2674 onset 171.63 (4 estimates [171.42, 171.6, 171.66, 171.66]) stop 173.57000000000002 -> segment 2638-2671
+2637 trim zone 0 area 368 own px 187 informative 385 static 0.77 with-object 0.13
+2639 trim zone 0 area 643 own px 472 informative 1158 static 0.64 with-object 0.11
+2641 trim zone 0 area 575 own px 355 informative 542 static 0.80 with-object 0.09
+2642 trim zone 0 area 587 own px 369 informative 663 static 0.67 with-object 0.17
+2652 trim zone 0 area 455 own px 277 informative 1412 static 0.67 with-object 0.16
+2653 trim zone 0 area 283 own px 142 informative 345 static 0.75 with-object 0.11
+2654 trim zone 0 area 270 own px 137 informative 315 static 0.84 with-object 0.06
+2655 trim zone 0 area 251 own px 127 informative 239 static 0.82 with-object 0.10
+2656 trim zone 0 area 251 own px 123 informative 205 static 0.86 with-object 0.09
+2657 trim zone 0 area 288 own px 144 informative 169 static 0.82 with-object 0.08
+2660 trim zone 0 area 373 own px 223 informative 345 static 0.95 with-object 0.03
+2661 trim zone 0 area 276 own px 145 informative 271 static 0.83 with-object 0.06
+2662 trim zone 0 area 264 own px 151 informative 190 static 0.73 with-object 0.03
+2663 trim zone 0 area 252 own px 145 informative 551 static 0.83 with-object 0.11
+2664 trim zone 0 area 241 own px 137 informative 587 static 0.87 with-object 0.05
+2665 trim zone 0 area 294 own px 203 informative 633 static 0.84 with-object 0.05
+2666 trim zone 0 area 212 own px 104 informative 327 static 0.80 with-object 0.02
+2667 trim zone 0 area 314 own px 195 informative 471 static 0.79 with-object 0.16
+2668 trim zone 0 area 184 own px 82 informative 381 static 0.95 with-object 0.04
+2669 trim zone 0 area 285 own px 204 informative 630 static 0.75 with-object 0.18
+2670 trim zone 0 area 179 own px 93 informative 457 static 0.75 with-object 0.18
+2671 trim zone 0 area 249 own px 165 informative 847 static 0.77 with-object 0.16
+2672 trim zone 0 area 169 own px 97 informative 223 static 0.75 with-object 0.12
+object 0: trimmed 23 frames
+ownseg object 0 seed 2647/0 area 216 borders a mover: own-edge test FAIL win8 z14.4 g99.0 grel95.6
+ownseg object 0 seed 2648/1 area 377 borders a mover: own-edge test FAIL win8 z7.1 g14.8 grel14.8
+ownseg object 0 seed 2651/1 area 436 borders a mover: own-edge test PASS win8 z28.3 g28.5 grel27.9
+ownseg object 0 seed 2653/0 area 468 borders a mover: own-edge test PASS win8 z27.3 g29.0 grel27.9
+ownseg object 0 seed 2654/0 area 481 borders a mover: own-edge test PASS win16 z17.9 g39.7 grel39.2
+ownseg object 0 seed 2655/0 area 488 borders a mover: own-edge test PASS win16 z18.3 g39.7 grel39.7
+ownseg object 0 seed 2656/0 area 506 borders a mover: own-edge test PASS win8 z22.2 g21.6 grel21.7
+ownseg object 0 seed 2658/0 area 426 borders a mover: own-edge test PASS win8 z34.1 g21.1 grel20.8
+object 0: seeds 2638-2671 anchor 2659 track 2635-2674 onset 171.63 (4 estimates [171.42, 171.6, 171.66, 171.66]) stop 173.57000000000002 -> segment 2638-2671
+2637 trim zone 0 area 368 own px 187 informative 385 static 0.77 with-object 0.13
+2639 trim zone 0 area 643 own px 472 informative 1158 static 0.64 with-object 0.11
+2641 trim zone 0 area 575 own px 355 informative 542 static 0.80 with-object 0.09
+2642 trim zone 0 area 587 own px 369 informative 663 static 0.67 with-object 0.17
+2652 trim zone 0 area 455 own px 277 informative 1412 static 0.67 with-object 0.16
+2653 trim zone 0 area 283 own px 142 informative 345 static 0.75 with-object 0.11
+2654 trim zone 0 area 270 own px 137 informative 315 static 0.84 with-object 0.06
+2655 trim zone 0 area 251 own px 127 informative 239 static 0.82 with-object 0.10
+2656 trim zone 0 area 251 own px 123 informative 205 static 0.86 with-object 0.09
+2657 trim zone 0 area 288 own px 144 informative 169 static 0.82 with-object 0.08
+2660 trim zone 0 area 373 own px 223 informative 345 static 0.95 with-object 0.03
+2661 trim zone 0 area 276 own px 145 informative 271 static 0.83 with-object 0.06
+2662 trim zone 0 area 264 own px 151 informative 190 static 0.73 with-object 0.03
+2663 trim zone 0 area 252 own px 145 informative 551 static 0.83 with-object 0.11
+2664 trim zone 0 area 241 own px 137 informative 587 static 0.87 with-object 0.05
+2665 trim zone 0 area 294 own px 203 informative 633 static 0.84 with-object 0.05
+2666 trim zone 0 area 212 own px 104 informative 327 static 0.80 with-object 0.02
+2667 trim zone 0 area 314 own px 195 informative 471 static 0.79 with-object 0.16
+2668 trim zone 0 area 184 own px 82 informative 381 static 0.95 with-object 0.04
+2669 trim zone 0 area 285 own px 204 informative 630 static 0.75 with-object 0.18
+2670 trim zone 0 area 179 own px 93 informative 457 static 0.75 with-object 0.18
+2671 trim zone 0 area 249 own px 165 informative 847 static 0.77 with-object 0.16
+2672 trim zone 0 area 169 own px 97 informative 223 static 0.75 with-object 0.12
+object 0: trimmed 23 frames

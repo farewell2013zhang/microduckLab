@@ -1,0 +1,1 @@
+E6: EH frames 500 | vis+ON 244 | vis wrong 17 | target not visible 239

@@ -1,0 +1,8 @@
+2026-12-23 12:10:04 stage 1 truth depth
+/dev/disk3s1s1   460Gi    10Gi    22Gi    33%    426k  226M    0%   /
+2026-12-23 12:10:04 stage 2 memory build
+/dev/disk3s1s1   460Gi    10Gi    22Gi    33%    426k  226M    0%   /
+2026-12-23 13:21:54 stage 3 metrics + visualisation
+/dev/disk3s1s1   460Gi    10Gi    21Gi    34%    426k  219M    0%   /
+2026-12-23 13:25:23 done
+/dev/disk3s1s1   460Gi    10Gi    21Gi    34%    426k  218M    0%   /

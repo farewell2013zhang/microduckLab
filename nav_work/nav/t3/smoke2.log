@@ -1,0 +1,29 @@
+start -0.00,1.15,175 mover /Users/samsung-pc/MicroduckLab/nav_work/nav/t3/mover_s8.json FOLLOW=1
+/dev/disk3s1s1   460Gi    10Gi    41Gi    21%    426k  429M    0%   /
+restarted
+camera heading rows fed: 269
+camera floor rows fed: 276
+slam: 8 nodes, 3 loop edges of 3 matches, slam us median Some(61.709) max Some(65373.917)
+== t3smoke2_s8:      270 camera rows
+== t3smoke2_s8.jsonl: 204 s, walked 14.8 m, goals 7; ends {('spin', 'follow_start'): 1, ('follow', 'follow_lost'): 1, ('loop', 'noloop'): 1, ('loop', 'loop'): 1, ('frontier', 'follow_start'): 1, ('follow', 'follow_end'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 29.9%  |  obstacle cells 2009: within 5 cm 62.8%, true wall edge covered 45.0%, clusters<=3 93 (57 false)
+  frontiers left unreachable at the end 0, goals on the tight route 0
+  stair hole marked 10%, false drop cells 30  |  nodes 8, loops 3
+  node error after fit mean 2.4 max 5.9 cm, heading mean 1.7 max 3.0 deg; tied at node 0 mean 2.9 max 4.8 cm
+  t3smoke2_s8.jsonl: frames 2720 (204 s), walked 15.2 m, goals reached 2/7, collision events 0 (0 frames) at t=[], vnav time per frame median 595 us max 65887 us
+  static: min clearance 13.5 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  under overhang (bottom >= 0.32 m: ['off_desk']): events 0 (0 frames)
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+  /Users/samsung-pc/MicroduckLab/nav_work/nav/t3/runs/t3smoke2_s8_cov.png
+== t3smoke2_s8: window 192 s from first acquisition at +8 s; acquisitions 2, give-ups 1, following 86%
+  in view 17.1%  locked 16.3%  losses 16 (>10 s: 5), re-see median 2.4 s p90 28.7 s
+  distance p10/50/90 0.44/2.13/3.26 m, within 0.8-5 m 80.6%, min 0.02 m, time < 0.45 m 23.9 s
+  estimate error (n, median, p90 m): seen 339 0.04 0.21, u0-5 531 1.08 2.56, u5-15 553 2.23 3.62, u>15 779 1.59 3.25
+  viewpoints set 6, walked 13.9 m, ToF points kept out of SLAM 11108, acts {'spin': 1, 'Stand': 1131, 'Turn(1.0)': 519, 'Walk': 213, 'Turn(-1.0)': 337, 'follow': 1, 'loop': 127, 'frontier': 228}
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+  fail image /Users/samsung-pc/MicroduckLab/nav_work/nav/t3/runs/t3fail_t3smoke2_s8/loss_t9.png
+  fail image /Users/samsung-pc/MicroduckLab/nav_work/nav/t3/runs/t3fail_t3smoke2_s8/loss_t31.png
+  fail image /Users/samsung-pc/MicroduckLab/nav_work/nav/t3/runs/t3fail_t3smoke2_s8/loss_t101.png
+  fail image /Users/samsung-pc/MicroduckLab/nav_work/nav/t3/runs/t3fail_t3smoke2_s8/loss_t134.png
+  fail image /Users/samsung-pc/MicroduckLab/nav_work/nav/t3/runs/t3fail_t3smoke2_s8/loss_t186.png
+  overview /Users/samsung-pc/MicroduckLab/nav_work/nav/t3/runs/t3fail_t3smoke2_s8/overview.png

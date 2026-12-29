@@ -1,0 +1,46 @@
+by_cam_rate {'cam_lt20dps': {'share_time': 0.4588304322315666, 'wrong_onsets_per_min': 1.065643648763813, 'kept_vis_pct': 17.987152034261243}, 'cam_ge20dps': {'share_time': 0.5411695677684334, 'wrong_onsets_per_min': 2.5298156848571502, 'kept_vis_pct': 27.421758569299552}}
+kept_vis_by_dist [s, %] {'0-1m': [51.96000000000197, 28.060046189376443], '1-2m': [8.640000000000327, 17.36111111111111], '2-4m': [6.720000000000255, 0.0], '4-99m': [0.9600000000000364, 0.0]}
+H {"pred_carried_share": 0.009009009009009009, "pred_carried_n": 111, "hid_never_on_s": 9.600000000000364, "hid_never_on_lucky_share": 0.0, "track_s": 38.28000000000145, "track_vis_s": 21.90000000000083, "track_hid_s": 16.260000000000616, "vis_wrong_share": 0.26575342465753427, "kept_vis_pct": 23.550087873462214, "pred_correct_share": 0.0036900369003690036, "pred_err_p50": 51.39101160847709, "pred_err_p90": 71.5680310826909, "pred_bad_s": 16.200000000000614, "pred_bad_by": {"offimg_coast": 0.8400000000000318, "inimg_coast": 6.2400000000002365, "inimg_net": 9.000000000000341, "offimg_net": 0.12000000000000455}, "vis_wrong_s": 5.8200000000002206, "bad_share": 0.5752351097178683, "to_wrong": 6, "wrong_share_old": 0.5783699059561128}
+{"frames": 10226, "fps": 16.67, "vis_s": 68.28000000000259, "vis_moving_s": 33.78000000000128, "acquire": {"episodes": 37, "acquired": 10, "never": 27, "median_s": 0.5400000000000205, "p90_s": 1.385999999999991, "list_s": [0.36, 0.9, 0.42, 2.52, 0.42, 1.26, 0.42, 0.6, 0.54, 0.54]}, "kept_vis_pct": 23.550087873462214, "kept_vis_moving_pct": 23.80106571936057, "kept_vis_still_lt3_pct": 29.257641921397383, "losses_vis": {"total": 22, "blink": 9, "by_kind": {"lost": 7, "to_wrong": 6, "still_drop": 0}}, "hold_after_hidden_s": {"n": 3, "median": 0.12000000000000455, "p90": 1.7519999999999756}, "still": {"n": 8, "dropped": 5, "drop_after_s": [0.06, 0.3, 0.6, 0.48, 0.18]}, "bearing_deg": {"image": {"n": 268, "p50": 6.058968350789731, "p95": 19.24686757289847, "bias": -0.529751105558424, "gt6": 50.373134328358205}, "image_outside_box": {"n": 268, "p50": 0.0, "p95": 1.0948712535513265, "bias": 0.0, "gt6": 0.0}, "aligned": {"n": 268, "p50": 5.188419858210747, "p95": 16.749000543138667, "bias": -0.6277577506810383, "gt6": 46.26865671641791}, "naive": {"n": 268, "p50": 5.821676077601257, "p95": 18.302320405062215, "bias": -1.5486261048597203, "gt6": 48.507462686567166}}, "fake": {"vis_s": 36.780000000001394, "locked_and_vis_pct_of_camvis": 36.99472759226713, "camvis_but_fake_not": 33.78000000000128, "fake_but_cam_not": 2.2800000000000864}, "time_ms": {"rust_p50": 0.0, "rust_p90": 0.0, "net_cpu_p50": 0.0}, "by_cam_rate": {"cam_lt20dps": {"share_time": 0.4588304322315666, "wrong_onsets_per_min": 1.065643648763813, "kept_vis_pct": 17.987152034261243}, "cam_ge20dps": {"share_time": 0.5411695677684334, "wrong_onsets_per_min": 2.5298156848571502, "kept_vis_pct": 27.421758569299552}}, "kept_vis_by_dist": {"0-1m": [51.96000000000197, 28.060046189376443], "1-2m": [8.640000000000327, 17.36111111111111], "2-4m": [6.720000000000255, 0.0], "4-99m": [0.9600000000000364, 0.0]}, "h": {"pred_carried_share": 0.009009009009009009, "pred_carried_n": 111, "hid_never_on_s": 9.600000000000364, "hid_never_on_lucky_share": 0.0, "track_s": 38.28000000000145, "track_vis_s": 21.90000000000083, "track_hid_s": 16.260000000000616, "vis_wrong_share": 0.26575342465753427, "kept_vis_pct": 23.550087873462214, "pred_correct_share": 0.0036900369003690036, "pred_err_p50": 51.39101160847709, "pred_err_p90": 71.5680310826909, "pred_bad_s": 16.200000000000614, "pred_bad_by": {"offimg_coast": 0.8400000000000318, "inimg_coast": 6.2400000000002365, "inimg_net": 9.000000000000341, "offimg_net": 0.12000000000000455}, "vis_wrong_s": 5.8200000000002206, "bad_share": 0.5752351097178683, "to_wrong": 6, "wrong_share_old": 0.5783699059561128}}
+wrong {'events': 19, 'seconds': 22.260000000000844, 'track_s': 38.28000000000145, 'per_min_tracking': 29.780564263321754}
+  wrong {'i': 419, 't': 39.06, 'dur': 0.060000000000002274, 'vis': True}
+  wrong {'i': 469, 't': 42.06, 'dur': 1.6800000000000637, 'vis': True}
+  wrong {'i': 628, 't': 51.6, 'dur': 2.7000000000001023, 'vis': True}
+  wrong {'i': 1228, 't': 87.6, 'dur': 2.7000000000001023, 'vis': False}
+  wrong {'i': 1606, 't': 110.28, 'dur': 1.5000000000000568, 'vis': True}
+  wrong {'i': 2984, 't': 193.08, 'dur': 0.5400000000000205, 'vis': False}
+  wrong {'i': 3258, 't': 209.52, 'dur': 0.36000000000001364, 'vis': False}
+  wrong {'i': 3296, 't': 211.8, 'dur': 0.660000000000025, 'vis': False}
+  wrong {'i': 3846, 't': 244.8, 'dur': 0.4200000000000159, 'vis': True}
+  wrong {'i': 3858, 't': 245.52, 'dur': 0.12000000000000455, 'vis': True}
+  wrong {'i': 3864, 't': 245.88, 'dur': 0.18000000000000682, 'vis': True}
+  wrong {'i': 5637, 't': 352.26, 'dur': 0.18000000000000682, 'vis': True}
+  wrong {'i': 7082, 't': 438.96, 'dur': 3.6600000000001387, 'vis': False}
+  wrong {'i': 7269, 't': 450.18, 'dur': 0.060000000000002274, 'vis': True}
+  wrong {'i': 7274, 't': 450.48, 'dur': 0.4800000000000182, 'vis': True}
+  wrong {'i': 7287, 't': 451.26, 'dur': 1.0200000000000387, 'vis': True}
+  wrong {'i': 7556, 't': 467.4, 'dur': 3.6000000000001364, 'vis': False}
+  wrong {'i': 9020, 't': 555.24, 'dur': 0.2400000000000091, 'vis': False}
+  wrong {'i': 9579, 't': 588.78, 'dur': 2.1000000000000796, 'vis': False}
+  loss {'i': 336, 't': 34.08, 'kind': 'lost', 'blink': False, 'dist': 0.4810792509907194, 'speed': 0.0005065461228240698}
+  loss {'i': 419, 't': 39.06, 'kind': 'to_wrong', 'blink': True, 'dist': 0.4884344199359886, 'speed': 0.47000182238126975}
+  loss {'i': 428, 't': 39.6, 'kind': 'lost', 'blink': False, 'dist': 0.48134525307390263, 'speed': 0.037083406096274765}
+  loss {'i': 442, 't': 40.44, 'kind': 'lost', 'blink': False, 'dist': 0.760370654325451, 'speed': 0.3580075146060588}
+  loss {'i': 469, 't': 42.06, 'kind': 'to_wrong', 'blink': True, 'dist': 1.2887303332620716, 'speed': 0.3764521082449035}
+  loss {'i': 472, 't': 42.24, 'kind': 'to_wrong', 'blink': False, 'dist': 1.3351355063402484, 'speed': 0.34779725896568053}
+  loss {'i': 628, 't': 51.6, 'kind': 'to_wrong', 'blink': False, 'dist': 1.3392425243859676, 'speed': 1.0794797704469337}
+  loss {'i': 939, 't': 70.26, 'kind': 'lost', 'blink': False, 'dist': 0.38358663271366716, 'speed': 0.0}
+  loss {'i': 1606, 't': 110.28, 'kind': 'to_wrong', 'blink': False, 'dist': 0.43619811277302983, 'speed': 0.3373439789135571}
+  loss {'i': 3816, 't': 243.0, 'kind': 'lost', 'blink': True, 'dist': 0.46905256170931015, 'speed': 0.4187458667599875}
+  loss {'i': 3846, 't': 244.8, 'kind': 'to_wrong', 'blink': True, 'dist': 0.364163660496809, 'speed': 0.0139581955324453}
+  loss {'i': 3858, 't': 245.52, 'kind': 'to_wrong', 'blink': True, 'dist': 0.36669070962467015, 'speed': 0.0}
+  loss {'i': 3864, 't': 245.88, 'kind': 'to_wrong', 'blink': True, 'dist': 0.3637700675659308, 'speed': 0.0}
+  loss {'i': 3869, 't': 246.18, 'kind': 'lost', 'blink': True, 'dist': 0.47664100687540395, 'speed': 0.6270225002093123}
+  loss {'i': 4852, 't': 305.16, 'kind': 'lost', 'blink': False, 'dist': 1.1906579728259543, 'speed': 1.1498399266981796}
+  loss {'i': 5637, 't': 352.26, 'kind': 'to_wrong', 'blink': False, 'dist': 0.4158352954768279, 'speed': 0.0}
+  loss {'i': 7158, 't': 443.52, 'kind': 'lost', 'blink': False, 'dist': 0.39047600290978435, 'speed': 0.0}
+  loss {'i': 7198, 't': 445.92, 'kind': 'lost', 'blink': False, 'dist': 0.4706180184948828, 'speed': 0.0}
+  loss {'i': 7269, 't': 450.18, 'kind': 'to_wrong', 'blink': True, 'dist': 0.36986325397367953, 'speed': 0.0}
+  loss {'i': 7274, 't': 450.48, 'kind': 'to_wrong', 'blink': False, 'dist': 0.35698878650264887, 'speed': 0.0}
+  loss {'i': 7287, 't': 451.26, 'kind': 'to_wrong', 'blink': True, 'dist': 0.4888646047074437, 'speed': 0.5929030454019923}
+  loss {'i': 7289, 't': 451.38, 'kind': 'to_wrong', 'blink': False, 'dist': 0.498489009110688, 'speed': 0.835169238655364}

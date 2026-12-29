@@ -1,0 +1,2 @@
+{"ref": "Be7f", "ref_fp": 0.006426313426345587, "ref_rec": 0.8267509937286377, "net": "Be7t3raw", "fp": 0.004984613042324781, "rec": 0.8297016024589539, "shift": 0.26012076530605555, "fp_shifted": 0.006426313426345587, "rec_shifted": 0.8550348281860352}
+/Users/samsung-pc/MicroduckLab/vision-sim/models/motion_net/Be7t3/last.pt

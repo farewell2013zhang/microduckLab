@@ -1,0 +1,65 @@
+T19 phase 1A: c3 (h2 + TRUST=ev:4:1:3:30 ACQ=gap:2:22:4:2 SHOLD=mem:150:0:1:0.5) on the 12 tuning recordings, score TRUTH=v
+step: logged = twin robot-side step (t17/c3f run, cache t13a/cache); real = truth FK at t-d + robot-like sensor errors; truth = truth FK at render time
+vw% = wrong tracked frames while target visible / tracked-visible; kept = kept-visible %; AW/trk = all wrong-lock frames / tracked; trk% = tracked / all
+
+## pooled
+logged         n=12 vw  13.0%  kept  44.1  AW  11365 ( 54.7% of trk)  inv-wrong  11063  trk  16.8%
+real           n=12 vw  12.5%  kept  42.7  AW  10856 ( 54.0% of trk)  inv-wrong  10706  trk  16.3%
+truth          n=12 vw  13.9%  kept  42.6  AW  10268 ( 52.9% of trk)  inv-wrong   9907  trk  15.7%
+  real - logged: vw +0.6 better 6/12, kept -1.4 better 4/12, awt +0.3 better 5/12
+  truth - logged: vw +1.4 better 4/12, kept -1.5 better 4/12, awt -2.7 better 8/12
+  truth - real: vw +0.8 better 4/12, kept -0.1 better 6/12, awt -3.0 better 8/12
+
+## per recording  vw% / kept / AW-per-trk% / trk%
+rec                                logged                        real                       truth
+t9b_l_s37        6.2   52.9   58.2   15.3   11.8   51.7   65.2   18.2    6.8   56.4   48.9   13.4
+t9b_l_s39       19.4   39.3   56.7    9.9   23.6   31.3   73.2   12.4   26.7   33.1   68.3   11.2
+t9b_l_s42       15.0   40.3   70.8   27.1    8.1   41.9   50.3   16.7   12.0   40.4   45.9   14.8
+t9f1_l_s37      15.8   47.0   47.6   18.7   18.0   42.3   61.4   23.0   19.5   46.5   38.4   15.7
+t9f1_l_s39      17.2   35.5   55.5   10.3   24.7   30.0   63.4   11.3   23.4   30.3   59.1    9.5
+t9f1_l_s42       8.8   53.2   54.8   22.5    5.9   51.2   46.9   18.6   10.3   51.3   47.5   18.8
+t9f2_l_s37      12.7   42.9   36.9   17.0   12.1   37.8   37.1   16.1    8.9   46.2   29.5   16.3
+t9f2_l_s39       8.2   37.2   38.5   10.2   13.5   42.3   46.4   14.0   14.1   38.5   43.5   11.5
+t9f2_l_s42      13.2   45.1   48.3   18.9   11.8   39.9   43.9   15.3   17.6   39.6   73.7   34.4
+t9f12_l_s37     12.5   40.5   73.3   17.7   12.2   42.0   69.9   16.3   14.2   39.2   72.7   17.0
+t9f12_l_s39     17.4   41.9   59.0   14.6   19.7   41.0   67.0   17.4   11.4   39.8   51.4   11.3
+t9f12_l_s42     12.6   53.4   45.4   20.2    5.0   60.9   24.3   16.2   11.0   49.5   33.6   15.1
+
+## net blobs at TE=4 (blobs19.py: own cache mask, every 10th net frame; simplified partB labels)
+logged all             mover blobs    875 recall  57.6%   static blobs    6302 strong  20.5%
+logged t9b             mover blobs    199 recall  51.8%   static blobs    1595 strong  22.9%
+logged t9f1            mover blobs    246 recall  61.0%   static blobs    1795 strong  19.5%
+logged t9f12           mover blobs    212 recall  59.4%   static blobs    1551 strong  22.4%
+logged t9f2            mover blobs    218 recall  57.3%   static blobs    1361 strong  17.0%
+real all               mover blobs    845 recall  55.9%   static blobs    6114 strong  14.9%
+real t9b               mover blobs    201 recall  47.8%   static blobs    1552 strong  18.5%
+real t9f1              mover blobs    232 recall  59.9%   static blobs    1903 strong  16.8%
+real t9f12             mover blobs    226 recall  55.3%   static blobs    1422 strong  12.8%
+real t9f2              mover blobs    186 recall  60.2%   static blobs    1237 strong  10.0%
+truth all              mover blobs    833 recall  59.5%   static blobs    5619 strong  13.4%
+truth t9b              mover blobs    179 recall  53.1%   static blobs    1398 strong  16.7%
+truth t9f1             mover blobs    232 recall  62.5%   static blobs    1692 strong  14.8%
+truth t9f12            mover blobs    222 recall  59.5%   static blobs    1371 strong  11.4%
+truth t9f2             mover blobs    200 recall  62.0%   static blobs    1158 strong   9.7%
+
+## camera step error vs truth (fast pairs, rot >= 1 deg; realstep19.py sample every 6th frame): real p50/p90, logged (rb) p50/p90 deg
+t9b_l_s37     real 0.319 / 0.615   logged 0.392 / 1.843
+t9b_l_s39     real 0.333 / 0.648   logged 0.409 / 1.913
+t9b_l_s42     real 0.317 / 0.636   logged 0.696 / 2.332
+t9f1_l_s37    real 0.313 / 0.604   logged 0.639 / 1.953
+t9f1_l_s39    real 0.324 / 0.633   logged 0.454 / 1.990
+t9f1_l_s42    real 0.283 / 0.603   logged 0.526 / 1.982
+t9f2_l_s37    real 0.262 / 0.568   logged 0.286 / 1.374
+t9f2_l_s39    real 0.309 / 0.632   logged 0.443 / 1.858
+t9f2_l_s42    real 0.307 / 0.595   logged 0.571 / 1.843
+t9f12_l_s37   real 0.245 / 0.542   logged 0.327 / 1.827
+t9f12_l_s39   real 0.328 / 0.621   logged 0.380 / 2.143
+t9f12_l_s42   real 0.305 / 0.632   logged 0.573 / 2.314
+
+## notes
+- 0-diff: trk_r19.py flag off (c3 env + FEAT17=1, NETCACHE t13a/cache) on t9b_l_s37 vs t17/out c3f: trk rows 10597/10597 and f17 rows
+  822/822 identical after dropping only the per-row timing dict 'T' (chk/, logs/chk_off.log).
+- rs files: t9b = t15/res (symlinks); fk_real19 + realstep19 reproduce them bit-exactly (max |d| 0 on all 3). Others new, same params/seeds.
+- blobs19 calibration: logged t9b gives recall 51.8 / static strong 22.9 vs partB 51.8 / 22.4 (partB: fixed logged-cache mask, re-scored per
+  step; here each run's own cache mask and score, labels approximate the partB fix without truth-depth renders).
+- real/truth runs = cache builds (cache_real, cache_truth, 1.1 GB each); TE/trust were not retuned (that is phase 1B).

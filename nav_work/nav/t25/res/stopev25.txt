@@ -1,0 +1,9 @@
+stop events (frames at 1.5 / 2.7 s, target visible): 169; ARM on 62, BASE on 56
+  at 1.5 s: n 116 ARM on 44 BASE on 39 ARM-only 9 BASE-only 4
+  at 2.7 s: n 53 ARM on 18 BASE on 17 ARM-only 3 BASE-only 2
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t25/draw/stops_g3_60/gain_t9b_l_s37_f2833_s1.5.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t25/draw/stops_g3_60/gain_t9b_l_s37_f2851_s2.7.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t25/draw/stops_g3_60/gain_t9b_l_s39_f7172_s1.5.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t25/draw/stops_g3_60/loss_t9b_l_s37_f777_s1.5.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t25/draw/stops_g3_60/loss_t9b_l_s37_f795_s2.7.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t25/draw/stops_g3_60/both_t9b_l_s37_f691_s1.5.jpg

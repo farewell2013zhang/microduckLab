@@ -1,0 +1,3 @@
+rows 2500 2500 diffs 0 OK
+flag on st Counter({'acquire': 2173, 'track': 229, 'fixate': 79, 'fxrej': 19})
+pre st Counter({'acquire': 2180, 'track': 320})

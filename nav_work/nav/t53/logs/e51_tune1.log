@@ -1,0 +1,14 @@
+chunk t42v_l_s217 7774-8100 frames 327 objects 0 ms/frame 766
+chunk t42v_l_s218 6019-6328 frames 310 objects 0 ms/frame 769
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+chunk t42v_l_s218 5673-5967 frames 295 objects 0 ms/frame 761
+chunk t42v_l_s217 9676-9888 frames 213 objects 2 ms/frame 862
+chunk t42v_l_s217 9056-9242 frames 187 objects 0 ms/frame 772
+chunk t42v_l_s217 10065-10194 frames 130 objects 0 ms/frame 751
+chunk t42v_l_s217 9429-9549 frames 121 objects 1 ms/frame 888
+chunk t42v_l_s218 5220-5338 frames 119 objects 1 ms/frame 762
+chunk t42v_l_s217 9918-10002 frames 85 objects 1 ms/frame 795
+WORKER DONE 1

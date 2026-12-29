@@ -1,0 +1,13 @@
+{"map": "30", "q": "30k3", "qspin": null, "spin_frames": [0, 66], "landmarks": 28, "tof_pts": 3495, "n_cands": 15, "t_map_s": 0.0, "t_match_s": 7.2, "truth_map": [3.469, 0.02, -80.3], "nearest_stored_m": 0.47, "fsp_rejected": [], "result": "known", "mcl_init": "3.485,0.044,-81.69", "stored": 6, "cam": 5, "second": 2, "f": 0.948, "err_m": 0.028, "err_deg": -1.4, "rivals": []}
+nav start (spin end truth) 1.494,-2.245,-81.3
+restarted
+route grid: 58 obstacle cells in clusters of <= 3 cells -> kind 5 (small_k 20)
+route grid: 0 drop cells in clusters of < 4 cells -> SMALL
+robot said reached: 2
+  MCL            position error mean   3.9 cm  p95   7.3  max   9.4 cm;  heading mean  1.2 p95  2.7 max  8.4 deg
+  MCL time over 10 cm 0.0%, over 20 cm 0.0%
+  honest spread: truth within 2x reported position spread 100% of frames, heading within 2x 100%; spread median 4.6 cm / 3.2 deg
+  lost episodes (> 30 cm for > 5 s): 0; longest stretch over 30 cm 0.0 s
+  stretches over 10 cm: 0
+  /Users/samsung-pc/MicroduckLab/vision-sim/samples/design_054/f_30k3_g00.png
+== step F trial 30k3 done

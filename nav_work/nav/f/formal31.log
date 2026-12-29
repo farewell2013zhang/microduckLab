@@ -1,0 +1,17 @@
+== gx4_s31L3:     8047 frames, 294M,     1456 camera rows
+== gx4_s31:     7908 frames, 288M,     1429 camera rows
+/dev/disk3s1s1   460Gi    10Gi    45Gi    19%    426k  470M    0%   /
+== gx4_s32L3:     7678 frames, 330M,     1387 camera rows
+== gx4_s32:     8196 frames, 300M,     1487 camera rows
+/dev/disk3s1s1   460Gi    10Gi    44Gi    20%    426k  465M    0%   /
+trial 31:1 done
+trial 31:2 done
+trial 31:3 done
+trial 31:4 done
+trial 31:5 done
+trial 32:1 done
+trial 32:2 done
+trial 32:3 done
+trial 32:4 done
+trial 32:5 done
+FORMAL31 DONE

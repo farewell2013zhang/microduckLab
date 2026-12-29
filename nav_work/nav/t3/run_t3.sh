@@ -1,0 +1,25 @@
+#!/bin/zsh
+# t3/run_t3.sh SEED: design 055 T3 - run_g21S.sh (same flags) with binary target_t3, the scripted mover
+# (DUCK_SIM_MOVER=t3/mover_sSEED.json unless MOVER=0) and FOLLOW (default 1; FOLLOW=0 = control, behaviour as before).
+# No stress by default (STL=0 SG=0,0 SLAG=0 STI=0,0). EXPLORE_S default 600. Output t3/runs/TAG_sSEED.*
+N=/Users/samsung-pc/MicroduckLab/nav_work/nav
+PY=$HOME/MicroduckLab/.venvs/vision-sim/bin/python
+s=$1; tag=${TAG:-t3a}_s${s}
+D=$N/t3/runs; mkdir -p $D
+export DUCK_SIM_START=$($PY $N/e/start.py $s)
+if [ "${MOVER:-1}" = "1" ]; then export DUCK_SIM_MOVER=$N/t3/mover_s$s.json; else unset DUCK_SIM_MOVER; fi
+echo "start $DUCK_SIM_START mover ${DUCK_SIM_MOVER:-none} FOLLOW=${FOLLOW:-1}"; df -h / | tail -1
+[ -f $D/$tag.jsonl ] && { echo "$tag exists, not overwriting"; exit 1; }
+pgrep -f "vnav-twin" >/dev/null && { echo "a vnav-twin is running, not starting a second twin"; exit 1; }
+export CAM_STAMP_LOG=$D/stamps_${tag}.txt; rm -f $CAM_STAMP_LOG $D/$tag.cam.txt $D/$tag.floor.txt
+$N/restart_cam.sh 2>&1 | tail -1
+FLOOR_THING=1 FLOOR_OUT=$D/$tag.floor.txt $PY $N/g11/vmh_live.py $D/$tag.jsonl $CAM_STAMP_LOG $D/$tag.cam.txt 0.72 > $D/$tag.vmh.log 2>&1 &
+echo '{"explore": true}' > $D/g_explore.json
+FOLLOW_ENV=()
+[ "${FOLLOW:-1}" = "1" ] && FOLLOW_ENV=(FOLLOW=1)
+env $FOLLOW_ENV EXPLORE_S=${EXPLORE_S:-600} ODO_ERR=0.05,2,1,0.02 TOF_ERR=0.03,0.05,0.03 SLAM_MH=1 SLAM_SCALE=1 SLAM_MH_CAM=1 CAM_MH_LIVE=$D/$tag.cam.txt EXPLORE_LOOK=1 EXPLORE_TRY=1 EXPLORE_TRY_GAP=${TRY_GAP:-0} SLAM_CAM_FLOOR=${CAMF:-1,3} CAM_FLOOR_LIVE=$D/$tag.floor.txt CAM_THING_KEEP=${KEEP:-2} EXPLORE_SMALL_UNREACH=${SU:-0} EXPLORE_LOOK_LAST=${LL:-1} EXPLORE_TIGHT_PREFER=${TP:-1} EXPLORE_TRY_CENTRE=${TC:-2} CAM_THING_RATIO=${CR:-0} EXPLORE_TRY_THING=${TT:-2} EXPLORE_TRY_CENTRE_FIX=${CF:-1} EXPLORE_REACH_FAR=${RF:-0.4} NAV_THING_LOCAL=${TL:-1} MAP_HIT_KEEP=${HK:-1} ESCAPE_SWEEP=${ES:-1} EXPLORE_TRY_MOVE=${TM:-0.3} EXPLORE_LOOK_OK=${LO:-1} EXPLORE_TRY_SIDE=${TS:-1} TURN_FREE=${TF:-1} STRESS_TOF_LOCAL=${STL:-0} MAP_HIT_CONFIRM=${HC:-0.5} EXPLORE_TRY_EXIT=${TE:-1} YAW_SCALE_EST=${YE:-1} YAW_EST_RETRO=${YR:-1} LOOP_RETURN_MAX=${LRX:-12} TILT_EST=${TIE:-0.02} EXPLORE_TRY_TURN=${TTN:-1} MAP_HIT_EVID=${HE:-0} STRESS_GYRO=${SG:-0,0} STRESS_LAG_MS=${SLAG:-0} STRESS_TILT=${STI:-0,0} LOG_TOF=1 EXPLORE=1 $HOME/MicroduckLab/nav_work/target_t3/release/vnav-twin $D/g_explore.json $D/$tag.jsonl 2>$D/$tag.err | grep -v "^goal" | tail -4
+cd $HOME/MicroduckLab/repos/microduck && PATH=$HOME/.cargo/bin:$PATH scripts/duck-sim down >/dev/null 2>&1
+wait
+echo "== $tag: $(wc -l < $D/$tag.cam.txt) camera rows"
+$PY /Users/samsung-pc/MicroduckLab/vision-sim/debug/design_054/eval_explore.py $D/$tag.jsonl $D/${tag}_cov.png 2>&1 | tail -15
+[ "${FOLLOW:-1}" = "1" ] && $PY $N/t3/score_follow.py $D/$tag.jsonl 2>&1 | tail -30

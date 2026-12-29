@@ -1,0 +1,8 @@
+t34b kind: locks / born-off / wrong frames / on frames
+  chain      816   536  19391   9007
+  net        813   659   9259   3935
+  mem        209   151   4818   2132
+t34v kind: locks / born-off / wrong frames / on frames
+  chain      799   491  18484   9225
+  net        866   689   9537   3711
+  mem        161   109   2979   1390

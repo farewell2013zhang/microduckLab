@@ -1,0 +1,36 @@
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  401M    0%   /
+== y1 STL=0 SG=0,0.03 SLAG=0 STI=0,0 (+confirm, drop count, try exit, yaw est, tilt est)
+== y1_s8L3:      504 camera rows
+== y1_s8L3.jsonl: 372 s, walked 51.2 m, goals 24; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 7, ('frontier', 'seen'): 3, ('frontier', 'loop_return'): 5, ('loop', 'noloop'): 6, ('loop', 'loop'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 56.3%  |  obstacle cells 4355: within 5 cm 72.0%, true wall edge covered 73.5%, clusters<=3 152 (100 false)
+  static: min clearance 2.2 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  401M    0%   /
+== t1 STL=0 SG=0,0 SLAG=0 STI=1,0 (+confirm, drop count, try exit, yaw est, tilt est)
+== t1_s8L3:      484 camera rows
+== t1_s8L3.jsonl: 355 s, walked 49.7 m, goals 17; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 8, ('frontier', 'loop_return'): 3, ('loop', 'loop'): 3, ('frontier', 'seen'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 53.5%  |  obstacle cells 3764: within 5 cm 72.2%, true wall edge covered 73.0%, clusters<=3 116 (73 false)
+  static: min clearance 4.1 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  402M    0%   /
+== n1 STL=1 SG=0,0 SLAG=0 STI=0,0 (+confirm, drop count, try exit, yaw est, tilt est)
+== n1_s8L3:      435 camera rows
+== n1_s8L3.jsonl: 321 s, walked 41.8 m, goals 14; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 5, ('frontier', 'loop_return'): 2, ('loop', 'noloop'): 1, ('frontier', 'timeout'): 2, ('frontier', 'seen'): 1, ('loop', 'loop'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 38.9%  |  obstacle cells 3097: within 5 cm 71.7%, true wall edge covered 62.2%, clusters<=3 110 (66 false)
+  static: min clearance -1.7 cm, deepest 1.7 cm, frames closer than 1 cm 18; movable (start footprint, maybe): contact events 0
+  penalised collision events 4 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  402M    0%   /
+== a1 STL=1 SG=1,0.03 SLAG=30 STI=1,0.5 (+confirm, drop count, try exit, yaw est, tilt est)
+== a1_s8L3:      487 camera rows
+== a1_s8L3.jsonl: 361 s, walked 49.1 m, goals 23; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 7, ('frontier', 'loop_return'): 3, ('loop', 'loop'): 2, ('frontier', 'noroute'): 1, ('frontier', 'seen'): 6, ('loop', 'noloop'): 2, ('home', 'reached'): 1}
+  coverage of reachable floor 41.2%  |  obstacle cells 3603: within 5 cm 63.0%, true wall edge covered 64.2%, clusters<=3 127 (96 false)
+  static: min clearance 4.8 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+/dev/disk3s1s1   460Gi    10Gi    38Gi    22%    426k  401M    0%   /
+== t2 STL=0 SG=0,0 SLAG=0 STI=0,0.5 (+confirm, drop count, try exit, yaw est, tilt est)
+== t2_s8L3:      443 camera rows
+== t2_s8L3.jsonl: 327 s, walked 43.3 m, goals 29; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 4, ('frontier', 'seen'): 7, ('frontier', 'noroute'): 1, ('frontier', 'loop_return'): 6, ('loop', 'noloop'): 8, ('loop', 'loop'): 1, ('home', 'reached'): 1}
+  coverage of reachable floor 48.4%  |  obstacle cells 3998: within 5 cm 51.2%, true wall edge covered 73.8%, clusters<=3 279 (187 false)
+  static: min clearance 12.0 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+YT DONE

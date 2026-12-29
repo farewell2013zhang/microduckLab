@@ -1,0 +1,13 @@
+T34 SM on: Ts 5.0 form v tof True lk False
+trk_live13d: started Be7f epi:mean:0.1:touch=0.03 APP llr:0.5:0.1:3:c TRUST ev:4:1:3:30 ACQ gap:2:22:4:2 SHOLD mem:150:0:1:0.5 SHW 0 TRX 0 impl py touch 0.03 False aim point 0.5 vpy /Users/samsung-pc/MicroduckLab/nav_work/nav/t13d/vpy_t13d/vpy.so FAST_FIX 2 FAST_NET 1 threads 2 port 7911
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t14/trust14.py:62: RuntimeWarning: overflow encountered in matmul
+  self.Hacc = np.asarray(Hm, float) @ self.Hacc
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t14/trust14.py:62: RuntimeWarning: invalid value encountered in matmul
+  self.Hacc = np.asarray(Hm, float) @ self.Hacc
+300 frames, skipped 0 acquire
+600 frames, skipped 0 acquire
+900 frames, skipped 0 track
+1200 frames, skipped 0 acquire
+1500 frames, skipped 0 acquire
+N34 {'net': 749, 'blobs': 1317, 'anchored': 1079, 'tracks': 133, 'marked': 1, 'cleared': 0, 'static_bf': 22, 'veto_bf': 6, 'veto_px': 3030, 'unknown': 392, 'fp_bf': 1, 'mv_epi': 2, 'mv_drift': 1, 'mv_tof': 12, 'mv_lock': 0, 'mv_birth': 2, 'gaps': 0} nosimt 0
+trk_live done: processed 1500 skipped 0 drop requests 0

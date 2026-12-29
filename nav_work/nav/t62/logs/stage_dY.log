@@ -1,0 +1,3 @@
+[('no evidence', 172), ('body not strict', 49), ('no evidence [bounded gain would seed]', 36), ('S3/S4 only, not output', 14), ('no body (fill failed)', 8), ('con53 veto', 4), ('no region (< RMIN / fit)', 1)]
+not strict, failing tests: [('allwin+traj+vote+win', 15), ('allwin+vote+win', 13), ('allwin+win', 6), ('', 6), ('allwin+k_size+vote+win', 5), ('allwin+traj+win', 2), ('allwin+k_size+traj+win', 1), ('traj', 1)]
+veto reasons: [('contradicting px # # < #', 2), ('see-through #static interior texture#', 2)]

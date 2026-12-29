@@ -1,0 +1,16 @@
+t9b_l_s37 c3 done 20:39:19 rc=0
+t9b_l_s39 c3 done 20:40:44 rc=0
+t9b_l_s42 c3 done 20:42:09 rc=0
+t9f1_l_s37 c3 done 20:43:31 rc=0
+t9f1_l_s39 c3 done 20:44:56 rc=0
+t9f1_l_s42 c3 done 20:46:18 rc=0
+t9f2_l_s37 c3 done 20:47:42 rc=0
+t9f2_l_s39 c3 done 20:48:56 rc=0
+t9f2_l_s42 c3 done 20:50:06 rc=0
+t9f12_l_s37 c3 done 20:50:52 rc=0
+t9f12_l_s39 c3 done 20:51:39 rc=0
+t9f12_l_s42 c3 done 20:52:24 rc=0
+RP13 c3 DONE
+IDENT t9b_l_s37 10597 10597 diff 0 []
+IDENT t9f12_l_s42 10348 10348 diff 0 []
+SW1 DONE

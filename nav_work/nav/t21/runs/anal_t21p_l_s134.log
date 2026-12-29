@@ -1,0 +1,3 @@
+== t21p_l_s134: follow rows 8081, locked 7.7%, truth in view 8.4%, obs used 455, on target 114 (25.1%), used while target in view 17.2% of in-view rows
+   latency render -> follow uses it: p5/50/95 [ 61.7 102.6 134.9] ms (all rows [105.5 154.4]); render -> sidecar output [ 45.4  63.6 107.4] ms; correct-obs bearing err p50/p90 deg [ 3.6 16.7]
+   wrong episodes 36 (29.5 s, median 0.24 s): used obs in them 286, head aimed at the wrong point in 31/36, body travel median 0.03 m max 0.20; acts Stand 70%, Walk 19%, Turn(-1.0) 5%, Spin 3%, - 2%, Turn(1.0) 1%

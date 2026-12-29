@@ -1,0 +1,36 @@
+== 8k9 start -3.264,1.740,55.4 init -3.344,0.536,48.24
+restarted
+route grid: 40 obstacle cells in clusters of <= 3 cells -> kind 5 (small_k 20)
+route grid: 0 drop cells in clusters of < 4 cells -> SMALL
+goal 0 [-0.29, 1.9]: reached in 44.4 s, truth now (-0.42, 2.00), dist to goal 0.16 m
+goal 1 [0.01, 0.67]: reached in 12.7 s, truth now (0.11, 0.85), dist to goal 0.20 m
+goal 2 [2.98, 0.53]: reached in 38.6 s, truth now (2.95, 0.52), dist to goal 0.04 m
+== 9k4 start -2.999,1.546,79.6 init -2.225,2.809,66.64
+restarted
+route grid: 72 obstacle cells in clusters of <= 3 cells -> kind 5 (small_k 20)
+route grid: 0 drop cells in clusters of < 4 cells -> SMALL
+goal 0 [2.84, -0.54]: reached in 98.3 s, truth now (2.79, -0.56), dist to goal 0.05 m
+goal 1 [1.12, -2.0]: reached in 72.8 s, truth now (1.08, -2.13), dist to goal 0.13 m
+goal 2 [-1.75, -1.31]: reached in 32.5 s, truth now (-1.66, -1.28), dist to goal 0.09 m
+== 8k10 start 2.295,-0.292,-12.5 init 2.265,-1.248,-21.75
+restarted
+route grid: 40 obstacle cells in clusters of <= 3 cells -> kind 5 (small_k 20)
+route grid: 0 drop cells in clusters of < 4 cells -> SMALL
+goal 0 [-2.67, -2.16]: reached in 72.5 s, truth now (-2.62, -2.16), dist to goal 0.05 m
+goal 1 [-0.05, 1.12]: reached in 49.1 s, truth now (-0.04, 1.02), dist to goal 0.10 m
+goal 2 [2.05, -1.48]: reached in 60.4 s, truth now (2.04, -1.64), dist to goal 0.16 m
+== 8k1 start -2.140,-1.806,-136.7 init -2.161,-2.872,-146.40
+restarted
+route grid: 40 obstacle cells in clusters of <= 3 cells -> kind 5 (small_k 20)
+route grid: 0 drop cells in clusters of < 4 cells -> SMALL
+goal 0 [-1.71, -1.9]: reached in 23.6 s, truth now (-1.81, -1.91), dist to goal 0.10 m
+goal 1 [2.77, -1.8]: reached in 49.1 s, truth now (2.70, -1.92), dist to goal 0.14 m
+goal 2 [2.12, -1.92]: reached in 7.7 s, truth now (2.29, -1.91), dist to goal 0.17 m
+== 9k3 start 1.733,2.447,129.5 init 2.406,3.894,113.47
+restarted
+route grid: 72 obstacle cells in clusters of <= 3 cells -> kind 5 (small_k 20)
+route grid: 0 drop cells in clusters of < 4 cells -> SMALL
+goal 0 [2.9, -1.96]: reached in 116.5 s, truth now (2.81, -1.94), dist to goal 0.09 m
+goal 1 [-1.67, -2.42]: reached in 54.4 s, truth now (-1.68, -2.37), dist to goal 0.05 m
+goal 2 [-3.02, 2.11]: reached in 75.9 s, truth now (-2.99, 2.17), dist to goal 0.07 m
+PROG3 DONE

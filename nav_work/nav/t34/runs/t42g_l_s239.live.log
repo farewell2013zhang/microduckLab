@@ -1,0 +1,37 @@
+trk_live13d: started Be7f epi:mean:0.1:touch=0.03 APP llr:0.5:0.1:3:c TRUST ev:4:1:3:30 ACQ gap:2:22:4:2 SHOLD mem:150:0:1:0.5 SHW 0 TRX 0 impl py touch 0.03 False aim point 0.5 vpy /Users/samsung-pc/MicroduckLab/nav_work/nav/t13d/vpy_t13d/vpy.so FAST_FIX 2 FAST_NET 1 threads 2 port 7911
+300 frames, skipped 0 acquire
+600 frames, skipped 0 track
+900 frames, skipped 0 track
+1200 frames, skipped 0 acquire
+1500 frames, skipped 0 fixate
+1800 frames, skipped 0 track
+2100 frames, skipped 0 acquire
+2400 frames, skipped 0 acquire
+2700 frames, skipped 0 fixate
+3000 frames, skipped 0 fixate
+3300 frames, skipped 0 acquire
+3600 frames, skipped 0 track
+3900 frames, skipped 0 acquire
+4200 frames, skipped 0 acquire
+4500 frames, skipped 0 track
+4800 frames, skipped 0 track
+5100 frames, skipped 0 track
+5400 frames, skipped 0 acquire
+5700 frames, skipped 0 acquire
+6000 frames, skipped 0 acquire
+6300 frames, skipped 0 acquire
+6600 frames, skipped 0 acquire
+6900 frames, skipped 0 acquire
+7200 frames, skipped 0 fixate
+7500 frames, skipped 0 track
+7800 frames, skipped 0 track
+8100 frames, skipped 0 track
+8400 frames, skipped 0 acquire
+8700 frames, skipped 0 acquire
+9000 frames, skipped 0 fixate
+9300 frames, skipped 0 track
+9600 frames, skipped 0 acquire
+9900 frames, skipped 0 acquire
+10200 frames, skipped 0 fixate
+T42 FIXATE 45:20:4:1.6:0.25:3:6:turn:0.05 {'births': 225, 'cand': 107, 'ok': 4, 'rej': 42, 'unk': 45, 'timeout': 2, 'banned': 24, 'cont': 22, 'replaced': 14, 'force': 1, 'force_ok': 0, 'wasban': 19, 'spots': 42, 'spot_nomask': 0, 'bhit': 38, 'b_same': 24, 'b_chg': 11, 'b_unk': 3, 'lift': 1, 'chg_ok': 1, 'chg_rej': 4, 'chg_unk': 4, 'chg_timeout': 0, 'chg_replaced': 2, 'f_same': 825, 'f_chg': 184, 'f_unk': 985}
+trk_live done: processed 10266 skipped 0 drop requests 0

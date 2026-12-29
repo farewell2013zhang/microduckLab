@@ -1,0 +1,9 @@
+y60a_l_s601 {'frames': 1418, 'false': 0, 'spill_major': 0, 'spill_minor': 0, 'seg': 16, 'seg_found': 0, 'visits': 3, 'visits_found': 0, 'vm': 130, 'vm_hit': 0, 'false_events': 0}
+y60b_l_s602 {'frames': 1418, 'false': 0, 'spill_major': 0, 'spill_minor': 0, 'seg': 10, 'seg_found': 0, 'visits': 2, 'visits_found': 0, 'vm': 109, 'vm_hit': 0, 'false_events': 0}
+y60c_l_s603 {'frames': 1418, 'false': 0, 'spill_major': 0, 'spill_minor': 0, 'seg': 16, 'seg_found': 0, 'visits': 3, 'visits_found': 0, 'vm': 151, 'vm_hit': 0, 'false_events': 0}
+y60d_l_s604 {'frames': 1418, 'false': 0, 'spill_major': 0, 'spill_minor': 0, 'seg': 0, 'seg_found': 0, 'visits': 0, 'visits_found': 0, 'vm': 0, 'vm_hit': 0, 'false_events': 0}
+y60e_l_s605 {'frames': 1418, 'false': 0, 'spill_major': 0, 'spill_minor': 0, 'seg': 9, 'seg_found': 0, 'visits': 3, 'visits_found': 0, 'vm': 117, 'vm_hit': 0, 'false_events': 0}
+y60f_l_s606 {'frames': 1418, 'false': 0, 'spill_major': 0, 'spill_minor': 0, 'seg': 12, 'seg_found': 0, 'visits': 3, 'visits_found': 0, 'vm': 184, 'vm_hit': 0, 'false_events': 0}
+y60g_l_s607 {'frames': 1418, 'false': 0, 'spill_major': 0, 'spill_minor': 0, 'seg': 0, 'seg_found': 0, 'visits': 0, 'visits_found': 0, 'vm': 0, 'vm_hit': 0, 'false_events': 0}
+y60h_l_s608 {'frames': 1418, 'false': 0, 'spill_major': 0, 'spill_minor': 0, 'seg': 14, 'seg_found': 0, 'visits': 2, 'visits_found': 0, 'vm': 147, 'vm_hit': 0, 'false_events': 0}
+SUMMARY {'set': 'yard', 'det': 'NEW', 'fails': 0, 'frames': 11344, 'false_frames': 0, 'false_events': 0, 'spill_major': 0, 'spill_minor': 0, 'seg': 77, 'seg_found': 0, 'visits': 16, 'visits_found': 0, 'vm_frames': 838, 'vm_hit': 0, 'iou_med': None, 'iou_p10': None, 'neu_area': {'1': 0.0, '2': 0.0, '3': 0.0}, 'neu_only_frames': 0, 'neu_frames': 11344}

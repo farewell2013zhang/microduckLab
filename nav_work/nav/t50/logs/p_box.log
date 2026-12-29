@@ -1,0 +1,9 @@
+box 794 ms/frame
+strict bodies 15, objects 1: [(8753, 8768, 15)]
+object 0: seeds 8753-8768 anchor 8758 track 8745-8758 onset 538.53 (4 estimates [538.2, 538.44, 538.62, 538.68]) stop None -> segment 8753-8758
+8753 sp 0.00 det 383 truth 2265 blobs []
+8754 sp 0.00 det 445 truth 2504 blobs []
+8755 sp 0.00 det 461 truth 2572 blobs []
+8756 sp 0.00 det 426 truth 2491 blobs []
+8757 sp 0.00 det 369 truth 2324 blobs []
+8758 sp 0.00 det 401 truth 2146 blobs [(45, 71, 89)]

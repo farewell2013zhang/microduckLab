@@ -1,0 +1,9 @@
+/dev/disk3s1s1   460Gi    10Gi    37Gi    23%    426k  389M    0%   /
+== alr0 s8 all stress LOOP_RETURN=0
+yaw est retro: k 0.0253 heading -14.6 deg
+== alr0_s8L3:      568 camera rows
+== alr0_s8L3.jsonl: 418 s, walked 53.0 m, goals 14; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 6, ('frontier', 'noroute'): 1, ('look', 'looked'): 1, ('frontier', 'seen'): 4, ('home', 'reached'): 1}
+  coverage of reachable floor 40.9%  |  obstacle cells 4840: within 5 cm 55.7%, true wall edge covered 69.0%, clusters<=3 195 (133 false)
+  static: min clearance 7.6 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+A2 DONE

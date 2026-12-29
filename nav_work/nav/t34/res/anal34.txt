@@ -1,0 +1,26 @@
+t34b: runs 24 tracking 19.4% | first lock med 12.5 p90 27.5 s | first on-target med 39.3 p90 142.5 s (none in 0) | relock n 1814 med 2.52 p90 17.04 s
+t34v: runs 24 tracking 18.1% | first lock med 10.3 p90 22.3 s | first on-target med 40.4 p90 86.6 s (none in 0) | relock n 1802 med 3.00 p90 17.16 s
+  static memory: marks 206 veto frames 11723 | false marks on target: frames 245 tracks 81 (moving 138, still>=3s 22, visible+not on 158) | nosimt 0
+  counters {'net': 125001, 'blobs': 203152, 'anchored': 176143, 'tracks': 16279, 'marked': 206, 'cleared': 32, 'static_bf': 15584, 'veto_bf': 2842, 'veto_px': 8226113, 'unknown': 43514, 'fp_bf': 3129, 'mv_epi': 544, 'mv_drift': 77, 'mv_tof': 732, 'mv_lock': 0, 'mv_birth': 219, 'gaps': 0}
+  sm_ms per net frame (live, P cores): mean 3.18 p95(med over runs) 5.00
+  t34v_l_s216: fm frames 28 longest events [[18, 4814, 4848], [4, 6896, 6902], [3, 3554, 3558]] draw /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_falsestatic_t34v_l_s216_f4814_n18.jpg
+  t34v_l_s217: fm frames 1 longest events [[1, 8442, 8442]] draw None
+  t34v_l_s218: fm frames 22 longest events [[5, 8770, 8778], [2, 8786, 8788], [2, 7776, 7778]] draw /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_falsestatic_t34v_l_s218_f8770_n5.jpg
+  t34v_l_s219: fm frames 5 longest events [[1, 8293, 8293], [1, 8283, 8283], [1, 7109, 7109]] draw None
+  t34v_l_s222: fm frames 1 longest events [[1, 8570, 8570]] draw None
+  t34v_l_s224: fm frames 8 longest events [[3, 1647, 1651], [1, 9515, 9515], [1, 8035, 8035]] draw /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_falsestatic_t34v_l_s224_f1647_n3.jpg
+  t34v_l_s226: fm frames 8 longest events [[4, 1195, 1201], [1, 2575, 2575], [1, 1190, 1190]] draw /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_falsestatic_t34v_l_s226_f1195_n4.jpg
+  t34v_l_s227: fm frames 40 longest events [[26, 6189, 6239], [14, 4134, 4160]] draw /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_falsestatic_t34v_l_s227_f6189_n26.jpg
+  t34v_l_s228: fm frames 1 longest events [[1, 1236, 1236]] draw None
+  t34v_l_s230: fm frames 15 longest events [[5, 5703, 5711], [3, 9481, 9485], [2, 9557, 9559]] draw /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_falsestatic_t34v_l_s230_f5703_n5.jpg
+  t34v_l_s232: fm frames 1 longest events [[1, 9229, 9229]] draw None
+  t34v_l_s233: fm frames 8 longest events [[6, 10080, 10090], [1, 4156, 4156], [1, 3790, 3790]] draw /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_falsestatic_t34v_l_s233_f10080_n6.jpg
+  t34v_l_s234: fm frames 15 longest events [[8, 7197, 7211], [4, 6215, 6221], [1, 7769, 7769]] draw /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_falsestatic_t34v_l_s234_f7197_n8.jpg
+  t34v_l_s236: fm frames 14 longest events [[3, 3552, 3556], [2, 3808, 3810], [2, 3794, 3796]] draw /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_falsestatic_t34v_l_s236_f3552_n3.jpg
+  t34v_l_s237: fm frames 5 longest events [[3, 8897, 8901], [1, 8893, 8893], [1, 6504, 6504]] draw /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_falsestatic_t34v_l_s237_f8897_n3.jpg
+  t34v_l_s238: fm frames 37 longest events [[5, 3239, 3247], [3, 9661, 9665], [3, 7567, 7571]] draw /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_falsestatic_t34v_l_s238_f3239_n5.jpg
+  t34v_l_s239: fm frames 8 longest events [[8, 7811, 7825]] draw /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_falsestatic_t34v_l_s239_f7811_n8.jpg
+  t34v_l_s240: fm frames 2 longest events [[2, 3946, 3948]] draw None
+  t34v_l_s241: fm frames 20 longest events [[3, 6980, 6984], [2, 8734, 8736], [2, 8318, 8320]] draw /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_falsestatic_t34v_l_s241_f6980_n3.jpg
+  t34v_l_s242: fm frames 1 longest events [[1, 3446, 3446]] draw None
+  t34v_l_s246: fm frames 5 longest events [[2, 8087, 8089], [1, 9429, 9429], [1, 8333, 8333]] draw None

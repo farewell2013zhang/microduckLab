@@ -1,0 +1,1 @@
+timing frames 42: half 22.3 ms (p90 23.4), full 45.4 ms (p90 46.6)

@@ -1,0 +1,18 @@
+T61 smooth-mover check: per-frame (16.7 fps) max changes while visible (3 consecutive visible frames): |dyaw| rad/frame, |dpitch| rad/frame,
+|dspeed| m/s per frame (horizontal), max speed m/s, |dhead| rad/frame, wing: frames where fold changes by > 0.5 in one frame
+y61a bird     old dyaw 3.05 dpitch 0.30 dspeed 1.44 vmax 6.2 dhead 1.05 foldjumps 2 | new 1.93 0.18 0.96 6.2 1.01 2
+y61a bird     old dyaw 2.64 dpitch 0.30 dspeed 1.19 vmax 5.4 dhead 1.05 foldjumps 2 | new 1.66 0.16 1.08 5.4 1.00 2
+y61a bird     old dyaw 3.01 dpitch 0.25 dspeed 1.43 vmax 4.7 dhead 1.01 foldjumps 4 | new 1.79 0.16 1.23 3.8 0.99 2
+y61b squirrel old dyaw 2.27 dpitch 0.90 dspeed 1.55 vmax 2.7 dhead 0.25 foldjumps 0 | new 1.11 0.46 1.38 2.9 0.22 0
+y61b squirrel old dyaw 2.59 dpitch 0.90 dspeed 1.62 vmax 2.6 dhead 0.26 foldjumps 0 | new 1.31 0.46 1.55 3.0 0.24 0
+y61c bird     old dyaw 3.12 dpitch 0.25 dspeed 1.77 vmax 6.6 dhead 1.03 foldjumps 4 | new 2.04 0.16 1.29 4.5 0.96 2
+y61c squirrel old dyaw 0.52 dpitch 0.90 dspeed 1.37 vmax 2.5 dhead 0.27 foldjumps 0 | new 0.26 0.44 1.38 2.5 0.23 0
+y61c bird     old dyaw 2.90 dpitch 0.25 dspeed 1.41 vmax 4.5 dhead 1.03 foldjumps 4 | new 1.93 0.17 1.29 4.2 1.01 2
+y61e bird     old dyaw 2.45 dpitch 0.25 dspeed 1.25 vmax 5.2 dhead 1.05 foldjumps 4 | new 1.61 0.17 1.30 4.3 1.00 2
+y61e bird     old dyaw 2.24 dpitch 0.30 dspeed 1.57 vmax 6.2 dhead 1.02 foldjumps 2 | new 1.34 0.18 1.14 4.1 0.87 2
+y61e bird     old dyaw 0.85 dpitch 0.25 dspeed 1.58 vmax 5.5 dhead 0.90 foldjumps 4 | new 0.75 0.16 0.93 5.5 0.90 2
+y61f squirrel old dyaw 2.59 dpitch 0.90 dspeed 1.24 vmax 2.4 dhead 0.23 foldjumps 0 | new 1.29 0.45 1.24 2.3 0.21 0
+y61f squirrel old dyaw 2.55 dpitch 0.33 dspeed 1.60 vmax 2.6 dhead 0.30 foldjumps 0 | new 1.12 0.30 1.40 2.7 0.27 0
+y61f squirrel old dyaw 3.00 dpitch 0.34 dspeed 1.29 vmax 2.4 dhead 0.30 foldjumps 0 | new 1.46 0.33 1.37 2.6 0.27 0
+y61h bird     old dyaw 1.22 dpitch 0.25 dspeed 2.16 vmax 6.2 dhead 1.02 foldjumps 2 | new 0.89 0.16 1.00 5.4 0.93 2
+y61h bird     old dyaw 1.99 dpitch 0.25 dspeed 1.30 vmax 6.4 dhead 1.05 foldjumps 4 | new 1.60 0.16 1.12 4.5 1.03 2

@@ -1,0 +1,33 @@
+waiting for QA Thu Dec 24 13:00:44 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  213M    0%   /
+Thu Dec 24 18:45:50 PST 2026
+tune V1w+W1 run done Thu Dec 24 20:16:40 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  212M    0%   /
+tune V1w+W1 newly missed segments 0
+tune V1w+W1 post done Thu Dec 24 20:16:56 PST 2026
+tune V1w+W1+W2b run done Thu Dec 24 21:47:15 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    19Gi    36%    426k  201M    0%   /
+tune V1w+W1+W2b newly missed segments 1
+tune V1w+W1+W2b post done Thu Dec 24 21:47:31 PST 2026
+seen233 V1w+W1 run done Thu Dec 24 22:39:19 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    19Gi    36%    426k  203M    0%   /
+seen233 V1w+W1 newly missed segments 0
+seen233 V1w+W1 post done Thu Dec 24 22:39:33 PST 2026
+seen233 V1w+W1+W2b run done Thu Dec 24 23:32:21 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  207M    0%   /
+seen233 V1w+W1+W2b newly missed segments 1
+seen233 V1w+W1+W2b post done Thu Dec 24 23:32:35 PST 2026
+clean54 V1w+W1 run done Fri Dec 25 02:53:57 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    18Gi    37%    426k  191M    0%   /
+clean54 V1w+W1 newly missed segments 0
+clean54 V1w+W1 post done Fri Dec 25 02:54:27 PST 2026
+clean54 V1w+W1+W2b run done Fri Dec 25 06:32:43 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    18Gi    37%    426k  193M    0%   /
+clean54 V1w+W1+W2b newly missed segments 4
+clean54 V1w+W1+W2b post done Fri Dec 25 06:33:17 PST 2026
+clean54n V1w+W1 newly missed segments 0
+clean54s V1w+W1 newly missed segments 0
+clean54p V1w+W1 newly missed segments 0
+clean54n V1w+W1+W2b newly missed segments 4
+clean54s V1w+W1+W2b newly missed segments 0
+clean54p V1w+W1+W2b newly missed segments 0

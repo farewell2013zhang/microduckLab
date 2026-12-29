@@ -1,0 +1,5 @@
+net | twin AP | mov rec | det% | prec | false blobs/f | still det% | seq | held | real | photo_old | photo_gen
+Et13e3 | 0.507 | 0.192 | 36.6 | 0.536 | 0.96 | 16.0 | 0.912 | 0.901 | 0.966 | 0.881 | 0.769
+Pt23e | 0.466 | 0.126 | 27.8 | 0.536 | 0.77 | 11.3 | 0.919 | 0.910 | 0.968 | 0.880 | 0.796
+GATE Pt23e vs Et13e3: FAIL: twin AP 0.466 < 0.507-0.005
+sim bg FP % (all / no light): {'Et13e3': {'seq': (0.365, 0.335), 'held': (0.368, 0.353), 'real': (0.341, 0.325), 'photo_old': (0.243, 0.197), 'photo_gen': (0.533, nan)}, 'Pt23e': {'seq': (0.387, 0.35), 'held': (0.422, 0.396), 'real': (0.364, 0.343), 'photo_old': (0.271, 0.211), 'photo_gen': (0.712, nan)}}

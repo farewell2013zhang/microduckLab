@@ -1,0 +1,15 @@
+style style__datagen_t7t__s5007 9
+style style__datagen_t7t__s5012 24
+style style__datagen_t7t__s5021 25
+style style__datagen_t7t__s5042 39
+style style__datagen_t7t__s5043 54
+style style__datagen_t7t__s5052 55
+style style__datagen_t7t__s5063 67
+style style__datagen_t7t__s5068 69
+style style__datagen_t7t__s5072 74
+style style__datagen_t7t__s5076 81
+style style__datagen_t7t__s5079 82
+style style__datagen_t7t__s5080 95
+style style__datagen_t7t__s5082 96
+style standing right n=87 move%: new G5 comb 71.3 G10 comb 79.3 (look 46.0 tile 74.7) E4 64.4 R4 73.6 T45b 43.7; still% new G5 2.3 E4 5.7
+style standing wrong n=9 move%: new G5 comb 88.9 G10 comb 88.9 (look 55.6 tile 88.9) E4 100.0 R4 0.0 T45b 44.4; still% new G5 0.0 E4 0.0

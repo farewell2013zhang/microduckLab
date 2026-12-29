@@ -1,0 +1,40 @@
+t9b_l_s37 acqE done 09:37:28 rc=0
+t9b_l_s39 acqE done 09:38:33 rc=0
+t9b_l_s42 acqE done 09:39:40 rc=0
+t9f1_l_s37 acqE done 09:40:43 rc=0
+t9f1_l_s39 acqE done 09:41:49 rc=0
+t9f1_l_s42 acqE done 09:42:52 rc=0
+t9f2_l_s37 acqE done 09:43:51 rc=0
+t9f2_l_s39 acqE done 09:44:55 rc=0
+t9f2_l_s42 acqE done 09:45:56 rc=0
+t9f12_l_s37 acqE done 09:46:49 rc=0
+t9f12_l_s39 acqE done 09:47:52 rc=0
+t9f12_l_s42 acqE done 09:49:00 rc=0
+RP13 acqE DONE
+t9b_l_s37 holdS done 09:50:01 rc=0
+t9b_l_s39 holdS done 09:51:02 rc=0
+t9b_l_s42 holdS done 09:52:01 rc=0
+t9f1_l_s37 holdS done 09:53:04 rc=0
+t9f1_l_s39 holdS done 09:54:05 rc=0
+t9f1_l_s42 holdS done 09:55:07 rc=0
+t9f2_l_s37 holdS done 09:56:03 rc=0
+t9f2_l_s39 holdS done 09:57:05 rc=0
+t9f2_l_s42 holdS done 09:58:02 rc=0
+t9f12_l_s37 holdS done 09:58:51 rc=0
+t9f12_l_s39 holdS done 09:59:52 rc=0
+t9f12_l_s42 holdS done 10:01:00 rc=0
+RP13 holdS DONE
+t9b_l_s37 combo done 10:02:07 rc=0
+t9b_l_s39 combo done 10:03:15 rc=0
+t9b_l_s42 combo done 10:04:28 rc=0
+t9f1_l_s37 combo done 10:05:32 rc=0
+t9f1_l_s39 combo done 10:06:40 rc=0
+t9f1_l_s42 combo done 10:07:47 rc=0
+t9f2_l_s37 combo done 10:08:50 rc=0
+t9f2_l_s39 combo done 10:09:55 rc=0
+t9f2_l_s42 combo done 10:10:59 rc=0
+t9f12_l_s37 combo done 10:11:56 rc=0
+t9f12_l_s39 combo done 10:13:01 rc=0
+t9f12_l_s42 combo done 10:14:08 rc=0
+RP13 combo DONE
+SWEEP2 DONE

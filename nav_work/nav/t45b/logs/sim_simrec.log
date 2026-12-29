@@ -1,0 +1,24 @@
+simrec simrec__seq039bTF__carpet_rolling_s300 15
+simrec simrec__seq039bTF__plain_crossing_s300 30
+simrec simrec__seq039bTF__pulsing_light_circle_s300 45
+simrec simrec__seq039bTF__pulsing_light_wood_s300 63
+simrec simrec__seq039bTF__stop_and_go_s300 78
+simrec simrec__seq039bTF__tile_approach_s301 93
+simrec simrec__seq039bTF__tile_fast_s301 108
+simrec simrec__seq039bTF__walker_on_wood_s300 132
+simrec simrec__seq039bTF__wood_circle_s300 147
+simrec simrec__seq039bTF__wood_fast_s300 162
+simrec simrec__held039bTF__camo_wood_s303 177
+simrec simrec__held039bTF__camo_wood_s304 192
+simrec simrec__held039bTF__capsule_carpet_s303 213
+simrec simrec__held039bTF__capsule_carpet_s304 236
+simrec simrec__held039bTF__cylinder_tile_pulsing_s303 251
+simrec simrec__held039bTF__cylinder_tile_pulsing_s304 266
+simrec simrec__held039bTF__rival_on_wood_s303 281
+simrec simrec__held039bTF__rival_on_wood_s304 296
+simrec simrec__held039bTF__stop_and_go_wood_s303 311
+simrec simrec__held039bTF__stop_and_go_wood_s304 326
+simrec simrec__held039bTF__walker_on_tile_s303 341
+simrec simrec__held039bTF__walker_on_tile_s304 357
+simrec standing right n=330 move%: new G5 comb 36.4 G10 comb 47.3 (look 0.3 tile 47.3) E4 50.6 R4 77.3
+simrec standing wrong n=27 move%: new G5 comb 55.6 G10 comb 77.8 (look 0.0 tile 77.8) E4 14.8 R4 25.9

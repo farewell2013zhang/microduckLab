@@ -1,0 +1,4 @@
+robotd {'n': 200, 'recall_p50': 0.01151146560463649, 'recall_mean': 0.10392213502704412, 'flagged_pct': 45.5}
+truth {'n': 200, 'recall_p50': 0.011712058536324767, 'recall_mean': 0.11577536081835195, 'flagged_pct': 46.5}
+still_truth {'n': 97, 'recall_p50': 0.0003715630418627694, 'recall_mean': 0.06343831369499384, 'flagged_pct': 22.68041237113402}
+drawn ['/Users/samsung-pc/MicroduckLab/nav_work/nav/t7/netmask_t7t_l_s8_truth_f6410.jpg', '/Users/samsung-pc/MicroduckLab/nav_work/nav/t7/netmask_t7t_l_s8_truth_f7852.jpg', '/Users/samsung-pc/MicroduckLab/nav_work/nav/t7/netmask_t7t_l_s8_truth_f5642.jpg', '/Users/samsung-pc/MicroduckLab/nav_work/nav/t7/netmask_t7t_l_s8_still_truth_f289.jpg', '/Users/samsung-pc/MicroduckLab/nav_work/nav/t7/netmask_t7t_l_s8_still_truth_f713.jpg', '/Users/samsung-pc/MicroduckLab/nav_work/nav/t7/netmask_t7t_l_s8_still_truth_f1761.jpg']

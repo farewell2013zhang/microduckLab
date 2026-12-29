@@ -1,0 +1,41 @@
+netBb8 seq {"world": "plain_crossing", "seed": 300, "locked_pct": 84.4, "well_outlined_pct": 84.4, "not_object_frames": 0, "matches_summary": false}
+netBb8 seq {"world": "carpet_rolling", "seed": 300, "locked_pct": 83.3, "well_outlined_pct": 80.6, "not_object_frames": 26, "matches_summary": false}
+netBb8 seq {"world": "pulsing_light_circle", "seed": 300, "locked_pct": 97.8, "well_outlined_pct": 86.7, "not_object_frames": 5, "matches_summary": false}
+netBb8 seq {"world": "pulsing_light_wood", "seed": 300, "locked_pct": 84.4, "well_outlined_pct": 66.7, "not_object_frames": 30, "matches_summary": false}
+netBb8 seq {"world": "stop_and_go", "seed": 300, "locked_pct": 97.8, "well_outlined_pct": 90.0, "not_object_frames": 9, "matches_summary": false}
+netBb8 seq {"world": "tile_approach", "seed": 301, "locked_pct": 95.6, "well_outlined_pct": 85.0, "not_object_frames": 12, "matches_summary": false}
+netBb8 seq {"world": "tile_fast", "seed": 301, "locked_pct": 80.0, "well_outlined_pct": 63.3, "not_object_frames": 19, "matches_summary": false}
+netBb8 seq {"world": "walker_on_wood", "seed": 300, "locked_pct": 74.4, "well_outlined_pct": 70.0, "not_object_frames": 39, "matches_summary": false}
+netBb8 seq {"world": "wood_circle", "seed": 300, "locked_pct": 66.1, "well_outlined_pct": 63.3, "not_object_frames": 60, "matches_summary": false}
+netBb8 seq {"world": "wood_fast", "seed": 300, "locked_pct": 83.9, "well_outlined_pct": 77.2, "not_object_frames": 33, "matches_summary": false}
+netBb8 held {"world": "camo_wood", "seed": 303, "locked_pct": 75.6, "well_outlined_pct": 62.8, "not_object_frames": 40, "matches_summary": false}
+netBb8 held {"world": "camo_wood", "seed": 304, "locked_pct": 96.1, "well_outlined_pct": 81.7, "not_object_frames": 2, "matches_summary": false}
+netBb8 held {"world": "capsule_carpet", "seed": 303, "locked_pct": 63.3, "well_outlined_pct": 53.3, "not_object_frames": 54, "matches_summary": false}
+netBb8 held {"world": "capsule_carpet", "seed": 304, "locked_pct": 44.4, "well_outlined_pct": 37.8, "not_object_frames": 83, "matches_summary": false}
+netBb8 held {"world": "cylinder_tile_pulsing", "seed": 303, "locked_pct": 87.8, "well_outlined_pct": 63.9, "not_object_frames": 30, "matches_summary": false}
+netBb8 held {"world": "cylinder_tile_pulsing", "seed": 304, "locked_pct": 90.0, "well_outlined_pct": 61.7, "not_object_frames": 21, "matches_summary": false}
+netBb8 held {"world": "rival_on_wood", "seed": 303, "locked_pct": 1.1, "well_outlined_pct": 0.0, "not_object_frames": 174, "matches_summary": false}
+netBb8 held {"world": "rival_on_wood", "seed": 304, "locked_pct": 1.7, "well_outlined_pct": 0.0, "not_object_frames": 174, "matches_summary": false}
+netBb8 held {"world": "stop_and_go_wood", "seed": 303, "locked_pct": 97.8, "well_outlined_pct": 91.1, "not_object_frames": 5, "matches_summary": false}
+netBb8 held {"world": "stop_and_go_wood", "seed": 304, "locked_pct": 97.8, "well_outlined_pct": 93.3, "not_object_frames": 6, "matches_summary": false}
+netBb8 held {"world": "walker_on_tile", "seed": 303, "locked_pct": 11.7, "well_outlined_pct": 5.6, "not_object_frames": 95, "matches_summary": false}
+netBb8 held {"world": "walker_on_tile", "seed": 304, "locked_pct": 33.3, "well_outlined_pct": 22.8, "not_object_frames": 37, "matches_summary": false}
+netBb8 real {"world": "bedroom_carpet_walker", "seed": 310, "locked_pct": 43.9, "well_outlined_pct": 40.0, "not_object_frames": 26}
+netBb8 real {"world": "bedroom_carpet_walker", "seed": 320, "locked_pct": 57.8, "well_outlined_pct": 48.9, "not_object_frames": 0}
+netBb8 real {"world": "bedroom_carpet_walker", "seed": 321, "locked_pct": 53.3, "well_outlined_pct": 41.1, "not_object_frames": 9}
+netBb8 real {"world": "boxes_tile_cardboard", "seed": 310, "locked_pct": 95.6, "well_outlined_pct": 84.4, "not_object_frames": 16}
+netBb8 real {"world": "boxes_tile_cardboard", "seed": 320, "locked_pct": 94.4, "well_outlined_pct": 87.8, "not_object_frames": 10}
+netBb8 real {"world": "boxes_tile_cardboard", "seed": 321, "locked_pct": 93.3, "well_outlined_pct": 87.8, "not_object_frames": 14}
+netBb8 real {"world": "hall_wood_window", "seed": 310, "locked_pct": 94.4, "well_outlined_pct": 84.4, "not_object_frames": 12}
+netBb8 real {"world": "hall_wood_window", "seed": 320, "locked_pct": 94.4, "well_outlined_pct": 86.1, "not_object_frames": 10}
+netBb8 real {"world": "hall_wood_window", "seed": 321, "locked_pct": 79.4, "well_outlined_pct": 67.8, "not_object_frames": 33}
+netBb8 real {"world": "kitchen_tile_exposure", "seed": 310, "locked_pct": 95.6, "well_outlined_pct": 91.1, "not_object_frames": 0}
+netBb8 real {"world": "kitchen_tile_exposure", "seed": 320, "locked_pct": 95.6, "well_outlined_pct": 90.0, "not_object_frames": 0}
+netBb8 real {"world": "kitchen_tile_exposure", "seed": 321, "locked_pct": 95.6, "well_outlined_pct": 91.1, "not_object_frames": 1}
+netBb8 real {"world": "office_grey_clutter", "seed": 310, "locked_pct": 95.6, "well_outlined_pct": 59.4, "not_object_frames": 52}
+netBb8 real {"world": "office_grey_clutter", "seed": 320, "locked_pct": 95.6, "well_outlined_pct": 62.8, "not_object_frames": 48}
+netBb8 real {"world": "office_grey_clutter", "seed": 321, "locked_pct": 92.2, "well_outlined_pct": 57.2, "not_object_frames": 59}
+netBb8 real {"world": "room_wood_ball", "seed": 310, "locked_pct": 92.2, "well_outlined_pct": 72.2, "not_object_frames": 34}
+netBb8 real {"world": "room_wood_ball", "seed": 320, "locked_pct": 92.2, "well_outlined_pct": 71.1, "not_object_frames": 39}
+netBb8 real {"world": "room_wood_ball", "seed": 321, "locked_pct": 91.7, "well_outlined_pct": 65.0, "not_object_frames": 47}
+ALL_DONE

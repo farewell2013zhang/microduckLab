@@ -1,0 +1,18 @@
+== m1
+chain    locks   354 wrong-born   209  W(wrong-born)   3522  W(all)   4157  ON   3210
+net      locks   518 wrong-born   339  W(wrong-born)   2742  W(all)   3502  ON   3843
+mem      locks   116 wrong-born    71  W(wrong-born)    842  W(all)   1034  ON    712
+coast    locks    48 wrong-born     8  W(wrong-born)     87  W(all)    397  ON    865
+switch   locks    32 wrong-born     3  W(wrong-born)     18  W(all)    244  ON    769
+== m2
+chain    locks   357 wrong-born   210  W(wrong-born)   3526  W(all)   4168  ON   3293
+net      locks   520 wrong-born   340  W(wrong-born)   2746  W(all)   3506  ON   3857
+mem      locks    86 wrong-born    49  W(wrong-born)    708  W(all)    893  ON    585
+coast    locks    48 wrong-born     8  W(wrong-born)     87  W(all)    397  ON    865
+switch   locks    32 wrong-born     3  W(wrong-born)     18  W(all)    244  ON    769
+== m3
+chain    locks   357 wrong-born   211  W(wrong-born)   3559  W(all)   4194  ON   3235
+net      locks   522 wrong-born   341  W(wrong-born)   2762  W(all)   3564  ON   3938
+mem      locks    73 wrong-born    38  W(wrong-born)    667  W(all)    817  ON    564
+coast    locks    49 wrong-born     8  W(wrong-born)    112  W(all)    422  ON    891
+switch   locks    33 wrong-born     3  W(wrong-born)     18  W(all)    244  ON    775

@@ -1,0 +1,7 @@
+== V6 TRAJ3=1 WINU=1 BORDER=1 CHAIN=3 STOPF=1  (470 ms/frame)
+MISS: detected 16/38; false-frame windows 2; still-target frames 0
+FOUND: detected 14/16; false-frame windows 0; still-target frames 0
+NEG: windows with false frames 0/55; still-target frames 6; bad: [('s218', 8746, [], [8753, 8754, 8755])]
+CLIP 2612-2678: labelled [2638]..[2667] n30 hits 30 false [] still [] iou_med 0.848
+CLIP 7278-7353: labelled []..[] n0 hits 0 false [] still [] iou_med 0.000
+IoU median (MISS+FOUND hit frames) 0.759 n 340

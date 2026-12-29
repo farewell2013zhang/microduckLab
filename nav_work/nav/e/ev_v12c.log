@@ -1,0 +1,8 @@
+== s8_L1
+mov keys ['goal', 'movables', 'sim_t', 'truth'] names ['ball_0_geom', 'ball_1_geom', 'ball_2_geom', 'obj_0_geom', 'obj_1_geom', 'obj_2_geom', 'obj_3_geom']
+== s8_L2
+mov keys ['goal', 'movables', 'sim_t', 'truth'] names ['ball_0_geom', 'ball_1_geom', 'ball_2_geom', 'obj_0_geom', 'obj_1_geom', 'obj_2_geom', 'obj_3_geom']
+== s9_L1
+mov keys ['goal', 'movables', 'sim_t', 'truth'] names ['ball_0_geom', 'ball_1_geom', 'ball_2_geom', 'obj_0_geom', 'obj_1_geom', 'obj_2_geom', 'obj_3_geom']
+== s9_L2
+mov keys ['goal', 'movables', 'sim_t', 'truth'] names ['ball_0_geom', 'ball_1_geom', 'ball_2_geom', 'obj_0_geom', 'obj_1_geom', 'obj_2_geom', 'obj_3_geom']

@@ -1,0 +1,116 @@
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+# t53 evaluation, set sim_photo_gen_T47 (vs59phg_s9100 + vs59phg_s9101 + vs59phg_s9102 + vs59phg_s9103 + vs59phg_s9104 + vs59phg_s9105 + vs59phg_s9106 + vs59phg_s9107 + vs59phg_s9108 + vs59phg_s9109 + vs59phg_s9110 + vs59phg_s9111); frozen detector seg53+con53 (T51 base) {'X': {'TRAJ2': 1, 'TNONE': 1, 'BIGZONE': 1}, 'X9': {'TRAJ3': 1, 'WINU': 2, 'BORDER': 1, 'SIZEK': 0.07, 'OWN': 2, 'JIT': 8.0, 'ZSH': 3, 'ZSHM': 6, 'CARRYZ': 1, 'INT': 1, 'LRING': 1, 'RRMAX': 10.5, 'PKT': 1}, 'CX': {'CHAIN': 3}, 'PS': {'OKN': 0, 'STOPF': 1, 'LINKGAP2': 8, 'BANC': 1, 'LDIR': 1, 'OWNSEG': 1, 'ANCH': 1}} on ref47/ref46 BM=5, one run; windows +-2 s context, segment logic
+
+ms per frame (half res, M1 Python, 1 thread, nice, 2 processes in parallel; incl. ~20 DIS flows ~600 ms + bodies/segment ~30 ms): mean 613, chunk range 513-693 (n chunks 12, frames 1990)
+
+## window 0.5 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 46 | 4 (9 %) |
+| synT: case point covered by a mover region | 46 | 0 % |
+| synS still points 'move' (covered by a mover region) | 38 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 0 | 0 / 0 |
+| all wrong fixations (F): 'move' | 0 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 0 | 0 (0 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 0 | 0 (0 %) / nan |
+| full-frame: recall (windows with target visible+moving) | 49 | 4 (8 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 84 | 0.00 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 0/0 / 0/0 / 4/46 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 0/0 / 0/0 / 4/49 |
+| synT found, s233 only | 0 | 0 % |
+
+## window 1.0 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 46 | 4 (9 %) |
+| synT: case point covered by a mover region | 46 | 0 % |
+| synS still points 'move' (covered by a mover region) | 38 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 0 | 0 / 0 |
+| all wrong fixations (F): 'move' | 0 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 0 | 0 (0 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 0 | 0 (0 %) / nan |
+| full-frame: recall (windows with target visible+moving) | 44 | 4 (9 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 84 | 0.00 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 0/0 / 0/0 / 4/46 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 0/0 / 0/0 / 0/0 / 4/44 |
+| synT found, s233 only | 0 | 0 % |
+
+## outline and segment metrics (all evaluated frames counted once; truth = seg44 mask, half res)
+
+| metric | value |
+|---|---|
+| outline IoU vs seg44 mask, frames hit (visible mask >= 300 px, moving > 0.1 m/s), n=48: median / p10 / min | 0.842 / 0.046 / 0.040 |
+| same, misses counted as IoU 0 (n=665): median / p10 | 0.000 / 0.000 |
+| rule (a) spin-in-place frames (|yaw| > 15 deg/s, translation <= 0.1 m/s, mask >= 40 px): detected (right) / total (misses neutral) | 0/0 |
+| frames with a WRONG still-target flag (rule 5: before the start by > 3 frames or never moved; <= 3 s after a stop is OK) / still frames | 0/76 |
+| truth mover segments (>= 5 visible-moving frames, not cut by chunk border) / detected | 19 / 2 |
+| start error (detected first hit - truth onset, frames; segments with a real onset, n=1): median / p10 / p90 / within +-3 | 10 / 10 / 10 / 0 % |
+| middle-frame misses (visible >= 300 px frames between first and last hit) | 0/48 (0.0 %), segments with any miss 0/2 |
+| frames hit / all visible-moving frames (>= 300 px, > 0.1 m/s) | 48/665 (7.2 %) |
+| flags before the onset (still target, 4-15 frames before the segment) | 0 frames |
+
+## absolute bar (no comparison; any criterion below 100 % = FAIL, discard)
+
+| criterion | pass | rate |
+|---|---|---|
+| 1. 0 false movers while nothing moves (windows without a visible moving target, both window lengths) | 53/53 | 100.0 % |
+| 1b. no wrong still-target flag (rule 5 + rule a: spinning in place counts as moving) (frames) | 76/76 | 100.0 % |
+| 1c. 0 leak blobs (false-pixel blobs >= 30 half px outside truth dilated 3 px): frames with blobs 11/1270 evaluated frames, 3 events, 12 blob-frames (pass = frames without blobs) | 1259/1270 | 99.1 % |
+| 2. every visible moving segment found | 2/19 | 10.5 % |
+| 3. start within <= 3 frames of the truth onset | 0/1 | 0.0 % |
+| 4. at most 2 frames missed at the stop/end | 1/2 | 50.0 % |
+| 5. 0 misses on middle frames (segments) | 2/2 | 100.0 % |
+| 6. outline IoU median >= 0.7 (all hit frames) | 1/1 | 100.0 % |
+
+OVERALL: FAIL
+
+## too near (user rule 2026-12-20)
+
+vs59phg_s9100: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9100: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9101: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9101: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9102: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9102: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9103: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9103: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9104: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9104: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9105: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9105: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9106: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9106: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9107: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9107: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9108: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9108: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9109: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9109: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9110: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9110: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+vs59phg_s9111: camera inside the mover box (+-2) excludes 0 run frames
+vs59phg_s9111: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+
+## worst 5 false movers (object with most false frames inside the evaluated windows; PNG = original | result, downscaled; video 1 s before .. 1 s after)
+
+
+## worst 5 leak events (largest false-pixel blob; blobs >= 30 half px outside truth dilated 3 px, grouped gap <= 2 frames; video 1 s before .. 1 s after)
+
+1. vs59phg_s9100 t 5.43-5.93 s (frames 77-84, 8 frames with the blob), max blob 1236 half px at frame 81: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_T47/sim_photo_gen_T47_leak1_vs59phg_s9100_f81_t5.7.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_T47/vsim_photo_gen_T47_leak1_vs59phg_s9100_f81.mp4 (h264,avc1,37; decode ok)
+2. vs59phg_s9108 t 3.46-3.59 s (frames 55-57, 3 frames with the blob), max blob 192 half px at frame 55: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_T47/sim_photo_gen_T47_leak2_vs59phg_s9108_f55_t3.5.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_T47/vsim_photo_gen_T47_leak2_vs59phg_s9108_f55.mp4 (h264,avc1,34; decode ok)
+3. vs59phg_s9100 t 5.50-5.50 s (frames 78-78, 1 frames with the blob), max blob 69 half px at frame 78: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_T47/sim_photo_gen_T47_leak3_vs59phg_s9100_f78_t5.5.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_T47/vsim_photo_gen_T47_leak3_vs59phg_s9100_f78.mp4 (h264,avc1,30; decode ok)
+
+## worst 5 wrong still flags (rule 5; frames grouped gap <= 5, largest first; video 1 s before .. 1 s after)
+
+
+## worst 3 misses (longest runs of visible (>= 300 px) moving (> 0.1 m/s) frames without a hit; video 1 s before .. 1 s after)
+
+1. vs59phg_s9109 t 3.97-7.88 s (frames 62-123, 62 frames, mask 14315 px, speed 0.48 m/s), drawn t 5.89 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_T47/sim_photo_gen_T47_miss1_vs59phg_s9109_f92_t5.9.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_T47/vsim_photo_gen_T47_miss1_vs59phg_s9109_f92.mp4 (h264,avc1,93; decode ok)
+2. vs59phg_s9103 t 4.60-8.83 s (frames 60-115, 56 frames, mask 13786 px, speed 0.26 m/s), drawn t 6.68 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_T47/sim_photo_gen_T47_miss2_vs59phg_s9103_f87_t6.7.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_T47/vsim_photo_gen_T47_miss2_vs59phg_s9103_f87.mp4 (h264,avc1,83; decode ok)
+3. vs59phg_s9106 t 4.63-7.64 s (frames 74-122, 49 frames, mask 858 px, speed 0.64 m/s), drawn t 6.13 s: /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_T47/sim_photo_gen_T47_miss3_vs59phg_s9106_f98_t6.1.png ; video /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/draw/sim_photo_gen_T47/vsim_photo_gen_T47_miss3_vs59phg_s9106_f98.mp4 (h264,avc1,80; decode ok)
+T47 wrong frames {'false': 0, 'spill': 11, 'miss': 617, 'spill_major': 11, 'spill_minor': 0} /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/res/sets/wrong_sim_photo_gen_T47.txt

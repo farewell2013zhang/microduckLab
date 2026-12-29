@@ -1,0 +1,2 @@
+twin chains {'n_chains': 147, 'marked': 51, 'frames': 11374, 'frames_marked_chains': 5165, 'cover_w': 0.26674872516265163, 't_mark_med': 1.7333333333333334} | false marks on target: frames 181 tracks 27 moving 43 still>=3s 117
+twin counters {'net': 61728, 'blobs': 93406, 'anchored': 77239, 'tracks': 7789, 'marked': 75, 'cleared': 9, 'static_bf': 5865, 'veto_bf': 1162, 'veto_px': 4830166, 'unknown': 20699, 'fp_bf': 920, 'mv_epi': 310, 'mv_drift': 38, 'mv_tof': 396, 'mv_lock': 0, 'mv_birth': 103, 'gaps': 0}

@@ -1,0 +1,14 @@
+17:48:32 Q33 start
+17:48:32 disk 26 GB before gen
+18:23:17 gen done (60 scenes, 701M)
+18:23:17 disk 25 GB before train
+18:58:26 train Bf33 done: {"epoch": 3, "loss": 1.8006, "kd": 0.0802, "hn_frac": 0.00644, "val_outline_ap": 0.6441, "val_moving_ap": 0.8903, "minutes": 8.6, "data_minutes": 3.7, "new_ch_w": 0.03595, "old_ch_w": 0.13738}
+19:00:48 calib Bf33: {"ref": "Be7f", "ref_fp": 0.006426313426345587, "ref_rec": 0.8267509937286377, "net": "Bf33raw", "fp": 0.0029376717284321785, "rec": 0.7679287791252136, "shift": 0.6675559589639306, "fp_shifted": 0.006426313426345587, "rec_shifted": 0.8679158687591553}
+19:00:48 disk 25 GB before twin Bf33
+19:21:00 twin rp29 bf33 done (12 caches)
+19:26:13 HANDOFF condition (2nd training): long-chain rate change +117.4 % (need <= -30), mover recall diff +5.23 (need >= -2) -> NOT MET
+19:26:38 disk 24 GB before sim Bf33
+20:12:12 run31 bf33 E/S done
+20:31:37 RULE bf33: ADOPT-CANDIDATE RULE (bf33 / Bf33): FAIL
+20:31:37 HANDOFF condition not met -> no second training
+20:31:37 Q33 DONE

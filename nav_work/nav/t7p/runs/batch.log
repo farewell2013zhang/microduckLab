@@ -1,0 +1,13 @@
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  306M    0%   /
+done t7p:9:- Sat Dec  5 20:48:05 PST 2026
+post t7p_l_s9 done
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  303M    0%   /
+done t7p:8:- Sat Dec  5 20:59:58 PST 2026
+post t7p_l_s8 done
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  301M    0%   /
+done t7pt:8:tex Sat Dec  5 21:12:31 PST 2026
+post t7pt_l_s8 done
+/dev/disk3s1s1   460Gi    10Gi    28Gi    28%    426k  292M    0%   /
+done t7pt:9:tex Sat Dec  5 21:24:17 PST 2026
+post t7pt_l_s9 done
+BATCH DONE

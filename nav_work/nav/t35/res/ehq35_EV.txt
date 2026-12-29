@@ -1,0 +1,1 @@
+EV: EH frames 547 | vis+ON 195 | vis wrong 21 | target not visible 331 (of which ON = near the hidden target box 15, wrong 316)

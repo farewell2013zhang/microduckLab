@@ -1,0 +1,4 @@
+FUSE b:0.9870:0.95 E-core proxy warp+fuse ms per net frame: mean 3.150 p50 3.247 p95 3.829
+FUSE b:0.9870:0.95 E-core proxy warp+fuse ms per net frame: mean 3.125 p50 3.216 p95 3.762
+TIME tc3 (c3m3) trust ms mean 1.301 p50 0.420 p95 7.222 | trk+trust+app mean 16.711 p95 50.642
+TIME tda (f60) trust ms mean 1.317 p50 0.420 p95 7.190 | trk+trust+app mean 17.638 p95 59.866

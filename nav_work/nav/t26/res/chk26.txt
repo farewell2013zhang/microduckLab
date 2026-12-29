@@ -1,0 +1,8 @@
+off vs c3r:
+rows 800 diffs 0 first None
+sf06 vs pc0:
+rows 800 diffs 0 first None
+sf06: SFSTAT n 799 acc 0.635 | fast>=2: err imu 0.397 fix 0.432 (med) n 636
+pc0: SFSTAT n 799 acc 0.635 | fast>=2: err imu 0.397 fix 0.432 (med) n 636
+m2: SFSTAT n 799 acc 0.811 | fast>=2: err imu 0.397 fix 0.581 (med) n 636
+t2: SFSTAT n 799 acc 0.477 | fast>=2: err imu 0.397 fix 0.401 (med) n 636

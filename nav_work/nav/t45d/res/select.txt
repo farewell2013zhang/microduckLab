@@ -1,0 +1,17 @@
+nm a0 W G5 ok 53.1 still 4.1 wm 2.2 sm 5.0 nm6 3.3 rec 53.6 fpw 0.8 exc 2.3
+nm a0 W G10 ok 57.1 still 6.1 wm 2.2 sm 10.0 nm6 11.7 rec 62.5 fpw 1.8 exc 16.8
+nm a1 W G5 ok 53.1 still 4.1 wm 2.2 sm 4.0 nm6 3.3 rec 53.6 fpw 0.8 exc 1.3
+nm a1 W G10 ok 57.1 still 6.1 wm 2.2 sm 8.0 nm6 10.0 rec 62.5 fpw 1.8 exc 13.1
+nm a2 W G5 ok 46.9 still 4.1 wm 2.2 sm 4.0 nm6 3.3 rec 53.6 fpw 0.8 exc 1.3
+nm a2 W G10 ok 51.0 still 8.2 wm 2.2 sm 8.0 nm6 10.0 rec 62.5 fpw 1.8 exc 15.2
+nm a3 W G5 ok 57.1 still 2.0 wm 6.5 sm 5.0 nm6 3.3 rec 50.0 fpw 0.7 exc 5.9
+nm a3 W G10 ok 65.3 still 4.1 wm 8.7 sm 14.0 nm6 15.0 rec 80.0 fpw 1.7 exc 28.7
+nm a4 W G5 ok 51.0 still 4.1 wm 2.2 sm 5.0 nm6 3.3 rec 53.6 fpw 0.8 exc 2.3
+nm a4 W G10 ok 57.1 still 6.1 wm 2.2 sm 10.0 nm6 11.7 rec 62.5 fpw 1.8 exc 16.8
+nm a5 W G5 ok 53.1 still 8.2 wm 2.2 sm 4.0 nm6 1.7 rec 53.6 fpw 0.8 exc 4.2
+nm a5 W G10 ok 53.1 still 10.2 wm 2.2 sm 9.0 nm6 10.0 rec 62.5 fpw 1.8 exc 18.2
+nm a6 W G5 ok 53.1 still 6.1 wm 2.2 sm 4.0 nm6 1.7 rec 53.6 fpw 0.8 exc 2.1
+nm a6 W G10 ok 55.1 still 8.2 wm 2.2 sm 9.0 nm6 10.0 rec 62.5 fpw 1.8 exc 16.2
+nm a7 W G5 ok 53.1 still 4.1 wm 2.2 sm 5.0 nm6 5.0 rec 57.1 fpw 0.8 exc 4.0
+nm a7 W G10 ok 59.2 still 6.1 wm 2.2 sm 10.0 nm6 11.7 rec 62.5 fpw 1.8 exc 16.8
+CHOSEN {'nm': 'a1', 'W': 'G5', 'ok': 53.06122448979592, 'still': 4.081632653061225, 'wm': 2.1739130434782608, 'sm': 4.0, 'nm6': 3.3333333333333335, 'rec': 53.57142857142857, 'fpw': 0.7752808988764045, 'exc': 1.3333333333333335}

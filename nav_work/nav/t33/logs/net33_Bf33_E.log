@@ -1,0 +1,11 @@
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t33/net33.py:31: RuntimeWarning: Mean of empty slice
+  pr = tonet(M[i]) > 0.5; rr[n].append(pr[tr].mean()); ff[n].append(pr[~tr].mean())
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+T33 sim net level setting E: raw cached mask (before F1 gate); per frame recall mean / flagged >2% / bg FP %; paired seq recall diff Bf33-Be7f
+simrec   frames  1916 seqs  22 | Be7f recall  91.2 flagged  99.8 bgFP 0.334 | Bf33 recall  92.9 flagged  99.9 bgFP 0.348 | diff +1.75 [+0.86, +2.63]
+ALL      frames 11710 seqs 211 | Be7f recall  60.0 flagged  84.6 bgFP 0.837 | Bf33 recall  63.7 flagged  87.5 bgFP 0.931 | diff +4.07 [+3.29, +4.85]
+simreal  frames  1585 seqs  18 | Be7f recall  89.9 flagged  99.2 bgFP 0.227 | Bf33 recall  92.4 flagged  99.7 bgFP 0.237 | diff +2.51 [+2.02, +3.07]
+photo    frames  1299 seqs  24 | Be7f recall  59.8 flagged  91.1 bgFP 0.506 | Bf33 recall  64.8 flagged  93.0 bgFP 0.537 | diff +5.09 [+2.65, +7.78]
+style    frames  2331 seqs  50 | Be7f recall  40.1 flagged  73.2 bgFP 1.335 | Bf33 recall  44.6 flagged  77.6 bgFP 1.502 | diff +4.68 [+2.98, +6.50]
+t13c     frames  4579 seqs  97 | Be7f recall  46.8 flagged  77.0 bgFP 1.100 | Bf33 recall  51.0 flagged  81.6 bgFP 1.236 | diff +4.31 [+3.08, +5.56]

@@ -1,0 +1,17 @@
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_lost_t9f2_l_s42_f9701_n44.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_lost_t9f2_l_s42_f8440_n44.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_lost_t9f2_l_s37_f8736_n44.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_lost_t9f2_l_s37_f8377_n44.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_lost_t9f2_l_s37_f6529_n44.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_lost_t9b_l_s37_f755_n44.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_ehwrong_t9f12_l_s42_f4188_n68.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_ehwrong_t9f1_l_s42_f6748_n20.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_ehwrong_t9f2_l_s42_f1646_n14.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_ehwrong_t9f12_l_s37_f134_n12.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_ehwrong_t9f1_l_s39_f4612_n10.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_ehwrong_t9b_l_s42_f4246_n9.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_gain_t9b_l_s39_f7198_n36.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_gain_t9b_l_s37_f8526_n9.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_gain_t9f2_l_s42_f4710_n7.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_gain_t9f12_l_s39_f292_n2.jpg
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t35/draw/EVd_gain_t9b_l_s39_f428_n1.jpg

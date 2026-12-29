@@ -1,0 +1,5 @@
+start r1c HP=BGC=1 Tue Dec 29 10:01:31 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    27Gi    28%    426k  288M    0%   /
+hold done Tue Dec 29 10:02:19 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    27Gi    28%    426k  287M    0%   /
+DONE Tue Dec 29 10:02:24 PST 2026

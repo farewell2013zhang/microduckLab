@@ -1,0 +1,13 @@
+off vs c3r:
+rows 800 diffs 0 first None
+m4 vs T26 m4:
+rows 800 diffs 0 first None
+m4l vs m4:
+rows 800 diffs 0 first None
+v1 vs m4: rows 800 diffs 152 first (128, ['cd'])
+v2 vs m4: rows 800 diffs 185 first (36, ['cd'])
+v3 vs m4: rows 800 diffs 153 first (128, ['cd'])
+m4: SFSTAT n 799 acc 0.820 | fast>=2: err imu 0.397 fix 0.590 (med) n 636
+v1: SFSTAT n 799 acc 0.820 | fast>=2: err imu 0.397 fix 0.591 (med) n 636
+v2: SFSTAT n 799 acc 0.817 | fast>=2: err imu 0.397 fix 0.420 (med) n 636
+v3: SFSTAT n 799 acc 0.589 | fast>=2: err imu 0.397 fix 0.494 (med) n 636

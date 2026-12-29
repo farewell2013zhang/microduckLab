@@ -1,0 +1,20 @@
+c3r    carried-lock prediction-correct pooled 21.9% of 1530 frames; old per-recording mean 5.4%
+c3r    n=12  tracked-visible   9641  vis-wrong  1259 =  13.1%  slide  812 (179 segs, 64% of vw)  fresh  313  relock 130  switch 4  hidden 0  on-target 8382 of visible 20101 (41.7%)  kept-visible mean 40.8
+trg5   carried-lock prediction-correct pooled 23.3% of 1367 frames; old per-recording mean 6.6%
+trg5   n=12  tracked-visible   9208  vis-wrong  1047 =  11.4%  slide  724 (160 segs, 69% of vw)  fresh  236  relock 87  switch 0  hidden 0  on-target 8161 of visible 20101 (40.6%)  kept-visible mean 39.5
+dc3    carried-lock prediction-correct pooled 21.3% of 1172 frames; old per-recording mean 10.5%
+dc3    n=12  tracked-visible   7156  vis-wrong   713 =  10.0%  slide  547 (109 segs, 77% of vw)  fresh  146  relock 20  switch 0  hidden 0  on-target 6443 of visible 20101 (32.1%)  kept-visible mean 31.2
+dtrg5  carried-lock prediction-correct pooled 22.5% of 1018 frames; old per-recording mean 15.0%
+dtrg5  n=12  tracked-visible   6586  vis-wrong   549 =   8.3%  slide  476 (89 segs, 87% of vw)  fresh   53  relock 20  switch 0  hidden 0  on-target 6037 of visible 20101 (30.0%)  kept-visible mean 29.0
+paired trg5 - c3r over 12 recordings: on-target frames -42 -50 1 -37 -38 -17 95 -49 -45 -6 -30 -3
+   slide vw frames -13 1 -2 -31 -37 21 -6 -6 0 0 -18 3
+   vis-wrong % -1.3 -4.3 -1.0 -2.1 -2.4 +0.9 -3.0 -1.4 -0.2 +0.1 -5.9 +0.1
+   kept-visible -3.0 -4.4 +0.1 -1.9 -2.8 -0.9 +4.6 -2.8 -2.5 -0.5 -2.1 -0.1
+paired dc3 - c3r over 12 recordings: on-target frames -123 -73 -154 -241 -127 -107 -163 -224 -144 -130 -178 -275
+   slide vw frames -16 2 -9 -36 -68 -2 -26 -34 -8 -17 -18 -33
+   vis-wrong % -11.1 +2.2 -1.6 -4.5 +3.8 -1.0 -4.1 -7.2 +0.2 -0.2 -4.7 -2.7
+   kept-visible -8.7 -6.4 -8.1 -12.2 -9.5 -5.5 -7.8 -12.6 -7.9 -10.8 -12.5 -13.2
+paired dtrg5 - c3r over 12 recordings: on-target frames -142 -146 -231 -272 -153 -187 -108 -256 -192 -134 -245 -279
+   slide vw frames -19 -18 -23 -35 -74 -6 -35 -35 -8 -17 -33 -33
+   vis-wrong % -11.8 -6.7 -3.0 -3.8 +1.4 -1.3 -6.6 -8.7 +0.9 -0.1 -10.4 -2.8
+   kept-visible -10.0 -12.8 -12.1 -13.8 -11.5 -9.6 -5.2 -14.4 -10.6 -11.1 -17.3 -13.3

@@ -1,0 +1,45 @@
+== V2 ZSH=3 ZSHM=6 CARRYZ=1 OWN=3 OWNA=8 INT=1 LRING=1 PARA=1  (662 ms/frame)
+LEAK MISS: windows with leak blobs 0/38, blob-frames 0: []
+LEAK FOUND: windows with leak blobs 2/16, blob-frames 14: [('s217', 7472, [(7484, 57, 42, 107)]), ('s217', 8829, [(8830, 189, 31, 70), (8831, 170, 34, 70)])]
+LEAK NEG: windows with leak blobs 0/55, blob-frames 0: []
+LEAK CLIP: windows with leak blobs 0/2, blob-frames 0: []
+LEAK ERR: windows with leak blobs 1/3, blob-frames 16: [('s217', 6455, [(6472, 1309, 166, 55), (6473, 1610, 164, 62)])]
+ERR s217 7435-{'kind': 'regs', 'body': array([[False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       ...,
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False]], shape=(320, 180)), 'ok': True, 'strict': True, 'vw': 182, 'va': 5, 'dv': array([-0.31832439,  1.94539797,  8.29632311]), 'z': 10.547561080960376, 'area': 3200, 'tests': {'k_size': True, 'side': None, 'win': True, 'allwin': True, 'nwin': 3, 'traj': True, 'vote': True, 'still': False}, 'm50': {'rr': 1.0, 'dis_b': 0.028904715552926064, 'dis_r': 0.03618110343813896, 'body_lr': {'grel': 3.551213496439072, 'gse': 0.9075264433044565, 'z': 9.297236275224247, 'dv': array([-2.87298836,  0.64218125,  3.69918073]), 'dirr': 0.9742075204849243, 'n': 648}, 'n_in': 0, 'int_r': None, 'int_lr': None, 'body_r': {'grel': 4.312279100874608, 'gse': 0.9323597830775386, 'z': 8.86523986033324, 'dv': array([-1.62411815,  0.22787184,  4.4919574 ]), 'dirr': 0.9742075204849243, 'n': 648}, 'para': {'g': 6.682213403281337, 'z': 14.170322063695847, 'chi2r': 2.528331464437957, 'n': 20, 'beta': -2.1688057471031112, 'ok': True}, 'why': []}}: objs [(7442, 7458, [7442, 7444, 7445]), (7466, 7475, [7466, 7467, 7468])] hits 27 false [] still []
+ERR s217 6455-{'kind': 'cand', 'body': array([[False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       ...,
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False]], shape=(320, 180)), 'ok': True, 'strict': False, 'vw': 105, 'va': 0, 'dv': array([ -1.83330897, -11.38274738,  -3.6020255 ]), 'z': 12.406338751343643, 'area': 1978, 'tests': {'k_size': True, 'side': None, 'win': True, 'allwin': True, 'nwin': 2, 'traj': True, 'vote': True, 'still': False}, 'm50': {'rr': 13.43797513813157, 'dis_b': 0.0038211089558899403, 'dis_r': 0.00341796875, 'body_lr': {'grel': 6.64617663810711, 'gse': 3.7512200222072623, 'z': 3.9209013939143453, 'dv': array([ 3.86802606, -5.74175036, -1.157147  ]), 'dirr': 0.47849616408348083, 'n': 298}, 'n_in': 0, 'int_r': None, 'int_lr': None, 'body_r': {'grel': 8.142536454273317, 'gse': 5.897625704286944, 'z': 4.317616111890617, 'dv': array([-1.3102983 , -8.37998801, -0.87285753]), 'dirr': 0.47849616408348083, 'n': 298}, 'para': {'g': 5.132547231576067, 'z': 4.987913053949509, 'chi2r': 2.6699271849889894, 'n': 20, 'beta': -0.5097093047006472, 'ok': True}, 'why': ['lring']}}: objs [(6472, 6487, [6479, 6482, 6483])] hits 0 false [6472, 6473, 6474, 6475] still []
+ERR s218 8740-{'kind': 'regs', 'body': array([[False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       ...,
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False]], shape=(320, 180)), 'ok': True, 'strict': True, 'vw': 12, 'va': 0, 'dv': array([12.89844163,  1.38003069, -0.10667059]), 'z': 8.681597732920316, 'area': 68, 'tests': {'k_size': True, 'side': None, 'win': True, 'allwin': True, 'nwin': 1, 'traj': True, 'vote': True, 'still': False}, 'm50': {'rr': 1.0, 'dis_b': 0.0, 'dis_r': 0.018692858517169952, 'body_lr': {'grel': 15.33192140648921, 'gse': 1.6888584940187257, 'z': 13.607117696444439, 'dv': array([ 1.59279148e+01,  1.16894553e+00, -4.37888655e-03]), 'dirr': 0.7201879620552063, 'n': 60}, 'n_in': 0, 'int_r': None, 'int_lr': None, 'body_r': {'grel': 13.813891170625979, 'gse': 1.7709913122391723, 'z': 10.855516229502111, 'dv': array([14.33793681,  1.21672264, -0.47410067]), 'dirr': 0.7201879620552063, 'n': 60}, 'para': {'g': 5.98655218600106, 'z': 13.088954467575242, 'chi2r': 0.7777708343675734, 'n': 17, 'beta': -0.141912063657671, 'ok': True}, 'why': []}}: objs [(8753, 8768, [8753, 8755, 8756])] hits 6 false [] still [8753, 8754, 8755, 8756]
+MISS: detected 16/38; false-frame windows 0; still-target frames 0
+FOUND: detected 15/16; false-frame windows 0; still-target frames 0
+NEG: windows with false frames 0/55; still-target frames 8; bad: [('s218', 8746, [], [8753, 8754, 8755])]
+CLIP 2612-{'kind': 'regs', 'body': array([[False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       ...,
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False]], shape=(320, 180)), 'ok': False, 'strict': False, 'vw': 20, 'va': 0, 'dv': array([-2.80314781,  0.56775598, -0.41604579]), 'z': 5.285923957957158, 'area': 478, 'tests': {'k_size': True, 'side': None, 'win': False, 'allwin': False, 'nwin': 0, 'traj': True, 'vote': True, 'still': False}, 'm50': None}: labelled [2635]..[2671] n37 hits 34 false [] still [2635] iou_med 0.820
+CLIP 7278-{'kind': 'regs', 'body': array([[False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       ...,
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False]], shape=(320, 180)), 'ok': False, 'strict': False, 'vw': 80, 'va': 0, 'dv': array([ 0.06790406, -3.56990588, -2.33222441]), 'z': 6.633193848634913, 'area': 442, 'tests': {'k_size': True, 'side': None, 'win': False, 'allwin': False, 'nwin': 0, 'traj': False, 'vote': True, 'still': False}, 'm50': None}: labelled []..[] n0 hits 0 false [] still [] iou_med 0.000
+IoU median (MISS+FOUND hit frames) 0.805 n 359

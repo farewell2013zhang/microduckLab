@@ -1,0 +1,10 @@
+Pt23b t11b_l_s57 n {'moving': 120, 'still': 60, 'none': 60} mov rec 0.129 det 25.8% falseblob/frame 0.91 still det 1.7% AP 0.272 rec@FP1% 0.232
+Pt23b t11b_l_s58 n {'moving': 120, 'still': 60, 'none': 60} mov rec 0.088 det 21.7% falseblob/frame 0.67 still det 20.0% AP 0.343 rec@FP1% 0.251
+Pt23b t11b_l_s59 n {'moving': 120, 'still': 60, 'none': 60} mov rec 0.161 det 27.5% falseblob/frame 0.82 still det 11.7% AP 0.456 rec@FP1% 0.280
+Pt23b t11b_l_s60 n {'moving': 120, 'still': 60, 'none': 60} mov rec 0.215 det 42.5% falseblob/frame 1.36 still det 11.7% AP 0.378 rec@FP1% 0.172
+Pt23b t11b_l_s61 n {'moving': 120, 'still': 60, 'none': 60} mov rec 0.198 det 39.2% falseblob/frame 1.49 still det 18.3% AP 0.409 rec@FP1% 0.190
+Pt23b t11b_l_s62 n {'moving': 120, 'still': 60, 'none': 60} mov rec 0.189 det 44.2% falseblob/frame 1.81 still det 11.7% AP 0.431 rec@FP1% 0.175
+Pt23b t9b_l_s46 n {'moving': 120, 'still': 60, 'none': 60} mov rec 0.174 det 34.2% falseblob/frame 0.75 still det 20.0% AP 0.563 rec@FP1% 0.327
+Pt23b t9b_l_s48 n {'moving': 120, 'still': 60, 'none': 60} mov rec 0.133 det 31.7% falseblob/frame 0.97 still det 1.7% AP 0.414 rec@FP1% 0.286
+Pt23b t9b_l_s50 n {'moving': 120, 'still': 60, 'none': 60} mov rec 0.175 det 35.8% falseblob/frame 0.93 still det 8.3% AP 0.500 rec@FP1% 0.359
+Pt23b t13b_l_s1009 n {'moving': 120, 'still': 60, 'none': 59} mov rec 0.108 det 18.3% falseblob/frame 0.70 still det 10.0% AP 0.634 rec@FP1% 0.499

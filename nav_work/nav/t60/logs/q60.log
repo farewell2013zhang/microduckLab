@@ -1,0 +1,32 @@
+queue start Fri Dec 25 09:15:16 PST 2026
+T59 finished (Q59.FAIL) Fri Dec 25 17:55:19 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  442M    0%   /
+render y60a_l_s601 start Fri Dec 25 17:56:19 PST 2026
+render y60b_l_s602 start Fri Dec 25 17:56:19 PST 2026
+render+conv y60a_l_s601 done Fri Dec 25 18:14:26 PST 2026 y60a_l_s601 frames 1500 windows 85 animal-visible frames 381 visible-moving 130 neutral px mean % 8.8
+render y60c_l_s603 start Fri Dec 25 18:14:26 PST 2026
+render+conv y60b_l_s602 done Fri Dec 25 18:14:31 PST 2026 y60b_l_s602 frames 1500 windows 85 animal-visible frames 438 visible-moving 109 neutral px mean % 12.2
+render y60d_l_s604 start Fri Dec 25 18:14:31 PST 2026
+render+conv y60c_l_s603 done Fri Dec 25 18:32:17 PST 2026 y60c_l_s603 frames 1500 windows 85 animal-visible frames 519 visible-moving 151 neutral px mean % 7.6
+render y60e_l_s605 start Fri Dec 25 18:32:17 PST 2026
+render+conv y60d_l_s604 done Fri Dec 25 18:32:21 PST 2026 y60d_l_s604 frames 1500 windows 85 animal-visible frames 0 visible-moving 0 neutral px mean % 14.3
+render y60f_l_s606 start Fri Dec 25 18:32:21 PST 2026
+render+conv y60e_l_s605 done Fri Dec 25 18:50:27 PST 2026 y60e_l_s605 frames 1500 windows 85 animal-visible frames 253 visible-moving 117 neutral px mean % 12.0
+render y60g_l_s607 start Fri Dec 25 18:50:27 PST 2026
+render+conv y60f_l_s606 done Fri Dec 25 18:50:29 PST 2026 y60f_l_s606 frames 1500 windows 85 animal-visible frames 546 visible-moving 192 neutral px mean % 37.1
+render y60h_l_s608 start Fri Dec 25 18:50:29 PST 2026
+render+conv y60h_l_s608 done Fri Dec 25 19:07:39 PST 2026 y60h_l_s608 frames 1500 windows 85 animal-visible frames 494 visible-moving 147 neutral px mean % 7.2
+render+conv y60g_l_s607 done Fri Dec 25 19:07:39 PST 2026 y60g_l_s607 frames 1500 windows 85 animal-visible frames 0 visible-moving 0 neutral px mean % 17.3
+render phase done Fri Dec 25 19:07:39 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  448M    0%   /
+662M	root
+134M	truth
+eval NEW 0 done Fri Dec 25 20:40:01 PST 2026
+eval NEW 1 done Fri Dec 25 20:42:52 PST 2026
+eval T47 0 done Fri Dec 25 21:46:28 PST 2026
+eval T47 1 done Fri Dec 25 21:50:03 PST 2026
+eval done Fri Dec 25 21:50:04 PST 2026
+scoring done Fri Dec 25 21:51:00 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    42Gi    21%    426k  436M    0%   /
+1.4G	/Users/samsung-pc/MicroduckLab/nav_work/nav/t60
+DONE Fri Dec 25 21:56:39 PST 2026

@@ -1,0 +1,28 @@
+r1_w233 t42v_l_s233 6540-6600 1421 ms/frame []
+contra veto 6574/1 area 286: contradicting px 0.00 (0) < 0.15 fcon 0.00
+strict bodies 53, objects 2: [(6549, 6594, 47), (6578, 6586, 6)]
+object 0: seeds 6549-6594 anchor 6571 track 6560-6584 onset None (0 estimates []) stop None -> segment 6549-6584
+object 1: seeds 6578-6586 anchor 6578 track 6561-6600 onset 407.90999999999997 (6 estimates [407.58, 407.76, 407.82, 408.0, 408.12, 408.18]) stop 408.59000000000003 -> segment 6577-6589
+ownseg object 0 seed 6560/0 area 658 borders a mover: own-edge test PASS win16 z9.5 g27.2 grel26.3
+ownseg object 0 seed 6560/1 area 965 borders a mover: own-edge test PASS win8 z12.7 g11.4 grel10.9
+ownseg object 0 seed 6561/0 area 615 borders a mover: own-edge test PASS win16 z9.0 g42.0 grel38.0
+ownseg object 0 seed 6565/1 area 838 borders a mover: own-edge test PASS win8 z13.4 g30.0 grel29.5
+ownseg object 0 seed 6566/0 area 812 borders a mover: own-edge test PASS win8 z11.7 g36.0 grel34.1
+ownseg object 0 seed 6567/0 area 836 borders a mover: own-edge test PASS win8 z10.1 g38.5 grel36.1
+ownseg object 0 seed 6567/1 area 833 borders a mover: own-edge test PASS win8 z9.2 g39.7 grel37.2
+ownseg object 0 seed 6568/0 area 884 borders a mover: own-edge test PASS win8 z11.1 g49.2 grel47.0
+ownseg object 0 seed 6568/1 area 919 borders a mover: own-edge test PASS win16 z11.9 g69.9 grel66.8
+ownseg object 0 seed 6569/0 area 939 borders a mover: own-edge test PASS win8 z13.9 g62.9 grel57.9
+ownseg object 0 seed 6569/1 area 994 borders a mover: own-edge test PASS win8 z10.7 g54.7 grel51.6
+ownseg object 0 seed 6570/0 area 1068 borders a mover: own-edge test PASS win8 z11.7 g54.7 grel52.3
+ownseg object 0 seed 6571/0 area 1137 borders a mover: own-edge test PASS win8 z11.1 g47.5 grel46.4
+ownseg object 0 seed 6572/0 area 1109 borders a mover: own-edge test PASS win8 z8.6 g38.6 grel38.2
+ownseg object 0 seed 6578/1 area 1581 borders a mover: own-edge test FAIL no own textured px
+ownseg object 0 seed 6579/1 area 1950 borders a mover: own-edge test PASS win16 z17.0 g99.3 grel100.2
+ownseg object 0 seed 6588/0 area 8196 borders a mover: own-edge test PASS win8 z9.7 g26.1 grel27.1
+ownseg object 0 seed 6589/0 area 9028 borders a mover: own-edge test PASS win8 z15.9 g49.4 grel49.9
+ownseg object 1 seed 6578/0 area 6809 borders a mover: own-edge test PASS win8 z10.3 g76.3 grel78.2
+ownseg object 1 seed 6579/0 area 7223 borders a mover: own-edge test PASS win8 z14.4 g117.5 grel121.3
+ownseg object 1 seed 6580/0 area 7479 borders a mover: own-edge test PASS win8 z9.9 g139.8 grel139.7
+ownseg object 1 seed 6584/0 area 8294 borders a mover: own-edge test PASS win30 z17.3 g18.1 grel17.4
+object 0: seeds 6549-6594 anchor 6571 track 6560-6584 onset None (0 estimates []) stop None -> segment 6549-6584

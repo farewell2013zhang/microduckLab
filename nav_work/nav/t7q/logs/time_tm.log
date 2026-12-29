@@ -1,0 +1,4 @@
+params {'S_HI': 6.0, 'C_MIN': 2.0, 'NPIX': 6, 'PROB_PX': 8.0, 'PROB_ROT': 0.15, 'TENT': 1}
+3000 search
+4000 search
+frames 1500 per frame mean 46.3 p50 21.1 p90 102.3 ms; epi (per epi frame) p50 90.4; rest per frame mean 4.2 p90 10.6; per 2 frames mean 92.7

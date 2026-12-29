@@ -1,0 +1,17 @@
+/dev/disk3s1s1   460Gi    10Gi    40Gi    21%    426k  421M    0%   /
+done t5c2:l:10:-
+/dev/disk3s1s1   460Gi    10Gi    40Gi    21%    426k  420M    0%   /
+done t5c2:u:10:-
+/dev/disk3s1s1   460Gi    10Gi    40Gi    21%    426k  420M    0%   /
+done t5c2:l:11:-
+/dev/disk3s1s1   460Gi    10Gi    40Gi    21%    426k  419M    0%   /
+done t5c2:u:11:-
+/dev/disk3s1s1   460Gi    10Gi    40Gi    21%    426k  419M    0%   /
+done t5c2:l:12:-
+/dev/disk3s1s1   460Gi    10Gi    40Gi    21%    426k  419M    0%   /
+done t5c2:u:12:-
+/dev/disk3s1s1   460Gi    10Gi    40Gi    21%    426k  419M    0%   /
+done t5c2:l:13:-
+/dev/disk3s1s1   460Gi    10Gi    40Gi    21%    426k  418M    0%   /
+done t5c2:u:13:-
+BATCH DONE

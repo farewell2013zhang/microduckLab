@@ -1,0 +1,49 @@
+VAR V1w PS3 {'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'V1': 1, 'V1U': 0, 'V1A': 1} CP flags {'V2': 0, 'V2TS': 0.01, 'V2ROT': 0.45, 'V3': 0, 'V3F': 0.12, 'V3ROT': 0.145, 'V3REL': 0.12, 'V3LOW': 1, 'EB': 7, 'OWNT': 20, 'OWNC': 6, 'OWNW': 0.5}
+chunk t42v_l_s217 7774-8100 frames 327 objects 0 ms/frame 787
+chunk t42v_l_s218 6019-6328 frames 310 objects 0 ms/frame 787
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+chunk t42v_l_s218 5673-5967 frames 295 objects 0 ms/frame 763
+chunk t42v_l_s218 8667-8951 frames 285 objects 1 ms/frame 720
+chunk t42v_l_s218 9499-9745 frames 247 objects 1 ms/frame 722
+chunk t42v_l_s217 1374-1608 frames 235 objects 0 ms/frame 722
+chunk t42v_l_s217 5186-5417 frames 232 objects 1 ms/frame 894
+chunk t42v_l_s217 9676-9888 frames 213 objects 0 ms/frame 871
+chunk t42v_l_s218 1082-1294 frames 213 objects 0 ms/frame 741
+chunk t42v_l_s217 3870-4069 frames 200 objects 1 ms/frame 768
+chunk t42v_l_s218 3189-3383 frames 195 objects 0 ms/frame 720
+chunk t42v_l_s217 5476-5666 frames 191 objects 0 ms/frame 801
+chunk t42v_l_s217 3528-3714 frames 187 objects 0 ms/frame 800
+chunk t42v_l_s217 9056-9242 frames 187 objects 0 ms/frame 832
+chunk t42v_l_s218 2930-3096 frames 167 objects 0 ms/frame 764
+chunk t42v_l_s217 4820-4985 frames 166 objects 0 ms/frame 771
+chunk t42v_l_s218 3483-3642 frames 160 objects 0 ms/frame 756
+chunk t42v_l_s218 1505-1652 frames 148 objects 0 ms/frame 748
+chunk t42v_l_s218 2753-2899 frames 147 objects 0 ms/frame 787
+chunk t42v_l_s217 10065-10194 frames 130 objects 0 ms/frame 822
+chunk t42v_l_s217 9429-9549 frames 121 objects 0 ms/frame 934
+chunk t42v_l_s218 5220-5338 frames 119 objects 1 ms/frame 890
+chunk t42v_l_s218 8496-8614 frames 119 objects 1 ms/frame 868
+chunk t42v_l_s217 1860-1970 frames 111 objects 0 ms/frame 930
+chunk t42v_l_s217 6918-7019 frames 102 objects 0 ms/frame 895
+chunk t42v_l_s217 2736-2834 frames 99 objects 0 ms/frame 890
+chunk t42v_l_s218 2107-2203 frames 97 objects 0 ms/frame 757
+chunk t42v_l_s218 6517-6607 frames 91 objects 0 ms/frame 832
+chunk t42v_l_s218 1307-1392 frames 86 objects 0 ms/frame 836
+chunk t42v_l_s217 126-210 frames 85 objects 1 ms/frame 939
+chunk t42v_l_s217 2106-2190 frames 85 objects 0 ms/frame 960
+chunk t42v_l_s217 2893-2977 frames 85 objects 0 ms/frame 857
+chunk t42v_l_s217 5701-5785 frames 85 objects 0 ms/frame 811
+chunk t42v_l_s217 6432-6516 frames 85 objects 0 ms/frame 1013
+chunk t42v_l_s217 9918-10002 frames 85 objects 0 ms/frame 905
+chunk t42v_l_s218 609-693 frames 85 objects 0 ms/frame 856
+chunk t42v_l_s218 2369-2453 frames 85 objects 0 ms/frame 806
+chunk t42v_l_s218 4643-4727 frames 85 objects 0 ms/frame 775
+chunk t42v_l_s218 5121-5205 frames 85 objects 0 ms/frame 784
+chunk t42v_l_s218 6957-7041 frames 85 objects 0 ms/frame 778
+chunk t42v_l_s218 7495-7579 frames 85 objects 0 ms/frame 722
+chunk t42v_l_s218 7881-7965 frames 85 objects 0 ms/frame 787
+chunk t42v_l_s218 10137-10221 frames 85 objects 0 ms/frame 834
+WORKER DONE 1

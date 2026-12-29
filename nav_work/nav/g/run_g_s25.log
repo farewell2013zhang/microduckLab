@@ -1,0 +1,6 @@
+start -1.62,-0.46,-180
+/dev/disk3s1s1   460Gi    10Gi    44Gi    20%    426k  460M    0%   /
+restarted
+slam: 63 nodes, 47 loop edges of 51 matches, slam us median Some(11.625) max Some(45415.25)
+logged 6931 frames to /Users/samsung-pc/MicroduckLab/vision-sim/data/stepG_cam2/s25
+== G data seed 25:     6931 frames, 238M

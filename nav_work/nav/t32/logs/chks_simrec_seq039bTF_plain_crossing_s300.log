@@ -1,0 +1,5 @@
+simrec__seq039bTF__plain_crossing_s300 S1 [] S2 [] S3 [109]
+{"kind": "S3", "seed": "h2", "s": 109, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 1.0, "h2_on": true} ms_med 212
+{"kind": "S3", "seed": "h2", "s": 109, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 1.0, "h2_on": true} ms_med 182
+{"kind": "S3", "seed": "h2", "s": 109, "states": "STTTTTTTTTTTTTTT", "oc": "mov", "drop": null, "ov_truth": 1.0, "h2_on": true} ms_med 180
+CHK32 DONE simrec__seq039bTF__plain_crossing_s300

@@ -1,0 +1,11 @@
+{"world": "carpet_rolling", "seed": 300, "group": "good", "locked_pct": 97.2, "well_outlined_pct": 97.2, "not_object_frames": 0, "tracker_ms_median": 57.5}
+{"world": "pulsing_light_circle", "seed": 300, "group": "partial", "locked_pct": 80.0, "well_outlined_pct": 79.4, "not_object_frames": 0, "tracker_ms_median": 106.3}
+{"world": "stop_and_go", "seed": 300, "group": "good", "locked_pct": 97.2, "well_outlined_pct": 95.6, "not_object_frames": 2, "tracker_ms_median": 113.8}
+{"world": "wood_fast", "seed": 300, "group": "good", "locked_pct": 95.0, "well_outlined_pct": 88.3, "not_object_frames": 4, "tracker_ms_median": 64.2}
+{"world": "wood_circle", "seed": 300, "group": "partial", "locked_pct": 94.4, "well_outlined_pct": 50.0, "not_object_frames": 0, "tracker_ms_median": 59.5}
+{"world": "tile_approach", "seed": 301, "group": "good", "locked_pct": 93.9, "well_outlined_pct": 93.3, "not_object_frames": 5, "tracker_ms_median": 127.2}
+{"world": "walker_on_wood", "seed": 300, "group": "partial", "locked_pct": 76.1, "well_outlined_pct": 76.1, "not_object_frames": 1, "tracker_ms_median": 61.8}
+{"world": "plain_crossing", "seed": 300, "group": "partial", "locked_pct": 73.3, "well_outlined_pct": 65.6, "not_object_frames": 7, "tracker_ms_median": 48.0}
+{"world": "tile_fast", "seed": 301, "group": "bad", "locked_pct": 80.0, "well_outlined_pct": 38.3, "not_object_frames": 0, "tracker_ms_median": 119.0}
+{"world": "pulsing_light_wood", "seed": 300, "group": "good", "locked_pct": 88.3, "well_outlined_pct": 80.0, "not_object_frames": 0, "tracker_ms_median": 44.7}
+done

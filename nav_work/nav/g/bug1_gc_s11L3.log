@@ -1,0 +1,7 @@
+start -1.83,-2.13,-0
+/dev/disk3s1s1   460Gi    10Gi    46Gi    19%    426k  477M    0%   /
+restarted
+camera heading rows fed: 318
+slam: 17 nodes, 2 loop edges of 12 matches, slam us median Some(14.334) max Some(55719.625)
+vmh_live 318 frames, 11.7 ms/frame
+== gc_s11L3:      318 camera rows

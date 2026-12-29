@@ -1,0 +1,3 @@
+TIME c3t trust ms/frame mean 1.380 p50 0.420 p95 7.732
+TIME b3t trust ms/frame mean 4.391 p50 2.040 p95 13.350
+rows 3000 diffs 0 first None

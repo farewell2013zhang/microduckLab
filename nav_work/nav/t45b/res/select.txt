@@ -1,0 +1,27 @@
+nm v1 W G5 ok 18.4 still 0.0 wm 2.2 sm 3.0 nm6 5.0 rec 29.1 fpw 0.3 exc 2.0
+nm v1 W G10 ok 26.5 still 0.0 wm 0.0 sm 4.0 nm6 5.0 rec 48.8 fpw 0.6 exc 3.0
+nm v2 W G5 ok 18.4 still 0.0 wm 2.2 sm 4.0 nm6 5.0 rec 30.9 fpw 0.3 exc 3.0
+nm v2 W G10 ok 30.6 still 0.0 wm 0.0 sm 6.0 nm6 5.0 rec 51.2 fpw 0.7 exc 5.0
+nm v3 W G5 ok 28.6 still 0.0 wm 2.2 sm 8.0 nm6 8.3 rec 34.5 fpw 0.5 exc 10.3
+nm v3 W G10 ok 34.7 still 0.0 wm 0.0 sm 8.0 nm6 8.3 rec 60.5 fpw 0.9 exc 10.3
+nm v4 W G5 ok 18.4 still 0.0 wm 2.2 sm 3.0 nm6 5.0 rec 29.1 fpw 0.3 exc 2.0
+nm v4 W G10 ok 26.5 still 0.0 wm 0.0 sm 4.0 nm6 5.0 rec 48.8 fpw 0.6 exc 3.0
+nm v5 W G5 ok 18.4 still 0.0 wm 2.2 sm 4.0 nm6 5.0 rec 30.9 fpw 0.3 exc 3.0
+nm v5 W G10 ok 30.6 still 0.0 wm 0.0 sm 6.0 nm6 5.0 rec 51.2 fpw 0.7 exc 5.0
+nm v6 W G5 ok 26.5 still 0.0 wm 2.2 sm 7.0 nm6 6.7 rec 34.5 fpw 0.4 exc 7.7
+nm v6 W G10 ok 32.7 still 0.0 wm 0.0 sm 7.0 nm6 6.7 rec 51.2 fpw 0.8 exc 7.7
+nm v7 W G5 ok 26.5 still 0.0 wm 2.2 sm 4.0 nm6 6.7 rec 32.7 fpw 0.4 exc 4.7
+nm v7 W G10 ok 32.7 still 0.0 wm 0.0 sm 5.0 nm6 5.0 rec 53.5 fpw 0.7 exc 4.0
+nm v8 W G5 ok 24.5 still 0.0 wm 2.2 sm 7.0 nm6 6.7 rec 34.5 fpw 0.4 exc 7.7
+nm v8 W G10 ok 30.6 still 0.0 wm 0.0 sm 8.0 nm6 8.3 rec 58.1 fpw 0.8 exc 10.3
+nm v9 W G5 ok 30.6 still 0.0 wm 2.2 sm 9.0 nm6 6.7 rec 36.4 fpw 0.5 exc 9.7
+nm v9 W G10 ok 40.8 still 0.0 wm 0.0 sm 12.0 nm6 10.0 rec 67.4 fpw 1.0 exc 16.0
+nm v10 W G5 ok 28.6 still 0.0 wm 2.2 sm 8.0 nm6 8.3 rec 36.4 fpw 0.5 exc 10.3
+nm v10 W G10 ok 34.7 still 0.0 wm 0.0 sm 9.0 nm6 10.0 rec 55.8 fpw 1.0 exc 13.0
+nm v11 W G5 ok 34.7 still 0.0 wm 2.2 sm 7.0 nm6 6.7 rec 45.5 fpw 0.8 exc 7.7
+nm v11 W G10 ok 46.9 still 0.0 wm 0.0 sm 9.0 nm6 8.3 rec 67.4 fpw 1.5 exc 11.3
+nm v12 W G5 ok 34.7 still 0.0 wm 15.2 sm 27.0 nm6 20.0 rec 36.4 fpw 0.4 exc 53.2
+nm v12 W G10 ok 44.9 still 0.0 wm 10.9 sm 31.0 nm6 28.3 rec 51.2 fpw 0.7 exc 61.2
+nm v13 W G5 ok 32.7 still 0.0 wm 2.2 sm 10.0 nm6 6.7 rec 36.4 fpw 0.5 exc 10.7
+nm v13 W G10 ok 42.9 still 0.0 wm 0.0 sm 14.0 nm6 10.0 rec 67.4 fpw 1.0 exc 18.0
+CHOSEN {'nm': 'v1', 'W': 'G5', 'ok': 18.367346938775512, 'still': 0.0, 'wm': 2.1739130434782608, 'sm': 3.0, 'nm6': 5.0, 'rec': 29.09090909090909, 'fpw': 0.29441624365482233, 'exc': 2.0}

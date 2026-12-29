@@ -1,0 +1,9 @@
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  443M    0%   /
+done t5d:l:8:T5REV=1,FHC=0,FFF=0.3
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  442M    0%   /
+done t5d:u:8:T5REV=1,FHC=0,FFF=0.3
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  442M    0%   /
+done t5d:l:9:T5REV=1,FHC=0,FFF=0.3
+/dev/disk3s1s1   460Gi    10Gi    42Gi    20%    426k  443M    0%   /
+done t5d:u:9:T5REV=1,FHC=0,FFF=0.3
+BATCH DONE

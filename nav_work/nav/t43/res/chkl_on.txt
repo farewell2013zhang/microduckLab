@@ -1,0 +1,1 @@
+rows 10597 (live 10597 offline 10597) diffs 124 first i=192 fields ['bb']

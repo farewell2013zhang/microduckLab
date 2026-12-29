@@ -1,0 +1,60 @@
+# t48 stage diagnosis of the T47-missed visible moving segments
+
+Per frame the furthest stage reached on the truth target; per segment the furthest stage over its frames = the stage that killed it.
+Tune = s217 + s218, held-out = s233 (counts only; no s233 detail was used for design).
+
+## killing stage, all (n=71)
+
+| stage | segments | <0.6 m | 0.6-1.5 | 1.5-3 | >3 m | target touches border (median frames) |
+|---|---|---|---|---|---|---|
+| 0 flow/colour validity (< 8 textured px with >= 6 valid lags on target) | 1 | 1 | 0 | 0 | 0 | 1 |
+| 1 mover pixels (< 10 on target) | 6 | 1 | 2 | 3 | 0 | 5 |
+| 2 region forming (mover px but no region on target) | 1 | 0 | 1 | 0 | 0 | 1 |
+| 3 body filling (region but no filled body on target) | 6 | 4 | 1 | 1 | 0 | 5 |
+| 4 one-body test (body but none strict) | 45 | 16 | 11 | 14 | 4 | 26 |
+| 5 3-frame confirmation (strict on 1-2 frames, or not linked) | 12 | 2 | 4 | 4 | 2 | 4 |
+| 6 tracking / segment carry (>= 3 strict frames, still no output) | 0 | 0 | 0 | 0 | 0 | 0 |
+
+one-body sub-test failures (frame counts, segments killed at stage 4): win30 127, win8 122, win16 120, nowin 89, traj:r2+cos 62, votew 62, traj:cos 38, traj:cos+ratio 35, beforeafter 31, vote20 25, traj:r2+cos+ratio 18, traj:none 17, traj:r2 14, traj:g+r2+cos 10, traj:ratio 9, traj:r2+ratio 6, traj:g+r2+cos+ratio 3, traj:g+r2+ratio 1, traj:g+r2 1, traj:g+cos 1
+
+## killing stage, tune s217+s218 (n=38)
+
+| stage | segments | <0.6 m | 0.6-1.5 | 1.5-3 | >3 m | target touches border (median frames) |
+|---|---|---|---|---|---|---|
+| 0 flow/colour validity (< 8 textured px with >= 6 valid lags on target) | 1 | 1 | 0 | 0 | 0 | 1 |
+| 1 mover pixels (< 10 on target) | 5 | 1 | 2 | 2 | 0 | 4 |
+| 2 region forming (mover px but no region on target) | 1 | 0 | 1 | 0 | 0 | 1 |
+| 3 body filling (region but no filled body on target) | 6 | 4 | 1 | 1 | 0 | 5 |
+| 4 one-body test (body but none strict) | 21 | 10 | 6 | 5 | 0 | 16 |
+| 5 3-frame confirmation (strict on 1-2 frames, or not linked) | 4 | 1 | 1 | 2 | 0 | 2 |
+| 6 tracking / segment carry (>= 3 strict frames, still no output) | 0 | 0 | 0 | 0 | 0 | 0 |
+
+one-body sub-test failures (frame counts, segments killed at stage 4): win8 73, win16 73, win30 67, nowin 58, votew 33, traj:r2+cos 25, traj:cos 18, traj:cos+ratio 17, traj:none 16, beforeafter 15, traj:r2+cos+ratio 11, vote20 11, traj:g+r2+cos 5, traj:r2 3, traj:ratio 3, traj:r2+ratio 2, traj:g+r2+cos+ratio 2, traj:g+r2+ratio 1, traj:g+r2 1
+
+## killing stage, held-out s233 (n=33)
+
+| stage | segments | <0.6 m | 0.6-1.5 | 1.5-3 | >3 m | target touches border (median frames) |
+|---|---|---|---|---|---|---|
+| 0 flow/colour validity (< 8 textured px with >= 6 valid lags on target) | 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 mover pixels (< 10 on target) | 1 | 0 | 0 | 1 | 0 | 1 |
+| 2 region forming (mover px but no region on target) | 0 | 0 | 0 | 0 | 0 | 0 |
+| 3 body filling (region but no filled body on target) | 0 | 0 | 0 | 0 | 0 | 0 |
+| 4 one-body test (body but none strict) | 24 | 6 | 5 | 9 | 4 | 10 |
+| 5 3-frame confirmation (strict on 1-2 frames, or not linked) | 8 | 1 | 3 | 2 | 2 | 2 |
+| 6 tracking / segment carry (>= 3 strict frames, still no output) | 0 | 0 | 0 | 0 | 0 | 0 |
+
+one-body sub-test failures (frame counts, segments killed at stage 4): win30 60, win8 49, win16 47, traj:r2+cos 37, nowin 31, votew 29, traj:cos 20, traj:cos+ratio 18, beforeafter 16, vote20 14, traj:r2 11, traj:r2+cos+ratio 7, traj:ratio 6, traj:g+r2+cos 5, traj:r2+ratio 4, traj:g+cos 1, traj:g+r2+cos+ratio 1, traj:none 1
+
+## per segment
+
+| tag | frames | n | kill | dist m | speed | mask half px | border frac | tex raw/after BM | valid short/long lags | flow lag8 px | mover px | zmax | frame stages | strict frames | one-body fails |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| s217 | 9837-9847 | 11 | 4 | 0.23 | 0.80 | 18918 | 0.05 | 1885/1588 | 0.65/0.04 | 8.2 | 55 | 6.2 | {0: 1, 1: 4, 3: 4, 4: 2} | 0 | win16 2, nowin 2, win30 2, win8 2 |
+| s217 | 7581-7585 | 5 | 4 | 0.32 | 1.00 | 5494 | 0.16 | 347/313 | 0.31/0.00 | 5.6 | 21 | 0.0 | {0: 4, 4: 1} | 0 | votew 1, win16 1, nowin 1, win8 1 |
+| s217 | 3053-3057 | 5 | 3 | 0.40 | 0.20 | 23311 | 0.07 | 1006/981 | 0.46/0.08 | 12.5 | 0 | 4.6 | {1: 4, 3: 1} | 0 |  |
+| s217 | 9781-9790 | 10 | 4 | 0.42 | 0.31 | 26527 | 0.05 | 1293/1223 | 0.51/0.17 | 13.5 | 128 | 6.6 | {1: 2, 3: 2, 4: 6} | 0 | win16 5, nowin 5, win8 5, win30 5 |
+| s217 | 9745-9754 | 10 | 4 | 0.43 | 0.55 | 7068 | 0.13 | 839/794 | 0.78/0.09 | 16.8 | 460 | 7.0 | {0: 1, 1: 1, 3: 1, 4: 7} | 0 | traj:none 4, win16 4, nowin 4, win30 4 |
+| s217 | 7809-7816 | 8 | 4 | 0.43 | 0.49 | 22229 | 0.05 | 1723/1623 | 0.41/0.05 | 14.2 | 42 | 6.4 | {0: 1, 1: 3, 3: 1, 4: 3} | 0 | win8 3, win30 3, nowin 3, win16 3 |
+| s217 | 7525-7533 | 9 | 4 | 0.43 | 0.35 | 29402 | 0.03 | 1069/985 | 0.54/0.24 | 11.6 | 194 | 7.7 | {3: 2, 4: 7} | 0 | win16 7, votew 6, win30 6, win8 6 |
+| s217 | 8193-8205 | 13 | 4 | 0.46 | 0.13 | 21019 | 0.06 | 960/848 | 0.30/0.19 | 11.4 | 81 | 6.4 | {1: 3, 3: 4, 4: 6} | 0 | win8 6, win30 5, nowin 5, win16 5 |
+| s217 | 8229-8233 | 5 | 0 | 0.47 | 0.55 | 3740 | 0.20 | 261/241 | 0.22/0.00 | 18.8 | 2 | 0.0 | {0: 5} | 0 |  |

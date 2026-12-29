@@ -1,0 +1,9 @@
+Pt23b seq {'n': 1762, 'recall_mean': 0.9798, 'recall_p50': 1.0, 'flagged_pct': 99.9, 'bg_fp_pct': 0.42, 'bg_fp_nolight_pct': 0.383, 'ap': 0.8982}
+Pt23b held {'n': 2092, 'recall_mean': 0.9144, 'recall_p50': 0.9831, 'flagged_pct': 98.9, 'bg_fp_pct': 0.444, 'bg_fp_nolight_pct': 0.416, 'ap': 0.8868}
+Pt23b real {'n': 3182, 'recall_mean': 0.9484, 'recall_p50': 0.9857, 'flagged_pct': 99.2, 'bg_fp_pct': 0.298, 'bg_fp_nolight_pct': 0.282, 'ap': 0.9684}
+Pt23b photo_old {'n': 1391, 'recall_mean': 0.6199, 'recall_p50': 0.7374, 'flagged_pct': 93.6, 'bg_fp_pct': 0.322, 'bg_fp_nolight_pct': 0.255, 'ap': 0.8651}
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t23/sim_eval23.py:80: RuntimeWarning: Mean of empty slice
+  fp.append(pred[bg].mean()); fpl.append(pred[bg & ~light].mean())
+/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Pt23b photo_gen {'n': 1209, 'recall_mean': 0.496, 'recall_p50': 0.5721, 'flagged_pct': 84.0, 'bg_fp_pct': 0.639, 'bg_fp_nolight_pct': nan, 'ap': 0.7843}

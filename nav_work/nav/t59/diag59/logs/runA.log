@@ -1,0 +1,4 @@
+NEW PS3 {'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'V1': 1, 'V1U': 0, 'V1A': 1, 'W1': 1, 'W1DBG': 0} CP W2 2 X9 {'PKT': 1, 'PKTA': 30, 'APER': 0, 'APERK': 1.0, 'ZSHM': 6, 'ZSH': 3, 'INT': 1, 'INTN': 30, 'INTK': 0.5, 'LRING': 1, 'LRMIN': 24, 'PARA': 0, 'PARAA': 0, 'RRMAX': 10.5, 'RELMAX': 0.0, 'CARRYZ': 1, 'BORDER': 1, 'BFILL': 0.3, 'TRAJ3': 1, 'KN': 0.9, 'JIT': 8.0, 'TZ': 4.0, 'TMIN': 6, 'WINOR': 0, 'WINU': 2, 'SIZEK': 0.07, 'OWN': 2, 'OWNB': 4, 'OWNM': 4.0, 'OWNR': 0.6, 'OWNA': 4.0, 'OWNS': 12, 'OWNG': 4, 'SIDE': 0, 'SIDEN': 5, 'SIDEK': 2.0, 'OWNAG': 0}
+run vs59rea_room_wood_ball_s310 0-166 183 s
+ID CHECK vs59rea_room_wood_ball_s310: 0 differing frames of 167; logs equal: True
+SAVED /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/diag59/out/vs59rea_room_wood_ball_s310.diag.pkl

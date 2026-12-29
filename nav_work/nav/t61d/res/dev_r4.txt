@@ -1,0 +1,10 @@
+tw C12_S3 {'false': 3, 'false2': 3, 'spill_major': 7, 'spill_minor': 0, 'refl': 0, 'osh': 0, 'hit': 285, 'seg_found': 30, 'seg': 69} REF {'false': 0, 'spill_major': 6, 'osh': 0, 'seg_found': 21}
+dP C12_S3 {'false': 0, 'false2': 0, 'spill_major': 4, 'spill_minor': 0, 'refl': 0, 'osh': 0, 'hit': 344, 'seg_found': 24, 'seg': 29} REF {'false': 0, 'spill_major': 4, 'osh': 0, 'seg_found': 21}
+dY C12_S3 {'false_frames': 0, 'false2': 0, 'spill_major': 0, 'osh_frames': 0, 'seg_found': 5, 'seg': 28, 'visits_found': 5, 'visits': 6}
+tw C12_S4 {'false': 2, 'false2': 2, 'spill_major': 2, 'spill_minor': 0, 'refl': 0, 'osh': 0, 'hit': 246, 'seg_found': 22, 'seg': 69} REF {'false': 0, 'spill_major': 6, 'osh': 0, 'seg_found': 21}
+dP C12_S4 {'false': 19, 'false2': 19, 'spill_major': 22, 'spill_minor': 0, 'refl': 0, 'osh': 0, 'hit': 322, 'seg_found': 22, 'seg': 29} REF {'false': 0, 'spill_major': 4, 'osh': 0, 'seg_found': 21}
+dY C12_S4 {'false_frames': 0, 'false2': 0, 'spill_major': 0, 'osh_frames': 0, 'seg_found': 0, 'seg': 28, 'visits_found': 0, 'visits': 6}
+tw C12_S3+S4 {'false': 3, 'false2': 3, 'spill_major': 7, 'spill_minor': 0, 'refl': 0, 'osh': 0, 'hit': 285, 'seg_found': 30, 'seg': 69} REF {'false': 0, 'spill_major': 6, 'osh': 0, 'seg_found': 21}
+dP C12_S3+S4 {'false': 19, 'false2': 19, 'spill_major': 23, 'spill_minor': 0, 'refl': 0, 'osh': 0, 'hit': 344, 'seg_found': 24, 'seg': 29} REF {'false': 0, 'spill_major': 4, 'osh': 0, 'seg_found': 21}
+dY C12_S3+S4 {'false_frames': 0, 'false2': 0, 'spill_major': 0, 'osh_frames': 0, 'seg_found': 5, 'seg': 28, 'visits_found': 5, 'visits': 6}
+pf61d dev 499 s over 55354 frames = 9.02 ms/frame

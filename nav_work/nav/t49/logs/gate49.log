@@ -1,0 +1,16 @@
+# t49 gate (frozen {'X': {'TRAJ2': 1, 'TNONE': 1, 'BIGZONE': 1}, 'X9': {'TRAJ3': 1, 'WINU': 2, 'BORDER': 1, 'SIZEK': 0.07, 'OWN': 2, 'JIT': 8.0}, 'CX': {'CHAIN': 3}, 'PS': {'OKN': 0, 'STOPF': 1, 'LINKGAP2': 8}}) (user clips, segment logic); segment+outline stage 424 ms/frame with cached t46-stage flows
+    strict bodies 33, objects 1: [(2637, 2667, 30)]
+    object 0: seeds 2637-2667 anchor 2660 track 2635-2674 onset 171.66 (3 estimates [171.42, 171.66, 171.66]) stop 173.33 -> segment 2637-2667
+## t170-174: video draw/vid49_t42v_l_s218_t170-174.mp4 (h264,avc1,15/1,67; decode ok)
+false-flag frames: 0/67
+truth onset frame 2639 (171.66 s); detected start 2637 (171.54 s) -> offset -2 frames
+truth last visible moving frame 2674 (173.76 s); detected end 2667 (173.34 s) -> end misses 7
+middle frames 29, misses 0 []; all visible-moving frames hit 29/36
+outline IoU on hit visible-moving frames: median 0.878, p10 0.812, min 0.761
+
+
+    strict bodies 3, objects 0: []
+## t450-454: video draw/vid49_t42v_l_s218_t450-454.mp4 (h264,avc1,15/1,76; decode ok)
+false-flag frames: 0/76
+
+

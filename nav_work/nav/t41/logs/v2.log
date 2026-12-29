@@ -1,0 +1,53 @@
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:157: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9nb_l_s37 t=954 500 frames 0.090 s/f
+t9nb_l_s37 t=1856 1000 frames 0.084 s/f
+t9nb_l_s37 t=2535 1500 frames 0.107 s/f
+t9nb_l_s37 t=3091 2000 frames 0.106 s/f
+t9nb_l_s37 t=3625 2500 frames 0.117 s/f
+t9nb_l_s37 t=4202 3000 frames 0.101 s/f
+t9nb_l_s37 t=4777 3500 frames 0.118 s/f
+t9nb_l_s37 t=5332 4000 frames 0.107 s/f
+t9nb_l_s37 t=5883 4500 frames 0.109 s/f
+t9nb_l_s37 t=6452 5000 frames 0.109 s/f
+t9nb_l_s37 t=7027 5500 frames 0.100 s/f
+t9nb_l_s37 t=7812 6000 frames 0.105 s/f
+t9nb_l_s37 t=8629 6500 frames 0.100 s/f
+t9nb_l_s37 t=9411 7000 frames 0.082 s/f
+t9nb_l_s37 t=9944 7500 frames 0.102 s/f
+t9nb_l_s37 pass1 791.6 s
+t9nb_l_s37 pass2 440.9 s states [6500, 771, 30, 409, 2470]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:158: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9nf2_l_s42 t=990 500 frames 0.094 s/f
+t9nf2_l_s42 t=1998 1000 frames 0.092 s/f
+t9nf2_l_s42 t=3086 1500 frames 0.094 s/f
+t9nf2_l_s42 t=3664 2000 frames 0.104 s/f
+t9nf2_l_s42 t=4209 2500 frames 0.114 s/f
+t9nf2_l_s42 t=5050 3000 frames 0.106 s/f
+t9nf2_l_s42 t=5928 3500 frames 0.103 s/f
+t9nf2_l_s42 t=6438 4000 frames 0.115 s/f
+t9nf2_l_s42 t=7243 4500 frames 0.097 s/f
+t9nf2_l_s42 t=7919 5000 frames 0.093 s/f
+t9nf2_l_s42 t=8731 5500 frames 0.093 s/f
+t9nf2_l_s42 t=9243 6000 frames 0.125 s/f
+t9nf2_l_s42 t=9799 6500 frames 0.114 s/f
+t9nf2_l_s42 pass1 694.0 s
+t9nf2_l_s42 pass2 330.0 s states [5474, 580, 160, 527, 3608]
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t41/lab41.py:158: RuntimeWarning: All-NaN slice encountered
+  bg = np.nanmedian(np.array(mids), 0) if mids else np.full_like(lab, np.nan)
+t9nf12_l_s39 t=1103 500 frames 0.100 s/f
+t9nf12_l_s39 t=2040 1000 frames 0.081 s/f
+t9nf12_l_s39 t=3553 1500 frames 0.076 s/f
+t9nf12_l_s39 t=4301 2000 frames 0.106 s/f
+t9nf12_l_s39 t=5347 2500 frames 0.102 s/f
+t9nf12_l_s39 t=6085 3000 frames 0.107 s/f
+t9nf12_l_s39 t=7220 3500 frames 0.087 s/f
+t9nf12_l_s39 t=8355 4000 frames 0.084 s/f
+t9nf12_l_s39 t=9451 4500 frames 0.087 s/f
+t9nf12_l_s39 pass1 451.4 s
+t9nf12_l_s39 pass2 197.8 s states [4070, 163, 6, 654, 5395]
+v2 <30 lab   wrong  14.1% (rec-mean  14.2, mask-rule  16.5) of 1245 | k3  44.6 fk  50.2 mov  53.0 stop<3  18.2 (n k3 2074) | IoU right 0.41 elig 0.20 | cannot  3.0%
+v2 <30 c3m3  wrong  28.1% (rec-mean  29.3) of 1946 | k3  60.3 fk  73.1 mov  66.0 stop<3  42.1 (n k3 2074)
+v2 <60 lab   wrong  17.4% (rec-mean  17.8, mask-rule  20.9) of 1628 | k3  42.0 fk  47.5 mov  50.7 stop<3  17.1 (n k3 2783) | IoU right 0.41 elig 0.19 | cannot  8.1%
+v2 <60 c3m3  wrong  29.2% (rec-mean  30.8) of 2616 | k3  59.4 fk  71.5 mov  64.5 stop<3  45.1 (n k3 2783)

@@ -1,0 +1,9 @@
+vpy /Users/samsung-pc/MicroduckLab/nav_work/nav/t13a/vpy_t13a/vpy.so cache True TRUST ev:4:1:3:30 SHOLD mem:150:0:1:0.5 ACQ gap:2:22:4:2
+0 acquire
+2000 acquire
+4000 acquire
+6000 acquire
+8000 acquire
+10000 acquire
+LWSTAT {'trust': 9, 'drop': 3, 'early': 12, 'slide': 0}
+done

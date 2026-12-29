@@ -1,0 +1,31 @@
+CFG NEW+S1+S2+S3+S4 PS3 {'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'V1': 1, 'V1U': 0, 'V1A': 1, 'W1': 1, 'W1DBG': 0, 'S1': 1, 'S1BV': 1, 'S3': 1, 'S4': 1} CP W2 2 SP {'SBMAX': 12.5, 'S2MIN': 20, 'S2CORE': 10, 'S1OV': 0.5, 'S3PRE': 10.0, 'S3MIN': 8, 'S3MAXA': 2500, 'S3FAR': (4, 8, 16, 30), 'S3NSEED': 3, 'S3SPAN': 6, 'S3LINK': 12, 'S3HOLD': 0, 'S4MIN': 13, 'S4PREV': (4, 8), 'S4N': 8, 'S4HOLD': 3.0, 'S4HOLDM': 0.6, 'EB': 5, 'SEEC': 0.12, 'SEEK': 0.5, 'SEEN': 25, 'OVX': 0.3, 'BANS': 3.0, 'BANK': 0.3} CR {'RHOMAX': 12.5, 'JK': 2.5, 'JMIN': 1, 'JMAX': 3, 'JNOOM': 1, 'TOL': 12.0, 'BM': 3, 'SMEARDEG': 6.0, 'MAXS': 48}
+ROOT twin None tags ['t42v_l_s217', 't42v_l_s218', 't42v_l_s233']
+chunk t42v_l_s233 9553-9926 frames 374 objects 57 ms/frame 1619
+CHUNK FAIL t42v_l_s217 8641 8936  None] + ox[None]).astype(np.float32), (ys[:, None] + oy[None]).astype(np.float32), cv2.INTER_NEAREST, borderMode=cv2.BORDER_REPLICATE)   # (n, 25, 3)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cv2.error: OpenCV(4.10.0) /Users/xperience/GHA-Actions-OpenCV/_work/opencv-python/opencv-python/opencv/modules/imgproc/src/imgwarp.cpp:1813: error: (-215:Assertion failed) dst.cols < SHRT_MAX && dst.rows < SHRT_MAX && src.cols < SHRT_MAX && src.rows < SHRT_MAX in function 'remap'
+
+
+CHUNK FAIL t42v_l_s217 7405 7632  None] + ox[None]).astype(np.float32), (ys[:, None] + oy[None]).astype(np.float32), cv2.INTER_NEAREST, borderMode=cv2.BORDER_REPLICATE)   # (n, 25, 3)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cv2.error: OpenCV(4.10.0) /Users/xperience/GHA-Actions-OpenCV/_work/opencv-python/opencv-python/opencv/modules/imgproc/src/imgwarp.cpp:1813: error: (-215:Assertion failed) dst.cols < SHRT_MAX && dst.rows < SHRT_MAX && src.cols < SHRT_MAX && src.rows < SHRT_MAX in function 'remap'
+
+
+CHUNK FAIL t42v_l_s218 2506 2700  None] + ox[None]).astype(np.float32), (ys[:, None] + oy[None]).astype(np.float32), cv2.INTER_NEAREST, borderMode=cv2.BORDER_REPLICATE)   # (n, 25, 3)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cv2.error: OpenCV(4.10.0) /Users/xperience/GHA-Actions-OpenCV/_work/opencv-python/opencv-python/opencv/modules/imgproc/src/imgwarp.cpp:1813: error: (-215:Assertion failed) dst.cols < SHRT_MAX && dst.rows < SHRT_MAX && src.cols < SHRT_MAX && src.rows < SHRT_MAX in function 'remap'
+
+
+chunk t42v_l_s233 7158-7276 frames 119 objects 36 ms/frame 1697
+chunk t42v_l_s217 126-210 frames 85 objects 49 ms/frame 2485
+WORKER DONE 0
+chunk t42v_l_s233 7319-7689 frames 371 objects 89 ms/frame 1370
+chunk t42v_l_s233 2144-2394 frames 251 objects 23 ms/frame 1397
+CHUNK FAIL t42v_l_s217 3870 4069  None] + ox[None]).astype(np.float32), (ys[:, None] + oy[None]).astype(np.float32), cv2.INTER_NEAREST, borderMode=cv2.BORDER_REPLICATE)   # (n, 25, 3)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cv2.error: OpenCV(4.10.0) /Users/xperience/GHA-Actions-OpenCV/_work/opencv-python/opencv-python/opencv/modules/imgproc/src/imgwarp.cpp:1813: error: (-215:Assertion failed) dst.cols < SHRT_MAX && dst.rows < SHRT_MAX && src.cols < SHRT_MAX && src.rows < SHRT_MAX in function 'remap'
+
+
+chunk t42v_l_s233 2464-2638 frames 175 objects 18 ms/frame 1293
+chunk t42v_l_s233 10302-10388 frames 87 objects 76 ms/frame 5904
+WORKER DONE 1

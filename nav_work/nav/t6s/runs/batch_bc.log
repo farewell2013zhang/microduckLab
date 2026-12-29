@@ -1,0 +1,22 @@
+    Finished `release` profile [optimized] target(s) in 0.08s
+binary mtime Dec  3 20:07:26 2026
+RUNS  t6g0:l:8:FOLLOW_GLANCE=0 t6g0:u:8:FOLLOW_GLANCE=0 t6g0:l:9:FOLLOW_GLANCE=0 t6g0:u:9:FOLLOW_GLANCE=0 t6h0:l:8:FOLLOW_HEADSAFE=0 t6h0:u:8:FOLLOW_HEADSAFE=0 t6h0:l:9:9 t6h0:u:9:FOLLOW_HEADSAFE=0 t6x:u:11:FOLLOW=0
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  411M    0%   /
+done t6g0:l:8:FOLLOW_GLANCE=0
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  410M    0%   /
+done t6g0:u:8:FOLLOW_GLANCE=0
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  410M    0%   /
+done t6g0:l:9:FOLLOW_GLANCE=0
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  409M    0%   /
+done t6g0:u:9:FOLLOW_GLANCE=0
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  408M    0%   /
+done t6h0:l:8:FOLLOW_HEADSAFE=0
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  408M    0%   /
+done t6h0:u:8:FOLLOW_HEADSAFE=0
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  406M    0%   /
+done t6h0:l:9:9
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  406M    0%   /
+done t6h0:u:9:FOLLOW_HEADSAFE=0
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  405M    0%   /
+done t6x:u:11:FOLLOW=0
+BATCH DONE

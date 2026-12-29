@@ -1,0 +1,7 @@
+base {"world": "figure_plain", "seed": 309, "locked_pct": 85.0, "well_outlined_pct": 1.7}
+base {"world": "figure_tile", "seed": 309, "locked_pct": 88.9, "well_outlined_pct": 0.6}
+net {"world": "figure_plain", "seed": 309, "locked_pct": 73.3, "well_outlined_pct": 0.6}
+net {"world": "figure_tile", "seed": 309, "locked_pct": 63.3, "well_outlined_pct": 0.0}
+netref {"world": "figure_plain", "seed": 309, "locked_pct": 66.7, "well_outlined_pct": 0.0}
+netref {"world": "figure_tile", "seed": 309, "locked_pct": 70.0, "well_outlined_pct": 0.0}
+FIG_DONE

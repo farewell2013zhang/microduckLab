@@ -1,0 +1,14 @@
+# whitelist: only code, docs and small logs of nav_work/nav and vision-sim
+/*
+!/.gitignore
+!/nav_work/
+/nav_work/*
+!/nav_work/nav/
+!/vision-sim/
+**/out/
+**/data/
+**/sets/
+**/__pycache__/
+**/*cache*/
+**/videos/
+!/snapshot.sh

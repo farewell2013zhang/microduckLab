@@ -1,0 +1,1 @@
+{"seq": "photo/photo_test/s9011", "setting": "S", "suf": "bs40", "n": 180, "unk": 0, "trk": 130, "tv": 125, "vw": 24, "aw": 29, "vis": 145, "onvis": 101, "vis3": 145, "onvis3": 101, "visstill": 2, "onvisstill": 1, "births": {"net": {"n": 2, "wrong": 0, "W": 0}, "switch": {"n": 2, "wrong": 0, "W": 0}, "chain": {"n": 1, "wrong": 1, "W": 4}}, "ms_trk_per_frame": 5.500222222222222}

@@ -1,0 +1,58 @@
+  BA it 0: landmarks 234, obs used 6797, |res| median 0.494 deg, offsets |median| 0.41 p90 1.33
+  BA it 1: landmarks 240, obs used 6797, |res| median 0.325 deg, offsets |median| 0.49 p90 1.60
+  BA it 2: landmarks 237, obs used 6797, |res| median 0.285 deg, offsets |median| 0.51 p90 1.72
+  BA it 3: landmarks 235, obs used 6120, |res| median 0.268 deg, offsets |median| 0.52 p90 1.77
+  BA it 4: landmarks 226, obs used 6019, |res| median 0.195 deg, offsets |median| 0.52 p90 1.64
+  BA it 5: landmarks 225, obs used 5880, |res| median 0.162 deg, offsets |median| 0.53 p90 1.66
+  BA it 6: landmarks 223, obs used 5808, |res| median 0.158 deg, offsets |median| 0.53 p90 1.74
+  BA it 7: landmarks 221, obs used 5778, |res| median 0.140 deg, offsets |median| 0.52 p90 1.60
+  BA it 8: landmarks 223, obs used 5757, |res| median 0.132 deg, offsets |median| 0.51 p90 1.61
+  BA it 9: landmarks 221, obs used 5744, |res| median 0.130 deg, offsets |median| 0.51 p90 1.61
+  BA it 10: landmarks 221, obs used 5744, |res| median 0.126 deg, offsets |median| 0.52 p90 1.61
+  BA it 11: landmarks 221, obs used 5740, |res| median 0.126 deg, offsets |median| 0.52 p90 1.61
+mapping frames 0..4415: tracks 867, landmarks 101 -> merged 85 (seen in >= 2 tracks: 12); distance to the nearest true obstacle: median 0.144 m, within 5 cm 27%, within 10 cm 38%
+f4446: tracks 7, hyps 15; drift 0.40 m -18.4 -> reject after 0.40 m 18.4 deg (support 3, rival 2, at the true correction 0)
+f4446: tracks 7, hyps 43; drift 0.06 m +16.5 -> reject after 0.06 m 16.5 deg (support 4, rival 3, at the true correction 0)
+f4646: tracks 5, hyps 0; drift 0.39 m +1.7 -> reject after 0.39 m 1.7 deg (support 0, rival 0, at the true correction 0)
+f4646: tracks 5, hyps 0; drift 0.48 m -19.9 -> reject after 0.48 m 19.9 deg (support 0, rival 0, at the true correction 0)
+f4846: tracks 5, hyps 6; drift 0.46 m +9.2 -> reject after 0.46 m 9.2 deg (support 3, rival 3, at the true correction 2)
+f4846: tracks 5, hyps 5; drift 0.21 m +1.7 -> reject after 0.21 m 1.7 deg (support 3, rival 3, at the true correction 2)
+f5046: tracks 8, hyps 2; drift 0.27 m -18.9 -> reject after 0.27 m 18.9 deg (support 0, rival 0, at the true correction 0)
+f5046: tracks 8, hyps 0; drift 0.18 m +5.9 -> reject after 0.18 m 5.9 deg (support 0, rival 0, at the true correction 0)
+f5246: tracks 8, hyps 0; drift 0.39 m +19.9 -> reject after 0.39 m 19.9 deg (support 0, rival 0, at the true correction 0)
+f5246: tracks 8, hyps 0; drift 0.50 m +6.0 -> reject after 0.50 m 6.0 deg (support 0, rival 0, at the true correction 0)
+f5446: tracks 8, hyps 23; drift 0.41 m -14.6 -> ACCEPT after 0.37 m 22.0 deg (support 6, rival 3, at the true correction 4)
+f5446: tracks 8, hyps 19; drift 0.42 m -7.6 -> ACCEPT after 0.37 m 22.0 deg (support 6, rival 0, at the true correction 4)
+f5646: tracks 6, hyps 19; drift 0.35 m +17.4 -> reject after 0.35 m 17.4 deg (support 2, rival 2, at the true correction 2)
+f5646: tracks 6, hyps 10; drift 0.30 m -7.1 -> reject after 0.30 m 7.1 deg (support 0, rival 0, at the true correction 2)
+f5846: tracks 10, hyps 88; drift 0.39 m -4.3 -> ACCEPT after 0.04 m 0.5 deg (support 7, rival 5, at the true correction 6)
+f5846: tracks 10, hyps 86; drift 0.47 m +4.9 -> reject after 0.47 m 4.9 deg (support 7, rival 6, at the true correction 6)
+f6046: tracks 3, hyps 0; drift 0.14 m +11.5 -> reject after 0.14 m 11.5 deg (support 0, rival 0, at the true correction 0)
+f6046: tracks 3, hyps 0; drift 0.24 m -17.7 -> reject after 0.24 m 17.7 deg (support 0, rival 0, at the true correction 0)
+f6246: tracks 11, hyps 73; drift 0.29 m -2.0 -> reject after 0.29 m 2.0 deg (support 0, rival 0, at the true correction 3)
+f6246: tracks 11, hyps 70; drift 0.45 m -17.9 -> reject after 0.45 m 17.9 deg (support 0, rival 0, at the true correction 3)
+f6446: tracks 1, hyps 0; drift 0.32 m -16.4 -> reject after 0.32 m 16.4 deg (support 0, rival 0, at the true correction 0)
+f6446: tracks 1, hyps 0; drift 0.38 m +6.9 -> reject after 0.38 m 6.9 deg (support 0, rival 0, at the true correction 0)
+f6646: tracks 0, hyps 0; drift 0.22 m -5.4 -> reject after 0.22 m 5.4 deg (support 0, rival 0, at the true correction 0)
+f6646: tracks 0, hyps 0; drift 0.16 m +17.1 -> reject after 0.16 m 17.1 deg (support 0, rival 0, at the true correction 0)
+f6846: tracks 8, hyps 57; drift 0.33 m -0.0 -> reject after 0.33 m 0.0 deg (support 4, rival 4, at the true correction 3)
+f6846: tracks 8, hyps 40; drift 0.33 m +19.8 -> reject after 0.33 m 19.8 deg (support 3, rival 2, at the true correction 3)
+f7046: tracks 7, hyps 27; drift 0.49 m +10.3 -> reject after 0.49 m 10.3 deg (support 0, rival 0, at the true correction 1)
+f7046: tracks 7, hyps 24; drift 0.35 m +11.4 -> reject after 0.35 m 11.4 deg (support 2, rival 0, at the true correction 1)
+f7246: tracks 1, hyps 0; drift 0.32 m +8.4 -> reject after 0.32 m 8.4 deg (support 0, rival 0, at the true correction 0)
+f7246: tracks 1, hyps 0; drift 0.48 m +9.2 -> reject after 0.48 m 9.2 deg (support 0, rival 0, at the true correction 0)
+f7446: tracks 2, hyps 0; drift 0.48 m -19.4 -> reject after 0.48 m 19.4 deg (support 0, rival 0, at the true correction 0)
+f7446: tracks 2, hyps 0; drift 0.46 m +18.3 -> reject after 0.46 m 18.3 deg (support 0, rival 0, at the true correction 0)
+f7646: tracks 9, hyps 28; drift 0.19 m +15.6 -> reject after 0.19 m 15.6 deg (support 3, rival 0, at the true correction 0)
+f7646: tracks 9, hyps 18; drift 0.45 m -10.7 -> reject after 0.45 m 10.7 deg (support 0, rival 0, at the true correction 0)
+f7846: tracks 12, hyps 5; drift 0.45 m -9.4 -> ACCEPT after 1.07 m 22.8 deg (support 6, rival 2, at the true correction 3)
+f7846: tracks 12, hyps 11; drift 0.37 m +17.2 -> reject after 0.37 m 17.2 deg (support 0, rival 0, at the true correction 3)
+f8046: tracks 6, hyps 2; drift 0.10 m +4.6 -> reject after 0.10 m 4.6 deg (support 0, rival 0, at the true correction 0)
+f8046: tracks 6, hyps 1; drift 0.08 m -19.4 -> reject after 0.08 m 19.4 deg (support 0, rival 0, at the true correction 0)
+f8246: tracks 1, hyps 0; drift 0.44 m +17.2 -> reject after 0.44 m 17.2 deg (support 0, rival 0, at the true correction 0)
+f8246: tracks 1, hyps 0; drift 0.13 m -17.3 -> reject after 0.13 m 17.3 deg (support 0, rival 0, at the true correction 0)
+f8446: tracks 10, hyps 9; drift 0.29 m +18.6 -> reject after 0.29 m 18.6 deg (support 0, rival 0, at the true correction 2)
+f8446: tracks 10, hyps 9; drift 0.37 m -10.3 -> ACCEPT after 0.92 m 2.7 deg (support 4, rival 2, at the true correction 2)
+f8646: tracks 9, hyps 9; drift 0.47 m -15.0 -> reject after 0.47 m 15.0 deg (support 0, rival 0, at the true correction 0)
+f8646: tracks 9, hyps 4; drift 0.27 m +2.2 -> reject after 0.27 m 2.2 deg (support 0, rival 0, at the true correction 0)
+ALL 44: re-found at the true correction: median 0 of 7 tracks; accepted 11%, accepted & corrected 2%, accepted & wrong 9%, worse than before 5%

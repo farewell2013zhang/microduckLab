@@ -1,0 +1,22 @@
+style style__datagen_t7t__s5007 9
+style style__datagen_t7t__s5012 24
+style style__datagen_t7t__s5021 25
+style style__datagen_t7t__s5022 25
+style style__datagen_t7t__s5030 25
+style style__datagen_t7t__s5037 25
+style style__datagen_t7t__s5042 39
+style style__datagen_t7t__s5043 54
+style style__datagen_t7t__s5048 54
+style style__datagen_t7t__s5052 55
+style style__datagen_t7t__s5063 67
+style style__datagen_t7t__s5068 69
+style style__datagen_t7t__s5072 74
+style style__datagen_t7t__s5076 81
+style style__datagen_t7t__s5079 82
+style style__datagen_t7t__s5080 95
+style style__datagen_t7t__s5081 95
+style style__datagen_t7t__s5082 96
+style style__datagen_t7t__s5085 96
+style style__datagen_t7t__s5087 96
+style standing right n=87 move%: new G5 comb 43.7 G10 comb 50.6 (look 11.5 tile 48.3) E4 64.4 R4 73.6
+style standing wrong n=9 move%: new G5 comb 44.4 G10 comb 66.7 (look 33.3 tile 55.6) E4 100.0 R4 0.0

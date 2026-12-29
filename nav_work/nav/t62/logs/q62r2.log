@@ -1,0 +1,20 @@
+start r2 NEW+S1+S2+S3+S4+OVX=0+CVR Sun Dec 27 16:30:45 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    23Gi    32%    426k  244M    0%   /
+FAIL detB Sun Dec 27 17:45:35 PST 2026
+start r2 NEW+S1+S2+S3+S4+OVX=0+CVR Sun Dec 27 17:51:24 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    31Gi    26%    426k  325M    0%   /
+detector done Sun Dec 27 18:38:40 PST 2026
+tw chunks       28
+dP chunks        9
+dY chunks        2
+simdev chunks        2
+combo self S3+S4 -> out/dev/r2/tw/main1/C12_S3+S4 28 chunks
+combo self S3+S4 -> out/dev/r2/simdev/main1/C12_S3+S4 2 chunks
+combo self S3+S4 -> out/dev/r2/dP/main1/C12_S3+S4 9 chunks
+combo self S3+S4 -> out/dev/r2/dY/main1/C12_S3+S4 2 chunks
+tw moving 897 hit 269 raw-hit 398 new 236
+simdev moving 213 hit 133 raw-hit 138 new 70
+dP moving 436 hit 305 raw-hit 321 new 272
+dY moving 335 hit 36 raw-hit 51 new 0
+/dev/disk3s1s1   460Gi    10Gi    31Gi    26%    426k  327M    0%   /
+DONE Sun Dec 27 18:43:50 PST 2026

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t49/dev49.py", line 58, in <module>
+    main()
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t49/dev49.py", line 14, in main
+    k, v = kv.split('='); tgt = R9.X9 if k in R9.X9 else C.CX if k in C.CX else R8.X if k in R8.X else Q.P2 if k in Q.P2 else SG.PS if k in SG.PS else M.P
+    ^^^^
+ValueError: not enough values to unpack (expected 2, got 1)

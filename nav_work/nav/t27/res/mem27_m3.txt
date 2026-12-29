@@ -1,0 +1,136 @@
+offers 88, accepted (mem@ relocks) 73: right 35 wrong 38
+frames in relock segments: wrong-lock W 817 (wrong-born 667, right-born later slid 150), on-target 564 (right-born 560)
+
+== table existed
+  0     relocks   21  right    6 (on fr    107)  wrong   15 (W fr    497, 74.5% of wrong-born W)
+  1     relocks   52  right   29 (on fr    453)  wrong   23 (W fr    170, 25.5% of wrong-born W)
+
+== LLR known
+  False relocks   23  right    8 (on fr    114)  wrong   15 (W fr    497, 74.5% of wrong-born W)
+  True  relocks   50  right   27 (on fr    446)  wrong   23 (W fr    170, 25.5% of wrong-born W)
+
+== during hold
+  0     relocks   41  right   21 (on fr    354)  wrong   20 (W fr    287, 43.0% of wrong-born W)
+  1     relocks   32  right   14 (on fr    206)  wrong   18 (W fr    380, 57.0% of wrong-born W)
+
+== trusted at once
+  0     relocks   28  right   11 (on fr     49)  wrong   17 (W fr     74, 11.1% of wrong-born W)
+  1     relocks   45  right   24 (on fr    511)  wrong   21 (W fr    593, 88.9% of wrong-born W)
+
+== memory source on target
+  0     relocks   41  right    3 (on fr    178)  wrong   38 (W fr    667, 100.0% of wrong-born W)
+  1     relocks   32  right   32 (on fr    382)  wrong    0 (W fr      0,  0.0% of wrong-born W)
+
+== target visible
+  0     relocks   43  right    6 (on fr    134)  wrong   37 (W fr    633, 94.9% of wrong-born W)
+  1     relocks   30  right   29 (on fr    426)  wrong    1 (W fr     34,  5.1% of wrong-born W)
+
+== touches border
+  0     relocks   71  right   35 (on fr    560)  wrong   36 (W fr    477, 71.5% of wrong-born W)
+  1     relocks    2  right    0 (on fr      0)  wrong    2 (W fr    190, 28.5% of wrong-born W)
+
+== cue  AUC (right > wrong)  n_right n_wrong | median right / wrong | frame-weighted AUC (right by ON, wrong by W)
+  ov                               0.396    35   38 |    0.822 /    0.957 | 0.428
+  ovm (blob in undilated mem)      0.424    35   38 |    0.290 /    0.488 | 0.392
+  covm (mem covered by blob)       0.396    35   38 |    0.071 /    0.242 | 0.373
+  LLR s                            0.409    27   23 |    2.516 /    3.252 | 0.415
+  log2 area/marea                  0.550    35   38 |   -0.443 /   -0.472 | 0.421
+  image share                      0.414    35   38 |    0.002 /    0.004 | 0.327
+  age                              0.498    35   38 |    6.000 /    6.000 | 0.659
+  epi e                            0.772    34   38 |   14.110 /    4.652 | 0.823
+  epi share w                      0.711    34   38 |    0.887 /    0.372 | 0.776
+  e - g75                          0.804    34   38 |   12.123 /    4.223 | 0.835
+  smem (mem place now)             0.337    27   23 |    1.577 /    3.289 | 0.328
+  sring (ring of blob)             0.620    29   23 |    0.274 /   -0.129 | 0.526
+  s - sring                        0.391    27   23 |    1.777 /    3.294 | 0.471
+  smem - smring                    0.324    27   23 |    1.317 /    2.307 | 0.339
+  floor dist blob                  0.618    33   30 |    2.470 /    1.020 | 0.733
+  floor dist mem                   0.582    35   33 |    1.993 /    1.088 | 0.536
+  n passing blobs                  0.479    35   38 |    1.000 /    1.000 | 0.503
+  n blobs                          0.505    35   38 |    2.000 /    2.000 | 0.367
+  centroid shift / sqrt(marea)     0.537    35   38 |    0.522 /    0.475 | 0.592
+  ns in first 3 net fr             0.572    18   15 |    2.000 /    2.000 | 0.759
+  hold                             0.463    35   38 |    0.000 /    0.000 | 0.399
+  tab                              0.612    35   38 |    1.000 /    1.000 | 0.777
+
+== LLR s: bin  relocks right/wrong  ON(right) / W(wrong)
+  [-99,0.5)     2/   3       14 /     20
+  [0.5,1)     0/   1        0 /      4
+  [1,1.5)     1/   1        6 /      4
+  [1.5,2)     6/   2       59 /     13
+  [2,2.5)     4/   0       68 /      0
+  [2.5,99)    14/  16      299 /    129
+  None     8/  15      114 /    497
+
+== log2 area/marea: bin  relocks right/wrong  ON(right) / W(wrong)
+  [-99,-3)    10/   8      119 /     69
+  [-3,-1)     4/   8       95 /     77
+  [-1,0)     4/  14      162 /    371
+  [0,1)     5/   5       38 /    104
+  [1,2)     7/   2      100 /     12
+  [2,99)     5/   1       46 /     34
+
+== epi e: bin  relocks right/wrong  ON(right) / W(wrong)
+  [0,0.5)     0/  12        0 /     48
+  [0.5,2)     4/   2       14 /     14
+  [2,4)     1/   1       12 /      4
+  [4,8)     6/  10       44 /    225
+  [8,1e+09)    23/  13      486 /    376
+  None     1/   0        4 /      0
+
+== epi share w: bin  relocks right/wrong  ON(right) / W(wrong)
+  [0,0.05)     2/  13        8 /     52
+  [0.05,0.2)     3/   2       18 /     14
+  [0.2,0.4)     5/   7       70 /    371
+  [0.4,1.01)    24/  16      460 /    230
+  None     1/   0        4 /      0
+
+== s - sring: bin  relocks right/wrong  ON(right) / W(wrong)
+  [-99,-0.5)     0/   0        0 /      0
+  [-0.5,0)     2/   4       14 /     22
+  [0,0.5)     3/   1       18 /     10
+  [0.5,1)     2/   1        7 /      7
+  [1,99)    20/  17      407 /    131
+  None     8/  15      114 /    497
+
+== age: bin  relocks right/wrong  ON(right) / W(wrong)
+  [0,5)    17/  17      127 /    250
+  [5,15)    11/   9      183 /    287
+  [15,45)     2/  10       31 /    116
+  [45,90)     4/   1      215 /     10
+  [90,151)     1/   1        4 /      4
+
+== floor dist blob (m): bin  relocks right/wrong  ON(right) / W(wrong)
+  [0,0.5)     3/  11       20 /     93
+  [0.5,1)     1/   3        3 /     15
+  [1,2)     9/   5      181 /    215
+  [2,4)    14/   1      279 /     34
+  [4,99)     6/  10       69 /     98
+  None     2/   8        8 /    212
+
+== image share: bin  relocks right/wrong  ON(right) / W(wrong)
+  [0,0.005)    22/  22      371 /    340
+  [0.005,0.02)    10/  12      169 /    114
+  [0.02,0.05)     2/   3       14 /     62
+  [0.05,0.15)     0/   0        0 /      0
+  [0.15,1.01)     1/   1        6 /    151
+
+== ns in first 3 net fr: bin  relocks right/wrong  ON(right) / W(wrong)
+  [0,1)     0/   0        0 /      0
+  [1,2)     6/   6       95 /    285
+  [2,9)    12/   9      316 /    268
+  None    17/  23      149 /    114
+
+== longest wrong relocks
+  t9b_l_s39 f1134 W151 seg151 s=None tab0 tr1 area37703 marea42456 age10 e=8.199 w=0.365 fd=1.047 hold0 src_on0 vis0 ns3=1 sring=None smem=None
+  t9f2_l_s42 f912 W126 seg126 s=None tab0 tr1 area746 marea1034 age2 e=4.241 w=0.388 fd=None hold1 src_on0 vis0 ns3=2 sring=None smem=None
+  t9b_l_s37 f9458 W45 seg45 s=3.237 tab1 tr1 area5230 marea3454 age32 e=4.237 w=0.283 fd=5.087 hold0 src_on0 vis0 ns3=1 sring=-0.597 smem=3.291
+  t9f1_l_s42 f5046 W39 seg39 s=None tab0 tr1 area1352 marea3810 age6 e=62.951 w=0.88 fd=1.016 hold1 src_on0 vis0 ns3=1 sring=None smem=None
+  t9b_l_s37 f2892 W34 seg34 s=None tab0 tr1 area136 marea11706 age6 e=15.576 w=1.0 fd=0.154 hold1 src_on0 vis1 ns3=2 sring=None smem=None
+  t9b_l_s37 f4044 W34 seg34 s=None tab0 tr1 area937 marea1178 age8 e=9.055 w=0.593 fd=None hold1 src_on0 vis0 ns3=3 sring=None smem=None
+  t9f1_l_s37 f1096 W34 seg38 s=None tab0 tr1 area485 marea11 age2 e=15.311 w=0.968 fd=2.427 hold1 src_on0 vis0 ns3=1 sring=None smem=None
+  t9f12_l_s37 f1892 W29 seg29 s=None tab0 tr1 area686 marea655 age30 e=24.716 w=0.386 fd=None hold1 src_on0 vis0 ns3=2 sring=None smem=None
+  t9b_l_s42 f8848 W13 seg13 s=3.305 tab1 tr1 area8569 marea11646 age2 e=7.894 w=0.653 fd=1.024 hold1 src_on0 vis0 ns3=3 sring=-0.266 smem=1.795
+  t9b_l_s37 f2976 W10 seg10 s=0.308 tab1 tr1 area3128 marea2075 age50 e=9.34 w=0.784 fd=0.243 hold0 src_on0 vis0 ns3=None sring=0.279 smem=0.21
+  t9f12_l_s37 f2500 W10 seg10 s=3.601 tab1 tr0 area1962 marea1068 age9 e=1.183 w=0.091 fd=8.885 hold0 src_on0 vis0 ns3=2 sring=-0.869 smem=3.529
+  t9f12_l_s39 f7842 W10 seg10 s=None tab0 tr1 area3331 marea2498 age2 e=10.945 w=0.737 fd=0.316 hold1 src_on0 vis0 ns3=None sring=None smem=None

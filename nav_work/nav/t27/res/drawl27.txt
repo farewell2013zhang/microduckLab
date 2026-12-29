@@ -1,0 +1,15 @@
+v3_longest_wronglock /Users/samsung-pc/MicroduckLab/nav_work/nav/t27/draw/v3_longest_wronglock_t27v_l_s163_f5738_n380.jpg
+v3_longest_lostkept /Users/samsung-pc/MicroduckLab/nav_work/nav/t27/draw/v3_longest_lostkept_t27v_l_s151_f6914_n67.jpg
+s149 dkept3~-8.5 dAW/trk +28.9
+s150 dkept3~+0.1 dAW/trk +8.5
+s151 dkept3~+5.6 dAW/trk +3.8
+s152 dkept3~-1.6 dAW/trk -1.0
+s154 dkept3~+27.7 dAW/trk -34.1
+s158 dkept3~+8.3 dAW/trk -23.5
+s159 dkept3~+9.4 dAW/trk -2.2
+s160 dkept3~-10.7 dAW/trk -27.8
+s161 dkept3~+28.7 dAW/trk -15.8
+s162 dkept3~+5.7 dAW/trk -12.5
+s163 dkept3~+11.8 dAW/trk -9.2
+s164 dkept3~+13.2 dAW/trk -17.1
+v3_worse_kept3_by10.7 /Users/samsung-pc/MicroduckLab/nav_work/nav/t27/draw/v3_worse_kept3_by10.7_t27v_l_s160_f4886_n56.jpg

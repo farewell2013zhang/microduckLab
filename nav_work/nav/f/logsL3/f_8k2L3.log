@@ -1,0 +1,7 @@
+trial 8k2 start -1.65,-2.55,74
+/dev/disk3s1s1   460Gi    10Gi    43Gi    20%    426k  453M    0%   /
+restarted
+slam: 1 nodes, 0 loop edges of 0 matches, slam us median Some(21.333000000000002) max Some(70.5)
+frames       68
+{"map": "8", "q": "8k2", "qspin": null, "spin_frames": [0, 67], "landmarks": 64, "tof_pts": 3492, "n_cands": 15, "t_map_s": 0.0, "t_match_s": 8.3, "truth_map": [-1.38, -3.766, -101.0], "nearest_stored_m": 1.23, "result": "unknown", "best": [[0.63, 3, 5], [0.56, 3, 21], [0.51, 2, 7], [0.46, 3, 23]]}
+== step F L3 trial 8k2L3 done

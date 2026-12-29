@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/why_17.py", line 119, in <module>
+    D[tag] = one(tag, os.environ.get('WHY_RUNS', f'{O}/runs'), 'live', f"{os.environ.get('WHY_FZ', O)}/frames_{tag}_live_v.npz")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t21/why_17.py", line 32, in one
+    Z = np.load(fz); trk, vis, on = Z['trk'], Z['vis'], Z['on']; n = len(trk)
+        ^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t18/frames_t21b_l_s130_live_v.npz'

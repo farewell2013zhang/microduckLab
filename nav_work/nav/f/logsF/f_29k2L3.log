@@ -1,0 +1,7 @@
+trial 29k2 start -3.46,-1.85,-51
+/dev/disk3s1s1   460Gi    10Gi    48Gi    19%    426k  499M    0%   /
+restarted
+slam: 1 nodes, 0 loop edges of 0 matches, slam us median Some(18.833000000000002) max Some(54.0)
+frames      116
+{"map": "29", "q": "29k2", "qspin": null, "spin_frames": [0, 87], "landmarks": 47, "tof_pts": 4735, "n_cands": 25, "t_map_s": 0.0, "t_match_s": 12.3, "truth_map": [-1.019, -3.74, -138.2], "nearest_stored_m": 1.14, "fsp_rejected": [[0.81, 3, 6, 0.43], [0.86, 2, 10, 0.465], [0.85, 4, 27, 0.259], [0.96, 3, 39, 0.394]], "result": "unknown", "best": [[0.96, 3, 39], [0.86, 2, 10], [0.85, 4, 27], [0.81, 3, 6]]}
+== step F L3 trial 29k2L3 done

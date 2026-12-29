@@ -1,0 +1,12 @@
+wood_circle            302 IoU 0.91 under0.5   0 false   0 ms 61
+wood_fast              302 IoU 0.80 under0.5   8 false   0 ms 58
+plain_crossing         302 IoU 0.86 under0.5   5 false   0 ms 58
+carpet_rolling         302 IoU 0.81 under0.5  14 false   0 ms 61
+tile_approach          302 IoU 0.90 under0.5   3 false   0 ms 60
+tile_fast              302 IoU 0.79 under0.5   8 false   0 ms 58
+pulsing_light_circle   302 IoU 0.92 under0.5   0 false   0 ms 61
+pulsing_light_wood     302 IoU 0.89 under0.5   3 false   0 ms 57
+walker_on_wood         302 IoU 0.92 under0.5   0 false   0 ms 61
+walker_on_tile         302 IoU 0.89 under0.5   5 false   0 ms 58
+stop_and_go            302 IoU 0.88 under0.5   3 false   0 ms 60
+stop_and_go_wood       302 IoU 0.88 under0.5   4 false   0 ms 61

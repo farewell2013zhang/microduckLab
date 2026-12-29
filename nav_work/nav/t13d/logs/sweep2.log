@@ -1,0 +1,40 @@
+t9b_l_s37 trxM done 15:26:54 rc=0
+t9b_l_s39 trxM done 15:28:20 rc=0
+t9b_l_s42 trxM done 15:29:13 rc=0
+t9f1_l_s37 trxM done 15:30:17 rc=0
+t9f1_l_s39 trxM done 15:31:44 rc=0
+t9f1_l_s42 trxM done 15:33:11 rc=0
+t9f2_l_s37 trxM done 15:34:32 rc=0
+t9f2_l_s39 trxM done 15:35:54 rc=0
+t9f2_l_s42 trxM done 15:37:14 rc=0
+t9f12_l_s37 trxM done 15:38:18 rc=0
+t9f12_l_s39 trxM done 15:39:36 rc=0
+t9f12_l_s42 trxM done 15:40:54 rc=0
+RP13 trxM DONE
+t9b_l_s37 trxE done 15:42:14 rc=0
+t9b_l_s39 trxE done 15:43:36 rc=0
+t9b_l_s42 trxE done 15:45:04 rc=0
+t9f1_l_s37 trxE done 15:46:24 rc=0
+t9f1_l_s39 trxE done 15:47:52 rc=0
+t9f1_l_s42 trxE done 15:49:20 rc=0
+t9f2_l_s37 trxE done 15:50:41 rc=0
+t9f2_l_s39 trxE done 15:52:01 rc=0
+t9f2_l_s42 trxE done 15:53:22 rc=0
+t9f12_l_s37 trxE done 15:54:31 rc=0
+t9f12_l_s39 trxE done 15:55:55 rc=0
+t9f12_l_s42 trxE done 15:57:15 rc=0
+RP13 trxE DONE
+t9b_l_s37 trxEM done 15:58:34 rc=0
+t9b_l_s39 trxEM done 15:59:56 rc=0
+t9b_l_s42 trxEM done 16:01:23 rc=0
+t9f1_l_s37 trxEM done 16:02:45 rc=0
+t9f1_l_s39 trxEM done 16:04:10 rc=0
+t9f1_l_s42 trxEM done 16:05:35 rc=0
+t9f2_l_s37 trxEM done 16:06:54 rc=0
+t9f2_l_s39 trxEM done 16:08:17 rc=0
+t9f2_l_s42 trxEM done 16:09:36 rc=0
+t9f12_l_s37 trxEM done 16:10:45 rc=0
+t9f12_l_s39 trxEM done 16:12:08 rc=0
+t9f12_l_s42 trxEM done 16:13:28 rc=0
+RP13 trxEM DONE
+SWEEP2 DONE

@@ -1,0 +1,6 @@
+surface_full: S1 truth n=72: c3m3 on at end 16; where c3m3 NOT on (n=56): 039 holds truth 18, holds wrong thing 7 | 'no mover' verdict: S2 wrong locks 43/67, S1 stopped targets 45/72, S3 true movers 13/62
+be7f_full: S1 truth n=72: c3m3 on at end 16; where c3m3 NOT on (n=56): 039 holds truth 15, holds wrong thing 7 | 'no mover' verdict: S2 wrong locks 43/67, S1 stopped targets 51/72, S3 true movers 13/62
+none_full: S1 truth n=72: c3m3 on at end 16; where c3m3 NOT on (n=56): 039 holds truth 14, holds wrong thing 10 | 'no mover' verdict: S2 wrong locks 41/67, S1 stopped targets 48/72, S3 true movers 13/62
+surface_h50: S1 truth n=72: c3m3 on at end 16; where c3m3 NOT on (n=56): 039 holds truth 15, holds wrong thing 12 | 'no mover' verdict: S2 wrong locks 41/67, S1 stopped targets 44/72, S3 true movers 14/62
+be7f_h50: S1 truth n=72: c3m3 on at end 16; where c3m3 NOT on (n=56): 039 holds truth 14, holds wrong thing 11 | 'no mover' verdict: S2 wrong locks 42/67, S1 stopped targets 48/72, S3 true movers 21/62
+none_h50: S1 truth n=72: c3m3 on at end 16; where c3m3 NOT on (n=56): 039 holds truth 14, holds wrong thing 11 | 'no mover' verdict: S2 wrong locks 42/67, S1 stopped targets 44/72, S3 true movers 14/62

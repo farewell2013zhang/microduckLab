@@ -1,0 +1,8 @@
+start -0.00,1.15,175
+restarted
+== t2a_s8L3:      483 camera rows
+== t2a_s8L3.jsonl: 358 s, walked 49.6 m, goals 19; ends {('spin', 'reached'): 1, ('frontier', 'reached'): 9, ('frontier', 'seen'): 1, ('frontier', 'loop_return'): 3, ('loop', 'loop'): 2, ('loop', 'noloop'): 2, ('home', 'reached'): 1}
+  coverage of reachable floor 44.0%  |  obstacle cells 3469: within 5 cm 70.4%, true wall edge covered 65.9%, clusters<=3 101 (60 false)
+  static: min clearance 6.5 cm, deepest 0.0 cm, frames closer than 1 cm 0; movable (start footprint, maybe): contact events 0
+  penalised collision events 0 (open space or deep), narrow-passage light contacts 0 (not penalised; <= 41 cm, <= 2 cm deep)
+T2A DONE

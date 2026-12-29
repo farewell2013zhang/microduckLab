@@ -1,0 +1,8 @@
+HP=
+tw base 3/7/0/285/30 of 69 r2 12/32/2/375/32 of 69 held 348 on 258 wrong 90 heldfalse_scored 9
+simdev base 0/23/0/133/2 of 2 r2 0/42/0/163/2 of 2 held 86 on 86 wrong 0 heldfalse_scored 0
+dP base 0/4/0/314/22 of 28 r2 0/6/0/329/22 of 28 held 120 on 120 wrong 0 heldfalse_scored 0
+dY 'false_frames': 0 'spill_major': 0 'spill_minor': 0 'seg_found': 5 'visits_found': 5 'vm_hit': 46  held {"dir": "out/dev/r2/dY", "held": 14, "on": 14, "wrong": 0, "hitmov": 14, "frames_wrong": 0}
+s233 2280-2380 lines        5 false/spill 0
+hold 6.7 s over 18455 frames = 0.37 ms/frame (956 steps, template 4.5 s, colour 0.2 s)
+hold ends {'ambiguous': 20, 'left': 8, 'border': 39, 'joined': 23, 'mismatch': 28, 'unstable': 50, 'colour': 16, 'chunk': 9, 'reanchor': 25} held frames by end {'ambiguous': 51, 'left': 35, 'border': 87, 'joined': 34, 'mismatch': 51, 'unstable': 0, 'colour': 216, 'chunk': 100, 'reanchor': 56}

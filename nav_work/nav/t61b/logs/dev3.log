@@ -1,0 +1,3 @@
+t59b_l_s281 regions 1953 judged 604 kept 284 time 329 s frames 10189
+S3 {'false': 20, 'false2': 18, 'spill_major': 31, 'spill_minor': 0, 'spill2': 33, 'refl': 0, 'hit': 159, 'mov': 362, 'seg_found': 17, 'seg': 27, 'iou': 0.214, 's4g': {'light_highlight': 5, 'beside_mover': 2, 'disocclusion_sliver': 5}}
+S4 {'false': 34, 'false2': 34, 'spill_major': 34, 'spill_minor': 0, 'spill2': 34, 'refl': 0, 'hit': 55, 'mov': 362, 'seg_found': 6, 'seg': 27, 'iou': 0.27, 's4g': {'disocclusion_sliver': 14, 'light_highlight': 12}}

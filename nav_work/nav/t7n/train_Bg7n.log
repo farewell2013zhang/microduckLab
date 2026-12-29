@@ -1,0 +1,9 @@
+{"name": "Bg7n", "width": 16, "h": 160, "w": 90, "boundary": true, "class_weights": [1.9130655624617567, 27.024406417045395, 0.4845999755269534, 0.7263654328519364, 0.25], "light_pos_weight": 374.1098954771906, "kind_weights": [122.69241692700938, 274.1986670898128, 0.33464933668550745], "gmac": 0.79967232, "train_scenes": 490, "old_scenes": 400, "extra_dirs": "data/datagen_gen", "extra_scenes": 90, "old_per_epoch": 90, "aug2": true, "init": "Bb", "flow": false}
+{"epoch": 0, "loss": 3.2803, "val_outline_ap": 0.5099, "val_moving_ap": 0.745, "minutes": 7.9}
+{"epoch": 1, "loss": 1.7639, "val_outline_ap": 0.592, "val_moving_ap": 0.808, "minutes": 7.9}
+{"epoch": 2, "loss": 1.4407, "val_outline_ap": 0.5861, "val_moving_ap": 0.8542, "minutes": 8.1}
+{"epoch": 3, "loss": 1.3663, "val_outline_ap": 0.586, "val_moving_ap": 0.7922, "minutes": 8.1}
+{"epoch": 4, "loss": 1.2597, "val_outline_ap": 0.6128, "val_moving_ap": 0.8769, "minutes": 8.1}
+{"epoch": 5, "loss": 1.2042, "val_outline_ap": 0.6093, "val_moving_ap": 0.8745, "minutes": 8.1}
+{"epoch": 6, "loss": 1.2908, "val_outline_ap": 0.6266, "val_moving_ap": 0.8527, "minutes": 8.1}
+{"epoch": 7, "loss": 1.2099, "val_outline_ap": 0.6483, "val_moving_ap": 0.8801, "minutes": 8.1}

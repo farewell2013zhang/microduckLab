@@ -1,0 +1,56 @@
+t9b_l_s37 off13 done 08:46:52 rc=0
+t9f12_l_s42 off13 done 08:47:54 rc=0
+RP13 off13 DONE
+t9b_l_s37 tr2 done 08:48:50 rc=0
+t9b_l_s39 tr2 done 08:49:48 rc=0
+t9b_l_s42 tr2 done 08:50:42 rc=0
+t9f1_l_s37 tr2 done 08:51:37 rc=0
+t9f1_l_s39 tr2 done 08:52:53 rc=0
+t9f1_l_s42 tr2 done 08:53:57 rc=0
+t9f2_l_s37 tr2 done 08:54:56 rc=0
+t9f2_l_s39 tr2 done 08:55:57 rc=0
+t9f2_l_s42 tr2 done 08:56:55 rc=0
+t9f12_l_s37 tr2 done 08:57:46 rc=0
+t9f12_l_s39 tr2 done 08:58:47 rc=0
+t9f12_l_s42 tr2 done 08:59:43 rc=0
+RP13 tr2 DONE
+t9b_l_s37 hold done 09:00:41 rc=0
+t9b_l_s39 hold done 09:01:40 rc=0
+t9b_l_s42 hold done 09:02:40 rc=0
+t9f1_l_s37 hold done 09:03:41 rc=0
+t9f1_l_s39 hold done 09:04:42 rc=0
+t9f1_l_s42 hold done 09:05:44 rc=0
+t9f2_l_s37 hold done 09:06:40 rc=0
+t9f2_l_s39 hold done 09:07:41 rc=0
+t9f2_l_s42 hold done 09:08:39 rc=0
+t9f12_l_s37 hold done 09:09:29 rc=0
+t9f12_l_s39 hold done 09:10:35 rc=0
+t9f12_l_s42 hold done 09:11:43 rc=0
+RP13 hold DONE
+t9b_l_s37 acq done 09:12:54 rc=0
+t9b_l_s39 acq done 09:13:59 rc=0
+t9b_l_s42 acq done 09:15:05 rc=0
+t9f1_l_s37 acq done 09:16:11 rc=0
+t9f1_l_s39 acq done 09:17:19 rc=0
+t9f1_l_s42 acq done 09:18:25 rc=0
+t9f2_l_s37 acq done 09:19:24 rc=0
+t9f2_l_s39 acq done 09:20:28 rc=0
+t9f2_l_s42 acq done 09:21:38 rc=0
+t9f12_l_s37 acq done 09:22:32 rc=0
+t9f12_l_s39 acq done 09:23:38 rc=0
+t9f12_l_s42 acq done 09:24:45 rc=0
+RP13 acq DONE
+t9b_l_s37 tr4 done 09:25:44 rc=0
+t9b_l_s39 tr4 done 09:26:43 rc=0
+t9b_l_s42 tr4 done 09:27:43 rc=0
+t9f1_l_s37 tr4 done 09:28:42 rc=0
+t9f1_l_s39 tr4 done 09:29:42 rc=0
+t9f1_l_s42 tr4 done 09:30:39 rc=0
+t9f2_l_s37 tr4 done 09:31:34 rc=0
+t9f2_l_s39 tr4 done 09:32:32 rc=0
+t9f2_l_s42 tr4 done 09:33:33 rc=0
+t9f12_l_s37 tr4 done 09:34:22 rc=0
+t9f12_l_s39 tr4 done 09:35:21 rc=0
+t9f12_l_s42 tr4 done 09:36:20 rc=0
+RP13 tr4 DONE
+SWEEP1 DONE

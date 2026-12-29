@@ -1,0 +1,2 @@
+TIME c3t trust ms/frame mean 1.170 p50 0.380 p95 6.820
+TIME m3t trust ms/frame mean 1.224 p50 0.360 p95 6.831

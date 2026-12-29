@@ -1,0 +1,24 @@
+VAR V1w+V2 PS3 {'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'V1': 1, 'V1U': 0, 'V1A': 1} CP flags {'V2': 1, 'V2TS': 0.01, 'V2ROT': 0.45, 'V3': 0, 'V3F': 0.12, 'V3ROT': 0.145, 'V3REL': 0.12, 'V3LOW': 1, 'EB': 7, 'OWNT': 20, 'OWNC': 6, 'OWNW': 0.5}
+chunk t42v_l_s233 6676-7088 frames 413 objects 4 ms/frame 1298
+chunk t42v_l_s233 7319-7689 frames 371 objects 4 ms/frame 1225
+chunk t42v_l_s233 8247-8525 frames 279 objects 3 ms/frame 1330
+chunk t42v_l_s233 6104-6327 frames 224 objects 1 ms/frame 1309
+chunk t42v_l_s233 1935-2140 frames 206 objects 3 ms/frame 1390
+chunk t42v_l_s233 2464-2638 frames 175 objects 1 ms/frame 1079
+chunk t42v_l_s233 2707-2860 frames 154 objects 0 ms/frame 1048
+chunk t42v_l_s233 5631-5756 frames 126 objects 1 ms/frame 1128
+chunk t42v_l_s233 1282-1402 frames 121 objects 0 ms/frame 1116
+chunk t42v_l_s233 6360-6478 frames 119 objects 0 ms/frame 1076
+chunk t42v_l_s233 7158-7276 frames 119 objects 1 ms/frame 1295
+chunk t42v_l_s233 164-266 frames 103 objects 0 ms/frame 1002
+chunk t42v_l_s233 702-786 frames 85 objects 0 ms/frame 1002
+chunk t42v_l_s233 1737-1821 frames 85 objects 0 ms/frame 1014
+chunk t42v_l_s233 2873-2957 frames 85 objects 0 ms/frame 1067
+chunk t42v_l_s233 3251-3335 frames 85 objects 0 ms/frame 1094
+chunk t42v_l_s233 4251-4335 frames 85 objects 0 ms/frame 1115
+chunk t42v_l_s233 4708-4792 frames 85 objects 0 ms/frame 1108
+chunk t42v_l_s233 5009-5093 frames 85 objects 0 ms/frame 959
+chunk t42v_l_s233 8111-8195 frames 85 objects 0 ms/frame 908
+chunk t42v_l_s233 8689-8773 frames 85 objects 0 ms/frame 866
+chunk t42v_l_s233 9957-10041 frames 85 objects 0 ms/frame 843
+WORKER DONE 0

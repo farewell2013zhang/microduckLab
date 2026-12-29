@@ -1,0 +1,7 @@
+== twinval SHIFT99 KS0.93 RA1.0 HALF0.0 fp 3.90% step cm med 0.51 | rot[0,0.5)deg n894 fp1.3% p90 4.3 | rot[0.5,1.5)deg n518 fp2.7% p90 8.2 | rot[1.5,3)deg n606 fp6.0% p90 19.8 | rot[3,6)deg n996 fp5.7% p90 19.9 | rot[6,99)deg n539 fp3.7% p90 12.4
+== twinval SHIFT99 KS1.07 RA1.0 HALF0.0 fp 4.05% step cm med 0.51 | rot[0,0.5)deg n894 fp1.4% p90 4.5 | rot[0.5,1.5)deg n518 fp2.8% p90 8.3 | rot[1.5,3)deg n606 fp5.9% p90 20.8 | rot[3,6)deg n996 fp5.6% p90 18.5 | rot[6,99)deg n539 fp4.7% p90 14.6
+== twinval SHIFT99 KS1.0 RA0.9 HALF0.0 fp 4.04% step cm med 0.51 | rot[0,0.5)deg n935 fp1.3% p90 4.4 | rot[0.5,1.5)deg n551 fp3.2% p90 11.5 | rot[1.5,3)deg n641 fp6.3% p90 21.5 | rot[3,6)deg n1029 fp5.5% p90 18.7 | rot[6,99)deg n397 fp4.1% p90 13.7
+== twinval SHIFT99 KS1.0 RA1.1 HALF0.0 fp 4.13% step cm med 0.51 | rot[0,0.5)deg n847 fp1.4% p90 4.4 | rot[0.5,1.5)deg n501 fp2.6% p90 7.3 | rot[1.5,3)deg n552 fp5.7% p90 19.8 | rot[3,6)deg n958 fp5.9% p90 20.3 | rot[6,99)deg n695 fp5.0% p90 15.0
+== twinval SHIFT99 KS1.0 RA1.0 HALF0.5 fp 4.76% step cm med 0.51 | rot[0,0.5)deg n931 fp1.4% p90 4.4 | rot[0.5,1.5)deg n501 fp3.1% p90 9.1 | rot[1.5,3)deg n656 fp6.4% p90 21.4 | rot[3,6)deg n1078 fp7.1% p90 21.7 | rot[6,99)deg n387 fp5.6% p90 18.2
+== twinval SHIFT99 KS1.0 RA1.0 HALF-0.5 fp 5.28% step cm med 0.51 | rot[0,0.5)deg n931 fp1.4% p90 4.5 | rot[0.5,1.5)deg n494 fp3.5% p90 10.4 | rot[1.5,3)deg n678 fp8.1% p90 25.4 | rot[3,6)deg n1057 fp7.5% p90 21.7 | rot[6,99)deg n393 fp6.0% p90 19.8
+D2 DONE

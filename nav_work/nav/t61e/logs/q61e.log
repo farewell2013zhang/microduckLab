@@ -1,0 +1,29 @@
+queue start Sun Dec 27 08:26:58 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    33Gi    24%    426k  350M    0%   /
+B post-filter done Sun Dec 27 08:44:50 PST 2026
+combo self S3 -> out/final/fresh59/main1/C12_S3 80 chunks
+combo self S4 -> out/final/fresh59/main1/C12_S4 80 chunks
+combo self S3+S4 -> out/final/fresh59/main1/C12_S3+S4 80 chunks
+combo self S3 -> out/final/sim/main1/C12_S3 64 chunks
+combo self S4 -> out/final/sim/main1/C12_S4 64 chunks
+combo self S3+S4 -> out/final/sim/main1/C12_S3+S4 64 chunks
+combo self S3 -> out/final/yard61/main1/C12_S3 8 chunks
+combo self S4 -> out/final/yard61/main1/C12_S4 8 chunks
+combo self S3+S4 -> out/final/yard61/main1/C12_S3+S4 8 chunks
+combo self S3 -> out/final/dP/main1/C12_S3 11 chunks
+combo self S4 -> out/final/dP/main1/C12_S4 11 chunks
+combo self S3+S4 -> out/final/dP/main1/C12_S3+S4 11 chunks
+D T61e_C12_S3 done Sun Dec 27 08:46:00 PST 2026
+D T61e_C12_S4 done Sun Dec 27 08:46:04 PST 2026
+D T61d_C12_S3 done Sun Dec 27 08:46:39 PST 2026
+D T61e_C12_S3+S4 done Sun Dec 27 08:46:55 PST 2026
+D T61d_C12_S4 done Sun Dec 27 08:47:12 PST 2026
+D T61d_C12_S3+S4 done Sun Dec 27 08:47:28 PST 2026
+D T61c_C12_S3_m1 done Sun Dec 27 08:47:46 PST 2026
+s233 2280-2380 lines (T61e C12_S3):        5, false/spill: 0
+('draw/videos/twin_s282_9805_S4_staircase_T61d_vs_T61e.mp4', 'h264,avc1,36', 'decode ok')
+('draw/videos/yard_y61a_610_animal_T61d_vs_T61e.mp4', 'h264,avc1,31', 'decode ok')
+draw/videos/twin_s282_9805_S4_staircase_T61d_vs_T61e.mp4        0 decode errors
+draw/videos/yard_y61a_610_animal_T61d_vs_T61e.mp4        0 decode errors
+/dev/disk3s1s1   460Gi    10Gi    32Gi    25%    426k  333M    0%   /
+DONE Sun Dec 27 08:48:10 PST 2026

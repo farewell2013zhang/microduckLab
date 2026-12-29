@@ -1,0 +1,16 @@
+start r1 NEW+S1+S2+S3+S4+OVX=0+CPOS+CVR Sun Dec 27 12:02:05 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    30Gi    27%    426k  312M    0%   /
+detector done Sun Dec 27 16:15:18 PST 2026
+combo self S3+S4 -> out/dev/r1/tw/main1/C12_S3+S4 28 chunks
+combo self S3+S4 -> out/dev/r1/simdev/main1/C12_S3+S4 2 chunks
+combo self S3+S4 -> out/dev/r1/dP/main1/C12_S3+S4 9 chunks
+combo self S3+S4 -> out/dev/r1/dY/main1/C12_S3+S4 2 chunks
+tw moving 897 hit 284 raw-hit 398 new 236
+simdev moving 213 hit 71 raw-hit 138 new 70
+dP moving 436 hit 310 raw-hit 321 new 272
+dY moving 335 hit 36 raw-hit 51 new 0
+[('body not strict', 190), ('no evidence', 76), ('con53 veto', 66), ('object, not covering (carry / onset)', 29), ('not linked (NSEED)', 26), ('no evidence [bounded gain would seed]', 25), ('no body (fill failed)', 22), ('S3/S4 only, not output', 9), ('no body (fill failed) [S3/S4 evidence, not output]', 3), ('no region (< RMIN / fit)', 2)]
+not strict, failing tests: [('allwin+win', 51), ('allwin+vote+win', 33), ('allwin+traj+win', 31), ('allwin+traj+vote+win', 29), ('', 17), ('allwin+k_size+traj+vote+win', 12), ('traj', 6), ('allwin+k_size+vote+win', 4)]
+veto reasons: [('contradicting px # # < #', 47), ('see-through #static interior texture#', 19)]
+/dev/disk3s1s1   460Gi    10Gi    23Gi    31%    426k  245M    0%   /
+DONE Sun Dec 27 16:21:44 PST 2026

@@ -1,0 +1,1 @@
+PA: EH frames 1456 | vis+ON 286 | vis wrong 156 | target not visible 1014 (of which ON = near the hidden target box 34, wrong 980)

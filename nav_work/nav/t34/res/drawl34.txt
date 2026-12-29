@@ -1,0 +1,6 @@
+tv5on_longest_wronglock /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_longest_wronglock_t34v_l_s216_f1290_n538.jpg
+tv5on_longest_lostkept /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_longest_lostkept_t34v_l_s218_f5432_n98.jpg
+s216 dkept3~-8.2 dAW/trk +4.0
+s218 dkept3~-20.4 dAW/trk +11.4
+s229 dkept3~-21.6 dAW/trk -3.0
+tv5on_worse_kept3_by21.6 /Users/samsung-pc/MicroduckLab/nav_work/nav/t34/draw/tv5on_worse_kept3_by21.6_t34v_l_s229_f6327_n65.jpg

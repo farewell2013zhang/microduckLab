@@ -1,0 +1,6 @@
+vs59rea_room_wood_ball_s310 regions 25 judged 1 kept 0 time 0 s frames 180
+vs59rea_boxes_tile_cardboard_s321 regions 152 judged 152 kept 16 time 11 s frames 180
+S3 {'false': 0, 'false2': 0, 'spill_major': 23, 'spill_minor': 0, 'spill2': 23, 'refl': 0, 'hit': 118, 'mov': 213, 'seg_found': 2, 'seg': 2, 'iou': 0.646, 's4g': {}}
+S4 {'false': 0, 'false2': 0, 'spill_major': 23, 'spill_minor': 0, 'spill2': 23, 'refl': 0, 'hit': 118, 'mov': 213, 'seg_found': 2, 'seg': 2, 'iou': 0.646, 's4g': {}}
+S3+S4 {'false': 0, 'false2': 0, 'spill_major': 23, 'spill_minor': 0, 'spill2': 23, 'refl': 0, 'hit': 118, 'mov': 213, 'seg_found': 2, 'seg': 2, 'iou': 0.646, 's4g': {}}
+FIN

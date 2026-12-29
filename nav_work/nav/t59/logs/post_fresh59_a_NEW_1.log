@@ -1,0 +1,72 @@
+# t53 evaluation, set fresh59_a_NEW_nd (t59a_l_s280); frozen detector seg53+con53 (T51 base) {'X': {'TRAJ2': 1, 'TNONE': 1, 'BIGZONE': 1}, 'X9': {'TRAJ3': 1, 'WINU': 2, 'BORDER': 1, 'SIZEK': 0.07, 'OWN': 2, 'JIT': 8.0, 'ZSH': 3, 'ZSHM': 6, 'CARRYZ': 1, 'INT': 1, 'LRING': 1, 'RRMAX': 10.5, 'PKT': 1}, 'CX': {'CHAIN': 3}, 'PS': {'OKN': 0, 'STOPF': 1, 'LINKGAP2': 8, 'BANC': 1, 'LDIR': 1, 'OWNSEG': 1, 'ANCH': 1}} on ref47/ref46 BM=5, one run; windows +-2 s context, segment logic
+
+ms per frame (half res, M1 Python, 1 thread, nice, 2 processes in parallel; incl. ~20 DIS flows ~600 ms + bodies/segment ~30 ms): mean 925, chunk range 772-1315 (n chunks 38, frames 6975)
+
+## window 0.5 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 38 | 14 (37 %) |
+| synT: case point covered by a mover region | 38 | 29 % |
+| synS still points 'move' (covered by a mover region) | 50 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 2 | 2 / 2 |
+| all wrong fixations (F): 'move' | 57 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 6 | 3 (50 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 51 | 0 (0 %) / 0.00 |
+| full-frame: recall (windows with target visible+moving) | 46 | 22 (48 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 147 | 0.00 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 1/12 / 6/9 / 7/14 / 0/3 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 2/10 / 10/14 / 10/18 / 0/4 |
+| synT found, s233 only | 0 | 0 % |
+
+## window 1.0 s (context +-2 s)
+
+| set | n | result |
+|---|---|---|
+| synT: target found (region on the target mask) | 38 | 15 (39 %) |
+| synT: case point covered by a mover region | 38 | 32 % |
+| synS still points 'move' (covered by a mover region) | 50 | 0 (0.0 %) |
+| real moving fixations (Tm) candidate 'move' / target found | 2 | 2 / 2 |
+| all wrong fixations (F): 'move' | 57 | 0 (0.0 %) |
+| all fixations with target visible+moving: found | 6 | 3 (50 %) |
+| all fixations without a visible moving target: windows with any false mover / false per window | 51 | 0 (0 %) / 0.00 |
+| full-frame: recall (windows with target visible+moving) | 37 | 24 (65 %) |
+| full-frame: false movers per window (all windows) / near < 0.6 m | 147 | 0.00 / 0.00 |
+| synT found by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 1/12 / 7/9 / 7/14 / 0/3 |
+| full-frame recall by target distance <0.6 / 0.6-1.5 / 1.5-3 / >3 m | | 2/5 / 11/14 / 11/14 / 0/4 |
+| synT found, s233 only | 0 | 0 % |
+
+## outline and segment metrics (all evaluated frames counted once; truth = seg44 mask, half res)
+
+| metric | value |
+|---|---|
+| outline IoU vs seg44 mask, frames hit (visible mask >= 300 px, moving > 0.1 m/s), n=207: median / p10 / min | 0.545 / 0.240 / 0.047 |
+| same, misses counted as IoU 0 (n=543): median / p10 | 0.000 / 0.000 |
+| rule (a) spin-in-place frames (|yaw| > 15 deg/s, translation <= 0.1 m/s, mask >= 40 px): detected (right) / total (misses neutral) | 0/53 |
+| frames with a WRONG still-target flag (rule 5: before the start by > 3 frames or never moved; <= 3 s after a stop is OK) / still frames | 0/166 |
+| truth mover segments (>= 5 visible-moving frames, not cut by chunk border) / detected | 37 / 17 |
+| end error (truth last - detected last hit, frames; real stops, n=2): median / p90 | 3 / 5 |
+| middle-frame misses (visible >= 300 px frames between first and last hit) | 0/207 (0.0 %), segments with any miss 0/17 |
+| frames hit / all visible-moving frames (>= 300 px, > 0.1 m/s) | 207/543 (38.1 %) |
+| flags before the onset (still target, 4-15 frames before the segment) | 0 frames |
+
+## absolute bar (no comparison; any criterion below 100 % = FAIL, discard)
+
+| criterion | pass | rate |
+|---|---|---|
+| 1. 0 false movers while nothing moves (windows without a visible moving target, both window lengths) | 180/180 | 100.0 % |
+| 1b. no wrong still-target flag (rule 5 + rule a: spinning in place counts as moving) (frames) | 166/166 | 100.0 % |
+| 1c. 0 leak blobs (false-pixel blobs >= 30 half px outside truth dilated 3 px): frames with blobs 6/2414 evaluated frames, 1 events, 6 blob-frames (pass = frames without blobs) | 2408/2414 | 99.8 % |
+| 2. every visible moving segment found | 17/37 | 45.9 % |
+| 4. at most 2 frames missed at the stop/end | 13/17 | 76.5 % |
+| 5. 0 misses on middle frames (segments) | 17/17 | 100.0 % |
+| 6. outline IoU median >= 0.7 (all hit frames) | 0/1 | 0.0 % |
+
+OVERALL: FAIL
+
+## too near (user rule 2026-12-20)
+
+t59a_l_s280: camera inside the mover box (+-2) excludes 0 run frames
+t59a_l_s280: D_NEAR 0.0 m excludes 0 run frames (0 visible-moving, 0 visible-moving runs)
+
+NEW wrong frames {'false': 0, 'spill': 6, 'miss': 336, 'spill_major': 6, 'spill_minor': 0} /Users/samsung-pc/MicroduckLab/nav_work/nav/t59/res/sets/wrong_fresh59_a_NEW_nd.txt

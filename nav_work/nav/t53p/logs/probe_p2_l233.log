@@ -1,0 +1,14 @@
+p2_l233 t42v_l_s233 9600-9660 1486 ms/frame T53p PS3={'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'OWNE': 1, 'ZPRUNE': 1} CP={'RHOMAX': 12.5, 'NG': 56, 'KAP': 0.3, 'ZC': 3.0, 'DMIN': 2.0, 'NCON': 3, 'LMINC': 4, 'NBR': 4, 'NBF': 1.5, 'MINV': 4, 'TRUNC': 3.0, 'BZ': 5.0, 'BCORR': 16.0, 'BCOS': 0.5, 'BFRAC': 0.15, 'SEEI': 3, 'SEEN': 25, 'SEEC': 0.12, 'SEEK': 0.5, 'OWNR': 5, 'NCMIN': 12, 'BVEL': 0, 'TZ': 3.0, 'TINF': 20, 'TST': 0.6, 'TWITH': 0.2, 'TCORE': 10, 'OWNV': 6, 'OWNF': 0.5, 'OWNT': 20, 'EB': 7, 'ONB': 7, 'OZB': 5, 'OINF': 1}
+contra veto 9618/1 area 746: too few own px fcon 0.00 (shared edges excluded)
+strict bodies 8, objects 1: [(9617, 9625, 7)]
+track lost at 9638: lost ar1.00 cd20.6 ci1.00 a89 (unknown tail 4 dropped)
+object 0: seeds 9617-9625 anchor 9620 track 9600-9633 onset 590.13 (16 estimates [589.86, 589.92, 589.92, 589.98, 590.04, 590.04, 590.1, 590.1, 590.16, 590.28, 590.34, 590.34, 590.4, 590.52, 590.58, 590.64]) stop None -> segment 9614-9633
+9631 prune zone 51 area 1 unknown {'nall': 0, 'nt': 0, 'ncon': 0}
+9631 prune zone 52 area 2 unknown {'nall': 0, 'nt': 0, 'ncon': 0}
+9631 prune zone 53 area 2 unknown {'nall': 0, 'nt': 0, 'ncon': 0}
+9631 prune zone 54 area 1 unknown {'nall': 0, 'nt': 0, 'ncon': 0}
+9631 prune zone 56 area 2 unknown {'nall': 0, 'nt': 0, 'ncon': 0}
+object 0: pruned 1 frames
+ownseg object 0 seed 9625/0 area 235 borders a mover: own-edge test FAIL win16 z6.7 g18.4 grel18.3
+track lost at 9638: lost ar1.00 cd20.6 ci1.00 a89 (unknown tail 4 dropped)
+object 0: seeds 9617-9624 anchor 9620 track 9600-9633 onset 590.13 (16 estimates [589.86, 589.92, 589.92, 589.98, 590.04, 590.04, 590.1, 590.1, 590.16, 590.28, 590.34, 590.34, 590.4, 590.52, 590.58, 590.64]) stop 590.69 -> segment 9614-9624

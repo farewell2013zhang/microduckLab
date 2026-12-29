@@ -1,0 +1,23 @@
+T53p config vs T53n: {'CONTRA': 1, 'TRIM': 1, 'CSTOP': 1, 'OWNX': 1, 'CEXT': 0, 'CEAR': (0.4, 2.5), 'CECI': 0.2, 'CEN': 4, 'OWNE': 1, 'ZPRUNE': 1} | differs only in {'OWNE': (None, 1), 'ZPRUNE': (None, 1)} CP {'RHOMAX': 12.5, 'NG': 56, 'KAP': 0.3, 'ZC': 3.0, 'DMIN': 2.0, 'NCON': 3, 'LMINC': 4, 'NBR': 4, 'NBF': 1.5, 'MINV': 4, 'TRUNC': 3.0, 'BZ': 5.0, 'BCORR': 16.0, 'BCOS': 0.5, 'BFRAC': 0.15, 'SEEI': 3, 'SEEN': 25, 'SEEC': 0.12, 'SEEK': 0.5, 'OWNR': 5, 'NCMIN': 12, 'BVEL': 0, 'TZ': 3.0, 'TINF': 20, 'TST': 0.6, 'TWITH': 0.2, 'TCORE': 10, 'OWNV': 6, 'OWNF': 0.5, 'OWNT': 20, 'EB': 7, 'ONB': 7, 'OZB': 5, 'OINF': 1}
+chunk t42v_l_s233 9553-9926 frames 374 objects 5 ms/frame 1044
+chunk t42v_l_s233 5252-5556 frames 305 objects 4 ms/frame 1016
+chunk t42v_l_s233 2144-2394 frames 251 objects 2 ms/frame 884
+chunk t42v_l_s233 9135-9354 frames 220 objects 1 ms/frame 898
+chunk t42v_l_s233 8825-9029 frames 205 objects 1 ms/frame 1133
+chunk t42v_l_s233 394-557 frames 164 objects 0 ms/frame 800
+chunk t42v_l_s233 10154-10290 frames 137 objects 0 ms/frame 894
+chunk t42v_l_s233 4109-4230 frames 122 objects 0 ms/frame 843
+chunk t42v_l_s233 5766-5886 frames 121 objects 1 ms/frame 960
+chunk t42v_l_s233 6499-6617 frames 119 objects 1 ms/frame 1147
+chunk t42v_l_s233 7737-7847 frames 111 objects 0 ms/frame 921
+chunk t42v_l_s233 10302-10388 frames 87 objects 2 ms/frame 1280
+chunk t42v_l_s233 888-972 frames 85 objects 0 ms/frame 880
+chunk t42v_l_s233 1846-1930 frames 85 objects 0 ms/frame 892
+chunk t42v_l_s233 3106-3190 frames 85 objects 0 ms/frame 899
+chunk t42v_l_s233 3990-4074 frames 85 objects 0 ms/frame 955
+chunk t42v_l_s233 4612-4696 frames 85 objects 0 ms/frame 924
+chunk t42v_l_s233 4912-4996 frames 85 objects 0 ms/frame 905
+chunk t42v_l_s233 5978-6062 frames 85 objects 0 ms/frame 911
+chunk t42v_l_s233 8553-8637 frames 85 objects 0 ms/frame 930
+chunk t42v_l_s233 9406-9490 frames 85 objects 0 ms/frame 931
+WORKER DONE 1

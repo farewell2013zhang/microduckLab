@@ -1,0 +1,85 @@
+## FOUND s217 386-403 dist 3.06 speed 0.21
+  386: truth 544 tex 289 mv 8 zmax 7.0 valid {-16: 0.63, 8: 0.99, 16: 0.49, 30: 0.06} regs [(43, 'R')] bodies [] TRUTH-traj g14.8 z9.9 chi1.0 n20
+  388: truth 548 tex 291 mv 58 zmax 8.0 valid {-16: 0.67, 8: 0.98, 16: 0.08, 30: 0.08} regs [(80, 'R')] bodies [(85, 'vs')] TRUTH-traj g58.2 z5.0 chi1.3 n20
+  390: truth 550 tex 289 mv 48 zmax 6.3 valid {-16: 0.63, 8: 0.96, 16: 0.1, 30: 0.1} regs [(50, 'R')] bodies [(56, 'S')] TRUTH-traj g3.0 z4.5 chi1.4 n20
+  392: truth 561 tex 252 mv 50 zmax 7.5 valid {-16: 0.61, 8: 0.98, 16: 0.1, 30: 0.1} regs [(64, 'R')] bodies [(52, 'S')] TRUTH-traj g20.0 z9.1 chi1.1 n20
+  394: truth 561 tex 228 mv 56 zmax 8.3 valid {-16: 0.5, 8: 0.27, 16: 0.07, 30: 0.08} regs [(86, 'R')] bodies [] TRUTH-traj g18.7 z11.0 chi1.2 n20
+  396: truth 532 tex 226 mv 55 zmax 7.9 valid {-16: 0.67, 8: 0.05, 16: 0.05, 30: 0.05} regs [(60, 'R')] bodies [] TRUTH-traj g8.5 z7.9 chi1.3 n20
+  398: truth 466 tex 267 mv 50 zmax 6.8 valid {-16: 0.89, 8: 0.02, 16: 0.02, 30: 0.02} regs [(94, 'R')] bodies [(33, 'S')] TRUTH-traj g26.8 z8.0 chi2.2 n15
+  400: truth 343 tex 243 mv 5 zmax 6.8 valid {-16: 0.95, 8: 0.0, 16: 0.0, 30: 0.0} regs [(50, 'R')] bodies [] TRUTH-traj g2.2 z7.2 chi1.0 n12
+  402: truth 162 tex 116 mv 5 zmax 6.3 valid {-16: 0.91, 8: 0.01, 16: 0.01, 30: 0.01} regs [(35, 'R')] bodies [] TRUTH-traj g4.3 z16.4 chi1.0 n11
+## MISS s217 7333-7337 dist 2.01 speed 1.13
+  7333: truth 671 tex 278 mv 2 zmax 5.3 valid {-16: 0.72, 8: 0.24, 16: 0.25, 30: 0.26} regs [(23, 'c')] bodies [] TRUTH-traj g6.0 z6.2 chi1.7 n20
+  7335: truth 348 tex 166 mv 1 zmax 5.3 valid {-16: 0.6, 8: 0.33, 16: 0.35, 30: 0.35} regs [] bodies [] TRUTH-traj g21.2 z11.6 chi2.3 n20
+  7337: truth 88 tex 88 mv 0 zmax 3.7 valid {-16: 0.19, 8: 0.0, 16: 0.0, 30: 0.0} regs [] bodies [] TRUTH-traj g4.0 z3.8 chi1.0 n10
+## FOUND s217 8795-8812 dist 1.76 speed 0.57
+  8795: truth 1587 tex 526 mv 266 zmax 17.4 valid {-16: 0.74, 8: 0.91, 16: 0.9, 30: 0.86} regs [(302, 'R'), (88, 'c')] bodies [(90, 'S')] TRUTH-traj g11.2 z25.1 chi1.9 n20
+  8797: truth 1530 tex 531 mv 272 zmax 18.4 valid {-16: 0.73, 8: 0.93, 16: 0.88, 30: 0.86} regs [(288, 'R'), (92, 'R')] bodies [(89, 'S')] TRUTH-traj g11.8 z34.2 chi1.2 n20
+  8799: truth 1446 tex 500 mv 273 zmax 22.2 valid {-16: 0.57, 8: 0.93, 16: 0.91, 30: 0.87} regs [(295, 'R'), (84, 'R')] bodies [(89, 'S'), (66, 'vs')] TRUTH-traj g11.1 z32.3 chi1.2 n20
+  8801: truth 1419 tex 499 mv 335 zmax 23.4 valid {-16: 0.6, 8: 0.98, 16: 0.95, 30: 0.91} regs [(759, 'R')] bodies [] TRUTH-traj g8.6 z33.1 chi2.8 n20
+  8803: truth 1321 tex 464 mv 289 zmax 23.9 valid {-16: 0.69, 8: 0.97, 16: 0.96, 30: 0.88} regs [(542, 'R'), (133, 'R')] bodies [(86, 'S'), (64, 'S')] TRUTH-traj g14.4 z29.4 chi2.3 n20
+  8805: truth 1206 tex 446 mv 267 zmax 21.2 valid {-16: 1.0, 8: 0.96, 16: 0.95, 30: 0.84} regs [(530, 'R'), (98, 'R')] bodies [(66, 'S'), (66, 'S')] TRUTH-traj g14.0 z31.8 chi1.8 n20
+  8807: truth 1057 tex 427 mv 246 zmax 18.4 valid {-16: 0.99, 8: 0.97, 16: 0.96, 30: 0.83} regs [(720, 'R')] bodies [(66, 'S')] TRUTH-traj g9.8 z37.1 chi1.3 n20
+  8809: truth 925 tex 401 mv 234 zmax 18.1 valid {-16: 0.99, 8: 0.95, 16: 0.94, 30: 0.7} regs [(635, 'R')] bodies [(68, 'S')] TRUTH-traj g6.7 z31.9 chi1.3 n20
+  8811: truth 797 tex 361 mv 191 zmax 19.3 valid {-16: 0.95, 8: 0.94, 16: 0.94, 30: 0.7} regs [(134, 'R'), (316, 'c')] bodies [(67, 'S'), (82, 'S')] TRUTH-traj g2.5 z29.7 chi1.4 n20
+## MISS s217 8868-8883 dist 2.94 speed 0.92
+  8868: truth 930 tex 387 mv 105 zmax 10.0 valid {-16: 0.82, 8: 0.44, 16: 0.11, 30: 0.12} regs [(109, 'R'), (212, 'R'), (10, 'c')] bodies [(75, 'v')] TRUTH-traj g3.8 z10.3 chi2.9 n20
+  8870: truth 864 tex 347 mv 99 zmax 13.6 valid {-16: 0.78, 8: 0.48, 16: 0.07, 30: 0.08} regs [(107, 'R'), (237, 'R')] bodies [(76, 'vs')] TRUTH-traj g7.4 z12.8 chi1.9 n20
+  8872: truth 892 tex 350 mv 88 zmax 15.8 valid {-16: 0.83, 8: 0.57, 16: 0.2, 30: 0.2} regs [(238, 'R'), (174, 'R')] bodies [(79, 'vs')] TRUTH-traj g18.4 z10.9 chi2.6 n20
+  8874: truth 925 tex 310 mv 88 zmax 18.9 valid {-16: 0.79, 8: 0.46, 16: 0.08, 30: 0.09} regs [(239, 'R'), (94, 'R')] bodies [(82, 'S')] TRUTH-traj g8.3 z13.5 chi2.1 n20
+  8876: truth 860 tex 258 mv 56 zmax 18.5 valid {-16: 0.66, 8: 0.02, 16: 0.02, 30: 0.02} regs [(223, 'R'), (33, 'c')] bodies [(87, 'S')] TRUTH-traj g31.3 z17.1 chi1.9 n15
+  8878: truth 654 tex 227 mv 29 zmax 9.1 valid {-16: 0.72, 8: 0.02, 16: 0.02, 30: 0.02} regs [(14, 'c'), (29, 'c')] bodies [(86, 'S')] TRUTH-traj g21.1 z16.3 chi0.8 n13
+  8880: truth 428 tex 175 mv 18 zmax 7.4 valid {-16: 0.71, 8: 0.02, 16: 0.02, 30: 0.03} regs [(82, 'R')] bodies [] TRUTH-traj g36.5 z14.7 chi1.4 n13
+  8882: truth 190 tex 143 mv 7 zmax 6.1 valid {-16: 0.67, 8: 0.01, 16: 0.01, 30: 0.01} regs [(43, 'c')] bodies [] TRUTH-traj g28.1 z8.6 chi1.9 n11
+## MISS s217 9498-9504 dist 2.36 speed 0.24
+  9498: truth 1630 tex 385 mv 140 zmax 16.7 valid {-16: 0.55, 8: 0.89, 16: 0.88, 30: 0.88} regs [(649, 'R')] bodies [] TRUTH-traj g6.6 z11.1 chi2.0 n20
+  9500: truth 1620 tex 347 mv 124 zmax 12.6 valid {-16: 0.56, 8: 0.92, 16: 0.96, 30: 0.96} regs [(699, 'R')] bodies [] TRUTH-traj g2.5 z14.4 chi1.7 n20
+  9502: truth 1477 tex 459 mv 162 zmax 24.0 valid {-16: 0.51, 8: 0.99, 16: 0.98, 30: 1.0} regs [(574, 'R'), (113, 'R')] bodies [(85, 'S')] TRUTH-traj g6.8 z8.4 chi2.8 n20
+  9504: truth 1309 tex 404 mv 157 zmax 19.0 valid {-16: 0.57, 8: 0.99, 16: 1.0, 30: 1.0} regs [(482, 'R'), (82, 'c')] bodies [] TRUTH-traj g20.9 z8.1 chi1.8 n20
+## MISS s218 456-473 dist 1.52 speed 0.92
+  456: truth 22 tex 0 mv 0 zmax 0.0 valid {} regs [] bodies [] TRUTH-traj none
+  458: truth 85 tex 13 mv 0 zmax 2.4 valid {-16: 0.08, 8: 0.0, 16: 0.0, 30: 0.0} regs [] bodies [] TRUTH-traj none
+  460: truth 171 tex 50 mv 0 zmax 2.0 valid {-16: 0.0, 8: 0.1, 16: 0.1, 30: 0.0} regs [] bodies [] TRUTH-traj g12.1 z0.3 chi0.1 n6
+  462: truth 181 tex 51 mv 0 zmax 3.3 valid {-16: 0.02, 8: 0.0, 16: 0.0, 30: 0.0} regs [] bodies [] TRUTH-traj g34.5 z1.6 chi0.2 n6
+  464: truth 116 tex 25 mv 0 zmax 1.8 valid {-16: 0.04, 8: 0.0, 16: 0.0, 30: 0.0} regs [] bodies [] TRUTH-traj none
+  466: truth 143 tex 40 mv 0 zmax 2.3 valid {-16: 0.07, 8: 0.88, 16: 0.3, 30: 0.0} regs [] bodies [] TRUTH-traj g3.7 z2.6 chi0.3 n8
+  468: truth 254 tex 71 mv 0 zmax 2.7 valid {-16: 0.0, 8: 0.82, 16: 0.08, 30: 0.01} regs [] bodies [] TRUTH-traj g6.1 z4.3 chi0.4 n10
+  470: truth 1598 tex 508 mv 9 zmax 6.8 valid {-16: 0.0, 8: 0.89, 16: 0.79, 30: 0.77} regs [] bodies [] TRUTH-traj g8.2 z5.6 chi4.0 n15
+  472: truth 4082 tex 863 mv 5 zmax 5.4 valid {-16: 0.0, 8: 0.89, 16: 0.84, 30: 0.82} regs [(16, 'R')] bodies [] TRUTH-traj g4.0 z8.1 chi3.0 n15
+## MISS s218 1887-1893 dist 2.50 speed 0.31
+  1887: truth 1114 tex 408 mv 59 zmax 7.2 valid {-16: 0.66, 8: 0.67, 16: 0.38, 30: 0.61} regs [(98, 'R')] bodies [(87, 'vs')] TRUTH-traj g2.7 z15.0 chi2.0 n20
+  1889: truth 1017 tex 387 mv 74 zmax 11.4 valid {-16: 0.75, 8: 0.67, 16: 0.58, 30: 0.6} regs [(155, 'R')] bodies [(18, 'S')] TRUTH-traj g2.9 z13.1 chi1.9 n20
+  1891: truth 954 tex 380 mv 87 zmax 11.9 valid {-16: 0.81, 8: 0.65, 16: 0.58, 30: 0.59} regs [(132, 'R'), (28, 'c')] bodies [(15, 'S'), (67, 'was')] TRUTH-traj g3.8 z14.6 chi1.7 n20
+  1893: truth 889 tex 319 mv 63 zmax 11.3 valid {-16: 0.83, 8: 0.56, 16: 0.8, 30: 0.82} regs [(78, 'R'), (62, 'c')] bodies [(82, 'wavs')] TRUTH-traj g17.9 z7.9 chi2.0 n20
+## FOUND s218 2639-2666 dist 1.75 speed 0.50
+  2639: truth 2971 tex 686 mv 336 zmax 20.3 valid {-16: 0.63, 8: 0.97, 16: 0.97, 30: 0.64} regs [(297, 'R'), (115, 'R')] bodies [(87, 'S'), (87, 'S')] TRUTH-traj g16.8 z20.6 chi4.3 n20
+  2641: truth 3545 tex 720 mv 367 zmax 23.4 valid {-16: 0.58, 8: 0.98, 16: 0.95, 30: 0.64} regs [(323, 'R'), (113, 'R')] bodies [(88, 'vs')] TRUTH-traj g30.6 z23.3 chi3.8 n20
+  2643: truth 3780 tex 640 mv 351 zmax 21.6 valid {-16: 0.2, 8: 0.95, 16: 0.73, 30: 0.68} regs [(135, 'R'), (271, 'R')] bodies [(85, 'S')] TRUTH-traj g27.3 z27.4 chi2.6 n20
+  2645: truth 3419 tex 781 mv 414 zmax 20.9 valid {-16: 0.14, 8: 0.98, 16: 0.81, 30: 0.08} regs [(411, 'R'), (132, 'R')] bodies [(61, 'vs')] TRUTH-traj g28.3 z28.4 chi3.1 n20
+  2647: truth 2818 tex 698 mv 360 zmax 21.8 valid {-16: 0.2, 8: 0.98, 16: 0.7, 30: 0.07} regs [(93, 'R'), (348, 'R')] bodies [(6, 'S')] TRUTH-traj g22.3 z92.3 chi1.2 n20
+  2649: truth 2585 tex 668 mv 359 zmax 21.8 valid {-16: 0.05, 8: 0.96, 16: 0.67, 30: 0.05} regs [(139, 'R'), (366, 'R')] bodies [(81, 'S'), (91, 'S')] TRUTH-traj g7.4 z71.5 chi1.7 n20
+  2651: truth 2575 tex 639 mv 347 zmax 22.9 valid {-16: 0.5, 8: 0.8, 16: 0.66, 30: 0.09} regs [(88, 'R'), (395, 'R')] bodies [(80, 'S'), (9, 'S')] TRUTH-traj g17.4 z39.0 chi2.6 n20
+  2653: truth 2566 tex 622 mv 349 zmax 21.6 valid {-16: 0.68, 8: 0.81, 16: 0.6, 30: 0.05} regs [(319, 'R'), (75, 'c')] bodies [(10, 'S')] TRUTH-traj g3.6 z32.8 chi3.7 n20
+  2655: truth 2272 tex 578 mv 296 zmax 20.9 valid {-16: 0.76, 8: 0.69, 16: 0.56, 30: 0.08} regs [(332, 'R'), (28, 'R')] bodies [(92, 'vs')] TRUTH-traj g12.4 z26.8 chi2.1 n20
+  2657: truth 2040 tex 571 mv 299 zmax 20.1 valid {-16: 0.8, 8: 0.67, 16: 0.55, 30: 0.08} regs [(343, 'R')] bodies [(89, 'vs')] TRUTH-traj g5.5 z24.0 chi1.7 n20
+  2659: truth 1855 tex 596 mv 241 zmax 16.4 valid {-16: 0.47, 8: 0.62, 16: 0.08, 30: 0.07} regs [(247, 'R'), (48, 'R')] bodies [(80, 'S')] TRUTH-traj g3.3 z15.8 chi2.1 n20
+  2661: truth 1577 tex 501 mv 241 zmax 15.1 valid {-16: 0.66, 8: 0.65, 16: 0.05, 30: 0.07} regs [(10, 'R'), (322, 'R')] bodies [] TRUTH-traj g2.4 z20.2 chi0.9 n20
+  2663: truth 1296 tex 404 mv 190 zmax 18.2 valid {-16: 0.75, 8: 0.71, 16: 0.06, 30: 0.06} regs [(237, 'R')] bodies [] TRUTH-traj g6.4 z14.2 chi1.6 n20
+  2665: truth 1148 tex 364 mv 202 zmax 18.0 valid {-16: 0.83, 8: 0.63, 16: 0.06, 30: 0.05} regs [(187, 'R'), (58, 'R')] bodies [(83, 'v'), (81, 'vs')] TRUTH-traj g4.4 z18.7 chi1.0 n20
+## MISS s218 4999-5006 dist 2.43 speed 1.20
+  4999: truth 510 tex 144 mv 0 zmax 4.1 valid {-16: 0.09, 8: 0.02, 16: 0.0, 30: 0.0} regs [] bodies [] TRUTH-traj g2.2 z13.7 chi0.6 n10
+  5001: truth 498 tex 137 mv 0 zmax 3.3 valid {-16: 0.0, 8: 0.0, 16: 0.0, 30: 0.0} regs [] bodies [] TRUTH-traj g2.3 z10.5 chi0.3 n11
+  5003: truth 394 tex 121 mv 0 zmax 4.4 valid {-16: 0.0, 8: 0.0, 16: 0.0, 30: 0.0} regs [] bodies [] TRUTH-traj g3.9 z1.2 chi0.4 n10
+  5005: truth 178 tex 31 mv 3 zmax 6.4 valid {-16: 0.0, 8: 0.0, 16: 0.0, 30: 0.0} regs [] bodies [] TRUTH-traj g2.3 z1.5 chi0.1 n7
+## FOUND s218 7429-7449 dist 1.57 speed 0.52
+  7429: truth 1640 tex 793 mv 59 zmax 10.9 valid {-16: 0.01, 8: 0.57, 16: 0.39, 30: 0.42} regs [(138, 'R')] bodies [(42, 'vs')] TRUTH-traj g7.0 z6.4 chi1.9 n16
+  7431: truth 1828 tex 818 mv 97 zmax 11.1 valid {-16: 0.0, 8: 0.36, 16: 0.39, 30: 0.42} regs [(103, 'R')] bodies [(59, 'vs')] TRUTH-traj g10.7 z9.5 chi2.2 n17
+  7433: truth 1942 tex 716 mv 151 zmax 9.8 valid {-16: 0.0, 8: 0.46, 16: 0.45, 30: 0.48} regs [(92, 'R'), (94, 'c')] bodies [] TRUTH-traj g14.6 z10.5 chi2.3 n18
+  7435: truth 2362 tex 660 mv 44 zmax 9.0 valid {-16: 0.03, 8: 0.56, 16: 0.55, 30: 0.57} regs [(52, 'R'), (13, 'c')] bodies [] TRUTH-traj g16.7 z15.9 chi1.5 n19
+  7437: truth 2740 tex 630 mv 122 zmax 13.3 valid {-16: 0.01, 8: 0.69, 16: 0.67, 30: 0.68} regs [(61, 'R'), (118, 'c')] bodies [] TRUTH-traj g9.6 z15.8 chi2.7 n19
+  7439: truth 2934 tex 599 mv 218 zmax 18.5 valid {-16: 0.16, 8: 0.96, 16: 0.95, 30: 0.96} regs [(142, 'R'), (184, 'R')] bodies [(79, 'v')] TRUTH-traj g7.7 z14.1 chi4.5 n19
+  7441: truth 3046 tex 652 mv 276 zmax 20.0 valid {-16: 0.14, 8: 0.96, 16: 0.95, 30: 0.95} regs [(124, 'R'), (248, 'R')] bodies [(80, 'v'), (95, 'vs')] TRUTH-traj g11.2 z37.0 chi1.8 n20
+  7443: truth 3007 tex 670 mv 329 zmax 17.0 valid {-16: 0.24, 8: 0.96, 16: 0.94, 30: 0.95} regs [(102, 'R'), (306, 'R')] bodies [(76, 'S'), (15, 'S')] TRUTH-traj g6.1 z41.3 chi2.2 n20
+  7445: truth 2912 tex 647 mv 315 zmax 21.7 valid {-16: 0.47, 8: 0.99, 16: 0.98, 30: 0.97} regs [(79, 'R'), (327, 'R')] bodies [(72, 'vs'), (19, 'S')] TRUTH-traj g6.7 z40.0 chi2.2 n20
+  7447: truth 2770 tex 629 mv 280 zmax 20.3 valid {-16: 0.47, 8: 0.97, 16: 0.97, 30: 0.0} regs [(73, 'R'), (273, 'R')] bodies [(23, 'S')] TRUTH-traj g25.0 z33.0 chi2.3 n19
+  7449: truth 2459 tex 473 mv 140 zmax 16.0 valid {-16: 0.35, 8: 0.97, 16: 0.97, 30: 0.0} regs [(137, 'R'), (34, 'c')] bodies [(29, 'S')] TRUTH-traj g16.4 z31.4 chi1.3 n19

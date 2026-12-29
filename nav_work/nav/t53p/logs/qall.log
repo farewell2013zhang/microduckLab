@@ -1,0 +1,16 @@
+2026-12-23 04:48:52 start
+/dev/disk3s1s1   460Gi    10Gi    21Gi    34%    426k  220M    0%   /
+2026-12-23 04:48:52 stage 1 tune
+/dev/disk3s1s1   460Gi    10Gi    21Gi    34%    426k  220M    0%   /
+2026-12-23 06:20:51 stage 2 seen233
+/dev/disk3s1s1   460Gi    10Gi    21Gi    34%    426k  219M    0%   /
+2026-12-23 07:13:01 stage 3 clean54
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  211M    0%   /
+2026-12-23 10:33:27 stage 4 subsets
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  209M    0%   /
+2026-12-23 10:33:43 stage 5 cmp
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  209M    0%   /
+2026-12-23 10:33:43 stage 6 video check
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  209M    0%   /
+2026-12-23 10:33:45 done
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  209M    0%   /

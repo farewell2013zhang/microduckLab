@@ -1,0 +1,33 @@
+queue start Sat Dec 26 17:48:38 PST 2026
+combo self S3 -> out/pf/final/dP/C12_S3 11 chunks
+combo self S3 -> out/pf/final/dY/C12_S3 2 chunks
+combo self S4 -> out/pf/final/dP/C12_S4 11 chunks
+combo self S4 -> out/pf/final/dY/C12_S4 2 chunks
+combo self S3+S4 -> out/pf/final/dP/C12_S3+S4 11 chunks
+combo self S3+S4 -> out/pf/final/dY/C12_S3+S4 2 chunks
+combo self  -> out/sets/dY/C12 2 chunks
+combo self S3 -> out/sets/dY/C12_S3 2 chunks
+combo self S4 -> out/sets/dY/C12_S4 2 chunks
+combo self S3+S4 -> out/sets/dY/C12_S3+S4 2 chunks
+A dev check done Sat Dec 26 19:15:19 PST 2026
+B post-filter done Sat Dec 26 19:25:46 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    39Gi    22%    426k  405M    0%   /
+combo self S3 -> out/pf/final/fresh59/C12_S3 156 chunks
+combo self S4 -> out/pf/final/fresh59/C12_S4 156 chunks
+combo self S3+S4 -> out/pf/final/fresh59/C12_S3+S4 156 chunks
+combo self S3 -> out/pf/final/sim/C12_S3 64 chunks
+combo self S4 -> out/pf/final/sim/C12_S4 64 chunks
+combo self S3+S4 -> out/pf/final/sim/C12_S3+S4 64 chunks
+combo self S3 -> out/pf/final/yard61/C12_S3 8 chunks
+combo self S4 -> out/pf/final/yard61/C12_S4 8 chunks
+combo self S3+S4 -> out/pf/final/yard61/C12_S3+S4 8 chunks
+D C12_S3 done Sat Dec 26 19:27:17 PST 2026
+D C12_S4 done Sat Dec 26 19:28:41 PST 2026
+D C12_S3+S4 done Sat Dec 26 19:30:03 PST 2026
+E types done Sat Dec 26 19:30:14 PST 2026
+('draw/videos/twin_s281_3860_shadowedge_T61_vs_T61b.mp4', 'h264,avc1,41', 'decode ok')
+('draw/videos/twin_s280_600_S4_fastturn_T61_vs_T61b.mp4', 'h264,avc1,56', 'decode ok')
+('draw/videos/twin_s283_4250_unseen_T61_vs_T61b.mp4', 'h264,avc1,41', 'decode ok')
+('draw/videos/sim_s321_boxes_S3_kept_T61_vs_T61b.mp4', 'h264,avc1,81', 'decode ok')
+/dev/disk3s1s1   460Gi    10Gi    37Gi    22%    426k  392M    0%   /
+DONE Sat Dec 26 19:30:21 PST 2026

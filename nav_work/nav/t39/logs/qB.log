@@ -1,0 +1,35 @@
+qB start Wed Dec 16 21:03:07 PST 2026
+grid td6030 done 21:15:58
+grid td4530 done 21:29:45
+grid td9030 done 21:43:27
+grid td6020 done 21:56:21
+grid td4520 done 22:09:27
+grid td9020 done 22:22:40
+select td4520 45:20
+td4520 45:20 fk -5.68 aw -8.08 qualified 6/6
+post39 t9nb_l_s37 done 22:29:51
+/dev/disk3s5   460Gi   421Gi    19Gi    96%    3.1M  195M    2%   /System/Volumes/Data
+post39 t9nb_l_s39 done 22:36:48
+/dev/disk3s5   460Gi   422Gi    18Gi    96%    3.1M  192M    2%   /System/Volumes/Data
+post39 t9nb_l_s42 done 22:52:26
+/dev/disk3s5   460Gi   422Gi    18Gi    96%    3.1M  185M    2%   /System/Volumes/Data
+post39 t9nf1_l_s37 done 22:59:25
+/dev/disk3s5   460Gi   422Gi    17Gi    97%    3.1M  182M    2%   /System/Volumes/Data
+post39 t9nf1_l_s39 done 23:06:19
+/dev/disk3s5   460Gi   423Gi    17Gi    97%    3.1M  179M    2%   /System/Volumes/Data
+post39 t9nf1_l_s42 done 23:12:53
+/dev/disk3s5   460Gi   423Gi    17Gi    97%    3.1M  176M    2%   /System/Volumes/Data
+post39 t9nf2_l_s37 done 23:20:02
+/dev/disk3s5   460Gi   423Gi    16Gi    97%    3.2M  172M    2%   /System/Volumes/Data
+post39 t9nf2_l_s39 done 23:27:11
+/dev/disk3s5   460Gi   424Gi    16Gi    97%    3.2M  168M    2%   /System/Volumes/Data
+post39 t9nf2_l_s42 done 23:33:31
+/dev/disk3s5   460Gi   424Gi    16Gi    97%    3.2M  168M    2%   /System/Volumes/Data
+post39 t9nf12_l_s37 done 23:40:32
+/dev/disk3s5   460Gi   424Gi    15Gi    97%    3.2M  162M    2%   /System/Volumes/Data
+post39 t9nf12_l_s39 done 23:46:48
+/dev/disk3s5   460Gi   424Gi    16Gi    97%    3.2M  163M    2%   /System/Volumes/Data
+post39 t9nf12_l_s42 done 23:53:50
+/dev/disk3s5   460Gi   425Gi    15Gi    97%    3.2M  156M    2%   /System/Volumes/Data
+twin done Thu Dec 17 01:16:17 PST 2026
+qB DONE Thu Dec 17 02:24:42 PST 2026
