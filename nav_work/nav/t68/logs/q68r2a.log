@@ -1,0 +1,5 @@
+start r2a HP=SHO=1,RQ=1 Tue Dec 29 14:19:14 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    28Gi    28%    426k  291M    0%   /
+hold done Tue Dec 29 14:20:01 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    28Gi    28%    426k  290M    0%   /
+DONE Tue Dec 29 14:20:13 PST 2026

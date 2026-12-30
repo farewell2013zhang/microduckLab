@@ -1,0 +1,12 @@
+HP=SHO=1,DH=1
+tw base 3/7/0/285/30 of 69 osh 0(0)+0 r1 3/7/0/328/30 of 69 osh 0(0)+0 held 100 on 100 wrong 0 heldfalse_scored 0
+simdev base 0/23/0/133/2 of 2 osh 0(0)+0 r1 0/37/0/213/2 of 2 osh 0(0)+0 held 158 on 158 wrong 0 heldfalse_scored 0
+dP base 0/4/0/314/22 of 28 osh 0(0)+0 r1 0/5/0/330/22 of 28 osh 0(0)+0 held 62 on 62 wrong 0 heldfalse_scored 0
+dY 'false_frames': 0 'spill_major': 0 'spill_minor': 0 'seg_found': 5 'visits_found': 5 'vm_hit': 48  held {"dir": "out/dev/r1/dY", "held": 38, "on": 38, "wrong": 0, "hitmov": 38, "frames_wrong": 0}
+s233 2280-2380 lines        5 false/spill 0
+hold 54.8 s over 18455 frames = 2.97 ms/frame (676 steps, template 3.6 s, colour 0.0 s)
+hold ends {'colour': 5, 'left': 4, 'border': 9, 'mismatch': 46, 'anchor': 20, 'joined': 17, 'static': 34, 'unstable': 19, 'ambiguous': 14, 'reanchor': 25, 'light': 2, 'background': 9, 'glued': 5, 'chunk': 4} held frames by end {'colour': 9, 'left': 13, 'border': 2, 'mismatch': 93, 'anchor': 0, 'joined': 23, 'static': 0, 'unstable': 0, 'ambiguous': 18, 'reanchor': 79, 'light': 3, 'background': 46, 'glued': 0, 'chunk': 96}
+steps ms/frame: move 0.33, light 0.39, bg(held) 0.29, anchor 0.92, bg(confirmed) 0.00 | T66 gain-light 0.62, satellite 0.01, virtual-static 0.05, light-anchor 0.58, shadow-on-confirmed 0.00
+bgstat {'held': {'calls': 393, 'rem': 11874, 'add': 7031, 'unkf': 71, 'untest': 96, 'lead': 1755, 'trail': 3085, 'shz': 2642}, 'conf': {'calls': 0, 'rem': 0, 'add': 0, 'unkf': 0, 'untest': 0, 'lead': 0, 'trail': 0, 'dropped': 0}}
+T67 steps ms/frame: deform step 0.11 (incl. flow 0.04), scale test 0.07, update 0.02
+dh {'calls': 163, 'ok': 71, 'parts': 36, 'flow': 74, 'both': 36, 'ws_calls': 61, 'ws_true': 0, 'upd': 317, 'border': 12, 'colour': 4} ends {'border': 9, 'ambiguous': 11, 'colour': 5, 'area': 11, 'no-support': 34, 'colour-model-unusable': 15, 'joined': 7}

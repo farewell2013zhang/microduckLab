@@ -3429,3 +3429,89 @@ wrong held sim): T65s 6/298/32/4642/6.6 %/167, T66 6/320/13/4683/7.0 %/40, T66c 
 4/291/10/4639/6.4 %/39. T66c vs T66: 27 wrong frames gone (s310 walker 85-106, s310 boxes 66-69 incl. the static-box false), 1 new
 (photo_gen s9106 115 major). Floor-side spill under the s321 ball (exact edge): T65s 1744, T66 972, T66c 1038. ACCEPTANCE vs T65s MET on
 every item -> T66c = new working baseline (7.18 ms/frame, +1.27 vs T65s; T66bc 10.71 ms/frame, optional). See t66/res/t66.md "T66c".
+
+## §117 T67 deformable appearance hold + gradual update + scale (walk-away) evidence on T66c (2026-12-29) - NOT adopted
+See nav_work/nav/t67/res/t67.md (hold67.py on the T61e C12_S3+S4 outputs, flag DH default off; DH=0 is identical to T66c).
+When the rigid template step fails, a deformable step takes over. Its shift evidence:
+- gain-tolerant part matching (NCC on L + chroma residual, cells up to 3x3 + the whole shape for small objects), from the previous frame
+  and from the last verified key frame;
+- lag-1 crop DIS flow, pre-shifted by the velocity, full resolution for small objects, +-1 px photometric validity;
+- for colour-separated anchors, the colour position.
+It needs >= 2 agreeing parts, or 1 part + flow, or strong flow with no part against it, or colour agreeing with the flow. Parts vs flow
+disagreeing ends the hold (ambiguous).
+The mask is the object-colour zones inside the dilated placed shape, then bg66. It ends when the zone continues outside the shape
+(one-object rule), on a similar candidate with flow-only support, or on an area jump. Border contact is allowed while >= 0.7 of the
+area stays visible. Unstable rigid anchor pairs are accepted if the deformable pair check reproduces the confirmed mask.
+The appearance model (key frame, object colours, reference colour, area) is blended only on verified frames (own motion or bg66 moving).
+Scale evidence: own scale vs the ring's scale over lags 6 / 12, growing with lag (the parallax vetoes still apply).
+Dev 1 round: tw 310 -> 328 hits, dP 325 -> 330, dY 44 -> 48, 0 wrong held, s233 ok.
+Final untuned (false / major / hits / rate / wrong held sim), T66c -> T67: 5/294/4639/6.5 %/39 -> 5/355/4892/7.5 %/149.
+Twin+sim hits +248 / -4, yard 124 -> 133, s233 passes. Runtime 7.18 -> 9.60 ms/frame (deform 0.25, scale 0.24, update 0.09).
+The bird walk-away y61c 170-206 is still 0 of 22. On landing (f152) the bird's shaded side matches the adjacent grey post's colour,
+the parts have no distinct peak and the flow is weak, so it is a cannot-tell case. Nothing re-anchors it later.
+Spill rate and wrong holds fail acceptance: photo_gen +59 major; wood_fast / tile_fast / walker_on_tile mover reflections followed.
+NOT adopted; T66c stays the baseline. Next try: allow the deformable step only shortly after measured own motion, and refuse
+bg66-unknown DH frames.
+
+## §118 T68 appearance-memory re-acquisition + gated deformable step on T66c (2026-12-29) - NOT adopted
+See nav_work/nav/t68/res/t68.md (hold68.py on the T61e C12_S3+S4 outputs; flags RQ / DG, default off; off = identical to T66c).
+(1) RQ: after a forward hold ends for a cannot-tell reason (ambiguous / mismatch / border / left view / colour / bg66 all-background), and
+the object has measured motion, its verified appearance stays dormant for 3 s. Dormant model: anchor colour clusters, ring colours,
+key frame, area. Search window: last position warped by the camera rotation + velocity, growing with time. Re-acquired when the best
+candidate (object-colour zone) is a closed zone, has a plausible size and a clear cost margin. The cost combines colour-distribution
+match, a gain-tolerant template (low weight), distance from the prediction, size change and separability. Static structure (static vs
+the dormant start and away from the object's position there) is removed from the pool. A static candidate at the object's own position
+is allowed only within 3 s of the last motion. Then bg66, light2, backward fill, and a forward hold with every T66c test; the stop rule
+counts from the original last motion, and the spot is banned after a 'still' end. Output id 300000 + obj.
+(2) DG: the T67 deformable step only within 0.5 s of measured own motion. A deformable frame is refused when bg66 is mostly unknown,
+light2 is not 'object', or it sits on the satellite line below another confirmed object.
+Probe: the first template-only score re-acquired the bird onto a tile edge (the back-view bird no longer matches its side-view
+template). This led to the multi-cue cost (a design fix, not a tuning).
+Dev 2 rounds: r2 0 wrong re-acquisitions, tw hits 310 -> 338.
+Final untuned (false / major / hits / rate / bird 170-206 / wrong held / re-acq right-wrong), T66c 5/294/4639/6.5 %/0 of 22/39:
+T68a 7/331/4853/7.0 %/8 of 22/81/50-16 (+214 hits, 0 lost); T68b 5/295/4689/6.5 %/0/107 (-95 lost); T68 11/335/4929/7.0 %/8/201/64-24.
+s233 passes. Runtime ms/frame: T66c 7.18, T68a 9.87 (RQ search 1.73, chain 2.75), T68b 8.69, T68 12.21.
+NOT adopted: wrong re-acquisitions on stop-and-go / pulsing-light / walker clips (+2 yard false), one re-acquired chain spilling into a
+dark ball's contact shadow (photo_gen s9100, +37 major), and the bird held 170-190 only. At 191 a false T65 see-through 'light' verdict on
+the slow bird is counter-evidence, so there is no dormancy. DG does not stop the wood_fast reflection holds, and a refused deformable frame
+ends the hold, which loses hits. Next: re-acquire only with light2 'object', refuse satellite-line candidates, a shorter dormancy,
+slow-object ST = untestable, and DG refusal falling back to the T66c path.
+
+## §119 T69 tex69 texture-statistics regions in the hold + re-acquisition on T66c (2026-12-29) - acceptance mostly met (wrong held +14)
+See nav_work/nav/t69/res/t69.md. Code:
+- tex69.py: texture-statistics regions.
+  * Features: palette + gradient-bin window histograms at 4 scales, Hellinger distance.
+  * Merging: a two-sample test on the intrinsic spread. A spread-only threshold chained, so one region swallowed the frame.
+  * Also: snap to regions >= 50 % inside the held mask, and cover/reveal.
+- hold69.py = hold68 + flags, default off (off = T66c):
+  * TXS snap of output masks;
+  * RQX re-acquisition candidates = tex69 regions with a region-statistics match vs the stored model, in units of the model's own
+    frame-to-frame spread;
+  * RQO: light2 must say 'object';
+  * RQSAT: no satellite-line candidates;
+  * STS: slow object, T65 light -> unknown;
+  * CRV: cover/reveal = motion evidence for slow objects.
+Probe p7:
+- Bird / grass / pot separate. The bird's dark underside is its own region (57-77 % of the truth in the main region).
+- Shading splits tiles into pieces.
+- Adjacent same-texture boxes merge (needs motion).
+- The s9100 dark ball is not merged with its contact shadow.
+Dev 2 iterations:
+- r1 had one wrong re-acquisition: a flat static panel uncovered by the mover.
+- That led to RQV: static test only on px not covered by the object at fe; flat-zone outline test; static structure stays banned during
+  the search.
+- r2 also tried CRS (cover/reveal must beat a 1-px self-shift baseline).
+Final untuned (false / major / rate / hits twin+sim, yard / bird 170-206 / re-acq right-wrong / wrong held), T66c 5/294/6.5 %/4515,
+124/0 of 22/-/39:
+- T69: 5/293/6.4 %/4614, 151/18 of 22/16-0/53;
+- T69n (no RQX): 5/330/7.1 %/14 of 22;
+- T69v (+RQV, CRS=2): 5/293/6.4 %/4600, 126/0 of 22/10-0/39.
+s233 passes. Runtime ms/frame: T66c 7.18, T69 23.45 (tex RQ candidates 8.6, snap 1.2).
+T69 fails only "wrong held not up". The +14 are one backward hold on a static box face (sim camo_wood), kept by cover/reveal against a
+boundary-free far baseline. The bird clip is in the final yard set and was also the design / smoke target.
+Lesson: cover/reveal at 3-frame lag cannot tell a slow mover from parallax at a static depth edge. The far baseline is too weak; the
+1-px self-shift baseline is too strict (it loses the bird).
+Next:
+- a lag-growth cover/reveal test against the boundary's own parallax;
+- a cheaper RQ window segmentation;
+- the bird 202-205 'static after stop'.

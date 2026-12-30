@@ -1,0 +1,10 @@
+draw/final_probe/yard_y61c_bird_144_208_T66c_vs_T67.jpg (800, 1280, 3)
+draw/final_probe/yard_y61h_l_s608_a1_730-764_T66c_vs_T67.jpg (320, 1280, 3)
+draw/final_probe/yard_y61a_l_s601_a2_1096-1132_T66c_vs_T67.jpg (480, 1280, 3)
+draw/final_probe/yard_y61b_l_s602_a0_312-340_T66c_vs_T67.jpg (320, 1280, 3)
+draw/final_probe/yard_y61a_l_s601_a1_616-650_T66c_vs_T67.jpg (480, 1280, 3)
+draw/final_probe/yard_y61h_l_s608_a0_310-338_T66c_vs_T67.jpg (320, 1280, 3)
+saved draw/final_probe/sim_s321_35_130_T66c_vs_T67.jpg 21 tiles
+saved draw/final_probe/sim_s300_35_100_T66c_vs_T67.jpg 24 tiles
+bgstat {"held": {"calls": 4421, "rem": 122622, "add": 117860, "unkf": 627, "untest": 1019, "lead": 17293, "trail": 14219, "shz": 46320}, "conf": {"calls": 0, "rem": 0, "add": 0, "unkf": 0, "untest": 0, "lead": 0, "trail": 0, "dropped": 0}}
+unknown frames s300/s321 (held unk/calls, confirmed unk/calls): total [143, 1507, 0, 0] {'vs59seq_wood_fast_s300': (7, 306, 0, 0), 'vs59seq_stop_and_go_s300': (18, 109, 0, 0), 'vs59rea_office_grey_clutter_s321': (7, 106, 0, 0), 'vs59seq_wood_circle_s300': (18, 123, 0, 0), 'vs59rea_bedroom_carpet_walker_s321': (32, 37, 0, 0), 'vs59seq_pulsing_light_circle_s300': (22, 92, 0, 0), 'vs59rea_room_wood_ball_s321': (7, 107, 0, 0), 'vs59rea_boxes_tile_cardboard_s321': (19, 36, 0, 0), 'vs59seq_walker_on_wood_s300': (13, 229, 0, 0)}

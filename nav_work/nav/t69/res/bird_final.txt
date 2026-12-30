@@ -1,0 +1,5 @@
+score61_yard61_T69_C12_S3+S4.json bird 18 of 22 missed [202, 203, 204, 205] vm_hit 151
+score61_yard61_T69n_C12_S3+S4.json bird 14 of 22 missed [197, 198, 199, 200, 202, 203, 204, 205] vm_hit 156
+score61_yard61_T69v_C12_S3+S4.json bird 0 of 22 missed [170, 171, 172, 173, 174, 175, 176, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 202, 203, 204, 205] vm_hit 126
+score61_yard61_T68a_C12_S3+S4.json bird 8 of 22 missed [191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 202, 203, 204, 205] vm_hit 152
+score61_yard61_T66c_rescore.json bird 0 of 22 missed [170, 171, 172, 173, 174, 175, 176, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 202, 203, 204, 205] vm_hit 124

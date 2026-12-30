@@ -1,0 +1,5 @@
+start r1b HP=SHO=1,DH=1,DG=1 Tue Dec 29 14:16:01 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    28Gi    28%    426k  294M    0%   /
+hold done Tue Dec 29 14:16:33 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    28Gi    28%    426k  292M    0%   /
+DONE Tue Dec 29 14:16:44 PST 2026

@@ -1,0 +1,21 @@
+start Tue Dec 29 21:54:11 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    23Gi    31%    426k  245M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    23Gi    32%    426k  244M    0%   /
+r0b DIFFERS from r0
+start Tue Dec 29 22:01:05 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    26Gi    29%    426k  277M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    26Gi    29%    426k  277M    0%   /
+r0b DIFFERS from r0
+/dev/disk3s1s1   460Gi    10Gi    26Gi    29%    426k  276M    0%   /
+dev done Tue Dec 29 22:04:02 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    26Gi    29%    426k  273M    0%   /
+final done Tue Dec 29 22:16:30 PST 2026
+pictures done Tue Dec 29 22:16:31 PST 2026
+('draw/videos/yard_y61c_s603_bird_140_212_T66c_vs_T69v.mp4', 'h264,avc1,73', 'decode ok')
+video draw/videos/yard_y61c_s603_bird_140_212_T66c_vs_T69v.mp4 decode errors:        0 codec h264,avc1
+('draw/videos/yard_y61h_s608_animal1_728_766_T66c_vs_T69v.mp4', 'h264,avc1,39', 'decode ok')
+video draw/videos/yard_y61h_s608_animal1_728_766_T66c_vs_T69v.mp4 decode errors:        0 codec h264,avc1
+('draw/videos/sim_s301_tile_fast_0_166_T66c_vs_T69v.mp4', 'h264,avc1,167', 'decode ok')
+video draw/videos/sim_s301_tile_fast_0_166_T66c_vs_T69v.mp4 decode errors:        0 codec h264,avc1
+/dev/disk3s1s1   460Gi    10Gi    26Gi    29%    426k  273M    0%   /
+DONE Tue Dec 29 22:16:42 PST 2026

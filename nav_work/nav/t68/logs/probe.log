@@ -1,0 +1,124 @@
+draw/probe/yard_y61c_bird_140_212_T66c_vs_T68a.jpg (800, 1280, 3)
+draw/probe/yard_y61c_bird_140_212_T66c_vs_T68.jpg (800, 1280, 3)
+draw/probe/yard_y61h_l_s608_a1_730-764_T66c_vs_T68.jpg (320, 1280, 3)
+draw/probe/yard_y61a_l_s601_a2_1096-1132_T66c_vs_T68.jpg (480, 1280, 3)
+draw/probe/yard_y61b_l_s602_a0_312-340_T66c_vs_T68.jpg (320, 1280, 3)
+draw/probe/yard_y61a_l_s601_a1_616-650_T66c_vs_T68.jpg (480, 1280, 3)
+draw/probe/yard_y61h_l_s608_a0_310-338_T66c_vs_T68.jpg (320, 1280, 3)
+saved draw/probe/sim_wood_fast_s300_T66c_vs_T68b.jpg 42 tiles
+saved draw/probe/sim_tile_fast_s301_T66c_vs_T68b.jpg 42 tiles
+saved draw/probe/sim_wood_fast_s300_T66c_vs_T68.jpg 42 tiles
+saved draw/probe/sim_tile_fast_s301_T66c_vs_T68.jpg 42 tiles
+== T68a
+dg {'win': 0} | rq {'dormant': 33, 'searched': 878, 'reacq': 16, 'frames_fwd': 54, 'frames_bwd': 11} refused {'bg': 2, 'static far': 1, 'static stopped > 3 s': 4, 'ban': 1} | events {} {} | dh {'calls': 0, 'ok': 0, 'parts': 0, 'flow': 0, 'both': 0, 'ws_calls': 0, 'ws_true': 0, 'upd': 0, 'border': 0}
+{"dir": "out/probe/T68a/yard61", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 71, "on": 20, "rwrong": 30}
+{"dir": "out/probe/T68a/sim", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 10, "on": 10, "rwrong": 0}
+{"dir": "out/probe/T68a/sim", "held": 148, "on": 146, "wrong": 2, "hitmov": 136, "frames_wrong": 2}
+{"dir": "out/probe/T68a/yard61", "held": 78, "on": 27, "wrong": 30, "hitmov": 27, "frames_wrong": 30}
+out/probe/T68a/hold_sim.jsonl:{"tag": "vs59seq_wood_fast_s300", "obj": 10000, "kind": "reacq", "fe": 13, "g": 16, "n": 3, "sc": 4.1, "sc2": null, "ar": 0.62, "rfrac": 0.03, "ncand": 1, "v2": "object", "static": false, "nbwd": 2, "nfwd": 6, "fwd_end": "backgrou
+out/probe/T68a/hold_sim.jsonl:{"tag": "vs59seq_wood_fast_s300", "obj": 10000, "kind": "reacq", "fe": 22, "g": 25, "n": 3, "sc": 7.7, "sc2": null, "ar": 0.74, "rfrac": 0.05, "ncand": 1, "v2": "unknown", "static": false, "nbwd": 0, "nfwd": 0, "fwd_end": "mismatc
+out/probe/T68a/hold_sim.jsonl:{"tag": "vs59seq_wood_fast_s300", "obj": 10000, "kind": "rq-none", "fe": 25, "why": "window outside", "end": "mismatch 13.5>12.0 (colour model unusable o0.42 b0.01)"}
+out/probe/T68a/hold_sim.jsonl:{"tag": "vs59seq_tile_fast_s301", "obj": 10005, "kind": "rq-none", "fe": 56, "why": "window outside", "end": "colour 20.1 (colour model unusable o0.13 b0.03)"}
+out/probe/T68a/hold_sim.jsonl:{"tag": "vs59seq_tile_fast_s301", "obj": 10018, "kind": "rq-none", "fe": 139, "why": "window outside", "end": "ambiguous 18.0/19.0 / colour area 0.17"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61a_l_s601", "obj": 10010, "kind": "reacq", "fe": 386, "g": 419, "n": 33, "sc": 12.3, "sc2": null, "ar": 1.88, "rfrac": 0.07, "ncand": 5, "v2": "unknown", "static": false, "nbwd": 0, "nfwd": 1, "fwd_end": "mismatch 12
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61a_l_s601", "obj": 10010, "kind": "rq-none", "fe": 420, "why": "no plausible candidate", "end": "mismatch 12.9>12.0 / colour area 0.33"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61a_l_s601", "obj": 10017, "kind": "rq-none", "fe": 633, "why": "no plausible candidate", "end": "background"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61a_l_s601", "obj": 10022, "kind": "rq-none", "fe": 787, "why": "no plausible candidate", "end": "ambiguous 15.2/15.5 (colour model unusable o0.53 b0.01)"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61a_l_s601", "obj": 10034, "kind": "rq-none", "fe": 1013, "why": "no candidate", "end": "mismatch 13.5>12.0 (colour model unusable o0.21 b0.04)"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61b_l_s602", "obj": 10007, "kind": "rq-none", "fe": 147, "why": "window outside", "end": "ambiguous 17.0/19.5 (colour model unusable o0.31 b0.08)"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61b_l_s602", "obj": 10037, "kind": "rq-none", "fe": 633, "why": "no candidate", "end": "mismatch 23.4>12.0 (colour model unusable o0.29 b0.09)"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61c_l_s603", "obj": 10000, "kind": "reacq", "fe": 151, "g": 153, "n": 2, "sc": 11.4, "sc2": null, "ar": 0.38, "rfrac": 0.02, "ncand": 1, "v2": "unknown", "static": true, "nbwd": 1, "nfwd": 4, "fwd_end": "background"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61c_l_s603", "obj": 10000, "kind": "reacq", "fe": 157, "g": 160, "n": 3, "sc": 12.0, "sc2": null, "ar": 0.4, "rfrac": 0.02, "ncand": 1, "v2": "unknown", "static": true, "nbwd": 0, "nfwd": 1, "fwd_end": "left view"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61c_l_s603", "obj": 10000, "kind": "reacq", "fe": 161, "g": 167, "n": 6, "sc": 9.5, "sc2": null, "ar": 0.5, "rfrac": 0.01, "ncand": 2, "v2": "unknown", "static": false, "nbwd": 2, "nfwd": 33, "fwd_end": "background"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61c_l_s603", "obj": 10000, "kind": "rq-none", "fe": 200, "why": "ambiguous 5.0/5.3", "end": "background"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10002, "kind": "rq-none", "fe": 78, "why": "no plausible candidate", "end": "left view"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10004, "kind": "reacq", "fe": 172, "g": 222, "n": 50, "sc": 6.8, "sc2": null, "ar": 2.25, "rfrac": 0.03, "ncand": 1, "v2": "unknown", "static": false, "nbwd": 1, "nfwd": 0, "fwd_end": "still"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10005, "kind": "rq-none", "fe": 211, "why": "no candidate", "end": "left view"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10012, "kind": "rq-none", "fe": 305, "why": "no candidate", "end": "ambiguous 13.2/13.4 / colour none"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10015, "kind": "reacq", "fe": 627, "g": 647, "n": 20, "sc": 11.6, "sc2": null, "ar": 0.9, "rfrac": 0.11, "ncand": 7, "v2": "unknown", "static": false, "nbwd": 3, "nfwd": 1, "fwd_end": "background"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10015, "kind": "reacq", "fe": 648, "g": 667, "n": 19, "sc": 10.9, "sc2": null, "ar": 1.21, "rfrac": 0.02, "ncand": 2, "v2": "unknown", "static": false, "nbwd": 1, "nfwd": 0, "fwd_end": "background"
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10015, "kind": "reacq", "fe": 667, "g": 668, "n": 1, "sc": 10.9, "sc2": null, "ar": 0.88, "rfrac": 0.05, "ncand": 1, "v2": "unknown", "static": true, "nbwd": 0, "nfwd": 0, "fwd_end": "background"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10015, "kind": "reacq", "fe": 668, "g": 669, "n": 1, "sc": 11.4, "sc2": null, "ar": 1.11, "rfrac": 0.01, "ncand": 1, "v2": "unknown", "static": true, "nbwd": 0, "nfwd": 0, "fwd_end": "background"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10015, "kind": "reacq", "fe": 669, "g": 674, "n": 5, "sc": 11.3, "sc2": null, "ar": 1.02, "rfrac": 0.03, "ncand": 2, "v2": "unknown", "static": false, "nbwd": 0, "nfwd": 0, "fwd_end": "background"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10015, "kind": "reacq", "fe": 674, "g": 696, "n": 22, "sc": 10.7, "sc2": null, "ar": 0.86, "rfrac": 0.05, "ncand": 1, "v2": "unknown", "static": false, "nbwd": 0, "nfwd": 0, "fwd_end": "still"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10017, "kind": "rq-none", "fe": 683, "why": "no candidate", "end": "background"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10025, "kind": "reacq", "fe": 895, "g": 928, "n": 33, "sc": 6.6, "sc2": 9.6, "ar": 0.48, "rfrac": 0.12, "ncand": 3, "v2": "unknown", "static": false, "nbwd": 0, "nfwd": 7, "fwd_end": "mismatch 24.7
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10025, "kind": "reacq", "fe": 935, "g": 936, "n": 1, "sc": 8.4, "sc2": 16.2, "ar": 1.13, "rfrac": 0.09, "ncand": 2, "v2": "object", "static": false, "nbwd": 0, "nfwd": 0, "fwd_end": "background"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10025, "kind": "reacq", "fe": 936, "g": 940, "n": 4, "sc": 8.5, "sc2": 16.1, "ar": 1.65, "rfrac": 0.02, "ncand": 2, "v2": "unknown", "static": false, "nbwd": 1, "nfwd": 1, "fwd_end": "light unknown
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10030, "kind": "rq-none", "fe": 1279, "why": "no candidate", "end": "ambiguous 11.6/12.0 / colour area 0.02"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10032, "kind": "rq-none", "fe": 1293, "why": "no candidate", "end": "left view"}
+out/probe/T68a/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10032, "kind": "rq-none", "fe": 1297, "why": "no candidate", "end": "left view"}
+== T68b
+dg {'win': 5, 'light2': 17, 'unknown': 1, 'satellite': 4} | rq {'dormant': 0, 'searched': 0, 'reacq': 0, 'frames_fwd': 0, 'frames_bwd': 0} refused {} | events {} {} | dh {'calls': 211, 'ok': 123, 'parts': 105, 'flow': 59, 'both': 101, 'ws_calls': 39, 'ws_true': 0, 'upd': 326, 'border': 6, 'colour': 8}
+{"dir": "out/probe/T68b/yard61", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 0, "on": 0, "rwrong": 0}
+{"dir": "out/probe/T68b/sim", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 0, "on": 0, "rwrong": 0}
+{"dir": "out/probe/T68b/sim", "held": 254, "on": 189, "wrong": 52, "hitmov": 176, "frames_wrong": 52}
+{"dir": "out/probe/T68b/yard61", "held": 12, "on": 6, "wrong": 0, "hitmov": 6, "frames_wrong": 0}
+== T68
+dg {'win': 11, 'light2': 17, 'unknown': 4, 'satellite': 4} | rq {'dormant': 59, 'searched': 1994, 'reacq': 16, 'frames_fwd': 41, 'frames_bwd': 7} refused {'static stopped > 3 s': 6, 'static far': 1, 'bg': 2, 'ban': 1} | events {} {} | dh {'calls': 222, 'ok': 126, 'parts': 106, 'flow': 66, 'both': 102, 'ws_calls': 58, 'ws_true': 0, 'upd': 329, 'border': 7, 'colour': 8}
+{"dir": "out/probe/T68/yard61", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 64, "on": 8, "rwrong": 29}
+{"dir": "out/probe/T68/sim", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 0, "on": 0, "rwrong": 0}
+{"dir": "out/probe/T68/sim", "held": 254, "on": 189, "wrong": 52, "hitmov": 176, "frames_wrong": 52}
+{"dir": "out/probe/T68/yard61", "held": 76, "on": 14, "wrong": 29, "hitmov": 14, "frames_wrong": 29}
+out/probe/T68/hold_sim.jsonl:{"tag": "vs59seq_tile_fast_s301", "obj": 10001, "kind": "rq-none", "fe": 31, "why": "window outside", "end": "mismatch 12.3>12.0 / dg light2 unknown"}
+out/probe/T68/hold_sim.jsonl:{"tag": "vs59seq_tile_fast_s301", "obj": 10006, "kind": "rq-none", "fe": 48, "why": "window outside", "end": "mismatch 14.3>12.0 / deform small"}
+out/probe/T68/hold_sim.jsonl:{"tag": "vs59seq_tile_fast_s301", "obj": 10009, "kind": "rq-none", "fe": 67, "why": "window outside", "end": "mismatch 17.8>12.0 / deform colour 0.28"}
+out/probe/T68/hold_sim.jsonl:{"tag": "vs59seq_tile_fast_s301", "obj": 10012, "kind": "rq-none", "fe": 105, "why": "window outside", "end": "mismatch 12.8>12.0 / dg light2 unknown"}
+out/probe/T68/hold_sim.jsonl:{"tag": "vs59seq_tile_fast_s301", "obj": 10018, "kind": "rq-none", "fe": 139, "why": "window outside", "end": "ambiguous 18.0/19.0 / deform no-support parts (0, 7) flow (1"}
+out/probe/T68/hold_sim.jsonl:{"tag": "vs59seq_tile_fast_s301", "obj": 10020, "kind": "rq-none", "fe": 142, "why": "no plausible candidate", "end": "mismatch 12.6>12.0 / dg light2 unknown"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61a_l_s601", "obj": 10010, "kind": "rq-none", "fe": 384, "why": "no candidate", "end": "left view"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61a_l_s601", "obj": 10010, "kind": "reacq", "fe": 386, "g": 419, "n": 33, "sc": 12.3, "sc2": null, "ar": 1.88, "rfrac": 0.07, "ncand": 5, "v2": "unknown", "static": false, "nbwd": 0, "nfwd": 1, "fwd_end": "mismatch 12.
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61a_l_s601", "obj": 10010, "kind": "rq-none", "fe": 420, "why": "no plausible candidate", "end": "mismatch 12.9>12.0 / colour area 0.33"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61a_l_s601", "obj": 10017, "kind": "rq-none", "fe": 633, "why": "no plausible candidate", "end": "mismatch 22.1>12.0 / deform no-support parts (0, 2) flow (0."}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61a_l_s601", "obj": 10022, "kind": "rq-none", "fe": 787, "why": "window outside", "end": "ambiguous 13.2/15.2 / deform no-support parts (0, 2) flow (0"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61a_l_s601", "obj": 10034, "kind": "rq-none", "fe": 1013, "why": "no candidate", "end": "mismatch 13.5>12.0 / deform colour-model-unusable"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61a_l_s601", "obj": 10038, "kind": "rq-none", "fe": 1063, "why": "no candidate", "end": "mismatch 17.6>12.0 / deform joined 702/76"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61a_l_s601", "obj": 10042, "kind": "rq-none", "fe": 1129, "why": "window outside", "end": "mismatch 27.6>12.0 / deform no-support parts (0, 6) flow (3."}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61b_l_s602", "obj": 10007, "kind": "rq-none", "fe": 148, "why": "window outside", "end": "background"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61b_l_s602", "obj": 10021, "kind": "rq-none", "fe": 336, "why": "window outside", "end": "mismatch 17.2>12.0 / deform joined 34/57"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61b_l_s602", "obj": 10024, "kind": "rq-none", "fe": 478, "why": "window outside", "end": "mismatch 26.3>12.0 / dg light2 unknown"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61b_l_s602", "obj": 10037, "kind": "rq-none", "fe": 633, "why": "no candidate", "end": "mismatch 23.4>12.0 / deform small"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61b_l_s602", "obj": 10043, "kind": "reacq", "fe": 738, "g": 741, "n": 3, "sc": 13.2, "sc2": null, "ar": 1.7, "rfrac": 0.01, "ncand": 1, "v2": "unknown", "static": true, "nbwd": 0, "nfwd": 0, "fwd_end": "mismatch 13.1>1
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61b_l_s602", "obj": 10043, "kind": "reacq", "fe": 741, "g": 742, "n": 1, "sc": 9.8, "sc2": null, "ar": 1.14, "rfrac": 0.02, "ncand": 1, "v2": "unknown", "static": true, "nbwd": 0, "nfwd": 0, "fwd_end": "mismatch 18.7>1
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61b_l_s602", "obj": 10043, "kind": "reacq", "fe": 742, "g": 750, "n": 8, "sc": 11.3, "sc2": null, "ar": 1.05, "rfrac": 0.0, "ncand": 1, "v2": "unknown", "static": false, "nbwd": 0, "nfwd": 0, "fwd_end": "background"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61b_l_s602", "obj": 10043, "kind": "reacq", "fe": 750, "g": 760, "n": 10, "sc": 10.7, "sc2": null, "ar": 1.58, "rfrac": 0.01, "ncand": 1, "v2": "unknown", "static": true, "nbwd": 0, "nfwd": 0, "fwd_end": "mismatch 19.7
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61b_l_s602", "obj": 10043, "kind": "rq-none", "fe": 760, "why": "no candidate", "end": "mismatch 19.7>12.0 / colour area 0.11"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61b_l_s602", "obj": 10053, "kind": "rq-none", "fe": 885, "why": "window outside", "end": "mismatch 24.6>12.0 / deform ambiguous colour [44, 236, 74]/3"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61b_l_s602", "obj": 10086, "kind": "rq-none", "fe": 1384, "why": "window outside", "end": "mismatch 25.6>12.0 / deform no-support parts (0, 3) flow (1."}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61b_l_s602", "obj": 10089, "kind": "rq-none", "fe": 1419, "why": "window outside", "end": "mismatch 17.2>12.0 / deform small"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61c_l_s603", "obj": 10000, "kind": "reacq", "fe": 151, "g": 153, "n": 2, "sc": 11.4, "sc2": null, "ar": 0.38, "rfrac": 0.02, "ncand": 1, "v2": "unknown", "static": true, "nbwd": 1, "nfwd": 4, "fwd_end": "background"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61c_l_s603", "obj": 10000, "kind": "reacq", "fe": 157, "g": 160, "n": 3, "sc": 12.0, "sc2": null, "ar": 0.4, "rfrac": 0.02, "ncand": 1, "v2": "unknown", "static": true, "nbwd": 0, "nfwd": 1, "fwd_end": "left view"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61c_l_s603", "obj": 10000, "kind": "reacq", "fe": 161, "g": 167, "n": 6, "sc": 9.5, "sc2": null, "ar": 0.5, "rfrac": 0.01, "ncand": 2, "v2": "unknown", "static": false, "nbwd": 2, "nfwd": 33, "fwd_end": "background"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61c_l_s603", "obj": 10000, "kind": "rq-none", "fe": 200, "why": "ambiguous 5.0/5.3", "end": "background"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61c_l_s603", "obj": 10001, "kind": "rq-none", "fe": 478, "why": "window outside", "end": "mismatch 33.5>12.0 / deform no-support parts (0, 6) flow (1."}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61c_l_s603", "obj": 10004, "kind": "rq-none", "fe": 1175, "why": "window outside", "end": "mismatch 20.7>12.0 / deform no-support parts (1, 5) flow (3."}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10001, "kind": "rq-none", "fe": 72, "why": "no candidate", "end": "left view"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10002, "kind": "rq-none", "fe": 78, "why": "no candidate", "end": "left view"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10004, "kind": "reacq", "fe": 172, "g": 222, "n": 50, "sc": 6.8, "sc2": null, "ar": 2.25, "rfrac": 0.03, "ncand": 1, "v2": "unknown", "static": false, "nbwd": 1, "nfwd": 0, "fwd_end": "still"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10005, "kind": "rq-none", "fe": 211, "why": "no candidate", "end": "left view"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10008, "kind": "rq-none", "fe": 238, "why": "window outside", "end": "mismatch 36.0>12.0 / deform no-support parts (0, 3) flow (2."}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10009, "kind": "rq-none", "fe": 295, "why": "window outside", "end": "mismatch 25.8>12.0 / deform no-support parts (0, 4) flow (0."}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10010, "kind": "rq-none", "fe": 296, "why": "window outside", "end": "mismatch 12.1>12.0 / deform small"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10012, "kind": "rq-none", "fe": 305, "why": "window outside", "end": "ambiguous 13.2/13.5 / deform no-support parts (0, 2) flow (0"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10013, "kind": "rq-none", "fe": 336, "why": "window outside", "end": "mismatch 31.9>12.0 / deform no-support parts (0, 3) flow (0."}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10014, "kind": "rq-none", "fe": 377, "why": "no candidate", "end": "background"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10014, "kind": "rq-none", "fe": 382, "why": "no candidate", "end": "background"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10015, "kind": "reacq", "fe": 627, "g": 647, "n": 20, "sc": 11.6, "sc2": null, "ar": 0.9, "rfrac": 0.11, "ncand": 7, "v2": "unknown", "static": false, "nbwd": 3, "nfwd": 1, "fwd_end": "background"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10015, "kind": "reacq", "fe": 648, "g": 667, "n": 19, "sc": 10.9, "sc2": null, "ar": 1.21, "rfrac": 0.02, "ncand": 2, "v2": "unknown", "static": false, "nbwd": 0, "nfwd": 0, "fwd_end": "background"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10015, "kind": "reacq", "fe": 667, "g": 668, "n": 1, "sc": 10.9, "sc2": null, "ar": 0.88, "rfrac": 0.05, "ncand": 1, "v2": "unknown", "static": true, "nbwd": 0, "nfwd": 0, "fwd_end": "background"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10015, "kind": "reacq", "fe": 668, "g": 669, "n": 1, "sc": 11.4, "sc2": null, "ar": 1.11, "rfrac": 0.01, "ncand": 1, "v2": "unknown", "static": true, "nbwd": 0, "nfwd": 0, "fwd_end": "background"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10015, "kind": "reacq", "fe": 669, "g": 674, "n": 5, "sc": 11.3, "sc2": null, "ar": 1.02, "rfrac": 0.03, "ncand": 2, "v2": "unknown", "static": false, "nbwd": 0, "nfwd": 0, "fwd_end": "background"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10015, "kind": "reacq", "fe": 674, "g": 696, "n": 22, "sc": 10.7, "sc2": null, "ar": 0.86, "rfrac": 0.05, "ncand": 1, "v2": "unknown", "static": false, "nbwd": 0, "nfwd": 0, "fwd_end": "still"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10017, "kind": "rq-none", "fe": 683, "why": "window outside", "end": "background"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10021, "kind": "rq-none", "fe": 821, "why": "window outside", "end": "mismatch 21.4>12.0 / deform no-support parts (0, 2) flow (0."}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10026, "kind": "rq-none", "fe": 903, "why": "window outside", "end": "mismatch 12.4>12.0 / deform empty"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10027, "kind": "rq-none", "fe": 936, "why": "window outside", "end": "mismatch 16.9>12.0 / deform small"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10029, "kind": "rq-none", "fe": 1161, "why": "window outside", "end": "ambiguous 10.9/11.2 / deform empty"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10031, "kind": "rq-none", "fe": 1284, "why": "window outside", "end": "mismatch 23.5>12.0 / dg light2 unknown"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10032, "kind": "rq-none", "fe": 1293, "why": "no candidate", "end": "left view"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10032, "kind": "rq-none", "fe": 1297, "why": "window outside", "end": "left view"}
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10033, "kind": "reacq", "fe": 1463, "g": 1464, "n": 1, "sc": 13.0, "sc2": null, "ar": 0.57, "rfrac": 0.04, "ncand": 2, "v2": "unknown", "static": false, "nbwd": 0, "nfwd": 1, "fwd_end": "background"
+out/probe/T68/hold_yard61.jsonl:{"tag": "y61h_l_s608", "obj": 10033, "kind": "rq-none", "fe": 1465, "why": "no candidate", "end": "background"}
+== T66c
+{"dir": "/Users/samsung-pc/MicroduckLab/nav_work/nav/t66/out/final_T66c/sim", "held": 138, "on": 136, "wrong": 2, "hitmov": 126, "frames_wrong": 2}
+{"dir": "/Users/samsung-pc/MicroduckLab/nav_work/nav/t66/out/final_T66c/yard61", "held": 7, "on": 7, "wrong": 0, "hitmov": 7, "frames_wrong": 0}

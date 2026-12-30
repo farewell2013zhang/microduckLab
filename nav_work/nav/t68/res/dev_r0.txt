@@ -1,0 +1,14 @@
+HP=SHO=1
+tw base 3/7/0/285/30 of 69 osh 0(0)+0 r0 3/7/0/310/30 of 69 osh 0(0)+0 held 61 on 61 wrong 0 heldfalse_scored 0
+simdev base 0/23/0/133/2 of 2 osh 0(0)+0 r0 0/38/0/213/2 of 2 osh 0(0)+0 held 155 on 155 wrong 0 heldfalse_scored 0
+dP base 0/4/0/314/22 of 28 osh 0(0)+0 r0 0/5/0/325/22 of 28 osh 0(0)+0 held 53 on 53 wrong 0 heldfalse_scored 0
+dY 'false_frames': 0 'spill_major': 0 'spill_minor': 0 'seg_found': 5 'visits_found': 5 'vm_hit': 44  held {"dir": "out/dev/r0/dY", "held": 8, "on": 8, "wrong": 0, "hitmov": 8, "frames_wrong": 0}
+s233 2280-2380 lines        5 false/spill 0
+hold 42.5 s over 18455 frames = 2.30 ms/frame (575 steps, template 3.1 s, colour 0.1 s)
+hold ends {'ambiguous': 14, 'left': 4, 'border': 20, 'anchor': 19, 'mismatch': 23, 'joined': 17, 'unstable': 50, 'static': 22, 'reanchor': 19, 'colour': 6, 'glued': 5, 'chunk': 4, 'background': 9, 'light': 1} held frames by end {'ambiguous': 19, 'left': 13, 'border': 19, 'anchor': 0, 'mismatch': 39, 'joined': 22, 'unstable': 0, 'static': 0, 'reanchor': 59, 'colour': 11, 'glued': 0, 'chunk': 96, 'background': 18, 'light': 3}
+steps ms/frame: move 0.26, light 0.31, bg(held) 0.22, anchor 0.79, bg(confirmed) 0.00 | T66 gain-light 0.52, satellite 0.01, virtual-static 0.04, light-anchor 0.48, shadow-on-confirmed 0.00
+bgstat {'held': {'calls': 309, 'rem': 9910, 'add': 5213, 'unkf': 66, 'untest': 70, 'lead': 1417, 'trail': 2947, 'shz': 2402}, 'conf': {'calls': 0, 'rem': 0, 'add': 0, 'unkf': 0, 'untest': 0, 'lead': 0, 'trail': 0, 'dropped': 0}}
+T67 steps ms/frame: deform step 0.00 (incl. flow 0.00), scale test 0.00, update 0.00
+dg {'win': 0} | rq {'dormant': 0, 'searched': 0, 'reacq': 0, 'frames_fwd': 0, 'frames_bwd': 0} refused {} | events {} {} | dh {'calls': 0, 'ok': 0, 'parts': 0, 'flow': 0, 'both': 0, 'ws_calls': 0, 'ws_true': 0, 'upd': 0, 'border': 0}
+T68 steps ms/frame: DG checks 0.000, RQ dormant search 0.00 (incl. candidate checks 0.00), whole RQ chain incl. re-acquired holds 0.00
+rqchk tw {"dir": "out/dev/r0/tw", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 0, "on": 0, "rwrong": 0} simdev {"dir": "out/dev/r0/simdev", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 0, "on": 0, "rwrong": 0} dP {"dir": "out/dev/r0/dP", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 0, "on": 0, "rwrong": 0} dY {"dir": "out/dev/r0/dY", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 0, "on": 0, "rwrong": 0}

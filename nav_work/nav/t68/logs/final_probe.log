@@ -1,0 +1,13 @@
+draw/final_probe/yard_y61c_bird_140_212_T66c_vs_T68a.jpg (800, 1280, 3)
+draw/final_probe/yard_y61c_bird_140_212_T66c_vs_T68.jpg (800, 1280, 3)
+draw/final_probe/yard_y61h_l_s608_a1_730-764_T66c_vs_T68.jpg (320, 1280, 3)
+draw/final_probe/yard_y61a_l_s601_a2_1096-1132_T66c_vs_T68.jpg (480, 1280, 3)
+draw/final_probe/yard_y61b_l_s602_a0_312-340_T66c_vs_T68.jpg (320, 1280, 3)
+draw/final_probe/yard_y61a_l_s601_a1_616-650_T66c_vs_T68.jpg (480, 1280, 3)
+draw/final_probe/yard_y61h_l_s608_a0_310-338_T66c_vs_T68.jpg (320, 1280, 3)
+saved draw/final_probe/sim_wood_fast_s300_T66c_vs_T68b.jpg 42 tiles
+saved draw/final_probe/sim_tile_fast_s301_T66c_vs_T68b.jpg 42 tiles
+saved draw/final_probe/sim_wood_fast_s300_T66c_vs_T68.jpg 42 tiles
+saved draw/final_probe/sim_tile_fast_s301_T66c_vs_T68.jpg 42 tiles
+drawrq68 T68a: 16 wrong re-acquisition frames drawn into /Users/samsung-pc/MicroduckLab/nav_work/nav/t68/draw/rqwrong_T68a
+drawrq68 T68: 24 wrong re-acquisition frames drawn into /Users/samsung-pc/MicroduckLab/nav_work/nav/t68/draw/rqwrong_T68

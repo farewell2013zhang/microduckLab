@@ -1,0 +1,13 @@
+HP=SHO=1,RQ=1,RQT=1.5,TXS=1,RQX=1,RQO=1,RQSAT=1,STS=1,CRV=1,RQV=1,CRS=2
+tw base 3/7/0/285/30 of 69 osh 0(0)+0 r2 3/7/0/318/31 of 69 osh 0(0)+0 held 74 on 74 wrong 0 heldfalse_scored 0
+simdev base 0/23/0/133/2 of 2 osh 0(0)+0 r2 0/41/0/213/2 of 2 osh 0(0)+0 held 159 on 159 wrong 0 heldfalse_scored 0
+dP base 0/4/0/314/22 of 28 osh 0(0)+0 r2 0/5/0/325/22 of 28 osh 0(0)+0 held 53 on 53 wrong 0 heldfalse_scored 0
+dY 'false_frames': 0 'spill_major': 0 'spill_minor': 0 'seg_found': 5 'visits_found': 5 'vm_hit': 44  held {"dir": "out/dev/r2/dY", "held": 8, "on": 8, "wrong": 0, "hitmov": 8, "frames_wrong": 0}
+s233 2280-2380 lines        5 false/spill 0
+hold 204.5 s over 18455 frames = 11.08 ms/frame (603 steps, template 3.3 s, colour 0.1 s)
+steps ms/frame: move 0.27, light 0.33, bg(held) 0.24, anchor 0.79, bg(confirmed) 0.00 | T66 gain-light 0.55, satellite 0.01, virtual-static 0.05, light-anchor 0.49, shadow-on-confirmed 0.00
+bgstat {'held': {'calls': 342, 'rem': 10628, 'add': 5611, 'unkf': 67, 'untest': 86, 'lead': 1449, 'trail': 3064, 'shz': 2402}, 'conf': {'calls': 0, 'rem': 0, 'add': 0, 'unkf': 0, 'untest': 0, 'lead': 0, 'trail': 0, 'dropped': 0}}
+T67 steps ms/frame: deform step 0.00 (incl. flow 0.00), scale test 0.00, update 0.00
+dg {'win': 0} | rq {'dormant': 39, 'searched': 706, 'reacq': 6, 'frames_fwd': 11, 'frames_bwd': 2} refused {'light': 1, 'bg': 3} | events {'reacq': 6, 'bwd': 2, 'fwd': 11} {'none no plausible': 26, 'none window outside': 3, 'fwd_end reanchor': 3, 'none best match': 2, 'none small': 1, 'fwd_end chunk': 1, 'none light2 not': 1, 'fwd_end border': 1, 'fwd_end mismatch': 1} | dh {'calls': 0, 'ok': 0, 'parts': 0, 'flow': 0, 'both': 0, 'ws_calls': 0, 'ws_true': 0, 'upd': 0, 'border': 0}
+T69 steps ms/frame: DG checks 0.000, RQ dormant search 8.47 (incl. candidate checks 0.27), whole RQ chain incl. re-acquired holds 8.52
+rqchk tw {"dir": "out/dev/r2/tw", "reacq": 4, "right": 4, "wrong": 0, "other": 0, "dropped": 0, "regions": 15, "on": 15, "rwrong": 0} simdev {"dir": "out/dev/r2/simdev", "reacq": 2, "right": 2, "wrong": 0, "other": 0, "dropped": 0, "regions": 4, "on": 4, "rwrong": 0} dP {"dir": "out/dev/r2/dP", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 0, "on": 0, "rwrong": 0} dY {"dir": "out/dev/r2/dY", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 0, "on": 0, "rwrong": 0}

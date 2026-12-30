@@ -1,0 +1,13 @@
+HP=SHO=1,RQ=1
+tw base 3/7/0/285/30 of 69 osh 0(0)+0 r1a 3/7/0/329/31 of 69 osh 0(0)+0 held 94 on 94 wrong 0 heldfalse_scored 0
+simdev base 0/23/0/133/2 of 2 osh 0(0)+0 r1a 0/38/0/213/2 of 2 osh 0(0)+0 held 155 on 155 wrong 0 heldfalse_scored 0
+dP base 0/4/0/314/22 of 28 osh 0(0)+0 r1a 0/5/1/328/23 of 28 osh 0(0)+0 held 85 on 85 wrong 0 heldfalse_scored 0
+dY 'false_frames': 0 'spill_major': 0 'spill_minor': 0 'seg_found': 5 'visits_found': 5 'vm_hit': 49  held {"dir": "out/dev/r1a/dY", "held": 18, "on": 18, "wrong": 0, "hitmov": 18, "frames_wrong": 0}
+s233 2280-2380 lines        5 false/spill 0
+hold 81.6 s over 18455 frames = 4.42 ms/frame (678 steps, template 3.7 s, colour 0.1 s)
+steps ms/frame: move 0.30, light 0.34, bg(held) 0.31, anchor 0.77, bg(confirmed) 0.00 | T66 gain-light 0.62, satellite 0.01, virtual-static 0.04, light-anchor 0.48, shadow-on-confirmed 0.00
+bgstat {'held': {'calls': 414, 'rem': 42684, 'add': 7206, 'unkf': 91, 'untest': 142, 'lead': 13747, 'trail': 18526, 'shz': 2600}, 'conf': {'calls': 0, 'rem': 0, 'add': 0, 'unkf': 0, 'untest': 0, 'lead': 0, 'trail': 0, 'dropped': 0}}
+T67 steps ms/frame: deform step 0.00 (incl. flow 0.00), scale test 0.00, update 0.00
+dg {'win': 0} | rq {'dormant': 49, 'searched': 1419, 'reacq': 17, 'frames_fwd': 42, 'frames_bwd': 20} refused {'bg': 8, 'light': 4} | events {'reacq': 17, 'bwd': 20, 'fwd': 42} {'none no candidate': 15, 'none window outside': 10, 'none no plausible': 6, 'fwd_end border': 4, 'fwd_end background': 4, 'fwd_end left': 3, 'fwd_end still': 1, 'fwd_end ambiguous': 1, 'none best not': 1, 'fwd_end light2': 1, 'fwd_end chunk': 1, 'fwd_end reanchor': 1} | dh {'calls': 0, 'ok': 0, 'parts': 0, 'flow': 0, 'both': 0, 'ws_calls': 0, 'ws_true': 0, 'upd': 0, 'border': 0}
+T68 steps ms/frame: DG checks 0.000, RQ dormant search 1.90 (incl. candidate checks 0.64), whole RQ chain incl. re-acquired holds 2.14
+rqchk tw {"dir": "out/dev/r1a/tw", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 33, "on": 33, "rwrong": 0} simdev {"dir": "out/dev/r1a/simdev", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 0, "on": 0, "rwrong": 0} dP {"dir": "out/dev/r1a/dP", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 32, "on": 32, "rwrong": 0} dY {"dir": "out/dev/r1a/dY", "reacq": 0, "right": 0, "wrong": 0, "other": 0, "dropped": 0, "regions": 13, "on": 13, "rwrong": 0}

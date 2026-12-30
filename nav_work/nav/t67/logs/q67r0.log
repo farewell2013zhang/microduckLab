@@ -1,0 +1,5 @@
+start r0 HP=SHO=1 Tue Dec 29 13:41:29 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    29Gi    27%    426k  299M    0%   /
+hold done Tue Dec 29 13:41:56 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    28Gi    27%    426k  298M    0%   /
+DONE Tue Dec 29 13:42:07 PST 2026
