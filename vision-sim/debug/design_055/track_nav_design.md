@@ -3515,3 +3515,38 @@ Next:
 - a lag-growth cover/reveal test against the boundary's own parallax;
 - a cheaper RQ window segmentation;
 - the bird 202-205 'static after stop'.
+
+## §120 T70 CRM / MRG / STP + false_all scoring on T69 (2026-12-29) - acceptance met; T70 is the adoption candidate
+Code: nav_work/nav/t70 (hold70.py from mk_hold70.py on t69/hold69_r1.py; t70lib.py; report res/t70.md).
+Base fix: t69/hold69.py (r2) is not the final_T69 code; its RQV=0 overwrote the T68 RQV=0.5 (RQ search radius). hold70 uses r1, and the
+identity was checked.
+
+Items:
+- CRM: many-lag (2/4/8) cover/reveal against the boundary's own static parallax. It replaces CRV.
+  * One inverse depth for the object zone and one for the ring, fitted jointly over the lags.
+  * Unexplained band px must grow with lag, or be unexplained at every lag.
+- MRG (one-object rule, motion part):
+  * moving tex69 regions touching for 3 frames are merged;
+  * static regions inside a moving mask are split off;
+  * static regions are never merged.
+- STP (user 2026-12-29):
+  * positive static evidence does not end a hold at once (the 3 s counter from the last positive motion runs);
+  * an immediate end needs a positive slip (static + region statistics vs the stored model cc > 1);
+  * evidence frames must be shown free of the object;
+  * speed comes from 8 track frames.
+  The bird bug: the bg66 'static after stop' used a one-step jitter speed, and its evidence frames showed the bird itself (it had
+  walked away radially from the spot where it stood).
+- false_all (scoring only):
+  * false frames over all chunk frames (the windowed false missed the held camo_wood frames);
+  * exclusive false2 / spill2 (user rule 2026-12-26) for T61e..T70.
+
+Final (pooled):
+| variant | false | false_all | false2 all | spill2 all | major rate | hits | bird 170-206 | wrong held |
+|---|---|---|---|---|---|---|---|---|
+| T69 | 5 | 52 | 14 | 563 | 6.4 % | 4765 | 18/22 | 53 |
+| T70 | 5 | 38 | 2 | 542 | 6.4 % | 4768 | 22/22 | 39 |
+s233 passes. MRG costs 2.9 ms/frame and CRM 0.1 ms/frame; T70 total 25.9 ms/frame.
+Open:
+- detector false frames outside the windows (twin s282 3520-3535, blue panel touching the ball);
+- MRG split frequency;
+- RQ candidate cost.

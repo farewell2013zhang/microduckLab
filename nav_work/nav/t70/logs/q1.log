@@ -1,0 +1,27 @@
+start Tue Dec 29 23:09:44 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    26Gi    29%    426k  276M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    26Gi    29%    426k  275M    0%   /
+r0 DIFFERS from t69 r1 (logs/r0_diff.txt)
+/dev/disk3s1s1   460Gi    10Gi    26Gi    29%    426k  273M    0%   /
+dev done Tue Dec 29 23:14:13 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    26Gi    29%    426k  270M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    25Gi    30%    426k  267M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    25Gi    30%    426k  263M    0%   /
+finals done Tue Dec 29 23:45:37 PST 2026
+| set | T61e false (windows) | T61e false_all | T61e extra | T62 false (windows) | T62 false_all | T62 extra | T63 false (windows) | T63 false_all | T63 extra | T65 false (windows) | T65 false_all | T65 extra | T66c false (windows) | T66c false_all | T66c extra | T69 false (windows) | T69 false_all | T69 extra | T70 false (windows) | T70 false_all | T70 extra | T70c false (windows) | T70c false_all | T70c extra | T70s false (windows) | T70s false_all | T70s extra |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| twin s282+s283 | 1 | 25 | 24 | 3 | 27 | 24 | 3 | 27 | 24 | 1 | 25 | 24 | 1 | 25 | 24 | 1 | 25 | 24 | 1 | 25 | 24 | 1 | 25 | 24 | 1 | 25 | 24 |
+| sim seq | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 2 | 2 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 |
+| sim held | 1 | 3 | 2 | 1 | 3 | 2 | 1 | 1 | 0 | 1 | 17 | 16 | 1 | 5 | 4 | 1 | 19 | 18 | 1 | 5 | 4 | 1 | 5 | 4 | 1 | 19 | 18 |
+| sim real (nodev) | 0 | 5 | 5 | 0 | 5 | 5 | 0 | 5 | 5 | 0 | 5 | 5 | 0 | 5 | 5 | 0 | 5 | 5 | 0 | 5 | 5 | 0 | 5 | 5 | 0 | 5 | 5 |
+| sim photo_old | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| sim photo_gen | 2 | 2 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 2 | 2 | 0 | 2 | 2 | 0 | 2 | 2 | 0 | 2 | 2 | 0 | 2 | 2 | 0 | 2 | 2 | 0 |
+| yard y61 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **pooled** | **5** | **36** | **31** | **6** | **37** | **31** | **6** | **35** | **29** | **6** | **51** | **45** | **5** | **38** | **33** | **5** | **52** | **47** | **5** | **38** | **33** | **5** | **38** | **33** | **5** | **52** | **47** |
+pictures done Tue Dec 29 23:46:58 PST 2026
+('draw/videos/yard_y61c_s603_bird_140_212_T69_vs_T70.mp4', 'h264,avc1,73', 'decode ok')
+video draw/videos/yard_y61c_s603_bird_140_212_T69_vs_T70.mp4 decode errors:        0 codec h264,avc1
+('draw/videos/sim_camo_wood_s304_0_60_T69_vs_T70.mp4', 'h264,avc1,61', 'decode ok')
+video draw/videos/sim_camo_wood_s304_0_60_T69_vs_T70.mp4 decode errors:        0 codec h264,avc1
+/dev/disk3s1s1   460Gi    10Gi    25Gi    30%    426k  263M    0%   /
+DONE Tue Dec 29 23:47:04 PST 2026

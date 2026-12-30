@@ -1,0 +1,11 @@
+saved draw/final_probe/sim_camo_wood_s304_0_30_T69_vs_T70.jpg 18 tiles
+draw/final_probe/yard_y61c_bird_140_212_T69_vs_T70.jpg (800, 1280, 3)
+saved draw/final_probe/sim_s321_boxes_50_70_T69_vs_T70.jpg 6 tiles
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t70/../t67/crops.py", line 40, in <module>
+    sh = np.vstack(rows); sc = min(1.0, 1400 / sh.shape[1]); sh = cv2.resize(sh, None, fx=sc, fy=sc, interpolation=cv2.INTER_AREA)
+         ^^^^^^^^^^^^^^^
+  File "/Users/samsung-pc/MicroduckLab/.venvs/vision-sim/lib/python3.11/site-packages/numpy/_core/shape_base.py", line 290, in vstack
+    return _nx.concatenate(arrs, 0, dtype=dtype, casting=casting)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: need at least one array to concatenate
