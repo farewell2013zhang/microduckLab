@@ -3573,3 +3573,19 @@ Open:
   for labels; turn it off or fix it next round. oos71 splits: 20 right, 2 mixed, 1 wrong (s320 69).
   The 10 splits in s282 3609-3623 are right but incomplete: the same-blue panel stays attached.
 - Report: nav_work/nav/t71/res/t71.md; table res/t71_main_table.md; drawings t71/draw/{fresh59,sim,oos,mrg}; videos t71/draw/videos/.
+
+## §122 T72 object-level own-motion verification of detector objects (2026-12-30) - recommended for adoption (T72)
+Work: nav_work/nav/t72 (res/t72.md, res/t72_main_table.md, HANDOFF.md). Baseline T71b.
+- oos72 (on the T71b oos71 output): outline edge-motion verification per detector region (colour proposes 12-px outline segments, motion keeps:
+  the whole segment profile matched to the static projection of frames g+-2/4/8/16, one inverse-depth offset per outline, ego residual shift of
+  the textured background subtracted as a second hypothesis); VE drops static-verified outlines unless the object moved within 3 s and has not
+  slipped (source lost / appearance cc > 1.5); a static-verified outline overrides cover/reveal cues (neighbouring movers); GB keeps an oos71
+  drop when the object moved within 3 s and has not slipped.
+- hold72: STA = user stop rule at the hold start (no static-anchor refusal within 3 s of measured motion unless slipped; STP counter decides),
+  VEB = a hold stops where oos72 dropped the object. MRG split kept (split off = more spill) but shown not boundary-following.
+- Untuned final vs T71b: false 4 -> 2 (false_all 26 -> 5), spill2 win/all 328/515 -> 302/453, major 287 -> 261 (6.23 -> 5.43 %), hits
+  +230 / -31, miss 2229 -> 2064, bird 22/22, 35.3 -> 46.0 ms/frame. Target s282 3520-3536 15 spill -> 0 and 17/17 hits; s283 4849-4856 spill
+  1 -> 0 (cylinder still missed by the detector); s320 5-9 spill 5 -> 3. Guard ablation: B kept 3 drops (2 truth, 1 touching, 0 false); B off
+  changes spill2_all by 1 frame.
+- Next: boundary-following region-outline step (smooth contour hypotheses, texture-statistics regions, testable-edge motion on both sides,
+  see-through ball vs shadow, looming) to replace the MRG split / tex snap; s283 detector anchor core chosen by own motion (NEW re-run).

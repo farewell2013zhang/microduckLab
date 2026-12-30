@@ -1,0 +1,46 @@
+vs59seq_walker_on_wood_s300 144 T71b final ids [(2, 355, 355), (100001, 1754, 1650)] truth 1802 events 1
+  zone 2 in 59 tot 59 nmov 0.746 nbg 0.0  truth px 43
+  zone 5 in 19 tot 29 nmov 0.069 nbg 0.862 removed truth px 8
+  zone 8 in 20 tot 22 nmov 1.0 nbg 0.0  truth px 8
+  zone 9 in 1343 tot 1349 nmov 0.068 nbg 0.878  truth px 1329
+  zone 10 in 55 tot 56 nmov 0.911 nbg 0.018  truth px 36
+  zone 11 in 227 tot 396 nmov 0.164 nbg 0.088  truth px 226
+  zone 12 in 18 tot 18 nmov 0.222 nbg 0.611  truth px 5
+vs59hld_camo_wood_s304 67 T71b final ids [(100000, 162, 155)] truth 824 events 2
+  zone 4 in 24 tot 33 nmov 0.606 nbg 0.091  truth px 17
+  zone 11 in 138 tot 212 nmov 0.075 nbg 0.014  truth px 138
+  zone 13 in 337 tot 522 nmov 0.033 nbg 0.935 removed truth px 337
+vs59rea_boxes_tile_cardboard_s310 163 T71b final ids [(100002, 1359, 1034)] truth 1688 events 2
+  zone 5 in 64 tot 70 nmov 0.0 nbg 1.0 removed truth px 0
+  zone 6 in 57 tot 57 nmov 0.0 nbg 1.0 removed truth px 0
+  zone 7 in 92 tot 92 nmov 0.0 nbg 1.0 removed truth px 0
+  zone 8 in 59 tot 59 nmov 0.0 nbg 1.0 removed truth px 0
+  zone 9 in 1322 tot 1552 nmov 0.005 nbg 0.99  truth px 1004
+  zone 10 in 380 tot 383 nmov 0.023 nbg 0.956 removed truth px 380
+  zone 11 in 51 tot 51 nmov 0.0 nbg 1.0 removed truth px 51
+  zone 39 in 37 tot 40 nmov 0.925 nbg 0.025  truth px 30
+  zone 50 in 47 tot 68 nmov 0.074 nbg 0.735 removed truth px 46
+vs59phg_s9106 115 T71b final ids [(100002, 213, 176)] truth 197 events 1
+  zone 2 in 291 tot 449 nmov 0.082 nbg 0.875 removed truth px 21
+  zone 3 in 125 tot 125 nmov 0.976 nbg 0.008  truth px 106
+  zone 4 in 88 tot 91 nmov 0.824 nbg 0.154  truth px 70
+vs59phg_s9100 40 T71b final ids [(100000, 4435, 2651)] truth 7993 events 1
+  zone 5 in 2116 tot 2122 nmov 0.037 nbg 0.825 removed truth px 2111
+  zone 6 in 61 tot 61 nmov 0.148 nbg 0.705  truth px 61
+  zone 7 in 897 tot 899 nmov 0.0 nbg 0.92 removed truth px 894
+  zone 8 in 185 tot 213 nmov 0.0 nbg 0.991 removed truth px 185
+  zone 9 in 52 tot 52 nmov 0.0 nbg 1.0 removed truth px 20
+  zone 10 in 3551 tot 3571 nmov 0.012 nbg 0.928  truth px 2407
+  zone 11 in 454 tot 496 nmov 0.081 nbg 0.02  truth px 23
+  zone 12 in 614 tot 614 nmov 0.0 nbg 1.0 removed truth px 614
+  zone 13 in 59 tot 69 nmov 0.0 nbg 1.0 removed truth px 35
+  zone 14 in 48 tot 51 nmov 0.0 nbg 0.941 removed truth px 36
+  zone 64 in 68 tot 95 nmov 0.158 nbg 0.0  truth px 68
+  zone 68 in 35 tot 35 nmov 0.0 nbg 1.0 removed truth px 0
+  zone 82 in 195 tot 269 nmov 0.0 nbg 1.0 removed truth px 189
+  zone 85 in 179 tot 203 nmov 0.015 nbg 0.842 removed truth px 2
+  zone 89 in 196 tot 239 nmov 0.448 nbg 0.054  truth px 0
+  zone 103 in 18 tot 18 nmov 0.0 nbg 1.0 removed truth px 2
+  zone 104 in 108 tot 108 nmov 0.0 nbg 1.0 removed truth px 108
+  zone 105 in 310 tot 310 nmov 0.0 nbg 1.0 removed truth px 310
+  zone 107 in 92 tot 92 nmov 0.315 nbg 0.0  truth px 92

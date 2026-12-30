@@ -1,0 +1,55 @@
+
+
+
+
+4838 body 0 kind regs area 635 truth 65 ok False strict False vw 123 dv [-4.63, 1.01, 2.15] contra False {'n': 136, 'nshared': 10, 'fcon': 0.014705882352941176, 'ncon': 2, 'why': 'contradicting px 0.01 (2) < 0.15'}
+4838 body 1 kind regs area 1335 truth 1325 ok False strict False vw 45 dv [-5.28, 1.28, 4.52] contra True {'n': 113, 'nshared': 21, 'fcon': 0.19469026548672566, 'ncon': 22, 'why': 'contradiction'}
+4839 body 0 kind regs area 1043 truth 90 ok False strict False vw 194 dv [-5.97, -1.15, 2.7] contra False {'n': 237, 'nshared': 17, 'fcon': 0.13924050632911392, 'ncon': 33, 'why': 'contradicting px 0.14 (33) < 0.15'}
+4839 body 1 kind regs area 2834 truth 2780 ok False strict False vw 142 dv [-7.81, 3.03, 5.2] contra True {'n': 364, 'nshared': 18, 'fcon': 0.3021978021978022, 'ncon': 110, 'why': 'contradiction'}
+4840 body 0 kind regs area 8001 truth 2783 ok True strict False vw 412 dv [-0.45, -4.48, 5.07] contra False {'n': 1213, 'nshared': 8, 'fcon': 0.07584501236603462, 'int': (182, 0.03, 0.27), 'ncon': 92, 'why': 'contradicting px 0.08 (92) < 0.15'}
+4841 body 0 kind regs area 4233 truth 7 ok True strict True vw 135 dv [4.94, -3.05, 3.12] contra False {'n': 687, 'nshared': 6, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4842 body 0 kind regs area 4261 truth 7 ok True strict True vw 171 dv [3.39, -2.17, 2.19] contra False {'n': 707, 'nshared': 7, 'fcon': 0.0014144271570014145, 'ncon': 1, 'why': 'contradicting px 0.00 (1) < 0.15'}
+4842 body 1 kind cand area 2385 truth 0 ok False strict False vw 221 dv [0.54, 0.48, -0.53] contra False {'n': 612, 'nshared': 26, 'fcon': 0.0016339869281045752, 'ncon': 1, 'why': 'contradicting px 0.00 (1) < 0.15'}
+4843 body 0 kind regs area 4208 truth 5 ok True strict False vw 115 dv [4.5, -2.15, 2.59] contra False {'n': 661, 'nshared': 6, 'fcon': 0.009077155824508321, 'ncon': 6, 'why': 'contradicting px 0.01 (6) < 0.15'}
+4843 body 1 kind cand area 1522 truth 0 ok False strict False vw 83 dv [1.3, -0.69, 0.37] contra False {'n': 230, 'nshared': 14, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4844 body 0 kind regs area 4210 truth 6 ok True strict False vw 160 dv [4.3, -2.48, 2.59] contra False {'n': 678, 'nshared': 7, 'fcon': 0.0014749262536873156, 'ncon': 1, 'why': 'contradicting px 0.00 (1) < 0.15'}
+4844 body 1 kind regs area 1458 truth 0 ok False strict False vw 85 dv [0.19, 0.38, -0.0] contra False {'n': 231, 'nshared': 15, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4845 body 0 kind regs area 1421 truth 0 ok False strict False vw 98 dv [1.03, 0.08, 0.56] contra False {'n': 228, 'nshared': 14, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4845 body 1 kind regs area 4230 truth 21 ok True strict True vw 167 dv [4.56, -2.82, 3.72] contra False {'n': 713, 'nshared': 6, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4846 body 0 kind regs area 4186 truth 1 ok True strict True vw 84 dv [2.74, -1.26, 1.87] contra False {'n': 684, 'nshared': 6, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4846 body 1 kind cand area 4902 truth 0 ok True strict False vw 287 dv [3.81, 0.91, -2.59] contra False {'n': 990, 'nshared': 21, 'fcon': 0.0, 'int': (131, 0.0, 1.0), 'why': 'see-through (static interior texture)'}
+4846 body 2 kind cand area 705 truth 0 ok False strict False vw 89 dv [-0.26, -0.15, 0.2] contra False {'n': 454, 'nshared': 15, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4847 body 0 kind regs area 4297 truth 3421 ok False strict False vw 326 dv [-1.38, 0.62, 1.83] contra True {'n': 540, 'nshared': 6, 'fcon': 0.22777777777777777, 'int': (173, 0.15, 0.63), 'ncon': 123, 'why': 'contradiction'}
+4847 body 1 kind regs area 1869 truth 0 ok False strict False vw 85 dv [0.0, 0.25, -0.3] contra False {'n': 636, 'nshared': 0, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4847 body 2 kind cand area 4929 truth 0 ok True strict False vw 299 dv [1.8, 0.57, -1.83] contra False {'n': 1020, 'nshared': 23, 'fcon': 0.0, 'int': (128, 0.0, 1.0), 'why': 'see-through (static interior texture)'}
+4847 body 3 kind cand area 552 truth 0 ok False strict False vw 29 dv [0.16, 0.19, 0.11] contra False {'n': 461, 'nshared': 17, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4848 body 0 kind regs area 3703 truth 3585 ok False strict False vw 248 dv [0.26, -0.09, 3.6] contra True {'n': 493, 'nshared': 0, 'fcon': 0.25963488843813387, 'int': (28, 0.29, 0.39), 'ncon': 128, 'why': 'contradiction'}
+4848 body 1 kind regs area 290 truth 0 ok False strict False vw 17 dv [0.02, -0.02, 0.01] contra False {'n': 307, 'nshared': 0, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4848 body 2 kind cand area 4943 truth 0 ok True strict True vw 293 dv [3.32, 1.27, -2.46] contra False {'n': 1021, 'nshared': 21, 'fcon': 0.0, 'int': (127, 0.0, 1.0), 'why': 'see-through (static interior texture)'}
+4848 body 3 kind cand area 693 truth 0 ok False strict False vw 87 dv [-0.25, 0.14, 0.95] contra False {'n': 453, 'nshared': 15, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4848 body 4 kind cand area 751 truth 0 ok False strict False vw 91 dv [0.1, -0.04, -0.2] contra False {'n': 416, 'nshared': 0, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4849 body 0 kind regs area 4587 truth 3777 ok False strict False vw 303 dv [-0.69, 0.3, 5.31] contra True {'n': 525, 'nshared': 18, 'fcon': 0.18666666666666668, 'int': (156, 0.19, 0.68), 'ncon': 98, 'why': 'contradiction'}
+4849 body 1 kind cand area 4949 truth 0 ok True strict False vw 285 dv [2.64, 1.07, -2.46] contra False {'n': 987, 'nshared': 22, 'fcon': 0.002026342451874367, 'int': (134, 0.01, 0.82), 'why': 'see-through (static interior texture)'}
+4849 body 2 kind cand area 702 truth 0 ok False strict False vw 106 dv [-0.34, -0.11, 0.5] contra False {'n': 457, 'nshared': 16, 'fcon': 0.002188183807439825, 'ncon': 1, 'why': 'contradicting px 0.00 (1) < 0.15'}
+4849 body 3 kind cand area 545 truth 0 ok False strict False vw 24 dv [0.84, 0.16, 0.44] contra False {'n': 447, 'nshared': 17, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4849 body 4 kind cand area 671 truth 8 ok True strict True vw 58 dv [2.6, 0.46, -1.76] contra False {'n': 432, 'nshared': 0, 'fcon': 0.04861111111111111, 'ncon': 21, 'why': 'contradicting px 0.05 (21) < 0.15'}
+4850 body 0 kind regs area 4278 truth 0 ok True strict True vw 202 dv [4.41, -2.1, 1.9] contra False {'n': 642, 'nshared': 6, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4850 body 1 kind cand area 4933 truth 0 ok True strict True vw 306 dv [3.24, 1.39, -3.04] contra False {'n': 954, 'nshared': 22, 'fcon': 0.0, 'int': (139, 0.0, 0.98), 'why': 'see-through (static interior texture)'}
+4850 body 2 kind cand area 1278 truth 0 ok True strict False vw 126 dv [-5.26, 8.14, -10.14] contra False {'n': 226, 'nshared': 14, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4850 body 3 kind cand area 656 truth 9 ok True strict True vw 65 dv [3.42, 0.21, -3.24] contra False {'n': 443, 'nshared': 0, 'fcon': 0.056433408577878104, 'ncon': 25, 'why': 'contradicting px 0.06 (25) < 0.15'}
+4851 body 0 kind regs area 11545 truth 4196 ok True strict True vw 568 dv [-2.74, -6.55, 8.21] contra True {'n': 1618, 'nshared': 32, 'fcon': 0.17985166872682323, 'int': (197, 0.15, 0.56), 'ncon': 291, 'why': 'contradiction'}
+4851 body 1 kind cand area 1685 truth 0 ok False strict False vw 254 dv [0.74, 0.26, -0.08] contra False {'n': 514, 'nshared': 25, 'fcon': 0.0, 'int': (28, 0.0, 1.0), 'why': 'see-through (static interior texture)'}
+4852 body 0 kind regs area 11865 truth 4328 ok True strict True vw 482 dv [-2.3, -7.32, 6.69] contra True {'n': 1549, 'nshared': 29, 'fcon': 0.16914138153647515, 'int': (189, 0.34, 0.49), 'ncon': 262, 'why': 'contradiction'}
+4852 body 1 kind cand area 896 truth 0 ok False strict False vw 117 dv [0.19, 2.77, -2.43] contra False {'n': 190, 'nshared': 17, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4852 body 2 kind cand area 1416 truth 0 ok False strict False vw 256 dv [1.48, 0.65, -0.74] contra False {'n': 432, 'nshared': 29, 'fcon': 0.0, 'int': (33, 0.0, 1.0), 'why': 'see-through (static interior texture)'}
+4853 body 0 kind regs area 12276 truth 4496 ok True strict True vw 495 dv [-3.36, -7.73, 8.27] contra True {'n': 1598, 'nshared': 31, 'fcon': 0.2327909887359199, 'int': (215, 0.24, 0.6), 'ncon': 372, 'why': 'contradiction'}
+4853 body 1 kind cand area 617 truth 15 ok True strict True vw 85 dv [3.64, -0.3, -4.0] contra False {'n': 446, 'nshared': 0, 'fcon': 0.008968609865470852, 'ncon': 4, 'why': 'contradicting px 0.01 (4) < 0.15'}
+4854 body 0 kind regs area 5031 truth 77 ok True strict True vw 320 dv [1.41, -7.56, 5.74] contra False {'n': 691, 'nshared': 73, 'fcon': 0.03328509406657019, 'int': (30, 0.1, 0.77), 'why': 'see-through (static interior texture)'}
+4854 body 1 kind regs area 3219 truth 44 ok True strict True vw 72 dv [-7.48, -1.77, -3.41] contra False {'n': 566, 'nshared': 121, 'fcon': 0.0176678445229682, 'ncon': 10, 'why': 'contradicting px 0.02 (10) < 0.15'}
+4854 body 2 kind cand area 604 truth 12 ok True strict False vw 79 dv [2.64, 0.3, -2.88] contra False {'n': 439, 'nshared': 5, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4855 body 0 kind regs area 13029 truth 4754 ok True strict True vw 525 dv [-0.96, -5.98, 9.39] contra False {'n': 1470, 'nshared': 62, 'fcon': 0.04081632653061224, 'int': (195, 0.12, 0.8), 'why': 'see-through (static interior texture)'}
+4855 body 1 kind regs area 3346 truth 82 ok True strict False vw 168 dv [-4.37, 12.97, -15.25] contra False {'n': 612, 'nshared': 19, 'fcon': 0.05228758169934641, 'int': (37, 0.0, 0.95), 'why': 'see-through (static interior texture)'}
+4855 body 2 kind regs area 75 truth 11 ok True strict False vw 28 dv [1.29, 5.82, 13.97] contra False {'n': 130, 'nshared': 0, 'fcon': 0.015384615384615385, 'ncon': 2, 'why': 'contradicting px 0.02 (2) < 0.15'}
+4855 body 3 kind cand area 585 truth 10 ok True strict False vw 83 dv [2.92, 0.06, -3.14] contra False {'n': 433, 'nshared': 0, 'fcon': 0.0, 'ncon': 0, 'why': 'contradicting px 0.00 (0) < 0.15'}
+4856 body 0 kind regs area 3643 truth 62 ok True strict True vw 213 dv [0.75, -12.83, 0.89] contra False {'n': 530, 'nshared': 29, 'fcon': 0.05660377358490566, 'ncon': 30, 'why': 'contradicting px 0.06 (30) < 0.15'}
+4856 body 1 kind regs area 3633 truth 68 ok False strict False vw 250 dv [-3.16, -5.29, -3.75] contra False {'n': 597, 'nshared': 11, 'fcon': 0.06197654941373534, 'int': (35, 0.0, 1.0), 'why': 'see-through (static interior texture)'}

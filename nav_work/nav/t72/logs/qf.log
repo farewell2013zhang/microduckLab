@@ -1,0 +1,35 @@
+start Wed Dec 30 10:57:39 PST 2026 extra=
+/dev/disk3s1s1   460Gi    10Gi    24Gi    31%    426k  249M    0%   /
+oos72 fresh59 2 tags 13746 frames {'regions': 681, 'ws': 9, 'wsb': 4, 'split': 10, 'split_px': 8934, 'gb_keep': 0, 've': 35} ev 25 s desc 6 s total 116 s
+oos72 sim 32 tags 5330 frames {'regions': 2199, 'ws': 2, 'wsb': 2, 'split': 3, 'split_px': 262, 'gb_keep': 2, 've': 7} ev 57 s desc 6 s total 128 s
+oos72 yard61 8 tags 11880 frames {'regions': 288, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 1 s desc 0 s total 5 s
+oos72 sim 32 tags 5344 frames {'regions': 5937, 'ws': 8, 'wsb': 43, 'split': 10, 'split_px': 1766, 'gb_keep': 1, 've': 32} ev 101 s desc 10 s total 236 s
+oos72 dP 1 tags 1377 frames {'regions': 548, 'ws': 0, 'wsb': 9, 'split': 0, 'split_px': 0, 'gb_keep': 9, 've': 1} ev 20 s desc 4 s total 62 s
+oos det72 done Wed Dec 30 11:04:33 PST 2026
+oos72 fresh59 2 tags 13746 frames {'regions': 681, 'ws': 9, 'wsb': 4, 'split': 10, 'split_px': 8934, 'gb_keep': 0, 've': 20} ev 25 s desc 6 s total 116 s
+oos72 sim 32 tags 5330 frames {'regions': 2199, 'ws': 2, 'wsb': 2, 'split': 3, 'split_px': 262, 'gb_keep': 0, 've': 7} ev 57 s desc 5 s total 129 s
+oos72 yard61 8 tags 11880 frames {'regions': 288, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 1 s desc 0 s total 5 s
+oos72 sim 32 tags 5344 frames {'regions': 5937, 'ws': 8, 'wsb': 43, 'split': 10, 'split_px': 1766, 'gb_keep': 0, 've': 11} ev 101 s desc 10 s total 237 s
+oos72 dP 1 tags 1377 frames {'regions': 548, 'ws': 0, 'wsb': 9, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 20 s desc 4 s total 62 s
+oos det72nb done Wed Dec 30 11:11:29 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    24Gi    31%    426k  248M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    21Gi    34%    426k  216M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    23Gi    32%    426k  242M    0%   /
+| set | T71b false (windows) | T71b false_all | T71b extra | T72nb false (windows) | T72nb false_all | T72nb extra | T72 false (windows) | T72 false_all | T72 extra |
+|---|---|---|---|---|---|---|---|---|---|
+| twin s282+s283 | 1 | 16 | 15 | 18 | 53 | 35 | 0 | 0 | 0 |
+| sim seq | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 |
+| sim held | 1 | 3 | 2 | 1 | 1 | 0 | 1 | 1 | 0 |
+| sim real (nodev) | 0 | 5 | 5 | 0 | 5 | 5 | 0 | 3 | 3 |
+| sim photo_old | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| sim photo_gen | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| yard y61 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **pooled** | **4** | **26** | **22** | **20** | **60** | **40** | **2** | **5** | **3** |
+fa done Wed Dec 30 11:41:50 PST 2026
+tables done Wed Dec 30 11:42:08 PST 2026
+('draw/videos/twin_s282_3490_3540_T71b_vs_T72.mp4', 'h264,avc1,51', 'decode ok')
+video draw/videos/twin_s282_3490_3540_T71b_vs_T72.mp4 decode errors:        0 codec h264,avc1,yuv420p
+('draw/videos/twin_s283_4830_4870_T71b_vs_T72.mp4', 'h264,avc1,41', 'decode ok')
+video draw/videos/twin_s283_4830_4870_T71b_vs_T72.mp4 decode errors:        0 codec h264,avc1,yuv420p
+/dev/disk3s1s1   460Gi    10Gi    23Gi    32%    426k  241M    0%   /
+DONE Wed Dec 30 11:42:14 PST 2026

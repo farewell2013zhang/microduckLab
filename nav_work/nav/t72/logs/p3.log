@@ -1,0 +1,9 @@
+oos72 sim 4 tags 682 frames {'regions': 501, 'ws': 2, 'wsb': 25, 'split': 0, 'split_px': 0, 'gb_keep': 2, 've': 6} ev 5 s desc 1 s total 17 s
+oos72 dP 1 tags 1377 frames {'regions': 548, 'ws': 0, 'wsb': 9, 'split': 0, 'split_px': 0, 'gb_keep': 9, 've': 17} ev 21 s desc 4 s total 64 s
+oos72 fresh59 2 tags 13746 frames {'regions': 681, 'ws': 9, 'wsb': 4, 'split': 10, 'split_px': 8934, 'gb_keep': 1, 've': 34} ev 25 s desc 6 s total 114 s
+hold69 sim 4 tags 682 frames, 111 held regions added, 33 s
+hold69 dP 1 tags 1377 frames, 57 held regions added, 33 s
+hold69 fresh59 2 tags 13746 frames, 179 held regions added, 92 s
+hold69 sim 4 tags 682 frames, 268 held regions added, 59 s
+hold69 fresh59 2 tags 13746 frames, 198 held regions added, 114 s
+hold69 dP 1 tags 1377 frames, 57 held regions added, 65 s

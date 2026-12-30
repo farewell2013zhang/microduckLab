@@ -1,0 +1,3 @@
+oos71 sim 2 tags 334 frames {'regions': 480, 'ws': 6, 'wsb': 19, 'split': 5, 'split_px': 824} 17 s
+repro frames 334 diff 0
+repro frames 334 diff 0

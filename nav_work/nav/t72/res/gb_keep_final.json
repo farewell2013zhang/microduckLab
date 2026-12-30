@@ -1,0 +1,42 @@
+{
+"total": {
+"touch": 1,
+"truth": 2
+},
+"by_set": {
+"sim/touch": 1,
+"sim/truth": 2
+},
+"rows": [
+{
+"st": "sim",
+"tag": "vs59rea_boxes_tile_cardboard_s320",
+"f": 17,
+"oi": 0,
+"a": 2684,
+"on": 0,
+"k": "touch",
+"last_mv": 5
+},
+{
+"st": "sim",
+"tag": "vs59pho_s9007",
+"f": 131,
+"oi": 2,
+"a": 196,
+"on": 196,
+"k": "truth",
+"last_mv": 123
+},
+{
+"st": "sim",
+"tag": "vs59phg_s9101",
+"f": 149,
+"oi": 1,
+"a": 80,
+"on": 80,
+"k": "truth",
+"last_mv": 146
+}
+]
+}
