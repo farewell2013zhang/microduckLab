@@ -3550,3 +3550,26 @@ Open:
 - detector false frames outside the windows (twin s282 3520-3535, blue panel touching the ball);
 - MRG split frequency;
 - RQ candidate cost.
+
+## §121 T71 oos71 static-region check on the detector output before the T70 hold (2026-12-30) - recommended for adoption (T71b)
+- New step oos71 (nav_work/nav/t71/oos71.py, lib71.py) between the detector (t61e C12_S3+S4) and the unchanged hold70. Every confirmed region gets a
+  per-pixel static test at lags 8 / 16 on both sides:
+  * tier A drops a region that is static on every side;
+  * tier B drops a region static on >= 1 side with no pixel different on both sides, plus CRM static and not moving;
+  * the split removes static tex69 sub-regions when a moving sub-region exists.
+- Dev r2 (WSBD=1): tier B is refused when a reliable side (>= 0.6 testable) shows > 2 % clear change. One-sided change is the mover's own
+  start / stop / looming: in r1, 30 of 31 twin-dev drops were the true mover. Two dev iterations were used.
+- Final T71b vs T70 (untuned):
+  * false2 2 = 2; old false 5 -> 4; false_all 38 -> 26;
+  * spill2 334 -> 328 (windows), 542 -> 515 (all frames); major 293 -> 287;
+  * hits twin+sim -5 (4613 -> 4608), yard =, bird 22/22, wrong held 39/0/0 =;
+  * +9.4 ms/frame (oos71 8.6).
+- Targets: s283 4850-4856 and s303 162-163 are fixed; s282 3529 / 3531 only; s320 5-9 is not fixed (CRM moving, clip start).
+- Residual (theory limit): a slow or stopped mover that covers itself looks static.
+  * 4 real mover frames were dropped on finals (s282 3608, s304 67, s9101 149, s9007 131) and 7 dP dev hits (s233 7649-7656, 2354).
+  * The hold did not carry them.
+  * Next: do not drop a region whose detector object moved within 3 s unless it has slipped.
+- MRG check (T70): 30 of 42 drawn MRG splits cut the mover's own uniform interior (wrong), 5 mixed, 7 right. Do not use the MRG split
+  for labels; turn it off or fix it next round. oos71 splits: 20 right, 2 mixed, 1 wrong (s320 69).
+  The 10 splits in s282 3609-3623 are right but incomplete: the same-blue panel stays attached.
+- Report: nav_work/nav/t71/res/t71.md; table res/t71_main_table.md; drawings t71/draw/{fresh59,sim,oos,mrg}; videos t71/draw/videos/.

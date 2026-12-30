@@ -1,0 +1,5 @@
+start r1 HP=SHO=1,RQ=1,RQT=1.5,TXS=1,RQX=1,RQO=1,RQSAT=1,STS=1,CRM=1,MRG=1,STP=1 Wed Dec 30 04:06:04 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    25Gi    30%    426k  259M    0%   /
+hold done Wed Dec 30 04:08:12 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    25Gi    30%    426k  258M    0%   /
+DONE Wed Dec 30 04:08:25 PST 2026

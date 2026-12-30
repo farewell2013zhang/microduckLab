@@ -1,0 +1,16 @@
+start Wed Dec 30 04:15:14 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    24Gi    31%    426k  256M    0%   /
+t70 dY dev r1 files restored:        4
+| set | T70 false (windows) | T70 false_all | T70 extra | T71 false (windows) | T71 false_all | T71 extra |
+|---|---|---|---|---|---|---|
+| twin s282+s283 | 1 | 25 | 24 | 1 | 15 | 14 |
+| sim seq | 1 | 1 | 0 | 1 | 1 | 0 |
+| sim held | 1 | 5 | 4 | 1 | 3 | 2 |
+| sim real (nodev) | 0 | 5 | 5 | 0 | 5 | 5 |
+| sim photo_old | 0 | 0 | 0 | 0 | 0 | 0 |
+| sim photo_gen | 2 | 2 | 0 | 1 | 1 | 0 |
+| yard y61 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **pooled** | **5** | **38** | **33** | **4** | **25** | **21** |
+oos71 dY 2 tags 2970 frames {'regions': 36, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0} 1 s
+oos71 sim 2 tags 334 frames {'regions': 300, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0} 14 s
+oos71 fresh59 2 tags 12965 frames {'regions': 603, 'ws': 1, 'wsb': 4, 'split': 0, 'split_px': 0} 37 s

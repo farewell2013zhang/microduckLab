@@ -1,0 +1,7 @@
+queue start Wed Dec 30 04:35:16 PST 2026 HP=SHO=1,RQ=1,RQT=1.5,TXS=1,RQX=1,RQO=1,RQSAT=1,STS=1,CRM=1,MRG=1,STP=1
+/dev/disk3s1s1   460Gi    10Gi    24Gi    31%    426k  249M    0%   /
+A hold done Wed Dec 30 04:46:12 PST 2026
+B scoring done Wed Dec 30 04:46:49 PST 2026
+s233 2280-2380 lines (T71b_C12_S3+S4):        6, false/spill: 0
+/dev/disk3s1s1   460Gi    10Gi    23Gi    31%    426k  246M    0%   /
+DONE Wed Dec 30 04:46:52 PST 2026

@@ -1,0 +1,38 @@
+start Wed Dec 30 04:26:28 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    24Gi    31%    426k  252M    0%   /
+FA T71 (b scorers) done Wed Dec 30 04:27:07 PST 2026
+oos71 dY 2 tags 2970 frames {'regions': 36, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0} 1 s
+oos71 sim 2 tags 334 frames {'regions': 300, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0} 14 s
+oos71 fresh59 2 tags 12965 frames {'regions': 603, 'ws': 1, 'wsb': 4, 'split': 0, 'split_px': 0} 36 s
+oos71 dP 2 tags 2186 frames {'regions': 654, 'ws': 3, 'wsb': 12, 'split': 0, 'split_px': 0} 61 s
+/dev/disk3s1s1   460Gi    10Gi    24Gi    31%    426k  251M    0%   /
+dev r2 done Wed Dec 30 04:31:02 PST 2026
+oos71 sim 32 tags 5330 frames {'regions': 2199, 'ws': 2, 'wsb': 2, 'split': 3, 'split_px': 262} 68 s
+oos71 yard61 8 tags 11880 frames {'regions': 288, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0} 4 s
+oos71 fresh59 2 tags 13746 frames {'regions': 681, 'ws': 9, 'wsb': 4, 'split': 10, 'split_px': 8934} 87 s
+oos71 sim 32 tags 5344 frames {'regions': 5937, 'ws': 8, 'wsb': 43, 'split': 10, 'split_px': 1766} 128 s
+oos71 dP 1 tags 1377 frames {'regions': 548, 'ws': 0, 'wsb': 9, 'split': 0, 'split_px': 0} 38 s
+oos r2 final done Wed Dec 30 04:35:16 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    24Gi    31%    426k  249M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    23Gi    31%    426k  246M    0%   /
+| set | T70 false (windows) | T70 false_all | T70 extra | T71 false (windows) | T71 false_all | T71 extra | T71b false (windows) | T71b false_all | T71b extra |
+|---|---|---|---|---|---|---|---|---|---|
+| twin s282+s283 | 1 | 25 | 24 | 1 | 15 | 14 | 1 | 16 | 15 |
+| sim seq | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 |
+| sim held | 1 | 5 | 4 | 1 | 3 | 2 | 1 | 3 | 2 |
+| sim real (nodev) | 0 | 5 | 5 | 0 | 5 | 5 | 0 | 5 | 5 |
+| sim photo_old | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| sim photo_gen | 2 | 2 | 0 | 1 | 1 | 0 | 1 | 1 | 0 |
+| yard y61 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **pooled** | **5** | **38** | **33** | **4** | **25** | **21** | **4** | **26** | **22** |
+final r2 + false_all done Wed Dec 30 04:47:31 PST 2026
+allf done Wed Dec 30 04:48:04 PST 2026
+risk done Wed Dec 30 04:48:06 PST 2026
+oos drawings 66
+drawings done Wed Dec 30 04:48:07 PST 2026
+('draw/videos/twin_s282_3490_3540_T70_vs_T71b.mp4', 'h264,avc1,51', 'decode ok')
+video draw/videos/twin_s282_3490_3540_T70_vs_T71b.mp4 decode errors:        0 codec h264,avc1,yuv420p
+('draw/videos/twin_s283_4830_4870_T70_vs_T71b.mp4', 'h264,avc1,41', 'decode ok')
+video draw/videos/twin_s283_4830_4870_T70_vs_T71b.mp4 decode errors:        0 codec h264,avc1,yuv420p
+/dev/disk3s1s1   460Gi    10Gi    23Gi    31%    426k  245M    0%   /
+DONE Wed Dec 30 04:48:11 PST 2026

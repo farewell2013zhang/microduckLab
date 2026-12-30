@@ -1,0 +1,26 @@
+{
+ "T70": {
+  "false": 5,
+  "false_all": 38,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 334,
+  "spill2_all": 542
+ },
+ "T71": {
+  "false": 4,
+  "false_all": 25,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 326,
+  "spill2_all": 504
+ },
+ "T71b": {
+  "false": 4,
+  "false_all": 26,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 328,
+  "spill2_all": 515
+ }
+}

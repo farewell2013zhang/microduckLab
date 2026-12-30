@@ -1,0 +1,66 @@
+fresh59 t59c_l_s282 3529 oos71 r2 wsb oi 0 a 7357 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+fresh59 t59c_l_s282 3531 oos71 r2 wsb oi 0 a 7763 rem None on_truth 0 rem_on_truth 0 crm ['static', 'unknown']
+fresh59 t59c_l_s282 3608 oos71 r2 wsb oi 3 a 11106 rem None on_truth 1283 rem_on_truth 1283 crm ['unknown', 'static']
+fresh59 t59c_l_s282 3609 oos71 r2 split oi 3 a 9884 rem 1783 on_truth 1418 rem_on_truth 0 crm None
+fresh59 t59c_l_s282 3615 oos71 r2 split oi 3 a 5588 rem 43 on_truth 2357 rem_on_truth 0 crm None
+fresh59 t59c_l_s282 3616 oos71 r2 split oi 3 a 6547 rem 239 on_truth 2532 rem_on_truth 0 crm None
+fresh59 t59c_l_s282 3617 oos71 r2 split oi 3 a 7316 rem 428 on_truth 2616 rem_on_truth 0 crm None
+fresh59 t59c_l_s282 3618 oos71 r2 split oi 3 a 7969 rem 578 on_truth 2747 rem_on_truth 0 crm None
+fresh59 t59c_l_s282 3619 oos71 r2 split oi 3 a 8641 rem 695 on_truth 2890 rem_on_truth 0 crm None
+fresh59 t59c_l_s282 3620 oos71 r2 split oi 3 a 9462 rem 967 on_truth 3029 rem_on_truth 0 crm None
+fresh59 t59c_l_s282 3621 oos71 r2 split oi 3 a 10462 rem 1151 on_truth 3201 rem_on_truth 0 crm None
+fresh59 t59c_l_s282 3622 oos71 r2 split oi 3 a 11467 rem 1414 on_truth 3412 rem_on_truth 0 crm None
+fresh59 t59c_l_s282 3623 oos71 r2 split oi 3 a 12327 rem 1636 on_truth 3644 rem_on_truth 0 crm None
+fresh59 t59d_l_s283 4850 oos71 r2 ws oi 0 a 4076 rem None on_truth 0 rem_on_truth 0 crm ['static', 'unknown']
+fresh59 t59d_l_s283 4851 oos71 r2 ws oi 0 a 3927 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+fresh59 t59d_l_s283 4852 oos71 r2 ws oi 0 a 4131 rem None on_truth 0 rem_on_truth 0 crm ['unknown', 'unknown']
+fresh59 t59d_l_s283 4853 oos71 r2 ws oi 0 a 4175 rem None on_truth 0 rem_on_truth 0 crm ['unknown', 'unknown']
+fresh59 t59d_l_s283 4854 oos71 r2 ws oi 0 a 4193 rem None on_truth 0 rem_on_truth 0 crm ['unknown', 'unknown']
+fresh59 t59d_l_s283 4855 oos71 r2 ws oi 0 a 4181 rem None on_truth 0 rem_on_truth 0 crm ['unknown', 'static']
+fresh59 t59d_l_s283 4856 oos71 r2 ws oi 0 a 4217 rem None on_truth 0 rem_on_truth 0 crm ['static', 'unknown']
+fresh59 t59d_l_s283 4857 oos71 r2 ws oi 0 a 4693 rem None on_truth 0 rem_on_truth 0 crm ['unknown', 'unknown']
+fresh59 t59d_l_s283 4858 oos71 r2 ws oi 0 a 4524 rem None on_truth 0 rem_on_truth 0 crm ['unknown', 'unknown']
+sim vs59seq_walker_on_wood_s300 112 oos71 r2 ws oi 10009 a 123 rem None on_truth 36 rem_on_truth 36 crm ['unknown', 'unknown']
+sim vs59hld_cylinder_tile_pulsing_s303 155 oos71 r2 ws oi 6 a 219 rem None on_truth 0 rem_on_truth 0 crm ['unknown', 'unknown']
+sim vs59hld_cylinder_tile_pulsing_s303 156 oos71 r2 ws oi 6 a 239 rem None on_truth 0 rem_on_truth 0 crm ['unknown', 'unknown']
+sim vs59hld_cylinder_tile_pulsing_s303 158 oos71 r2 wsb oi 6 a 269 rem None on_truth 0 rem_on_truth 0 crm ['unknown', 'static']
+sim vs59hld_cylinder_tile_pulsing_s303 161 oos71 r2 wsb oi 6 a 339 rem None on_truth 0 rem_on_truth 0 crm ['unknown', 'static']
+sim vs59hld_cylinder_tile_pulsing_s303 162 oos71 r2 wsb oi 6 a 364 rem None on_truth 0 rem_on_truth 0 crm ['unknown', 'static']
+sim vs59hld_cylinder_tile_pulsing_s303 163 oos71 r2 wsb oi 6 a 347 rem None on_truth 0 rem_on_truth 0 crm ['unknown', 'static']
+sim vs59hld_cylinder_tile_pulsing_s304 67 oos71 r2 ws oi 10009 a 120 rem None on_truth 93 rem_on_truth 93 crm ['unknown', 'unknown']
+sim vs59rea_boxes_tile_cardboard_s320 13 oos71 r2 wsb oi 0 a 2793 rem None on_truth 3 rem_on_truth 3 crm ['static', 'static']
+sim vs59rea_boxes_tile_cardboard_s320 69 oos71 r2 split oi 2 a 1428 rem 72 on_truth 1360 rem_on_truth 72 crm None
+sim vs59rea_kitchen_tile_exposure_s310 83 oos71 r2 split oi 1 a 1048 rem 214 on_truth 807 rem_on_truth 15 crm None
+sim vs59rea_kitchen_tile_exposure_s321 96 oos71 r2 split oi 2 a 1122 rem 183 on_truth 910 rem_on_truth 12 crm None
+sim vs59pho_s9007 131 oos71 r2 wsb oi 2 a 196 rem None on_truth 196 rem_on_truth 196 crm ['unknown', 'static']
+sim vs59phg_s9101 149 oos71 r2 ws oi 1 a 80 rem None on_truth 80 rem_on_truth 80 crm ['unknown', 'static']
+sim vs59hld_cylinder_tile_pulsing_s304 31 oos71 r2 wsb oi 1 a 110 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+sim vs59hld_cylinder_tile_pulsing_s304 37 oos71 r2 wsb oi 1 a 143 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+sim vs59hld_cylinder_tile_pulsing_s304 40 oos71 r2 wsb oi 2 a 155 rem None on_truth 0 rem_on_truth 0 crm ['static', 'unknown']
+sim vs59phg_s9100 28 oos71 r2 ws oi 10002 a 70 rem None on_truth 0 rem_on_truth 0 crm ['unknown', 'unknown']
+fresh59 t59d_l_s283 5054 oos71 r2 wsb oi 10001 a 73 rem None on_truth 2 rem_on_truth 2 crm ['unknown', 'static']
+sim vs59hld_cylinder_tile_pulsing_s304 29 oos71 r2 wsb oi 1 a 96 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+sim vs59hld_cylinder_tile_pulsing_s303 37 oos71 r2 wsb oi 2 a 142 rem None on_truth 0 rem_on_truth 0 crm ['static', 'unknown']
+sim vs59hld_cylinder_tile_pulsing_s303 40 oos71 r2 wsb oi 2 a 151 rem None on_truth 0 rem_on_truth 0 crm ['static', 'unknown']
+sim vs59rea_boxes_tile_cardboard_s320 165 oos71 r2 split oi 2 a 2057 rem 56 on_truth 1355 rem_on_truth 0 crm None
+sim vs59hld_cylinder_tile_pulsing_s303 33 oos71 r2 wsb oi 2 a 118 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+sim vs59rea_boxes_tile_cardboard_s320 72 oos71 r2 split oi 2 a 2200 rem 581 on_truth 1268 rem_on_truth 0 crm None
+sim vs59phg_s9106 86 oos71 r2 split oi 2 a 845 rem 25 on_truth 142 rem_on_truth 0 crm None
+sim vs59hld_cylinder_tile_pulsing_s303 31 oos71 r2 wsb oi 2 a 110 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+sim vs59hld_cylinder_tile_pulsing_s304 40 oos71 r2 wsb oi 1 a 155 rem None on_truth 0 rem_on_truth 0 crm ['static', 'unknown']
+sim vs59rea_boxes_tile_cardboard_s320 15 oos71 r2 ws oi 0 a 2713 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+sim vs59rea_boxes_tile_cardboard_s310 159 oos71 r2 split oi 3 a 2011 rem 172 on_truth 1385 rem_on_truth 0 crm None
+sim vs59hld_cylinder_tile_pulsing_s303 29 oos71 r2 wsb oi 2 a 95 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+sim vs59hld_cylinder_tile_pulsing_s304 37 oos71 r2 wsb oi 2 a 143 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+sim vs59hld_cylinder_tile_pulsing_s304 32 oos71 r2 wsb oi 2 a 113 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+sim vs59hld_cylinder_tile_pulsing_s304 35 oos71 r2 wsb oi 2 a 139 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+sim vs59hld_cylinder_tile_pulsing_s303 36 oos71 r2 wsb oi 2 a 138 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+sim vs59hld_cylinder_tile_pulsing_s304 32 oos71 r2 wsb oi 1 a 113 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+sim vs59hld_cylinder_tile_pulsing_s303 38 oos71 r2 wsb oi 2 a 143 rem None on_truth 0 rem_on_truth 0 crm ['static', 'unknown']
+sim vs59hld_cylinder_tile_pulsing_s303 30 oos71 r2 wsb oi 2 a 95 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+sim vs59hld_cylinder_tile_pulsing_s303 39 oos71 r2 wsb oi 2 a 142 rem None on_truth 0 rem_on_truth 0 crm ['static', 'unknown']
+sim vs59hld_cylinder_tile_pulsing_s304 30 oos71 r2 wsb oi 2 a 95 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']
+sim vs59rea_boxes_tile_cardboard_s320 165 oos71 r2 split oi 3 a 2057 rem 56 on_truth 1355 rem_on_truth 0 crm None
+sim vs59rea_boxes_tile_cardboard_s310 158 oos71 r2 split oi 2 a 1816 rem 192 on_truth 1376 rem_on_truth 0 crm None
+sim vs59phg_s9106 88 oos71 r2 split oi 2 a 553 rem 54 on_truth 189 rem_on_truth 0 crm None
+sim vs59hld_cylinder_tile_pulsing_s304 30 oos71 r2 wsb oi 1 a 95 rem None on_truth 0 rem_on_truth 0 crm ['static', 'static']

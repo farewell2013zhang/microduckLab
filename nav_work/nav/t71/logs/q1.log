@@ -1,0 +1,23 @@
+start Wed Dec 30 03:55:32 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    25Gi    30%    426k  258M    0%   /
+repro frames 36300 diff 0
+oos71 dY 2 tags 2970 frames {'regions': 36, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0} 1 s
+oos71 sim 2 tags 334 frames {'regions': 300, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0} 15 s
+oos71 fresh59 2 tags 12965 frames {'regions': 603, 'ws': 1, 'wsb': 30, 'split': 0, 'split_px': 0} 53 s
+oos71 dP 2 tags 2186 frames {'regions': 654, 'ws': 3, 'wsb': 16, 'split': 0, 'split_px': 0} 68 s
+/dev/disk3s1s1   460Gi    10Gi    25Gi    30%    426k  258M    0%   /
+oos71 sim 32 tags 5330 frames {'regions': 2199, 'ws': 2, 'wsb': 4, 'split': 3, 'split_px': 262} 69 s
+oos71 yard61 8 tags 11880 frames {'regions': 288, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0} 4 s
+oos71 fresh59 2 tags 13746 frames {'regions': 681, 'ws': 9, 'wsb': 13, 'split': 9, 'split_px': 7151} 91 s
+oos71 sim 32 tags 5344 frames {'regions': 5937, 'ws': 8, 'wsb': 52, 'split': 10, 'split_px': 1766} 127 s
+oos71 dP 1 tags 1377 frames {'regions': 548, 'ws': 0, 'wsb': 10, 'split': 0, 'split_px': 0} 42 s
+oos final done Wed Dec 30 04:12:46 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    24Gi    31%    426k  257M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    24Gi    31%    426k  252M    0%   /
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t71/falseall71.py", line 13, in <module>
+    d = json.load(open(f'{D}/sets/score61_yard61_FA_{v}.json')); fid = collections.defaultdict(set)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t71/res/sets/score61_yard61_FA_T71.json'
+falseall failed
+DONE Wed Dec 30 04:25:02 PST 2026
