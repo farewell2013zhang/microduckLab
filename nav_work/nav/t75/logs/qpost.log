@@ -1,0 +1,19 @@
+start Thu Dec 31 08:04:31 PST 2026
+sim vs59rea_bedroom_carpet_walker_s310 31 drawn
+fresh59 t59d_l_s283 27 drawn
+sim vs59phg_s9100 41 drawn
+sim vs59rea_boxes_tile_cardboard_s320 9 drawn
+sim vs59phg_s9106 4 drawn
+fresh59 t59c_l_s282 1 drawn
+drew 65
+drew 41
+drew 41
+vs59phg_s9100 41 {'natoms': 53, 'ncore': 30, 'nh': 35, 'nmix': 1, 'veto': {'cont': 0, 'stat': 31}} 74ms [(4, 1527, 1826), (6, 11, 262), (7, 14, 25), (25, 238, 257), (26, 81, 89), (27, 29, 6232), (34, 79, 79)]
+vs59rea_boxes_tile_cardboard_s310 163 {'natoms': 61, 'ncore': 26, 'nh': 45, 'nmix': 2, 'veto': {'cont': 10, 'stat': 8}} 73ms [(1, 229, 1114), (5, 105, 105), (6, 61, 73), (7, 26, 51)]
+vs59hld_camo_wood_s304 67 {'natoms': 34, 'ncore': 19, 'nh': 22, 'nmix': 0, 'veto': {'cont': 1, 'stat': 11}} 75ms [(1, 153, 170), (3, 50, 61)]
+draw done Thu Dec 31 08:04:38 PST 2026
+('draw/videos/bedroom_carpet_walker_s310_50_100_T72_vs_T75.mp4', 'h264,avc1,51', 'decode ok')
+video draw/videos/bedroom_carpet_walker_s310_50_100_T72_vs_T75.mp4 decode errors:        0 codec h264,avc1,yuv420p
+('draw/videos/twin_s283_4830_4870_T72_vs_T75.mp4', 'h264,avc1,41', 'decode ok')
+video draw/videos/twin_s283_4830_4870_T72_vs_T75.mp4 decode errors:        0 codec h264,avc1,yuv420p
+DONE Thu Dec 31 08:04:42 PST 2026

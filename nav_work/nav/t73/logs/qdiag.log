@@ -1,0 +1,3 @@
+hold69 sim 7 tags 1169 frames, 326 held regions added, 167 s
+rco73 sim 7 tags 1169 frames {"calls": 1218, "rem": 21, "rem_px": 7425, "add": 76, "add_px": 10501, "keepguard": 1, "nomover": 831, "t": 153.39926195144653, "changed": 89} 154 s
+rco73 sim 7 tags 1169 frames {"calls": 1218, "rem": 50, "rem_px": 14787, "add": 235, "add_px": 31325, "keepguard": 0, "nomover": 769, "t": 207.52861332893372, "changed": 252} 208 s

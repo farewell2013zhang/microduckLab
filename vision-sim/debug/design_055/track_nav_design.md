@@ -3589,3 +3589,75 @@ Work: nav_work/nav/t72 (res/t72.md, res/t72_main_table.md, HANDOFF.md). Baseline
   changes spill2_all by 1 frame.
 - Next: boundary-following region-outline step (smooth contour hypotheses, texture-statistics regions, testable-edge motion on both sides,
   see-through ball vs shadow, looming) to replace the MRG split / tex snap; s283 detector anchor core chosen by own motion (NEW re-run).
+
+## §123 T73 region-correspondence outline step rco73 after the T72 hold (2026-12-30) - NOT adopted, T72 stays baseline
+- Design (user rule 2026-12-30, region correspondence): tex69 region graph per object crop, interior/outer boundaries by colour-histogram
+  Hellinger, each region matched in frames g+-1,2,4 against the static projection and the object's track prior; mover laws (translation +
+  scale) per lag; region verdict S/M/U; remove inside S regions + see-through cells, add outside M regions on the law; unknown keeps status.
+  Applied to T72 with the MRG split off (T72ns). Dev r1 unchanged vs T72 (simdev spill 41 -> 36 = T72), no r2; final untuned.
+- Finals: false2 2/2 = T72; spill2 win 302 -> 311, all 453 -> 471 (23 new, 5 fixed spill frames); miss 2064 =; hits +0/-0; bird 22/22;
+  wrong held = ; 46.0 -> 95.3 ms/frame. 1562 adds vs 107 removes. Outline check (56 stratified): adds 29 right / 5 mixed / 2 wrong, removes
+  3 / 2 / 15; over all 1429: adds 1287/70/35, removes 10/7/57 (removals cut ball tops / cardboard grain).
+- Must-check: s9100 ball completed (shadow U, kept); s310 front box whole but back-box spill kept; s9106 floor band kept (worse than T72's
+  MRG cut); camo s304 face added, never removed as static; bedroom box: no output to edit at 68-84, truth area 1079-1436 px without trend
+  (moves sideways, no looming); T72 lost-hit frames unchanged.
+- Next: region correspondence inside the detector (propose mover regions for camouflaged / same-colour misses: s283 cylinder, bedroom box),
+  additions only, region graph computed once per frame for speed. Files nav_work/nav/t73 (res/t73.md).
+
+## §124 T74 region-correspondence additions: outline adds (rco74) + detector proposals (prop74) on T72 (2026-12-31) - NOT adopted, T72 stays baseline
+- Design: (1) rco74 = rco73 additions only; after the user correction, boundary classes come from multi-frame correspondence (interior =
+  same law on both sides at >= 2 lags, outer = different laws, else unknown; no colour class), and an add needs the region's OWN evidence
+  (object + 2 px band masked, on the mover law, off the static law at >= 2 lags; joint-correspondence groups tested as one window).
+  (2) prop74 = per frame one tex69 region graph of the half-res image; regions matched at lags +-2, +-4 after camera rotation; static law =
+  ego residual shift + ONE inverse depth per region over all lags (epipolar segment); joint constant-velocity mover law over all lags
+  (gradient-weighted cost, both sides); guards: image-border perimeter share, nearer-surface parallax along the epipolar direction;
+  adjacent agreeing regions grouped (translation + scale), linked into tracks >= 4 frames, new objects -> oos72 -> dedupe -> hold72.
+- Dev: r1 false explosion (tw 3 -> 123, dY 0 -> 299); r2 guards -> tw false 19 / spill 52 / hits 315 -> 368, dY false 28. Final untuned.
+- Finals: T74a = T72 on every scored column (adds 113/2/1 right/mixed/wrong of 116, small; +53 ms/frame). T74b: miss 2064 -> 1609,
+  hits +529/-74, recall photo_old 48 -> 76 %, photo_gen 43 -> 63 %, twin 45 -> 54 %; bedroom box s310 68-84 17/17 hit (T72 0), s283
+  cylinder 11/25 (T72 2); but false2 2 -> 183, spill2 302 -> 751, wrong held 38/0/0 -> 390/26/35, 355 ms/frame. T74 = T74b. bird 22/22.
+- Proposal check (T74b): twin on 244 / spill 43 / false 118; sim 3109 / 596 / 812; yard 0 / 1 / 132. False kinds: near large uniform
+  objects (parallax beyond range), striped texture at the top border, mover reflections on shiny floors, near-ground yard patches.
+- s9100 g41: 100 tex69 regions per crop, 12 inside the ball; edges by motion 31 int / 196 unk / 0 out -> over-segmentation makes most
+  regions untestable. Next: stricter proposals (reflection geometry, near-object depth, motion growing with lag), joint-correspondence
+  grouping before tests, much lower runtime. Files nav_work/nav/t74 (res/t74.md).
+
+## §125 T75 big single-frame region hypotheses -> joint correspondence -> strict proposals (prop75) on T72 (2026-12-31) - NOT adopted, T72 stays baseline
+- Pipeline: t61e C12_S3+S4 -> prop75 -> oos72 -> dedupe (a proposal touching a verified detector object, OVL 0.05, is dropped) -> hold72 (T72 flags). Code: nav_work/nav/t75 (reg75.py, prop75.py).
+- Regions (reg75): tex69 atoms, then big hypotheses. Window statistics at Gaussian sigma 4 half px (mean / std Lab and a structure tensor) give a stationarity map. Core atoms merge greedily within the surfaces' own spread (texture-noise baseline), with a stop when the merged statistics mix. A good-continuation veto keeps long, strong contours. Mixed atoms join the neighbour whose local own-pixel histogram explains them. Results: the s9100 stone ball is one big region (1527 of about 1900 truth half px); camo_wood s304 g67 is one face region; s310 cardboard boxes of the same material merge into one region (only motion can split them). Border ownership is computed as a diagnostic; T-junctions are not yet used as a cue.
+- Joint correspondence: atoms and whole hypotheses are columns of one matching pass (ego rotation warp, per-column depth, joint constant-velocity law). A hypothesis that moves as a whole is a candidate, and adjacent atoms or hypotheses with agreeing laws merge.
+- Strict checks per candidate (all must pass):
+  - reflection / own shadow: below an object or an accepted proposal, x-overlap, similar width, within 2.5 heights, horizontal velocity in sync;
+  - texture-noise baseline from same-texture atoms in a ring;
+  - border + periodic texture;
+  - crop matching at lags +-2/4/8: static with depth rho 0..16 (very near included) must not explain it; evidence at every testable |k| >= 4 lag;
+  - displacement relative to static grows with lag, opposite on the two sides, constant-velocity residual small;
+  - see-through test (high-passed log L);
+  - tracks of >= TMIN frames.
+- Dev: r1 = T72 except twin spill +10 (a held proposal snapped onto a dark doorway). The dedupe fix brought it back to T72. r2b (OVL 0.05, TMIN 3, ETAV 0.15) beat T72 on every dev set (twin hits 315 -> 318, sim dev spill 36 -> 34, false unchanged) and was used untuned on the finals.
+- Final, T72 -> T75 (T74b): false2 window 2 -> 19 (183), all 2 -> 48 (298); spill2 window 302 -> 400 (751); miss 2064 -> 1934 (1609); hits +164 / -40; major rate 5.43 -> 7.32 %; wrong held sim 38 -> 103; bird 22/22; 278 ms/frame (prop75 222).
+  - Per-frame recall: photo_old 48.1 -> 63.4 %, photo_gen 43.1 -> 48.7 %; twin and yard unchanged; sim held 95.8 -> 94.5 %, real 94.0 -> 93.4 %.
+- All 46 new false2 frames are in ONE clip, vs59seq_wood_circle_s300: the faint floor reflection of a FLOATING ball, further below it than the 2.5-height mirror window, and then held. Twin: only 3 proposal regions, all on truth. Yard: 0 proposal objects. The T74b false kinds (near large uniform static object, striped curtain at the image edge, cylinder_tile / plain / pulsing reflections, yard ground patches) are all rejected in the diagnosis windows.
+- Targets not reached: the bedroom blue box 68-84 (0/17: evidence at lag 2 is too weak and tracks are too short), the s283 cylinder (2/25: start/stop motion, one side static), and the T72 lost-hit frames (unchanged).
+- Next:
+  - mirror test without a height bound: anything directly below a mover with a similar width and in-sync horizontal motion is a reflection, whatever the distance;
+  - allow one-sided motion (start / stop) only with long-lag growth on that side;
+  - speed (prop75 222 ms/frame).
+
+## §126 T76 prop76 (reflection without height limit, own shadow, one-sided motion, STRIDE 2) + hold76 PRA=0 on T72 (2026-12-31) - recommended for adoption (parent decides)
+- T75 not adopted (parent): 43 frames of class (d) false (one held proposal drifting off the wood_circle ball's reflection onto plain floor) outweigh
+  +164 / -40 hits. T75 class split of new wrong frames: (a) own shadow 58, (b) own reflection 4, (c) spill 41, (d) false 43. All 40 lost hits = 'reanchor'.
+- T76 changes: prop76 = prop75 + mirror reflection test with no height limit, own-shadow test + atom stripping, lags 4/8/16 (verify -16..16),
+  one-sided motion with cover/reveal, static_lag only at |k| >= 8, full-frame stage every 2nd frame; hold76 PRA=0 (a proposal never re-anchors a
+  non-proposal hold), GRM=1 (size change counts as motion, user revert 2026-12-31).
+- Untuned final vs T72: false2 2 / 2 (=), spill2 306 / 457 (+4: 3 (a) own shadow, 1 (c) 56 px contact band), miss 2045 (-19 windowed, -46 all frames,
+  0 lost: PRA=0 removed every reanchor loss), mean IoU on hit frames equal or better per set (real .588 -> .601, photo_old .606 -> .614), bird 22/22,
+  wrong held 38/0/0 (=), re-acq 21/0 (=), 154.7 vs 46.0 ms/frame. New hits: pho s9000 f3-47, cardboard s310 f66.
+- Targets not fixed: bedroom s310 50-100 18/51 (column stage marks no moving column on most frames; accepted proposals at g52/74/76 never reach
+  TMIN 4 -> track_short; size change would not help, the box translates). s283 cylinder second entry f4837-4896 9/60 ('huge' > 8640 px at g4872-4888,
+  'border_periodic' 0.58-0.70 on the checker floor, 'nogrow' at g4856: approach = scale, size-change evidence in verify would address it).
+- Outline change vs centre shift (user rule 2026-12-31): prop76 accepts by crop matching, not centroids. The hold's moving() (T72 code) uses mask
+  centroid shifts: 61 of 2907 True decisions with an outline-changed pair flip with the matched-part shift (same 61 in T72), 0 scored wrong-held
+  frames downstream. Next round: moving() on regions matched in both frames (added / removed regions excluded).
+- Next: region-correspondence motion in moving(); scale growth in prop76 verify + relax 'huge' for growing tracks; bedroom column stage / TMIN in frames.
+- Files: nav_work/nav/t76/res/t76.md, res/t76_main_table.md, res/cls_T76.json, res/t76_step1.md, draw/{sim,targets,outline_change,videos}.

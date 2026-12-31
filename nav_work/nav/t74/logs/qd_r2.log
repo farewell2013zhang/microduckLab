@@ -1,0 +1,29 @@
+start Wed Dec 30 20:48:05 PST 2026 PP= RP=
+/dev/disk3s1s1   460Gi    10Gi    22Gi    32%    426k  234M    0%   /
+t72 ready Wed Dec 30 20:48:05 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    22Gi    32%    426k  234M    0%   /
+prop74 dY 2 tags 2970 frames {"frames": 2970, "regions": 153655, "moving": 2187, "props": 1874, "skip_ovl": 0, "tracks": 21, "track_frames": 94, "t": 925.4, "t_seg": 248.7, "t_match": 886.2} 929 s
+oos72 dY 2 tags 2970 frames {'regions': 130, 'ws': 12, 'wsb': 17, 'split': 3, 'split_px': 4845, 'gb_keep': 0, 've': 11} ev 5 s desc 1 s total 25 s
+dedupe74 dY 2 tags: proposal regions kept 54, dropped as duplicates 0
+prop74 sim 2 tags 334 frames {"frames": 334, "regions": 15482, "moving": 488, "props": 370, "skip_ovl": 0, "tracks": 15, "track_frames": 198, "t": 86.5, "t_seg": 16.3, "t_match": 82.4} 87 s
+oos72 sim 2 tags 334 frames {'regions': 498, 'ws': 1, 'wsb': 11, 'split': 1, 'split_px': 552, 'gb_keep': 0, 've': 10} ev 16 s desc 2 s total 41 s
+dedupe74 sim 2 tags: proposal regions kept 77, dropped as duplicates 99
+prop74 fresh59 2 tags 12965 frames {"frames": 12965, "regions": 331816, "moving": 6247, "props": 5035, "skip_ovl": 0, "tracks": 54, "track_frames": 278, "t": 2770.7, "t_seg": 470.3, "t_match": 2691.1} 2781 s
+oos72 fresh59 2 tags 12965 frames {'regions': 881, 'ws': 30, 'wsb': 37, 'split': 1, 'split_px': 167, 'gb_keep': 5, 've': 38} ev 25 s desc 5 s total 88 s
+dedupe74 fresh59 2 tags: proposal regions kept 134, dropped as duplicates 48
+prop74 dP 2 tags 2186 frames {"frames": 2186, "regions": 64515, "moving": 1188, "props": 1005, "skip_ovl": 0, "tracks": 18, "track_frames": 93, "t": 476.9, "t_seg": 93.1, "t_match": 461.4} 479 s
+oos72 dP 2 tags 2186 frames {'regions': 747, 'ws': 17, 'wsb': 30, 'split': 0, 'split_px': 0, 'gb_keep': 19, 've': 10} ev 27 s desc 6 s total 103 s
+dedupe74 dP 2 tags: proposal regions kept 20, dropped as duplicates 35
+prop done Wed Dec 30 21:49:36 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    22Gi    33%    426k  231M    0%   /
+rco74 dY 2 tags 2970 frames {"add_grp": 0, "add_out": 0, "rej_out_noown": 0, "rej_out_thin": 0, "rej_int_ownstatic": 0, "calls": 44, "rem": 0, "rem_px": 0, "add": 0, "add_px": 0, "keepguard": 0, "nomover": 42, "t": 4.171456336975098, "changed": 0} 4 s
+rco74 sim 2 tags 334 frames {"add_grp": 6, "add_out": 1, "rej_out_noown": 12, "rej_out_thin": 81, "rej_int_ownstatic": 0, "calls": 457, "rem": 0, "rem_px": 0, "add": 7, "add_px": 2149, "keepguard": 0, "nomover": 231, "t": 74.64543771743774, "changed": 7} 75 s
+rco74 fresh59 2 tags 12965 frames {"add_grp": 0, "add_out": 0, "rej_out_noown": 0, "rej_out_thin": 0, "rej_int_ownstatic": 0, "calls": 677, "rem": 0, "rem_px": 0, "add": 0, "add_px": 0, "keepguard": 0, "nomover": 667, "t": 111.1844494342804, "changed": 0} 112 s
+rco74 dP 2 tags 2186 frames {"add_grp": 0, "add_out": 0, "rej_out_noown": 0, "rej_out_thin": 0, "rej_int_ownstatic": 0, "calls": 729, "rem": 0, "rem_px": 0, "add": 0, "add_px": 0, "keepguard": 0, "nomover": 724, "t": 156.1632788181305, "changed": 0} 157 s
+rco74 dY 2 tags 2970 frames {"add_grp": 0, "add_out": 0, "rej_out_noown": 0, "rej_out_thin": 0, "rej_int_ownstatic": 0, "calls": 127, "rem": 0, "rem_px": 0, "add": 0, "add_px": 0, "keepguard": 0, "nomover": 125, "t": 20.253058910369873, "changed": 0} 20 s
+rco74 sim 2 tags 334 frames {"add_grp": 6, "add_out": 3, "rej_out_noown": 13, "rej_out_thin": 91, "rej_int_ownstatic": 0, "calls": 457, "rem": 0, "rem_px": 0, "add": 8, "add_px": 2419, "keepguard": 0, "nomover": 241, "t": 73.91097259521484, "changed": 8} 74 s
+rco74 fresh59 2 tags 12965 frames {"add_grp": 0, "add_out": 0, "rej_out_noown": 0, "rej_out_thin": 2, "rej_int_ownstatic": 0, "calls": 912, "rem": 0, "rem_px": 0, "add": 0, "add_px": 0, "keepguard": 0, "nomover": 889, "t": 148.4131212234497, "changed": 0} 149 s
+rco74 dP 2 tags 2186 frames {"add_grp": 0, "add_out": 0, "rej_out_noown": 0, "rej_out_thin": 0, "rej_int_ownstatic": 0, "calls": 780, "rem": 0, "rem_px": 0, "add": 0, "add_px": 0, "keepguard": 0, "nomover": 774, "t": 168.24337601661682, "changed": 0} 169 s
+rco done Wed Dec 30 21:59:24 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    22Gi    33%    426k  232M    0%   /
+DONE Wed Dec 30 21:59:50 PST 2026

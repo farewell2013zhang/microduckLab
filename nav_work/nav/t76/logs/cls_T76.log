@@ -1,0 +1,22 @@
+{
+ "frames": 4,
+ "frame_cls": {
+  "c": 1,
+  "a": 3
+ },
+ "blob_cls": {
+  "c": 1,
+  "a": 3
+ },
+ "blob_sub": {
+  "c:plain": 1,
+  "a:": 3
+ },
+ "per_tag": {
+  "vs59pho_s9000:c": 1,
+  "vs59rea_hall_wood_window_s310:a": 1,
+  "vs59rea_hall_wood_window_s321:a": 2
+ },
+ "lost": 0,
+ "lost_cause": {}
+}

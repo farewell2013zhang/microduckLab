@@ -1,0 +1,1 @@
+prop74 4186.4 s over 18455 frames = 226.8 ms/frame

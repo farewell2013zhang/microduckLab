@@ -1,0 +1,21 @@
+start Wed Dec 30 14:01:55 PST 2026 T73r1
+/dev/disk3s1s1   460Gi    10Gi    23Gi    32%    426k  236M    0%   /
+drawn 4
+drawn 3
+drawn 2
+sim vs59rea_boxes_tile_cardboard_s320 9 drawn
+sim vs59phg_s9106 5 drawn
+fresh59 t59d_l_s283 3 drawn
+fresh59 t59c_l_s282 6 drawn
+sim vs59phg_s9100 1 drawn
+sim vs59rea_boxes_tile_cardboard_s310 1 drawn
+sim vs59hld_camo_wood_s304 1 drawn
+sim vs59seq_walker_on_wood_s300 1 drawn
+sim vs59rea_bedroom_carpet_walker_s310 7 drawn
+draw done Wed Dec 30 14:01:57 PST 2026
+('draw/videos/s9100_20_60_T72_vs_T73.mp4', 'h264,avc1,41', 'decode ok')
+video draw/videos/s9100_20_60_T72_vs_T73.mp4 decode errors:        0 codec h264,avc1,yuv420p
+('draw/videos/bedroom_carpet_walker_s310_50_100_T72_vs_T73.mp4', 'h264,avc1,51', 'decode ok')
+video draw/videos/bedroom_carpet_walker_s310_50_100_T72_vs_T73.mp4 decode errors:        0 codec h264,avc1,yuv420p
+/dev/disk3s1s1   460Gi    10Gi    23Gi    32%    426k  236M    0%   /
+DONE Wed Dec 30 14:02:03 PST 2026

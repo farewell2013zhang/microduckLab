@@ -1,0 +1,8 @@
+{"tag": "t42v_l_s217", "rej": {"border_periodic": 32, "noisebase": 29, "reflection": 1, "nolaw": 1, "static_lag": 7, "nogrow": 5, "direction": 1, "untestable": 2, "one_nocrv": 1}}
+{"tag": "t42v_l_s233", "rej": {"static_lag": 98, "nogrow": 23, "direction": 6, "untestable": 1, "border_periodic": 55, "static_depth": 16, "small": 11, "nolaw": 7}}
+{"tag": "y60c_l_s603", "rej": {"static_lag": 27, "direction": 11, "nogrow": 37, "one_short": 1, "sway": 7, "untestable": 6, "one_nocrv": 3, "nolaw": 7, "border_periodic": 3, "huge": 2, "static_depth": 2}}
+{"tag": "y60f_l_s606", "rej": {"edgeclip": 1, "static_lag": 106, "border_periodic": 21, "nogrow": 106, "noisebase": 124, "direction": 36, "untestable": 6, "nolaw": 20, "huge": 3, "small": 3, "one_nocrv": 3, "border": 1, "ok": 1, "track_short": 1}}
+{"tag": "vs59rea_room_wood_ball_s310", "rej": {"edgeclip": 1, "one_nocrv": 2, "static_lag": 6, "ownshadow": 1, "border_periodic": 3, "nogrow": 2, "ok": 14, "seethru": 7, "noisebase": 1, "nolaw": 1, "track_short": 6}}
+{"tag": "vs59rea_boxes_tile_cardboard_s321", "rej": {"border_periodic": 3, "noisebase": 2, "static_lag": 5, "nogrow": 11, "ok": 10, "direction": 2, "nolaw": 1, "track_short": 1}}
+{"tag": "t59a_l_s280", "rej": {"static_lag": 166, "border_periodic": 202, "untestable": 32, "direction": 42, "nogrow": 68, "static_depth": 8, "huge": 13, "nolaw": 22, "small": 13, "sway": 3, "one_nocrv": 6, "one_short": 4, "noisebase": 37, "reflection": 1, "ok": 3, "track_short": 3}}
+{"tag": "t59b_l_s281", "rej": {"static_lag": 87, "nogrow": 53, "border_periodic": 150, "small": 14, "huge": 21, "nolaw": 5, "one_short": 3, "direction": 24, "untestable": 33, "one_nocrv": 4, "sway": 2, "noisebase": 46, "static_depth": 3, "ok": 1, "track_short": 1}}

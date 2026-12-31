@@ -1,0 +1,2 @@
+ALL {"n": 116, "add": {"right": 113, "mixed": 2, "wrong": 1}, "rem": {}}
+SAMPLE {"n": 30, "add": {"right": 27, "mixed": 2, "wrong": 1}, "rem": {}, "by_strat": {"sim_held": {"add": {"right": 8}, "rem": {}}, "sim_photo_gen": {"add": {"right": 4}, "rem": {}}, "sim_photo_old": {"add": {"right": 1}, "rem": {}}, "sim_real": {"add": {"right": 8}, "rem": {}}, "sim_seq": {"add": {"mixed": 2, "right": 3, "wrong": 1}, "rem": {}}, "twin": {"add": {"right": 3}, "rem": {}}}}

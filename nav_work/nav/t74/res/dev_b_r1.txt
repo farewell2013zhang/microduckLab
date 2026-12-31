@@ -1,0 +1,6 @@
+HP=
+tw base 3/7/0/285/30 of 69 osh 0(0)+0 b_r1 123/158/0/390/39 of 69 osh 0(0)+4 held 277 on 208 wrong 69 heldfalse_scored 17
+simdev base 0/23/0/133/2 of 2 osh 0(0)+0 b_r1 0/35/0/213/2 of 2 osh 0(0)+0 held 80 on 80 wrong 0 heldfalse_scored 0
+dP base 0/4/0/314/22 of 28 osh 0(0)+0 b_r1 20/31/0/338/22 of 28 osh 0(0)+7 held 141 on 116 wrong 15 heldfalse_scored 4
+dY 'false_frames': 299 'spill_major': 3 'spill_minor': 0 'seg_found': 6 'visits_found': 5 'vm_hit': 47  held {"dir": "out/dev/b_r1/dY", "held": 180, "on": 9, "wrong": 62, "hitmov": 9, "frames_wrong": 62}
+s233 2280-2380 lines        5 false/spill 0

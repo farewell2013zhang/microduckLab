@@ -1,0 +1,34 @@
+{
+ "T72": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 302,
+  "spill2_all": 453
+ },
+ "T74a": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 302,
+  "spill2_all": 453
+ },
+ "T74b": {
+  "false": 221,
+  "false_all": 351,
+  "false2": 183,
+  "false2_all": 298,
+  "spill2": 751,
+  "spill2_all": 1154
+ },
+ "T74": {
+  "false": 221,
+  "false_all": 351,
+  "false2": 183,
+  "false2_all": 298,
+  "spill2": 751,
+  "spill2_all": 1154
+ }
+}

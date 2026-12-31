@@ -1,0 +1,27 @@
+start Thu Dec 31 10:09:09 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    22Gi    33%    426k  232M    0%   /
+hold69 fresh59 2 tags 13746 frames, 161 held regions added, 110 s
+oos72 fresh59 2 tags 13746 frames {'regions': 681, 'ws': 9, 'wsb': 4, 'split': 10, 'split_px': 8934, 'gb_keep': 0, 've': 35} ev 27 s desc 7 s total 124 s
+dedupe75 fresh59 2 tags: proposal regions kept 0, dropped as duplicates 0
+hold69 fresh59 2 tags 13746 frames, 161 held regions added, 104 s
+oos72 sim 32 tags 5344 frames {'regions': 6028, 'ws': 8, 'wsb': 43, 'split': 10, 'split_px': 1766, 'gb_keep': 1, 've': 32} ev 108 s desc 11 s total 257 s
+dedupe75 sim 32 tags: proposal regions kept 31, dropped as duplicates 60
+hold69 sim 32 tags 5344 frames, 2358 held regions added, 688 s
+hold69 dP 1 tags 1377 frames, 39 held regions added, 65 s
+hold69 sim 32 tags 5330 frames, 923 held regions added, 315 s
+hold69 sim 32 tags 5344 frames, 2327 held regions added, 730 s
+hold69 yard61 8 tags 11880 frames, 69 held regions added, 56 s
+oos72 dP 1 tags 1377 frames {'regions': 548, 'ws': 0, 'wsb': 9, 'split': 0, 'split_px': 0, 'gb_keep': 9, 've': 1} ev 20 s desc 4 s total 63 s
+dedupe75 dP 1 tags: proposal regions kept 0, dropped as duplicates 0
+hold69 dP 1 tags 1377 frames, 39 held regions added, 62 s
+oos72 sim 32 tags 5330 frames {'regions': 2228, 'ws': 2, 'wsb': 2, 'split': 3, 'split_px': 262, 'gb_keep': 2, 've': 12} ev 56 s desc 5 s total 125 s
+dedupe75 sim 32 tags: proposal regions kept 15, dropped as duplicates 9
+hold69 sim 32 tags 5330 frames, 953 held regions added, 315 s
+oos72 yard61 8 tags 11880 frames {'regions': 288, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 1 s desc 0 s total 5 s
+dedupe75 yard61 8 tags: proposal regions kept 0, dropped as duplicates 0
+hold69 yard61 8 tags 11880 frames, 69 held regions added, 53 s
+holdlog lines diag T76     1345
+holdlog lines diag T72     1263
+holdlog lines final T76     1345 T72     1263
+/dev/disk3s1s1   460Gi    10Gi    22Gi    33%    426k  228M    0%   /
+DONE Thu Dec 31 10:39:53 PST 2026

@@ -1,0 +1,32 @@
+start Thu Dec 31 06:34:52 PST 2026 PP=OVL=0.05,TMIN=3,ETAV=0.15
+/dev/disk3s1s1   460Gi    10Gi    22Gi    33%    426k  233M    0%   /
+prop75 sim 32 tags 5330 frames {"frames": 5330, "cols": 239195, "hyps": 14864, "moving": 5164, "cands": 3907, "props": 691, "tracks": 65, "track_frames": 542, "t": 1291.8, "t_reg": 378.8, "t_match": 704.8, "t_ver": 82.0} 1294 s
+oos72 sim 32 tags 5330 frames {'regions': 2741, 'ws': 2, 'wsb': 2, 'split': 8, 'split_px': 454, 'gb_keep': 2, 've': 12} ev 68 s desc 8 s total 168 s
+dedupe75 sim 32 tags: proposal regions kept 188, dropped as duplicates 349
+prop75 fresh59 2 tags 13746 frames {"frames": 13746, "cols": 441715, "hyps": 28037, "moving": 7003, "cands": 5711, "props": 50, "tracks": 5, "track_frames": 28, "t": 2298.4, "t_reg": 863.4, "t_match": 1112.6, "t_ver": 87.2} 2300 s
+oos72 fresh59 2 tags 13746 frames {'regions': 709, 'ws': 9, 'wsb': 4, 'split': 11, 'split_px': 8962, 'gb_keep': 0, 've': 35} ev 28 s desc 7 s total 131 s
+dedupe75 fresh59 2 tags: proposal regions kept 3, dropped as duplicates 25
+prop75 sim 32 tags 5344 frames {"frames": 5344, "cols": 195153, "hyps": 9900, "moving": 5588, "cands": 4652, "props": 1421, "tracks": 132, "track_frames": 1082, "t": 1204.4, "t_reg": 373.8, "t_match": 621.1, "t_ver": 94.7} 1207 s
+oos72 sim 32 tags 5344 frames {'regions': 7019, 'ws': 8, 'wsb': 42, 'split': 20, 'split_px': 2589, 'gb_keep': 1, 've': 56} ev 129 s desc 15 s total 325 s
+dedupe75 sim 32 tags: proposal regions kept 232, dropped as duplicates 830
+prop75 dP 1 tags 1377 frames {"frames": 1377, "cols": 48986, "hyps": 3325, "moving": 761, "cands": 670, "props": 12, "tracks": 1, "track_frames": 4, "t": 205.9, "t_reg": 75.1, "t_match": 96.6, "t_ver": 10.7} 206 s
+oos72 dP 1 tags 1377 frames {'regions': 552, 'ws': 0, 'wsb': 9, 'split': 0, 'split_px': 0, 'gb_keep': 9, 've': 1} ev 23 s desc 4 s total 69 s
+dedupe75 dP 1 tags: proposal regions kept 0, dropped as duplicates 4
+prop75 yard61 8 tags 11880 frames {"frames": 11880, "cols": 633204, "hyps": 26406, "moving": 3452, "cands": 3169, "props": 12, "tracks": 0, "track_frames": 0, "t": 3372.5, "t_reg": 1144.9, "t_match": 1838.6, "t_ver": 84.8} 3374 s
+oos72 yard61 8 tags 11880 frames {'regions': 288, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 1 s desc 0 s total 5 s
+dedupe75 yard61 8 tags: proposal regions kept 0, dropped as duplicates 0
+T75 done Thu Dec 31 08:03:08 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    22Gi    32%    426k  235M    0%   /
+scoring done Thu Dec 31 08:04:30 PST 2026
+| set | T72 false (windows) | T72 false_all | T72 extra | T74b false (windows) | T74b false_all | T74b extra | T75 false (windows) | T75 false_all | T75 extra |
+|---|---|---|---|---|---|---|---|---|---|
+| twin s282+s283 | 0 | 0 | 0 | 40 | 116 | 76 | 0 | 0 | 0 |
+| sim seq | 1 | 1 | 0 | 33 | 42 | 9 | 18 | 47 | 29 |
+| sim held | 1 | 1 | 0 | 8 | 15 | 7 | 1 | 2 | 1 |
+| sim real (nodev) | 0 | 3 | 3 | 15 | 18 | 3 | 0 | 3 | 3 |
+| sim photo_old | 0 | 0 | 0 | 24 | 31 | 7 | 0 | 0 | 0 |
+| sim photo_gen | 0 | 0 | 0 | 18 | 40 | 22 | 0 | 0 | 0 |
+| yard y61 | 0 | 0 | 0 | 83 | 89 | 6 | 0 | 0 | 0 |
+| **pooled** | **2** | **5** | **3** | **221** | **351** | **130** | **19** | **52** | **33** |
+/dev/disk3s1s1   460Gi    10Gi    22Gi    33%    426k  232M    0%   /
+DONE Thu Dec 31 08:04:30 PST 2026

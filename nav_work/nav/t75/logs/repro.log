@@ -1,0 +1,5 @@
+oos72 sim 1 tags 167 frames {'regions': 83, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 13} ev 4 s desc 0 s total 7 s
+hold69 sim 1 tags 167 frames, 1 held regions added, 1 s
+hold69 sim 1 tags 167 frames, 1 held regions added, 1 s
+REPRO out/repro/det 1 chunks, frames differing: 0
+REPRO out/repro/hold 1 chunks, frames differing: 0

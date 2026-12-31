@@ -1,0 +1,1 @@
+T75 {'fresh59': {'on': 3, 'on_det': 3}, 'sim': {'on': 1500, 'on_held': 1114, 'on_det': 386, 'spill': 3, 'spill_held': 1, 'false': 112, 'false_held': 80, 'false:below_mover(refl/shadow)': 69, 'false_det': 32, 'spill_det': 2, 'false:other': 43}} drawn 21

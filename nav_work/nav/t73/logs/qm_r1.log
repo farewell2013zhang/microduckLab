@@ -1,0 +1,27 @@
+start Wed Dec 30 13:31:34 PST 2026 RP=
+/dev/disk3s1s1   460Gi    10Gi    23Gi    31%    426k  246M    0%   /
+rco73 dY 2 tags 2970 frames {"calls": 44, "rem": 0, "rem_px": 0, "add": 0, "add_px": 0, "keepguard": 0, "nomover": 42, "t": 4.127924203872681, "changed": 0} 4 s
+rco73 sim 2 tags 334 frames {"calls": 457, "rem": 10, "rem_px": 778, "add": 63, "add_px": 11251, "keepguard": 0, "nomover": 235, "t": 72.31313419342041, "changed": 73} 73 s
+rco73 fresh59 2 tags 12965 frames {"calls": 677, "rem": 0, "rem_px": 0, "add": 0, "add_px": 0, "keepguard": 0, "nomover": 668, "t": 108.52969694137573, "changed": 0} 109 s
+rco73 dP 2 tags 2186 frames {"calls": 729, "rem": 0, "rem_px": 0, "add": 0, "add_px": 0, "keepguard": 0, "nomover": 724, "t": 155.09040474891663, "changed": 0} 156 s
+dev done Wed Dec 30 13:36:33 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    23Gi    32%    426k  242M    0%   /
+rco73 fresh59 2 tags 13746 frames {"calls": 795, "rem": 15, "rem_px": 8994, "add": 48, "add_px": 6869, "keepguard": 0, "nomover": 632, "t": 203.6324906349182, "changed": 56} 204 s
+rco73 sim 32 tags 5330 frames {"calls": 3112, "rem": 19, "rem_px": 1654, "add": 297, "add_px": 28974, "keepguard": 0, "nomover": 1814, "t": 468.6936137676239, "changed": 311} 470 s
+rco73 yard61 8 tags 11880 frames {"calls": 357, "rem": 0, "rem_px": 0, "add": 2, "add_px": 37, "keepguard": 0, "nomover": 303, "t": 25.861154317855835, "changed": 2} 26 s
+rco73 sim 32 tags 5344 frames {"calls": 8206, "rem": 73, "rem_px": 21122, "add": 1215, "add_px": 96286, "keepguard": 0, "nomover": 4491, "t": 1018.4989447593689, "changed": 1251} 1022 s
+rco73 dP 1 tags 1377 frames {"calls": 586, "rem": 0, "rem_px": 0, "add": 0, "add_px": 0, "keepguard": 0, "nomover": 582, "t": 113.11476850509644, "changed": 0} 114 s
+final rco done Wed Dec 30 13:58:54 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    23Gi    32%    426k  241M    0%   /
+| set | T72 false (windows) | T72 false_all | T72 extra | T72ns false (windows) | T72ns false_all | T72ns extra | T73r1 false (windows) | T73r1 false_all | T73r1 extra |
+|---|---|---|---|---|---|---|---|---|---|
+| twin s282+s283 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| sim seq | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 |
+| sim held | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 |
+| sim real (nodev) | 0 | 3 | 3 | 0 | 3 | 3 | 0 | 3 | 3 |
+| sim photo_old | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| sim photo_gen | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| yard y61 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **pooled** | **2** | **5** | **3** | **2** | **5** | **3** | **2** | **5** | **3** |
+/dev/disk3s1s1   460Gi    10Gi    23Gi    32%    426k  236M    0%   /
+DONE Wed Dec 30 14:01:33 PST 2026

@@ -1,0 +1,18 @@
+start Thu Dec 31 05:57:55 PST 2026 PP=OVL=0.05,TMIN=3,ETAV=0.15
+/dev/disk3s1s1   460Gi    10Gi    23Gi    32%    426k  240M    0%   /
+prop75 dP 2 tags 2186 frames {"frames": 2186, "cols": 68976, "hyps": 4461, "moving": 1170, "cands": 1030, "props": 12, "tracks": 1, "track_frames": 4, "t": 325.5, "t_reg": 123.6, "t_match": 153.7, "t_ver": 13.7} 326 s
+oos72 dP 2 tags 2186 frames {'regions': 658, 'ws': 3, 'wsb': 12, 'split': 0, 'split_px': 0, 'gb_keep': 15, 've': 1} ev 26 s desc 6 s total 97 s
+dedupe75 dP 2 tags: proposal regions kept 0, dropped as duplicates 4
+prop75 dY 2 tags 2970 frames {"frames": 2970, "cols": 161207, "hyps": 7552, "moving": 1820, "cands": 1608, "props": 1, "tracks": 0, "track_frames": 0, "t": 871.7, "t_reg": 288.5, "t_match": 456.4, "t_ver": 45.4} 872 s
+oos72 dY 2 tags 2970 frames {'regions': 36, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 0 s desc 0 s total 1 s
+dedupe75 dY 2 tags: proposal regions kept 0, dropped as duplicates 0
+prop75 fresh59 2 tags 12965 frames {"frames": 12965, "cols": 354821, "hyps": 23005, "moving": 6068, "cands": 5145, "props": 34, "tracks": 3, "track_frames": 12, "t": 1671.5, "t_reg": 608.7, "t_match": 814.3, "t_ver": 62.8} 1673 s
+oos72 fresh59 2 tags 12965 frames {'regions': 615, 'ws': 1, 'wsb': 4, 'split': 0, 'split_px': 0, 'gb_keep': 5, 've': 5} ev 17 s desc 3 s total 57 s
+dedupe75 fresh59 2 tags: proposal regions kept 6, dropped as duplicates 5
+prop75 sim 2 tags 334 frames {"frames": 334, "cols": 16512, "hyps": 1030, "moving": 463, "cands": 366, "props": 120, "tracks": 12, "track_frames": 92, "t": 73.1, "t_reg": 18.8, "t_match": 40.4, "t_ver": 6.4} 73 s
+oos72 sim 2 tags 334 frames {'regions': 392, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 12 s desc 2 s total 30 s
+dedupe75 sim 2 tags: proposal regions kept 35, dropped as duplicates 57
+prop done Thu Dec 31 06:30:48 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    22Gi    32%    426k  234M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    22Gi    32%    426k  234M    0%   /
+DONE Thu Dec 31 06:31:00 PST 2026

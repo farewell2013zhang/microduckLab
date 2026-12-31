@@ -1,0 +1,18 @@
+start Thu Dec 31 05:24:30 PST 2026 PP=OVL=0.05
+/dev/disk3s1s1   460Gi    10Gi    22Gi    33%    426k  234M    0%   /
+prop75 dP 2 tags 2186 frames {"frames": 2186, "cols": 68976, "hyps": 4461, "moving": 1170, "cands": 1030, "props": 10, "tracks": 1, "track_frames": 4, "t": 314.7, "t_reg": 119.5, "t_match": 148.6, "t_ver": 13.3} 315 s
+oos72 dP 2 tags 2186 frames {'regions': 658, 'ws': 3, 'wsb': 12, 'split': 0, 'split_px': 0, 'gb_keep': 15, 've': 1} ev 27 s desc 6 s total 101 s
+dedupe75 dP 2 tags: proposal regions kept 0, dropped as duplicates 4
+prop75 dY 2 tags 2970 frames {"frames": 2970, "cols": 161207, "hyps": 7552, "moving": 1820, "cands": 1608, "props": 1, "tracks": 0, "track_frames": 0, "t": 886.1, "t_reg": 291.3, "t_match": 466.6, "t_ver": 45.9} 887 s
+oos72 dY 2 tags 2970 frames {'regions': 36, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 0 s desc 0 s total 1 s
+dedupe75 dY 2 tags: proposal regions kept 0, dropped as duplicates 0
+prop75 fresh59 2 tags 12965 frames {"frames": 12965, "cols": 354821, "hyps": 23005, "moving": 6068, "cands": 5145, "props": 33, "tracks": 1, "track_frames": 5, "t": 1688.9, "t_reg": 614.0, "t_match": 824.9, "t_ver": 63.3} 1690 s
+oos72 fresh59 2 tags 12965 frames {'regions': 608, 'ws': 1, 'wsb': 4, 'split': 0, 'split_px': 0, 'gb_keep': 5, 've': 4} ev 17 s desc 3 s total 56 s
+dedupe75 fresh59 2 tags: proposal regions kept 1, dropped as duplicates 4
+prop75 sim 2 tags 334 frames {"frames": 334, "cols": 16512, "hyps": 1030, "moving": 463, "cands": 366, "props": 113, "tracks": 9, "track_frames": 82, "t": 73.4, "t_reg": 19.0, "t_match": 40.5, "t_ver": 6.4} 74 s
+oos72 sim 2 tags 334 frames {'regions': 382, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 12 s desc 2 s total 30 s
+dedupe75 sim 2 tags: proposal regions kept 28, dropped as duplicates 54
+prop done Thu Dec 31 05:57:43 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    23Gi    32%    426k  241M    0%   /
+/dev/disk3s1s1   460Gi    10Gi    23Gi    32%    426k  240M    0%   /
+DONE Thu Dec 31 05:57:55 PST 2026

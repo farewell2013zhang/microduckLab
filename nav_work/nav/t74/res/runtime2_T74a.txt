@@ -1,0 +1,1 @@
+T74a hold 1187.6 rco74 2009.5 oos72 546.8 prop74 0 s over 37677 frames; total 99.36 ms/frame
