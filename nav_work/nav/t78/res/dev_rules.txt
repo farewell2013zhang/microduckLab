@@ -1,0 +1,12 @@
+T78 dev decision rules (pre-registered 2026-12-31 before any final result; parameters fixed a priori, no tuning loop):
+G1 dev gate (T78 full = prop78 COV=1 TN=3 + hold78 GLS=1 TSF=1 + post78 STC+PER) vs T76 dev (res/dev_b76.txt):
+   tw / simdev / dP: false <= b76 and major spill <= b76 + 2; dY: false <= b76 + 1; hits >= 0.99 x b76 on each set.
+G2 an item is recommended for adoption only if its ablation row on the finals shows (vs T78 full without it): false2 not higher,
+   spill2 not higher by more than 2 frames, and either fewer misses, lower spill2, or lower flicker (fl_rate) on twin or sim; ties -> not.
+G3 bird guard: y61c f161-206 per-frame IoU mean of T78 must not drop by more than 0.05 vs T76, hits 22/22 kept; a clear drop blocks the item.
+Finals run regardless of G1 (all rows are reported); G1 failure is reported as a flag against adoption.
+
+Dev result (2026-12-31 20:55): first T78 post (f78) failed G1 on tw (major spill 7 -> 10: PER kept regions the hold had dropped,
+s281 f146/147/8340). Fix on dev only (general rule, before any final post ran): a region the hold dropped persists only with positive
+evidence that it moves on the mover law (law distinguishable from static and its colours match the law better than the static position).
+Re-run g78 (res/dev_g78.txt): tw 3/7/0/315 = b76, simdev 0/34/1/213 (b76 0/36/0/213), dP 4/15/1/333 (b76 4/18/0/333), dY 0/0/0 hits 44 = -> G1 PASS.

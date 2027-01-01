@@ -1,0 +1,2 @@
+score61_yard61_T76_C12_S3+S4.json bird 22 of 22 missed [] vm_hit 155
+score61_yard61_T77_C12_S3+S4.json bird 0 of 22 missed [170, 171, 172, 173, 174, 175, 176, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 202, 203, 204, 205] vm_hit 124

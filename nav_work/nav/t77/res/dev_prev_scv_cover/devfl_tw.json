@@ -1,0 +1,160 @@
+{
+"name": "devfl",
+"dirs": [
+"out/dev/b76/tw",
+"out/dev/h77/tw",
+"out/dev/h77n3/tw",
+"out/dev/q0/tw",
+"out/dev/q1/tw"
+],
+"per_tag": {
+"t59a_l_s280": [
+{
+"pairs": 432,
+"flick": 2,
+"sd": 341.0,
+"fl_rate": 0.0046,
+"sd_out": 0.8
+},
+{
+"pairs": 455,
+"flick": 23,
+"sd": 4327.0,
+"fl_rate": 0.0505,
+"sd_out": 9.5
+},
+{
+"pairs": 434,
+"flick": 4,
+"sd": 1869.0,
+"fl_rate": 0.0092,
+"sd_out": 4.3
+},
+{
+"pairs": 455,
+"flick": 23,
+"sd": 4328.0,
+"fl_rate": 0.0505,
+"sd_out": 9.5
+},
+{
+"pairs": 455,
+"flick": 23,
+"sd": 4319.0,
+"fl_rate": 0.0505,
+"sd_out": 9.5
+}
+],
+"t59b_l_s281": [
+{
+"pairs": 215,
+"flick": 27,
+"sd": 3375.0,
+"fl_rate": 0.1256,
+"sd_out": 15.7
+},
+{
+"pairs": 215,
+"flick": 27,
+"sd": 3375.0,
+"fl_rate": 0.1256,
+"sd_out": 15.7
+},
+{
+"pairs": 215,
+"flick": 27,
+"sd": 3375.0,
+"fl_rate": 0.1256,
+"sd_out": 15.7
+},
+{
+"pairs": 215,
+"flick": 27,
+"sd": 3375.0,
+"fl_rate": 0.1256,
+"sd_out": 15.7
+},
+{
+"pairs": 215,
+"flick": 24,
+"sd": 2999.0,
+"fl_rate": 0.1116,
+"sd_out": 13.9
+}
+]
+},
+"tot": [
+{
+"pairs": 647,
+"flick": 29,
+"sd": 3716.0,
+"fl_rate": 0.0448,
+"sd_out": 5.7
+},
+{
+"pairs": 670,
+"flick": 50,
+"sd": 7702.0,
+"fl_rate": 0.0746,
+"sd_out": 11.5
+},
+{
+"pairs": 649,
+"flick": 31,
+"sd": 5244.0,
+"fl_rate": 0.0478,
+"sd_out": 8.1
+},
+{
+"pairs": 670,
+"flick": 50,
+"sd": 7703.0,
+"fl_rate": 0.0746,
+"sd_out": 11.5
+},
+{
+"pairs": 670,
+"flick": 47,
+"sd": 7318.0,
+"fl_rate": 0.0701,
+"sd_out": 10.9
+}
+],
+"audit": [
+{
+"rem_on": 0,
+"rem_off": 0,
+"add_on": 0,
+"add_off": 0,
+"frames": 0
+},
+{
+"rem_on": 9,
+"rem_off": 0,
+"add_on": 78681,
+"add_off": 5739,
+"frames": 41
+},
+{
+"rem_on": 0,
+"rem_off": 0,
+"add_on": 0,
+"add_off": 764,
+"frames": 1
+},
+{
+"rem_on": 9,
+"rem_off": 0,
+"add_on": 78828,
+"add_off": 5739,
+"frames": 41
+},
+{
+"rem_on": 3405,
+"rem_off": 516,
+"add_on": 78789,
+"add_off": 5739,
+"frames": 101
+}
+]
+}

@@ -1,0 +1,73 @@
+{
+"name": "fin_T78n1",
+"dirs": [
+"/Users/samsung-pc/MicroduckLab/nav_work/nav/t76/out/final_T76/fresh59",
+"out/final/T78n1/fresh59"
+],
+"per_tag": {
+"t59c_l_s282": [
+{
+"pairs": 529,
+"flick": 91,
+"sd": 51883.0,
+"fl_rate": 0.172,
+"sd_out": 98.1
+},
+{
+"pairs": 529,
+"flick": 92,
+"sd": 52033.0,
+"fl_rate": 0.1739,
+"sd_out": 98.4
+}
+],
+"t59d_l_s283": [
+{
+"pairs": 174,
+"flick": 17,
+"sd": 9866.0,
+"fl_rate": 0.0977,
+"sd_out": 56.7
+},
+{
+"pairs": 223,
+"flick": 27,
+"sd": 11303.0,
+"fl_rate": 0.1211,
+"sd_out": 50.7
+}
+]
+},
+"tot": [
+{
+"pairs": 703,
+"flick": 108,
+"sd": 61749.0,
+"fl_rate": 0.1536,
+"sd_out": 87.8
+},
+{
+"pairs": 752,
+"flick": 119,
+"sd": 63336.0,
+"fl_rate": 0.1582,
+"sd_out": 84.2
+}
+],
+"audit": [
+{
+"rem_on": 0,
+"rem_off": 0,
+"add_on": 0,
+"add_off": 0,
+"frames": 0
+},
+{
+"rem_on": 60763,
+"rem_off": 315,
+"add_on": 308750,
+"add_off": 2565,
+"frames": 186
+}
+]
+}

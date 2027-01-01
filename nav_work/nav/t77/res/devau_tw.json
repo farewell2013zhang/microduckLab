@@ -1,0 +1,102 @@
+{
+"name": "devau",
+"dirs": [
+"out/dev/h77/tw",
+"out/dev/q0/tw",
+"out/dev/q1/tw"
+],
+"per_tag": {
+"t59a_l_s280": [
+{
+"pairs": 453,
+"flick": 21,
+"sd": 2799.0,
+"fl_rate": 0.0464,
+"sd_out": 6.2
+},
+{
+"pairs": 453,
+"flick": 21,
+"sd": 2800.0,
+"fl_rate": 0.0464,
+"sd_out": 6.2
+},
+{
+"pairs": 453,
+"flick": 21,
+"sd": 2791.0,
+"fl_rate": 0.0464,
+"sd_out": 6.2
+}
+],
+"t59b_l_s281": [
+{
+"pairs": 215,
+"flick": 27,
+"sd": 3375.0,
+"fl_rate": 0.1256,
+"sd_out": 15.7
+},
+{
+"pairs": 215,
+"flick": 27,
+"sd": 3375.0,
+"fl_rate": 0.1256,
+"sd_out": 15.7
+},
+{
+"pairs": 215,
+"flick": 24,
+"sd": 2999.0,
+"fl_rate": 0.1116,
+"sd_out": 13.9
+}
+]
+},
+"tot": [
+{
+"pairs": 668,
+"flick": 48,
+"sd": 6174.0,
+"fl_rate": 0.0719,
+"sd_out": 9.2
+},
+{
+"pairs": 668,
+"flick": 48,
+"sd": 6175.0,
+"fl_rate": 0.0719,
+"sd_out": 9.2
+},
+{
+"pairs": 668,
+"flick": 45,
+"sd": 5790.0,
+"fl_rate": 0.0674,
+"sd_out": 8.7
+}
+],
+"audit": [
+{
+"rem_on": 0,
+"rem_off": 0,
+"add_on": 0,
+"add_off": 0,
+"frames": 0
+},
+{
+"rem_on": 0,
+"rem_off": 0,
+"add_on": 147,
+"add_off": 0,
+"frames": 2
+},
+{
+"rem_on": 3435,
+"rem_off": 516,
+"add_on": 147,
+"add_off": 0,
+"frames": 65
+}
+]
+}

@@ -1,0 +1,66 @@
+{
+ "T72": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 302,
+  "spill2_all": 453
+ },
+ "T76": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 306,
+  "spill2_all": 457
+ },
+ "T77": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 311,
+  "spill2_all": 467
+ },
+ "T77n1": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 302,
+  "spill2_all": 453
+ },
+ "T77n2": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 311,
+  "spill2_all": 467
+ },
+ "T77n3": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 311,
+  "spill2_all": 467
+ },
+ "T77n4": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 314,
+  "spill2_all": 470
+ },
+ "T77n5": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 311,
+  "spill2_all": 467
+ }
+}

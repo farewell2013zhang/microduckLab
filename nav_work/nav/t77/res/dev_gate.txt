@@ -1,0 +1,5 @@
+tw b76 {'false': 3, 'major': 7, 'minor': 0, 'hit': 315} q0n3 {'false': 3, 'major': 7, 'minor': 0, 'hit': 315}
+simdev b76 {'false': 0, 'major': 36, 'minor': 0, 'hit': 213} q0n3 {'false': 0, 'major': 33, 'minor': 0, 'hit': 213}
+dP b76 {'false': 4, 'major': 18, 'minor': 0, 'hit': 333} q0n3 {'false': 4, 'major': 18, 'minor': 0, 'hit': 333}
+dY b76 {'false': 0, 'major': 0, 'minor': 0, 'hit': 44} q0n3 {'false': 0, 'major': 0, 'minor': 0, 'hit': 44}
+GATE PASS

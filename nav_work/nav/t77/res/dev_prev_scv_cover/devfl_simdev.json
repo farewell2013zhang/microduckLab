@@ -1,0 +1,160 @@
+{
+"name": "devfl",
+"dirs": [
+"out/dev/b76/simdev",
+"out/dev/h77/simdev",
+"out/dev/h77n3/simdev",
+"out/dev/q0/simdev",
+"out/dev/q1/simdev"
+],
+"per_tag": {
+"vs59rea_room_wood_ball_s310": [
+{
+"pairs": 166,
+"flick": 6,
+"sd": 984.0,
+"fl_rate": 0.0361,
+"sd_out": 5.9
+},
+{
+"pairs": 166,
+"flick": 9,
+"sd": 1311.0,
+"fl_rate": 0.0542,
+"sd_out": 7.9
+},
+{
+"pairs": 166,
+"flick": 9,
+"sd": 1311.0,
+"fl_rate": 0.0542,
+"sd_out": 7.9
+},
+{
+"pairs": 166,
+"flick": 4,
+"sd": 1092.0,
+"fl_rate": 0.0241,
+"sd_out": 6.6
+},
+{
+"pairs": 166,
+"flick": 4,
+"sd": 1035.0,
+"fl_rate": 0.0241,
+"sd_out": 6.2
+}
+],
+"vs59rea_boxes_tile_cardboard_s321": [
+{
+"pairs": 166,
+"flick": 38,
+"sd": 5054.0,
+"fl_rate": 0.2289,
+"sd_out": 30.4
+},
+{
+"pairs": 166,
+"flick": 38,
+"sd": 5054.0,
+"fl_rate": 0.2289,
+"sd_out": 30.4
+},
+{
+"pairs": 166,
+"flick": 38,
+"sd": 5054.0,
+"fl_rate": 0.2289,
+"sd_out": 30.4
+},
+{
+"pairs": 166,
+"flick": 38,
+"sd": 5054.0,
+"fl_rate": 0.2289,
+"sd_out": 30.4
+},
+{
+"pairs": 166,
+"flick": 38,
+"sd": 5022.0,
+"fl_rate": 0.2289,
+"sd_out": 30.3
+}
+]
+},
+"tot": [
+{
+"pairs": 332,
+"flick": 44,
+"sd": 6038.0,
+"fl_rate": 0.1325,
+"sd_out": 18.2
+},
+{
+"pairs": 332,
+"flick": 47,
+"sd": 6365.0,
+"fl_rate": 0.1416,
+"sd_out": 19.2
+},
+{
+"pairs": 332,
+"flick": 47,
+"sd": 6365.0,
+"fl_rate": 0.1416,
+"sd_out": 19.2
+},
+{
+"pairs": 332,
+"flick": 42,
+"sd": 6146.0,
+"fl_rate": 0.1265,
+"sd_out": 18.5
+},
+{
+"pairs": 332,
+"flick": 42,
+"sd": 6057.0,
+"fl_rate": 0.1265,
+"sd_out": 18.2
+}
+],
+"audit": [
+{
+"rem_on": 0,
+"rem_off": 0,
+"add_on": 0,
+"add_off": 0,
+"frames": 0
+},
+{
+"rem_on": 262,
+"rem_off": 7,
+"add_on": 336,
+"add_off": 262,
+"frames": 9
+},
+{
+"rem_on": 262,
+"rem_off": 7,
+"add_on": 336,
+"add_off": 262,
+"frames": 9
+},
+{
+"rem_on": 438,
+"rem_off": 192,
+"add_on": 453,
+"add_off": 262,
+"frames": 22
+},
+{
+"rem_on": 1011,
+"rem_off": 258,
+"add_on": 453,
+"add_off": 262,
+"frames": 43
+}
+]
+}

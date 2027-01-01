@@ -1,0 +1,54 @@
+start Thu Dec 31 12:00:42 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    22Gi    32%    426k  235M    0%   /
+prop76 sim 2 tags 334 frames {"frames": 168, "cols": 8183, "hyps": 508, "moving": 88, "cands": 72, "props": 24, "tracks": 2, "track_frames": 11, "t": 36.4, "t_reg": 9.9, "t_match": 20.8, "t_ver": 2.1} 37 s
+oos72 sim 2 tags 334 frames {'regions': 311, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 12 s desc 1 s total 28 s
+dedupe75 sim 2 tags: proposal regions kept 4, dropped as duplicates 7
+prop76 dP 2 tags 2186 frames {"frames": 1095, "cols": 34513, "hyps": 2237, "moving": 325, "cands": 296, "props": 0, "tracks": 0, "track_frames": 0, "t": 151.3, "t_reg": 58.9, "t_match": 73.1, "t_ver": 4.5} 152 s
+prop76 sim 2 tags 334 frames {"frames": 168, "cols": 8183, "hyps": 508, "moving": 166, "cands": 140, "props": 37, "tracks": 5, "track_frames": 33, "t": 47.1, "t_reg": 9.8, "t_match": 26.7, "t_ver": 4.0} 47 s
+prop76 sim 2 tags 334 frames {"frames": 0, "cols": 0, "hyps": 0, "moving": 0, "cands": 0, "props": 0, "tracks": 5, "track_frames": 33, "t": 0.0, "t_reg": 0.0, "t_match": 0.0, "t_ver": 0.0} 0 s
+oos72 sim 2 tags 334 frames {'regions': 333, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 1} ev 12 s desc 1 s total 29 s
+dedupe75 sim 2 tags: proposal regions kept 13, dropped as duplicates 19
+oos72 dP 2 tags 2186 frames {'regions': 654, 'ws': 3, 'wsb': 12, 'split': 0, 'split_px': 0, 'gb_keep': 15, 've': 1} ev 24 s desc 5 s total 91 s
+dedupe75 dP 2 tags: proposal regions kept 0, dropped as duplicates 0
+oos72 sim 2 tags 334 frames {'regions': 333, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 1} ev 12 s desc 1 s total 28 s
+dedupe75 sim 2 tags: proposal regions kept 13, dropped as duplicates 19
+post77 sim 2 tags 334 frames {"calls": 457, "trim": 6, "trim_px": 329, "add_withheld": 2, "add_px": 32, "fill": 6, "fill_px": 134, "t": 0.0, "t_rec": 74.8} 76 s
+prop76 dP 2 tags 2186 frames {"frames": 1095, "cols": 34513, "hyps": 2237, "moving": 651, "cands": 596, "props": 3, "tracks": 0, "track_frames": 0, "t": 193.6, "t_reg": 59.6, "t_match": 92.2, "t_ver": 14.9} 194 s
+prop76 dP 2 tags 2186 frames {"frames": 0, "cols": 0, "hyps": 0, "moving": 0, "cands": 0, "props": 0, "tracks": 0, "track_frames": 0, "t": 0.0, "t_reg": 0.0, "t_match": 0.0, "t_ver": 0.0} 0 s
+post77 sim 2 tags 334 frames {"calls": 457, "trim": 6, "trim_px": 329, "add_withheld": 40, "add_px": 1181, "fill": 6, "fill_px": 134, "t": 0.0, "t_rec": 77.8} 79 s
+oos72 dP 2 tags 2186 frames {'regions': 654, 'ws': 3, 'wsb': 12, 'split': 0, 'split_px': 0, 'gb_keep': 15, 've': 1} ev 26 s desc 6 s total 96 s
+dedupe75 dP 2 tags: proposal regions kept 0, dropped as duplicates 0
+oos72 dP 2 tags 2186 frames {'regions': 654, 'ws': 3, 'wsb': 12, 'split': 0, 'split_px': 0, 'gb_keep': 15, 've': 1} ev 26 s desc 6 s total 96 s
+dedupe75 dP 2 tags: proposal regions kept 0, dropped as duplicates 0
+post77 dP 2 tags 2186 frames {"calls": 724, "trim": 0, "trim_px": 0, "add_withheld": 0, "add_px": 0, "fill": 0, "fill_px": 0, "t": 0.0, "t_rec": 173.2} 176 s
+post77 dP 2 tags 2186 frames {"calls": 724, "trim": 0, "trim_px": 0, "add_withheld": 86, "add_px": 5557, "fill": 0, "fill_px": 0, "t": 0.0, "t_rec": 171.2} 174 s
+prop76 fresh59 2 tags 12965 frames {"frames": 6487, "cols": 177769, "hyps": 11544, "moving": 1222, "cands": 1066, "props": 4, "tracks": 0, "track_frames": 0, "t": 815.2, "t_reg": 303.8, "t_match": 409.9, "t_ver": 19.7} 816 s
+oos72 fresh59 2 tags 12965 frames {'regions': 603, 'ws': 1, 'wsb': 4, 'split': 0, 'split_px': 0, 'gb_keep': 5, 've': 4} ev 18 s desc 3 s total 59 s
+dedupe75 fresh59 2 tags: proposal regions kept 0, dropped as duplicates 0
+prop76 dY 2 tags 2970 frames {"frames": 1484, "cols": 80375, "hyps": 3783, "moving": 597, "cands": 537, "props": 1, "tracks": 0, "track_frames": 0, "t": 425.6, "t_reg": 139.6, "t_match": 221.7, "t_ver": 26.5} 426 s
+oos72 dY 2 tags 2970 frames {'regions': 36, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 0 s desc 0 s total 1 s
+dedupe75 dY 2 tags: proposal regions kept 0, dropped as duplicates 0
+prop76 dY 2 tags 2970 frames {"frames": 1484, "cols": 80375, "hyps": 3783, "moving": 1251, "cands": 1117, "props": 60, "tracks": 7, "track_frames": 18, "t": 592.1, "t_reg": 141.5, "t_match": 299.2, "t_ver": 52.4} 593 s
+prop76 dY 2 tags 2970 frames {"frames": 0, "cols": 0, "hyps": 0, "moving": 0, "cands": 0, "props": 0, "tracks": 3, "track_frames": 10, "t": 0.0, "t_reg": 0.0, "t_match": 0.0, "t_ver": 0.0} 0 s
+oos72 dY 2 tags 2970 frames {'regions': 54, 'ws': 0, 'wsb': 3, 'split': 1, 'split_px': 242, 'gb_keep': 0, 've': 0} ev 1 s desc 0 s total 4 s
+dedupe75 dY 2 tags: proposal regions kept 15, dropped as duplicates 0
+oos72 dY 2 tags 2970 frames {'regions': 46, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 1 s desc 0 s total 3 s
+dedupe75 dY 2 tags: proposal regions kept 10, dropped as duplicates 0
+post77 dY 2 tags 2970 frames {"calls": 89, "trim": 0, "trim_px": 0, "add_withheld": 0, "add_px": 0, "fill": 0, "fill_px": 0, "t": 0.0, "t_rec": 10.4} 11 s
+post77 dY 2 tags 2970 frames {"calls": 89, "trim": 0, "trim_px": 0, "add_withheld": 10, "add_px": 531, "fill": 0, "fill_px": 0, "t": 0.0, "t_rec": 10.6} 11 s
+prop76 fresh59 2 tags 12965 frames {"frames": 6487, "cols": 177769, "hyps": 11544, "moving": 2127, "cands": 1891, "props": 15, "tracks": 5, "track_frames": 11, "t": 1005.5, "t_reg": 297.6, "t_match": 484.1, "t_ver": 65.6} 1006 s
+prop76 fresh59 2 tags 12965 frames {"frames": 0, "cols": 0, "hyps": 0, "moving": 0, "cands": 0, "props": 0, "tracks": 1, "track_frames": 3, "t": 0.0, "t_reg": 0.0, "t_match": 0.0, "t_ver": 0.0} 0 s
+oos72 fresh59 2 tags 12965 frames {'regions': 614, 'ws': 1, 'wsb': 6, 'split': 0, 'split_px': 0, 'gb_keep': 5, 've': 4} ev 17 s desc 3 s total 56 s
+dedupe75 fresh59 2 tags: proposal regions kept 5, dropped as duplicates 4
+oos72 fresh59 2 tags 12965 frames {'regions': 606, 'ws': 1, 'wsb': 6, 'split': 0, 'split_px': 0, 'gb_keep': 5, 've': 4} ev 17 s desc 3 s total 56 s
+dedupe75 fresh59 2 tags: proposal regions kept 1, dropped as duplicates 0
+post77 fresh59 2 tags 12965 frames {"calls": 711, "trim": 0, "trim_px": 0, "add_withheld": 0, "add_px": 0, "fill": 2, "fill_px": 147, "t": 0.0, "t_rec": 114.5} 117 s
+post77 fresh59 2 tags 12965 frames {"calls": 711, "trim": 0, "trim_px": 0, "add_withheld": 64, "add_px": 4104, "fill": 2, "fill_px": 147, "t": 0.0, "t_rec": 114.7} 117 s
+dev chains done Thu Dec 31 12:51:10 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    21Gi    33%    426k  225M    0%   /
+{"name": "devfl", "tot": [{"pairs": 647, "flick": 29, "sd": 3716.0, "fl_rate": 0.0448, "sd_out": 5.7}, {"pairs": 670, "flick": 50, "sd": 7702.0, "fl_rate": 0.0746, "sd_out": 11.5}, {"pairs": 649, "flick": 31, "sd": 5244.0, "fl_rate": 0.0478, "sd_out": 8.1}, {"pairs": 670, "flick": 50, "sd": 7703.0, "fl_rate": 0.0746, "sd_out": 11.5}, {"pairs": 670, "flick": 47, "sd": 7318.0, "fl_rate": 0.0701, "sd_out": 10.9}], "audit": [{"rem_on": 9, "rem_off": 0, "add_on": 78681, "add_off": 5739, "frames": 41}, {"rem_on": 0, "rem_off": 0, "add_on": 0, "add_off": 764, "frames": 1}, {"rem_on": 9, "rem_off": 0, "add_on": 78828, "add_off": 5739, "frames": 41}, {"rem_on": 3405, "rem_off": 516, "add_on": 78789, "add_off": 5739, "frames": 101}]}
+{"name": "devfl", "tot": [{"pairs": 332, "flick": 44, "sd": 6038.0, "fl_rate": 0.1325, "sd_out": 18.2}, {"pairs": 332, "flick": 47, "sd": 6365.0, "fl_rate": 0.1416, "sd_out": 19.2}, {"pairs": 332, "flick": 47, "sd": 6365.0, "fl_rate": 0.1416, "sd_out": 19.2}, {"pairs": 332, "flick": 42, "sd": 6146.0, "fl_rate": 0.1265, "sd_out": 18.5}, {"pairs": 332, "flick": 42, "sd": 6057.0, "fl_rate": 0.1265, "sd_out": 18.2}], "audit": [{"rem_on": 262, "rem_off": 7, "add_on": 336, "add_off": 262, "frames": 9}, {"rem_on": 262, "rem_off": 7, "add_on": 336, "add_off": 262, "frames": 9}, {"rem_on": 438, "rem_off": 192, "add_on": 453, "add_off": 262, "frames": 22}, {"rem_on": 1011, "rem_off": 258, "add_on": 453, "add_off": 262, "frames": 43}]}
+{"name": "devau", "tot": [{"pairs": 670, "flick": 50, "sd": 7702.0, "fl_rate": 0.0746, "sd_out": 11.5}, {"pairs": 670, "flick": 50, "sd": 7703.0, "fl_rate": 0.0746, "sd_out": 11.5}, {"pairs": 670, "flick": 47, "sd": 7318.0, "fl_rate": 0.0701, "sd_out": 10.9}], "audit": [{"rem_on": 0, "rem_off": 0, "add_on": 147, "add_off": 0, "frames": 2}, {"rem_on": 3435, "rem_off": 516, "add_on": 147, "add_off": 0, "frames": 65}]}
+{"name": "devau", "tot": [{"pairs": 332, "flick": 47, "sd": 6365.0, "fl_rate": 0.1416, "sd_out": 19.2}, {"pairs": 332, "flick": 42, "sd": 6146.0, "fl_rate": 0.1265, "sd_out": 18.5}, {"pairs": 332, "flick": 42, "sd": 6057.0, "fl_rate": 0.1265, "sd_out": 18.2}], "audit": [{"rem_on": 176, "rem_off": 185, "add_on": 117, "add_off": 0, "frames": 13}, {"rem_on": 749, "rem_off": 251, "add_on": 117, "add_off": 0, "frames": 34}]}
+dev decision TN=3 TCW=0 Thu Dec 31 12:52:15 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    21Gi    34%    426k  220M    0%   /

@@ -1,0 +1,7 @@
+sim vs59rea_bedroom_carpet_walker_s310 60 T72:hit T76:hit
+sim vs59rea_bedroom_carpet_walker_s310 74 T72:miss T76:miss(prop_ok_track_short)
+sim vs59rea_bedroom_carpet_walker_s310 80 T72:miss T76:miss(no_moving_column)
+fresh59 t59d_l_s283 4845 T72:miss T76:miss
+fresh59 t59d_l_s283 4856 T72:miss T76:miss(nogrow)
+fresh59 t59d_l_s283 4862 T72:hit+major T76:hit+major
+fresh59 t59d_l_s283 4876 T72:miss T76:miss(huge)

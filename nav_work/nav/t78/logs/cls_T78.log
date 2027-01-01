@@ -1,0 +1,35 @@
+{
+ "frames": 18,
+ "frame_cls": {
+  "a": 8,
+  "c": 9,
+  "b": 1
+ },
+ "blob_cls": {
+  "a": 15,
+  "c": 10,
+  "b": 1
+ },
+ "blob_sub": {
+  "a:": 15,
+  "c:plain": 5,
+  "b:": 1,
+  "c:static_reflection": 5
+ },
+ "per_tag": {
+  "vs59phg_s9100:a": 7,
+  "vs59phg_s9100:c": 1,
+  "vs59phg_s9106:c": 1,
+  "vs59pho_s9003:c": 2,
+  "vs59rea_bedroom_carpet_walker_s320:c": 1,
+  "vs59rea_hall_wood_window_s310:b": 1,
+  "vs59rea_hall_wood_window_s321:a": 1,
+  "vs59rea_hall_wood_window_s321:c": 1,
+  "vs59rea_room_wood_ball_s310:c": 2,
+  "vs59rea_room_wood_ball_s320:c": 1
+ },
+ "lost": 1,
+ "lost_cause": {
+  "no region on the mover (hold ended / object dropped)": 1
+ }
+}

@@ -1,0 +1,9 @@
+hold+rco74 1378.1 + 1893.3 s over 37677 frames = 86.82 ms/frame (rco74 50.25 ms/frame)
+steps ms/frame: move 2.43, light(T65 ST) 2.60, bg(held) 1.93, anchor 2.21, bg(confirmed) 0.00 | T66 gain-light 1.55, satellite 0.08, virtual-static 0.49, light-anchor 1.21, shadow-on-confirmed 0.00
+bgstat {"held": {"calls": 5647, "rem": 127033, "add": 136372, "unkf": 525, "untest": 1649, "lead": 21908, "trail": 19417, "shz": 40058}, "conf": {"calls": 0, "rem": 0, "add": 0, "unkf": 0, "untest": 0, "lead": 0, "trail": 0, "dropped": 0}}
+unknown frames s300/s321 (held unk/calls, confirmed unk/calls): total [159, 1918, 0, 0] {'vs59seq_wood_fast_s300': (1, 151, 0, 0), 'vs59seq_stop_and_go_s300': (14, 108, 0, 0), 'vs59rea_office_grey_clutter_s321': (9, 152, 0, 0), 'vs59seq_wood_circle_s300': (18, 209, 0, 0), 'vs59rea_bedroom_carpet_walker_s321': (55, 70, 0, 0), 'vs59seq_pulsing_light_circle_s300': (17, 102, 0, 0), 'vs59rea_room_wood_ball_s321': (14, 214, 0, 0), 'vs59rea_boxes_tile_cardboard_s321': (18, 41, 0, 0), 'vs59seq_walker_on_wood_s300': (13, 351, 0, 0)}
+T67 steps ms/frame: deform step 0.00 (incl. flow 0.00), scale test 0.00, update 0.00
+dg {} | rq {} refused {} | events {} {} | dh {}
+T68 steps ms/frame: DG checks 0.000, RQ dormant search 17.78 (incl. candidate checks 0.34), whole RQ chain incl. re-acquired holds 19.02
+T69/T70 steps ms/frame: tex snap 1.72, tex RQ candidates 10.82, cover/reveal (CRV or CRM) 0.32, CRM 0.32, MRG 4.57
+T70 counters {'crm_calls': 497, 'crm_mov': 215, 'crm_static': 24, 'mrg_calls': 5472, 'mrg_add': 361, 'mrg_px': 39256, 'spl_rem': 871, 'spl_px': 171089, 'static': 15, 'cont': 14, 'frames_cut': 6}

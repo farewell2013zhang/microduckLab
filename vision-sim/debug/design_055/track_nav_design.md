@@ -3661,3 +3661,41 @@ Work: nav_work/nav/t72 (res/t72.md, res/t72_main_table.md, HANDOFF.md). Baseline
   frames downstream. Next round: moving() on regions matched in both frames (added / removed regions excluded).
 - Next: region-correspondence motion in moving(); scale growth in prop76 verify + relax 'huge' for growing tracks; bedroom column stage / TMIN in frames.
 - Files: nav_work/nav/t76/res/t76.md, res/t76_main_table.md, res/cls_T76.json, res/t76_step1.md, draw/{sim,targets,outline_change,videos}.
+
+## §127 T77 five items on T76 (EIN+TL, SCV+HUG+PRS, MRC, TRIM, TCON) (2026-12-31) - T77 as built NOT recommended; T77 without MRC (n3) is the candidate (parent decides)
+- Items (flags, default off = T76): 1 EIN interior-only evidence for low-texture atoms + TL gap linking (TN 3 proposals over >= 3 frames);
+  2 SCV scale-with-lag motion, HUG area cap x4 inside a track with a smaller proposal, PRS periodicity of the surroundings; 3 MRC hold moving()
+  with same-colour overlap shift; 4 TRIM still palette-different outline parts; 5 TCON temporal consistency (TCW 0). Dev rules: TN 3, TCW 0.
+- SCV static law: a pose-based plane (inverse depth affine in the image) failed on the yard: the kinematic translation is too imprecise. Adopted:
+  per lag a RANSAC homography from DIS flow of the candidate's textured SURROUNDINGS (window 1x bbox, candidate excluded). The scaled match must beat
+  it by ETAV at every testable long lag; untestable lags are dropped; no testable long lag -> no scale evidence. The outline cover test is off.
+  Dev: dY false 15 -> 0 (all 22 yard scale candidates explained by the plane at lag 8), s283 f4846-4880 all 8 still accepted, gate vs T76 passed.
+- Final vs T76: false2 2 / 2 (=), spill2 306/457 -> 311/467 (new: a 2, b 1, c 12, d 0), miss 2045 -> 2039, hits +38 / -1 (twin+sim).
+  Yard -31 with bird 0/22 and re-acq 21 -> 17, all from item 3 MRC: the flapping bird's outline change makes moving() untestable, so there is no
+  stop anchor and no re-acq. T77n3 (MRC off): miss 2008, yard / bird / re-acq as T76.
+  Item 2: net -23 hits. s283 +8, but pho s9003 f81-108 lost because an early small scale proposal becomes the track start.
+  Items 4 / 5: TRIM -3 spill frames; TCON no measurable effect; flicker not reduced (sim .193 -> .195, twin .154 -> .163).
+  Cost 254.9 vs 154.7 ms/frame.
+- Targets: bedroom s310 50-100 18/51 (not fixed: verify rejects the EIN candidates, nolaw / nogrow). s283 4837-4896 9 -> 17 (only the proposal frames:
+  the hold rejects the tracks as 'glued anchor' because an approach has no centroid shift).
+- Next: scale-aware glued-anchor test in the hold; item 2 track-start side effect; bedroom column stage.
+- Files: nav_work/nav/t77/res/t77.md, res/t77_main_table.md, res/dev_gate.txt, res/cls_T77.json, draw/{fresh59,sim,yard61,classes_T77,videos}.
+
+## §128 T78 region-level cover test, persistent mover regions, scale-aware glued anchor, T77 carry-over (2026-12-31) - items 1-3 pass the pre-registered rules; item 4 is a trade-off (parent decides)
+Work dir nav_work/nav/t78 (res/t78.md, res/t78_main_table.md, res/dev_rules.txt). All items behind flags.
+- Item 1 cover test (cov78.py, user 2026-12-31): 'covered' = not explained by the local static law (RANSAC homography of the surroundings'
+  DIS flow, candidate excluded, rotation pre-warp). Per adjacent background region: far edges follow the law -> static; near side covered
+  by the candidate colour / revealed; sliding T-junctions. yes / no / unknown (uniform surroundings = unknown). (a) prop78 COV drops SCV
+  scale proposals with 'no' (SPL=2 kept); (b) post78 STC removes included outline regions that are static while the body is not.
+- Item 2 PER (post78): mover regions with identities carried by the mover law (translation + scale colour match); leave only on evidence,
+  join on the carried area or after 3 frames; a region the hold dropped persists only with positive mover-law evidence (dev fix after the
+  first dev run re-added spill on tw).
+- Item 3 GLS (hold78): a proposal track with consistent log-linear scale (>= 2 SCV proposals) + cover 'yes' is not a glued anchor.
+- Item 4: EIN+TL, SCV+SPL=2+HUG+PRS, TN=3 + TSF (second backward hold from the largest early proposal).
+- Final (untuned) vs T76: false2 2/2 =, spill2 306 -> 309 win / 457 -> 466 all, miss 2045 -> 1968 (+79 / -1), yard 155 =, bird 22/22 and
+  per-frame IoU identical (f161-206), wrong held / re-acq =, flicker twin .154 -> .152 (sd_out 87.8 -> 83.9), sim .193 -> .192,
+  154.7 -> 219.3 ms/frame. s283 4837-4896 9 -> 48 of 60; bedroom s310 18/51 unchanged.
+- Ablations: item 1 -4 spill2; item 2 -7 spill2 and lower twin flicker; item 3 +16 hits (s283) +1 spill; item 4 +79 hits +6 spill2
+  (s283 baseboard band f4710-4724, wall strip f4873/4874) -> fails G2 strictly.
+- Open: s9003 f81-108 (TSF hold stops at the same track's earlier proposals, 'reanchor'), STC does not separate the s283 baseboard band,
+  bedroom s310.

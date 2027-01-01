@@ -1,0 +1,132 @@
+start Thu Dec 31 20:32:32 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    21Gi    33%    426k  224M    0%   /
+prop76 sim 2 tags 334 frames {"frames": 168, "cols": 8183, "hyps": 508, "moving": 166, "cands": 140, "props": 37, "tracks": 5, "track_frames": 33, "t": 49.8, "t_reg": 9.9, "t_match": 27.2, "t_ver": 4.1} 50 s
+oos72 sim 2 tags 334 frames {'regions': 333, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 1} ev 12 s desc 1 s total 29 s
+dedupe75 sim 2 tags: proposal regions kept 13, dropped as duplicates 19
+post78 sim 2 tags 334 frames {"calls": 457, "stc": 0, "stc_px": 0, "per_frames": 217, "per_add": 929, "per_rem": 2693, "leave_static": 2, "leave_miss": 28, "join_now": 39, "join_late": 15, "t_stc": 6.5, "t_per": 12.8} 19 s
+prop76 dP 2 tags 2186 frames {"frames": 1095, "cols": 34513, "hyps": 2237, "moving": 651, "cands": 596, "props": 1, "tracks": 0, "track_frames": 0, "t": 197.1, "t_reg": 59.4, "t_match": 89.6, "t_ver": 14.3} 198 s
+oos72 dP 2 tags 2186 frames {'regions': 654, 'ws': 3, 'wsb': 12, 'split': 0, 'split_px': 0, 'gb_keep': 15, 've': 1} ev 25 s desc 6 s total 93 s
+dedupe75 dP 2 tags: proposal regions kept 0, dropped as duplicates 0
+post78 dP 2 tags 2186 frames {"calls": 729, "stc": 0, "stc_px": 0, "per_frames": 98, "per_add": 1984, "per_rem": 8721, "leave_static": 5, "leave_miss": 20, "join_now": 45, "join_late": 7, "t_stc": 4.4, "t_per": 27.1} 32 s
+prop76 dY 2 tags 2970 frames {"frames": 1484, "cols": 80375, "hyps": 3783, "moving": 1251, "cands": 1117, "props": 16, "tracks": 0, "track_frames": 0, "t": 600.2, "t_reg": 137.3, "t_match": 290.6, "t_ver": 50.5} 601 s
+oos72 dY 2 tags 2970 frames {'regions': 36, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 0 s desc 0 s total 1 s
+dedupe75 dY 2 tags: proposal regions kept 0, dropped as duplicates 0
+post78 dY 2 tags 2970 frames {"calls": 44, "stc": 0, "stc_px": 0, "per_frames": 4, "per_add": 20, "per_rem": 9, "leave_static": 0, "leave_miss": 0, "join_now": 4, "join_late": 0, "t_stc": 0.4, "t_per": 0.3} 1 s
+prop76 fresh59 2 tags 12965 frames {"frames": 6487, "cols": 177769, "hyps": 11544, "moving": 2127, "cands": 1891, "props": 12, "tracks": 0, "track_frames": 0, "t": 1012.7, "t_reg": 292.7, "t_match": 469.4, "t_ver": 63.4} 1014 s
+oos72 fresh59 2 tags 12965 frames {'regions': 603, 'ws': 1, 'wsb': 4, 'split': 0, 'split_px': 0, 'gb_keep': 5, 've': 4} ev 17 s desc 3 s total 54 s
+dedupe75 fresh59 2 tags: proposal regions kept 0, dropped as duplicates 0
+post78 fresh59 2 tags 12965 frames {"calls": 677, "stc": 0, "stc_px": 0, "per_frames": 138, "per_add": 4278, "per_rem": 3071, "leave_static": 4, "leave_miss": 24, "join_now": 47, "join_late": 5, "t_stc": 3.7, "t_per": 19.3} 23 s
+dev done Thu Dec 31 20:55:12 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    21Gi    34%    426k  222M    0%   /
+/Users/samsung-pc/MicroduckLab/nav_work/nav/t78/prop78.py:551: RuntimeWarning: invalid value encountered in log
+  lg = [np.log(out[k][0]) for k in ks]
+prop76 sim 32 tags 5330 frames {"frames": 2672, "cols": 118595, "hyps": 7351, "moving": 2193, "cands": 1802, "props": 189, "tracks": 16, "track_frames": 140, "t": 869.7, "t_reg": 188.6, "t_match": 453.3, "t_ver": 67.3} 872 s
+prop76 sim 32 tags 5330 frames {"frames": 0, "cols": 0, "hyps": 0, "moving": 0, "cands": 0, "props": 0, "tracks": 16, "track_frames": 140, "t": 0.0, "t_reg": 0.0, "t_match": 0.0, "t_ver": 0.0} 2 s
+prop76 sim 32 tags 5330 frames {"frames": 0, "cols": 0, "hyps": 0, "moving": 0, "cands": 0, "props": 0, "tracks": 5, "track_frames": 29, "t": 0.0, "t_reg": 0.0, "t_match": 0.0, "t_ver": 0.0} 2 s
+oos72 sim 32 tags 5330 frames {'regions': 2339, 'ws': 2, 'wsb': 2, 'split': 3, 'split_px': 262, 'gb_keep': 2, 've': 13} ev 63 s desc 6 s total 143 s
+dedupe75 sim 32 tags: proposal regions kept 68, dropped as duplicates 66
+prop76 fresh59 2 tags 13746 frames {"frames": 6869, "cols": 220627, "hyps": 14102, "moving": 2648, "cands": 2292, "props": 37, "tracks": 3, "track_frames": 17, "t": 1447.7, "t_reg": 429.5, "t_match": 681.1, "t_ver": 88.2} 1449 s
+prop76 fresh59 2 tags 13746 frames {"frames": 0, "cols": 0, "hyps": 0, "moving": 0, "cands": 0, "props": 0, "tracks": 3, "track_frames": 17, "t": 0.0, "t_reg": 0.0, "t_match": 0.0, "t_ver": 0.0} 0 s
+prop76 fresh59 2 tags 13746 frames {"frames": 0, "cols": 0, "hyps": 0, "moving": 0, "cands": 0, "props": 0, "tracks": 0, "track_frames": 0, "t": 0.0, "t_reg": 0.0, "t_match": 0.0, "t_ver": 0.0} 0 s
+oos72 fresh59 2 tags 13746 frames {'regions': 698, 'ws': 9, 'wsb': 4, 'split': 10, 'split_px': 8934, 'gb_keep': 0, 've': 35} ev 28 s desc 7 s total 132 s
+dedupe75 fresh59 2 tags: proposal regions kept 13, dropped as duplicates 4
+oos72 sim 32 tags 5330 frames {'regions': 2339, 'ws': 2, 'wsb': 2, 'split': 3, 'split_px': 262, 'gb_keep': 2, 've': 13} ev 65 s desc 6 s total 148 s
+dedupe75 sim 32 tags: proposal regions kept 68, dropped as duplicates 66
+oos72 fresh59 2 tags 13746 frames {'regions': 698, 'ws': 9, 'wsb': 4, 'split': 10, 'split_px': 8934, 'gb_keep': 0, 've': 35} ev 27 s desc 7 s total 127 s
+dedupe75 fresh59 2 tags: proposal regions kept 13, dropped as duplicates 4
+oos72 fresh59 2 tags 13746 frames {'regions': 681, 'ws': 9, 'wsb': 4, 'split': 10, 'split_px': 8934, 'gb_keep': 0, 've': 35} ev 26 s desc 7 s total 119 s
+dedupe75 fresh59 2 tags: proposal regions kept 0, dropped as duplicates 0
+oos72 sim 32 tags 5330 frames {'regions': 2228, 'ws': 2, 'wsb': 2, 'split': 3, 'split_px': 262, 'gb_keep': 2, 've': 12} ev 60 s desc 6 s total 135 s
+dedupe75 sim 32 tags: proposal regions kept 15, dropped as duplicates 9
+post78 fresh59 2 tags 13746 frames {"calls": 844, "stc": 5, "stc_px": 1741, "per_frames": 174, "per_add": 6214, "per_rem": 34039, "leave_static": 14, "leave_miss": 77, "join_now": 75, "join_late": 29, "t_stc": 16.3, "t_per": 32.1} 48 s
+post78 fresh59 2 tags 13746 frames {"calls": 0, "stc": 0, "stc_px": 0, "per_frames": 182, "per_add": 6957, "per_rem": 23697, "leave_static": 12, "leave_miss": 78, "join_now": 74, "join_late": 21, "t_stc": 0.0, "t_per": 32.6} 33 s
+post78 fresh59 2 tags 13746 frames {"calls": 807, "stc": 3, "stc_px": 411, "per_frames": 147, "per_add": 4321, "per_rem": 27392, "leave_static": 12, "leave_miss": 72, "join_now": 77, "join_late": 22, "t_stc": 15.7, "t_per": 29.4} 45 s
+post78 fresh59 2 tags 13746 frames {"calls": 794, "stc": 3, "stc_px": 411, "per_frames": 156, "per_add": 4310, "per_rem": 27830, "leave_static": 14, "leave_miss": 77, "join_now": 86, "join_late": 20, "t_stc": 15.4, "t_per": 29.4} 45 s
+post78 sim 32 tags 5330 frames {"calls": 3344, "stc": 3, "stc_px": 618, "per_frames": 1168, "per_add": 8603, "per_rem": 18556, "leave_static": 8, "leave_miss": 226, "join_now": 190, "join_late": 72, "t_stc": 34.5, "t_per": 79.9} 115 s
+post78 sim 32 tags 5330 frames {"calls": 0, "stc": 0, "stc_px": 0, "per_frames": 1132, "per_add": 4878, "per_rem": 17924, "leave_static": 8, "leave_miss": 252, "join_now": 223, "join_late": 83, "t_stc": 0.0, "t_per": 84.4} 85 s
+post78 sim 32 tags 5330 frames {"calls": 3344, "stc": 3, "stc_px": 618, "per_frames": 1168, "per_add": 8603, "per_rem": 18556, "leave_static": 8, "leave_miss": 226, "join_now": 190, "join_late": 72, "t_stc": 35.2, "t_per": 82.0} 118 s
+post78 sim 32 tags 5330 frames {"calls": 3158, "stc": 3, "stc_px": 618, "per_frames": 1060, "per_add": 4286, "per_rem": 16162, "leave_static": 8, "leave_miss": 220, "join_now": 192, "join_late": 65, "t_stc": 31.9, "t_per": 78.3} 110 s
+prop76 sim 32 tags 5344 frames {"frames": 2688, "cols": 97152, "hyps": 4968, "moving": 2613, "cands": 2273, "props": 296, "tracks": 34, "track_frames": 214, "t": 935.1, "t_reg": 179.1, "t_match": 370.7, "t_ver": 124.4} 938 s
+prop76 sim 32 tags 5344 frames {"frames": 0, "cols": 0, "hyps": 0, "moving": 0, "cands": 0, "props": 0, "tracks": 34, "track_frames": 214, "t": 0.0, "t_reg": 0.0, "t_match": 0.0, "t_ver": 0.0} 2 s
+prop76 sim 32 tags 5344 frames {"frames": 0, "cols": 0, "hyps": 0, "moving": 0, "cands": 0, "props": 0, "tracks": 13, "track_frames": 65, "t": 0.0, "t_reg": 0.0, "t_match": 0.0, "t_ver": 0.0} 2 s
+oos72 sim 32 tags 5344 frames {'regions': 6151, 'ws': 8, 'wsb': 43, 'split': 12, 'split_px': 1831, 'gb_keep': 1, 've': 35} ev 119 s desc 13 s total 284 s
+dedupe75 sim 32 tags: proposal regions kept 56, dropped as duplicates 155
+oos72 sim 32 tags 5344 frames {'regions': 6151, 'ws': 8, 'wsb': 43, 'split': 12, 'split_px': 1831, 'gb_keep': 1, 've': 35} ev 120 s desc 13 s total 286 s
+dedupe75 sim 32 tags: proposal regions kept 56, dropped as duplicates 155
+prop76 yard61 8 tags 11880 frames {"frames": 5936, "cols": 316240, "hyps": 13264, "moving": 2354, "cands": 2164, "props": 36, "tracks": 0, "track_frames": 0, "t": 2331.7, "t_reg": 569.4, "t_match": 1218.3, "t_ver": 134.6} 2333 s
+prop76 yard61 8 tags 11880 frames {"frames": 0, "cols": 0, "hyps": 0, "moving": 0, "cands": 0, "props": 0, "tracks": 0, "track_frames": 0, "t": 0.0, "t_reg": 0.0, "t_match": 0.0, "t_ver": 0.0} 1 s
+prop76 yard61 8 tags 11880 frames {"frames": 0, "cols": 0, "hyps": 0, "moving": 0, "cands": 0, "props": 0, "tracks": 0, "track_frames": 0, "t": 0.0, "t_reg": 0.0, "t_match": 0.0, "t_ver": 0.0} 1 s
+oos72 yard61 8 tags 11880 frames {'regions': 288, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 1 s desc 0 s total 5 s
+dedupe75 yard61 8 tags: proposal regions kept 0, dropped as duplicates 0
+oos72 yard61 8 tags 11880 frames {'regions': 288, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 1 s desc 0 s total 5 s
+dedupe75 yard61 8 tags: proposal regions kept 0, dropped as duplicates 0
+oos72 yard61 8 tags 11880 frames {'regions': 288, 'ws': 0, 'wsb': 0, 'split': 0, 'split_px': 0, 'gb_keep': 0, 've': 0} ev 1 s desc 0 s total 5 s
+dedupe75 yard61 8 tags: proposal regions kept 0, dropped as duplicates 0
+oos72 sim 32 tags 5344 frames {'regions': 6002, 'ws': 8, 'wsb': 43, 'split': 10, 'split_px': 1766, 'gb_keep': 1, 've': 32} ev 114 s desc 12 s total 265 s
+dedupe75 sim 32 tags: proposal regions kept 20, dropped as duplicates 45
+post78 yard61 8 tags 11880 frames {"calls": 357, "stc": 0, "stc_px": 0, "per_frames": 17, "per_add": 119, "per_rem": 184, "leave_static": 0, "leave_miss": 11, "join_now": 9, "join_late": 2, "t_stc": 1.1, "t_per": 0.8} 2 s
+post78 yard61 8 tags 11880 frames {"calls": 0, "stc": 0, "stc_px": 0, "per_frames": 17, "per_add": 55, "per_rem": 174, "leave_static": 0, "leave_miss": 13, "join_now": 6, "join_late": 0, "t_stc": 0.0, "t_per": 1.0} 1 s
+post78 yard61 8 tags 11880 frames {"calls": 357, "stc": 0, "stc_px": 0, "per_frames": 17, "per_add": 119, "per_rem": 184, "leave_static": 0, "leave_miss": 11, "join_now": 9, "join_late": 2, "t_stc": 1.0, "t_per": 0.8} 2 s
+post78 yard61 8 tags 11880 frames {"calls": 357, "stc": 0, "stc_px": 0, "per_frames": 17, "per_add": 119, "per_rem": 184, "leave_static": 0, "leave_miss": 11, "join_now": 9, "join_late": 2, "t_stc": 1.0, "t_per": 0.8} 2 s
+post78 sim 32 tags 5344 frames {"calls": 8274, "stc": 1, "stc_px": 36, "per_frames": 2356, "per_add": 10142, "per_rem": 29952, "leave_static": 32, "leave_miss": 658, "join_now": 590, "join_late": 241, "t_stc": 67.3, "t_per": 168.8} 237 s
+post78 sim 32 tags 5344 frames {"calls": 0, "stc": 0, "stc_px": 0, "per_frames": 2333, "per_add": 10512, "per_rem": 28708, "leave_static": 39, "leave_miss": 663, "join_now": 639, "join_late": 226, "t_stc": 0.0, "t_per": 174.1} 175 s
+post78 sim 32 tags 5344 frames {"calls": 8274, "stc": 1, "stc_px": 36, "per_frames": 2356, "per_add": 10142, "per_rem": 29952, "leave_static": 32, "leave_miss": 658, "join_now": 590, "join_late": 241, "t_stc": 67.8, "t_per": 169.9} 238 s
+post78 sim 32 tags 5344 frames {"calls": 8224, "stc": 1, "stc_px": 36, "per_frames": 2364, "per_add": 9495, "per_rem": 29823, "leave_static": 31, "leave_miss": 681, "join_now": 629, "join_late": 247, "t_stc": 69.4, "t_per": 171.5} 241 s
+prop76 dP 1 tags 1377 frames {"frames": 690, "cols": 24513, "hyps": 1652, "moving": 491, "cands": 453, "props": 1, "tracks": 0, "track_frames": 0, "t": 123.7, "t_reg": 34.1, "t_match": 53.4, "t_ver": 11.6} 124 s
+prop76 dP 1 tags 1377 frames {"frames": 0, "cols": 0, "hyps": 0, "moving": 0, "cands": 0, "props": 0, "tracks": 0, "track_frames": 0, "t": 0.0, "t_reg": 0.0, "t_match": 0.0, "t_ver": 0.0} 0 s
+prop76 dP 1 tags 1377 frames {"frames": 0, "cols": 0, "hyps": 0, "moving": 0, "cands": 0, "props": 0, "tracks": 0, "track_frames": 0, "t": 0.0, "t_reg": 0.0, "t_match": 0.0, "t_ver": 0.0} 0 s
+oos72 dP 1 tags 1377 frames {'regions': 548, 'ws': 0, 'wsb': 9, 'split': 0, 'split_px': 0, 'gb_keep': 9, 've': 1} ev 20 s desc 3 s total 61 s
+dedupe75 dP 1 tags: proposal regions kept 0, dropped as duplicates 0
+oos72 dP 1 tags 1377 frames {'regions': 548, 'ws': 0, 'wsb': 9, 'split': 0, 'split_px': 0, 'gb_keep': 9, 've': 1} ev 20 s desc 4 s total 61 s
+dedupe75 dP 1 tags: proposal regions kept 0, dropped as duplicates 0
+oos72 dP 1 tags 1377 frames {'regions': 548, 'ws': 0, 'wsb': 9, 'split': 0, 'split_px': 0, 'gb_keep': 9, 've': 1} ev 20 s desc 4 s total 60 s
+dedupe75 dP 1 tags: proposal regions kept 0, dropped as duplicates 0
+post78 dP 1 tags 1377 frames {"calls": 586, "stc": 0, "stc_px": 0, "per_frames": 51, "per_add": 232, "per_rem": 2380, "leave_static": 3, "leave_miss": 21, "join_now": 29, "join_late": 4, "t_stc": 2.7, "t_per": 20.1} 23 s
+post78 dP 1 tags 1377 frames {"calls": 0, "stc": 0, "stc_px": 0, "per_frames": 43, "per_add": 423, "per_rem": 2142, "leave_static": 2, "leave_miss": 27, "join_now": 26, "join_late": 2, "t_stc": 0.0, "t_per": 20.1} 20 s
+post78 dP 1 tags 1377 frames {"calls": 586, "stc": 0, "stc_px": 0, "per_frames": 51, "per_add": 232, "per_rem": 2380, "leave_static": 3, "leave_miss": 21, "join_now": 29, "join_late": 4, "t_stc": 2.7, "t_per": 20.1} 23 s
+post78 dP 1 tags 1377 frames {"calls": 586, "stc": 0, "stc_px": 0, "per_frames": 51, "per_add": 232, "per_rem": 2380, "leave_static": 3, "leave_miss": 21, "join_now": 29, "join_late": 4, "t_stc": 2.7, "t_per": 20.2} 23 s
+final done Thu Dec 31 23:22:13 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    20Gi    35%    426k  210M    0%   /
+scoring done Thu Dec 31 23:28:48 PST 2026
+Traceback (most recent call last):
+  File "/Users/samsung-pc/MicroduckLab/nav_work/nav/t78/falseall78.py", line 17, in <module>
+    d = json.load(open(f'{D}/fa/dsc_{k}_{v}.json')); fa = sorted({(t, f) for t, f in d['falsef']})
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/samsung-pc/MicroduckLab/nav_work/nav/t78/res/fa/dsc_fresh59_cd_T72.json'
+FAIL falseall Thu Dec 31 23:28:48 PST 2026
+start Thu Dec 31 23:36:03 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    19Gi    36%    426k  199M    0%   /
+dev done Thu Dec 31 23:36:03 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    19Gi    36%    426k  199M    0%   /
+final done Thu Dec 31 23:36:03 PST 2026
+/dev/disk3s1s1   460Gi    10Gi    19Gi    36%    426k  199M    0%   /
+scoring done Thu Dec 31 23:36:03 PST 2026
+| set | T72 false (windows) | T72 false_all | T72 extra | T76 false (windows) | T76 false_all | T76 extra | T78 false (windows) | T78 false_all | T78 extra | T78n1 false (windows) | T78n1 false_all | T78n1 extra | T78n2 false (windows) | T78n2 false_all | T78n2 extra | T78n3 false (windows) | T78n3 false_all | T78n3 extra | T78n4 false (windows) | T78n4 false_all | T78n4 extra |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| twin s282+s283 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| sim seq | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 |
+| sim held | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 |
+| sim real (nodev) | 0 | 3 | 3 | 0 | 3 | 3 | 0 | 3 | 3 | 0 | 3 | 3 | 0 | 3 | 3 | 0 | 3 | 3 | 0 | 3 | 3 |
+| sim photo_old | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| sim photo_gen | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| yard y61 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **pooled** | **2** | **5** | **3** | **2** | **5** | **3** | **2** | **5** | **3** | **2** | **5** | **3** | **2** | **5** | **3** | **2** | **5** | **3** | **2** | **5** | **3** |
+{"name": "fin_T78", "tot": [{"pairs": 703, "flick": 108, "sd": 61749.0, "fl_rate": 0.1536, "sd_out": 87.8}, {"pairs": 752, "flick": 114, "sd": 63097.0, "fl_rate": 0.1516, "sd_out": 83.9}], "audit": [{"rem_on": 101534, "rem_off": 474, "add_on": 310814, "add_off": 2245, "frames": 180}]}
+{"name": "fin_T78", "tot": [{"pairs": 6987, "flick": 1349, "sd": 250209.0, "fl_rate": 0.1931, "sd_out": 35.8}, {"pairs": 7101, "flick": 1364, "sd": 253658.0, "fl_rate": 0.1921, "sd_out": 35.7}], "audit": [{"rem_on": 119554, "rem_off": 7308, "add_on": 219435, "add_off": 12767, "frames": 2835}]}
+{"name": "fin_T78n1", "tot": [{"pairs": 703, "flick": 108, "sd": 61749.0, "fl_rate": 0.1536, "sd_out": 87.8}, {"pairs": 752, "flick": 119, "sd": 63336.0, "fl_rate": 0.1582, "sd_out": 84.2}], "audit": [{"rem_on": 60763, "rem_off": 315, "add_on": 308750, "add_off": 2565, "frames": 186}]}
+{"name": "fin_T78n1", "tot": [{"pairs": 6987, "flick": 1349, "sd": 250209.0, "fl_rate": 0.1931, "sd_out": 35.8}, {"pairs": 7101, "flick": 1367, "sd": 250635.0, "fl_rate": 0.1925, "sd_out": 35.3}], "audit": [{"rem_on": 115082, "rem_off": 6254, "add_on": 214208, "add_off": 6168, "frames": 2788}]}
+{"name": "fin_T78n2", "tot": [{"pairs": 703, "flick": 108, "sd": 61749.0, "fl_rate": 0.1536, "sd_out": 87.8}, {"pairs": 752, "flick": 120, "sd": 63998.0, "fl_rate": 0.1596, "sd_out": 85.1}], "audit": [{"rem_on": 411, "rem_off": 0, "add_on": 305718, "add_off": 4474, "frames": 53}]}
+{"name": "fin_T78n2", "tot": [{"pairs": 6987, "flick": 1349, "sd": 250209.0, "fl_rate": 0.1931, "sd_out": 35.8}, {"pairs": 7101, "flick": 1367, "sd": 253615.0, "fl_rate": 0.1925, "sd_out": 35.7}], "audit": [{"rem_on": 21250, "rem_off": 655, "add_on": 176395, "add_off": 3059, "frames": 535}]}
+{"name": "fin_T78n3", "tot": [{"pairs": 703, "flick": 108, "sd": 61749.0, "fl_rate": 0.1536, "sd_out": 87.8}, {"pairs": 729, "flick": 116, "sd": 64421.0, "fl_rate": 0.1591, "sd_out": 88.4}], "audit": [{"rem_on": 97812, "rem_off": 450, "add_on": 95430, "add_off": 2527, "frames": 148}]}
+{"name": "fin_T78n3", "tot": [{"pairs": 6987, "flick": 1349, "sd": 250209.0, "fl_rate": 0.1931, "sd_out": 35.8}, {"pairs": 7101, "flick": 1364, "sd": 253658.0, "fl_rate": 0.1921, "sd_out": 35.7}], "audit": [{"rem_on": 119554, "rem_off": 7308, "add_on": 219435, "add_off": 12767, "frames": 2835}]}
+{"name": "fin_T78n4", "tot": [{"pairs": 703, "flick": 108, "sd": 61749.0, "fl_rate": 0.1536, "sd_out": 87.8}, {"pairs": 703, "flick": 108, "sd": 62088.0, "fl_rate": 0.1536, "sd_out": 88.3}], "audit": [{"rem_on": 99434, "rem_off": 440, "add_on": 16745, "add_off": 284, "frames": 144}]}
+{"name": "fin_T78n4", "tot": [{"pairs": 6987, "flick": 1349, "sd": 250209.0, "fl_rate": 0.1931, "sd_out": 35.8}, {"pairs": 6987, "flick": 1347, "sd": 245565.0, "fl_rate": 0.1928, "sd_out": 35.1}], "audit": [{"rem_on": 105061, "rem_off": 7351, "add_on": 48557, "add_off": 2442, "frames": 2423}]}
+/dev/disk3s1s1   460Gi    10Gi    19Gi    36%    426k  199M    0%   /
+('draw/videos/bedroom_carpet_walker_s310_50_100_T76_vs_T78.mp4', 'h264,avc1,51', 'decode ok')
+video draw/videos/bedroom_carpet_walker_s310_50_100_T76_vs_T78.mp4 decode errors:        0 codec h264,avc1,yuv420p
+('draw/videos/twin_s283_4780_4900_T76_vs_T78.mp4', 'h264,avc1,121', 'decode ok')
+video draw/videos/twin_s283_4780_4900_T76_vs_T78.mp4 decode errors:        0 codec h264,avc1,yuv420p
+('draw/videos/flicker_t59c_l_s282_3565_3684_T76_vs_T78.mp4', 'h264,avc1,120', 'decode ok')
+video draw/videos/flicker_t59c_l_s282_3565_3684_T76_vs_T78.mp4 decode errors:        0 codec h264,avc1,yuv420p
+/dev/disk3s1s1   460Gi    10Gi    19Gi    36%    426k  202M    0%   /
+DONE Thu Dec 31 23:36:50 PST 2026

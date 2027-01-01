@@ -1,0 +1,1 @@
+T77n1 hold 1248.7 rco74 1839.3 oos72 621.1 prop74 5712.3 s over 37677 frames; total 250.05 ms/frame

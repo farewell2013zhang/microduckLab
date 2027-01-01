@@ -1,0 +1,6 @@
+HP=h77n3
+tw base 3/7/0/285/30 of 69 osh 0(0)+0 h77n3 3/7/0/315/31 of 69 osh 0(0)+0 held 78 on 78 wrong 0 heldfalse_scored 0
+simdev base 0/23/0/133/2 of 2 osh 0(0)+0 h77n3 0/36/0/213/2 of 2 osh 0(0)+0 held 144 on 144 wrong 0 heldfalse_scored 0
+dP base 0/4/0/314/22 of 28 osh 0(0)+0 h77n3 4/18/0/333/22 of 28 osh 0(0)+0 held 71 on 61 wrong 10 heldfalse_scored 4
+dY 'false_frames': 15 'spill_major': 0 'spill_minor': 0 'seg_found': 5 'visits_found': 5 'vm_hit': 44  held {"dir": "out/dev/h77n3/dY", "held": 21, "on": 8, "wrong": 11, "hitmov": 8, "frames_wrong": 11}
+s233 2280-2380 lines        5 false/spill 0
