@@ -1,0 +1,15 @@
+T79 dev decision rules (pre-registered 2027-01-01 before any dev or final result of T79; parameters fixed a priori from the diagnosis on the
+T78 hold output, no tuning loop). Baseline T78b = T78n4 config (prop item 4 off, hold H76+GLS=1+TSF=0, post78 STC+PER).
+T79 full = prop T78 full (EIN TL SCV HUG PRS TN=3 COV=1) + hold H78 (GLS=1 TSF=1) + OWNX=1 (item 3) + post79 STC+PER with TP=1 TPV=1 (item 1)
++ PST=1 (item 4). Item 2 (plane+parallax law PPL) is reported as an extra variant T79p2 (full + PPL=1): the diagnosis showed the 4 static-
+reflection frames are not explained by it (static cost ~1.1 > 0.5), so it is not part of full.
+G0 goal: T79 full vs T78b on the finals: false2 (win and all) not higher, spill2 win not higher by more than 2 frames, fewer misses.
+G1 dev gate (T79 full vs T78b on dev, same scorer): tw / simdev / dP: false <= T78b and major spill <= T78b + 2; dY: false <= T78b + 1;
+   hits >= 0.99 x T78b on each set.
+G2 an item is recommended only if its ablation row on the finals (T79 full without it) shows: false2 not higher, spill2 not higher by more
+   than 2 frames, and either fewer misses, lower spill2, or lower flicker (fl_rate) on twin or sim; ties -> not.
+G3 bird guard: y61c f161-206 per-frame IoU mean (birdiou79, scorer definition) of T79 must not drop by more than 0.05 vs T78b; hits 22/22.
+Finals run regardless of G1 (all rows are reported); a G1 failure is a flag against adoption.
+
+Dev result (2027-01-01 09:40, res/dev_f79.txt vs res/dev_f78b.txt): tw 3/7/0/315 = 3/7/0/315; simdev 0/34/1/213 vs 0/35/1/213;
+dP 4/15/1/333 = 4/15/1/333; dY 0/0/0 hits 44 = 44 -> G1 PASS (no change except simdev -1 major spill).

@@ -3699,3 +3699,17 @@ Work dir nav_work/nav/t78 (res/t78.md, res/t78_main_table.md, res/dev_rules.txt)
   (s283 baseboard band f4710-4724, wall strip f4873/4874) -> fails G2 strictly.
 - Open: s9003 f81-108 (TSF hold stops at the same track's earlier proposals, 'reanchor'), STC does not separate the s283 baseboard band,
   bedroom s310.
+
+## §129 T79 (2027-01-01): item-4 gains without the spill (nav_work/nav/t79, res/t79.md)
+- Baseline T78b (T78n4). T79 full = T78 full proposals + hold OWNX + post79 STC TP/TPV + PER PST; variant p2 = + PPL. Rules pre-registered
+  (res/dev_rules.txt); dev gate G1 PASS.
+- Finals T78b -> T79: false2 2/2 =, spill2 303/450 -> 303/453, miss 2046 -> 1940 (+107 / -0 hits), bird 22/22, bird IoU 0.567 = 0.567,
+  wrong held / re-acq =, twin fl .154 -> .144, sim .193 -> .191. s283 4837-4896 9 -> 48/60; s9003 81-166 0 -> 86/86; bedroom s310 18/51 =.
+- Item 1 TP/TPV (thin pieces = mask minus 5x5 opening are STC candidates; 3 of 4 lags static with <= 1 non-static suffices for a thin
+  piece): -3 spill2 win, twin flicker down; baseboard band 3 of 4 frames fixed. Cause was the band merged into one colour region with the
+  cylinder's shaded side. Wall strip f4873/4874 not resolvable by 2-frame laws (approaching cylinder also fits a static law at another depth).
+- Item 2 plane+parallax static law (cov79.static_law / static_region_pp): reflections' static cost ~1.1 -> unknown; +1 spill; not adopted.
+- Item 3 OWNX (own confirmed regions are never a reanchor target): s9003 f81-108 recovered (+28 hits), -4 spill2.
+- Item 4: sim flicker is 45-90 % own reflection/shadow (kept by PER by design); PST no effect; not adopted.
+- Item 5: birdiou78 transposed the masks (0.023); correct IoU 0.567 for T76/T78/T79.
+- Recommended baseline: T79n4 config (T78 full proposals + OWNX + TP/TPV). Open: f4722, wall strip, static reflections, sim own-light flicker.

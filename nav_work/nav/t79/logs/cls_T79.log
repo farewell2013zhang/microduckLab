@@ -1,0 +1,34 @@
+{
+ "frames": 12,
+ "frame_cls": {
+  "none": 1,
+  "c": 7,
+  "b": 1,
+  "a": 3
+ },
+ "blob_cls": {
+  "c": 8,
+  "b": 1,
+  "a": 3
+ },
+ "blob_sub": {
+  "c:plain": 3,
+  "b:": 1,
+  "a:": 3,
+  "c:static_reflection": 5
+ },
+ "per_tag": {
+  "vs59hld_walker_on_tile_s304:none": 1,
+  "vs59pho_s9003:c": 2,
+  "vs59pho_s9005:b": 1,
+  "vs59rea_bedroom_carpet_walker_s320:c": 1,
+  "vs59rea_hall_wood_window_s310:a": 1,
+  "vs59rea_hall_wood_window_s321:a": 1,
+  "vs59rea_hall_wood_window_s321:c": 1,
+  "vs59rea_kitchen_tile_exposure_s310:a": 1,
+  "vs59rea_room_wood_ball_s310:c": 2,
+  "vs59rea_room_wood_ball_s320:c": 1
+ },
+ "lost": 0,
+ "lost_cause": {}
+}

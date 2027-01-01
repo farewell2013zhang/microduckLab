@@ -1,0 +1,73 @@
+{
+"name": "fin_T79",
+"dirs": [
+"out/final/T78b/fresh59",
+"out/final/T79/fresh59"
+],
+"per_tag": {
+"t59c_l_s282": [
+{
+"pairs": 529,
+"flick": 89,
+"sd": 51850.0,
+"fl_rate": 0.1682,
+"sd_out": 98.0
+},
+{
+"pairs": 529,
+"flick": 89,
+"sd": 51848.0,
+"fl_rate": 0.1682,
+"sd_out": 98.0
+}
+],
+"t59d_l_s283": [
+{
+"pairs": 174,
+"flick": 19,
+"sd": 10238.0,
+"fl_rate": 0.1092,
+"sd_out": 58.8
+},
+{
+"pairs": 223,
+"flick": 19,
+"sd": 10771.0,
+"fl_rate": 0.0852,
+"sd_out": 48.3
+}
+]
+},
+"tot": [
+{
+"pairs": 703,
+"flick": 108,
+"sd": 62088.0,
+"fl_rate": 0.1536,
+"sd_out": 88.3
+},
+{
+"pairs": 752,
+"flick": 108,
+"sd": 62619.0,
+"fl_rate": 0.1436,
+"sd_out": 83.3
+}
+],
+"audit": [
+{
+"rem_on": 0,
+"rem_off": 0,
+"add_on": 0,
+"add_off": 0,
+"frames": 0
+},
+{
+"rem_on": 15165,
+"rem_off": 217,
+"add_on": 292929,
+"add_off": 1792,
+"frames": 127
+}
+]
+}

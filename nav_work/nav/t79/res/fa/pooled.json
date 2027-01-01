@@ -1,0 +1,50 @@
+{
+ "T78b": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 303,
+  "spill2_all": 450
+ },
+ "T79": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 303,
+  "spill2_all": 453
+ },
+ "T79n1": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 306,
+  "spill2_all": 457
+ },
+ "T79p2": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 304,
+  "spill2_all": 453
+ },
+ "T79n3": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 307,
+  "spill2_all": 463
+ },
+ "T79n4": {
+  "false": 2,
+  "false_all": 5,
+  "false2": 2,
+  "false2_all": 2,
+  "spill2": 303,
+  "spill2_all": 453
+ }
+}

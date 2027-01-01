@@ -1,0 +1,7 @@
+T80 dev stage gate (written 2027-01-01 09:05 BEFORE any dev result), against ../t78/res/dev_b76.txt (b76 columns):
+fields false/spill_major/spill_minor/hit/seg_found
+- tw, simdev, dP: false <= b76 false; major spill <= b76 major + 2; hits >= 0.9 x b76 hits.
+- dY: false <= b76 + 1 (b76 0); vm_hit >= 0.9 x 44.
+- held wrong <= b76 held wrong (tw 0, simdev 0, dP 10, dY 0).
+PASS all -> stage 4 finals. Clearly worse (any false / hits rule broken by a wide margin on 2+ families) -> diagnosis, report back, no finals.
+b76: tw 3/7/0/315/31, simdev 0/36/0/213/2, dP 4/18/0/333/22, dY 0/0/0 vm_hit 44.

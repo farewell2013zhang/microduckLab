@@ -1,0 +1,1 @@
+T79n3 hold 1350.6 rco74 432.2 oos72 555.1 prop74 5304.7 s over 37677 frames; total 202.84 ms/frame

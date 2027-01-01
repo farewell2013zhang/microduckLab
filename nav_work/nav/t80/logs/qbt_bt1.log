@@ -1,0 +1,11 @@
+start Fri Jan  1 09:41:55 PST 2027
+{"raw": {"bpx": 6641.4, "vis": 0.668, "stab": 0.875, "nreg": 106.4}, "old": {"bpx": 4266.7, "vis": 0.776, "stab": 0.871, "nreg": 77.9}, "new": {"bpx": 3393.6, "vis": 0.922, "stab": 0.8, "nreg": 51.1}, "sec_per_frame": {"old": 0.451, "new": 0.649}, "clip": "vs59rea_boxes_tile_cardboard_s321 55-85"}
+drew 6
+{"raw": {"bpx": 5060.6, "vis": 0.71, "stab": 0.889, "nreg": 62.2}, "old": {"bpx": 3282.5, "vis": 0.832, "stab": 0.92, "nreg": 45.2}, "new": {"bpx": 3205.8, "vis": 0.951, "stab": 0.878, "nreg": 35.7}, "sec_per_frame": {"old": 0.365, "new": 0.712}, "clip": "vs59rea_room_wood_ball_s310 90-120"}
+drew 6
+{"raw": {"bpx": 2330.6, "vis": 0.961, "stab": 0.935, "nreg": 27.3}, "old": {"bpx": 1531.8, "vis": 0.973, "stab": 0.881, "nreg": 20.1}, "new": {"bpx": 1726.7, "vis": 0.965, "stab": 0.77, "nreg": 18.8}, "sec_per_frame": {"old": 0.27, "new": 1.769}, "clip": "t59a_l_s280 2450-2480"}
+drew 6
+{"raw": {"bpx": 2530.1, "vis": 0.823, "stab": 0.92, "nreg": 31.4}, "old": {"bpx": 2115.5, "vis": 0.858, "stab": 0.935, "nreg": 30.3}, "new": {"bpx": 1875.4, "vis": 0.953, "stab": 0.774, "nreg": 24.9}, "sec_per_frame": {"old": 0.239, "new": 1.822}, "clip": "t59b_l_s281 8500-8530"}
+drew 6
+{"raw": {"bpx": 2691.7, "vis": 0.819, "stab": 0.968, "nreg": 41.2}, "old": {"bpx": 2725.2, "vis": 0.845, "stab": 0.98, "nreg": 39.4}, "new": {"bpx": 2477.5, "vis": 0.955, "stab": 0.908, "nreg": 31.0}, "sec_per_frame": {"old": 0.273, "new": 1.628}, "clip": "t42v_l_s233 2300-2330"}
+drew 6

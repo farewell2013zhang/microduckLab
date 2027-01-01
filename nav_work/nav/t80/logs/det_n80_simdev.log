@@ -1,0 +1,4 @@
+vs59rea_room_wood_ball_s310 167 frames 149 s {"frames": 167, "t_reg": 61.6, "t_pair": 30.8, "t_match": 49.2, "t_grp": 3.8}
+vs59rea_room_wood_ball_s310 167 frames 148 s {"frames": 167, "t_reg": 61.0, "t_pair": 31.1, "t_match": 48.6, "t_grp": 3.9}
+vs59rea_boxes_tile_cardboard_s321 167 frames 217 s {"frames": 334, "t_reg": 134.7, "t_pair": 61.9, "t_match": 119.4, "t_grp": 11.8}
+det80 sim 2 tags 334 frames 366 s

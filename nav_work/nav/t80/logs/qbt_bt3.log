@@ -1,0 +1,17 @@
+start Fri Jan  1 09:52:04 PST 2027
+{"raw": {"bpx": 6641.4, "vis": 0.873, "stab": 0.875, "nreg": 106.4}, "old": {"bpx": 4266.7, "vis": 0.934, "stab": 0.871, "nreg": 77.9}, "new": {"bpx": 5425.9, "vis": 0.957, "stab": 0.869, "nreg": 93.4}, "sec_per_frame": {"old": 0.451, "new": 0.107}, "clip": "vs59rea_boxes_tile_cardboard_s321 55-85"}
+drew 6
+{"raw": {"bpx": 5060.6, "vis": 0.838, "stab": 0.889, "nreg": 62.2}, "old": {"bpx": 3282.5, "vis": 0.938, "stab": 0.92, "nreg": 45.2}, "new": {"bpx": 3564.0, "vis": 0.977, "stab": 0.908, "nreg": 48.7}, "sec_per_frame": {"old": 0.366, "new": 0.091}, "clip": "vs59rea_room_wood_ball_s310 90-120"}
+drew 6
+{"raw": {"bpx": 2330.6, "vis": 0.996, "stab": 0.935, "nreg": 27.3}, "old": {"bpx": 1531.8, "vis": 0.997, "stab": 0.881, "nreg": 20.1}, "new": {"bpx": 1805.8, "vis": 0.98, "stab": 0.796, "nreg": 18.3}, "sec_per_frame": {"old": 0.267, "new": 0.099}, "clip": "t59a_l_s280 2450-2480"}
+drew 6
+{"raw": {"bpx": 2530.1, "vis": 0.952, "stab": 0.92, "nreg": 31.4}, "old": {"bpx": 2115.5, "vis": 0.955, "stab": 0.935, "nreg": 30.3}, "new": {"bpx": 2583.0, "vis": 0.976, "stab": 0.803, "nreg": 43.0}, "sec_per_frame": {"old": 0.233, "new": 0.082}, "clip": "t59b_l_s281 8500-8530"}
+drew 6
+{"raw": {"bpx": 2691.7, "vis": 0.935, "stab": 0.968, "nreg": 41.2}, "old": {"bpx": 2725.2, "vis": 0.951, "stab": 0.98, "nreg": 39.4}, "new": {"bpx": 2947.8, "vis": 0.979, "stab": 0.9, "nreg": 62.1}, "sec_per_frame": {"old": 0.268, "new": 0.091}, "clip": "t42v_l_s233 2300-2330"}
+drew 6
+{"raw": {"bpx": 6146.3, "vis": 0.961, "stab": 0.947, "nreg": 60.7}, "old": {"bpx": 4791.7, "vis": 0.975, "stab": 0.925, "nreg": 56.9}, "new": {"bpx": 3564.4, "vis": 0.979, "stab": 0.897, "nreg": 70.8}, "sec_per_frame": {"old": 0.332, "new": 0.099}, "clip": "t42v_l_s217 3900-3930"}
+drew 6
+{"raw": {"bpx": 6984.6, "vis": 0.536, "stab": 0.821, "nreg": 95.2}, "old": {"bpx": 3441.8, "vis": 0.662, "stab": 0.82, "nreg": 64.4}, "new": {"bpx": 1243.0, "vis": 0.906, "stab": 0.698, "nreg": 26.4}, "sec_per_frame": {"old": 0.603, "new": 0.092}, "clip": "y60c_l_s603 700-730"}
+drew 6
+{"raw": {"bpx": 5320.8, "vis": 0.637, "stab": 0.774, "nreg": 78.7}, "old": {"bpx": 2142.6, "vis": 0.875, "stab": 0.855, "nreg": 35.0}, "new": {"bpx": 1388.2, "vis": 0.94, "stab": 0.753, "nreg": 24.1}, "sec_per_frame": {"old": 0.611, "new": 0.093}, "clip": "y60f_l_s606 700-730"}
+drew 6
